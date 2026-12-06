@@ -139,6 +139,8 @@ Rules:
 	ra2|experience/factions-disabled.yaml
 	ra2|shared-content/ra2-web.yaml
 	ra2|unit-overrides/ra2-web.yaml
+	ra2|rules/selection-fit.yaml
+	ra2|orbital/rules.yaml
 	classic|rules/factions.yaml
 
 
@@ -181,6 +183,7 @@ Sequences:
 	ra2|modern-factions/art-buildings-sequences.yaml
 	ra2|modern-factions/art-icons-sequences.yaml
 
+	ra2|orbital/sequences.yaml
 
 ModelSequences:
 	ra2|sequences/voxels.yaml
@@ -278,6 +281,7 @@ Weapons:
 	ra2|modern-factions/lebanon-weapons.yaml
 	ra2|modern-factions/art-vehicles-fx-weapons.yaml
 	ra2|unit-overrides/ra2-web-weapons.yaml
+	ra2|orbital/weapons.yaml
 
 Voices:
 	ra2|modern-factions/levant-voices.yaml
@@ -337,6 +341,7 @@ FluentMessages:
 	ra2|modern-factions/yemen-messages.ftl
 	ra2|modern-factions/lebanon-messages.ftl
 	ra2|modern-factions/loading-tips.ftl
+	ra2|orbital/orbital.ftl
 	common|fluent/owned-ra2.ftl
 	classic|languages/en.ftl
 

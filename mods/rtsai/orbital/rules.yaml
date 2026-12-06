@@ -1,0 +1,426 @@
+# The orbital layer prototype (design: "The Orbital Layer", RTS AI research, 6 December 2026).
+# Faction-agnostic and off by default: the lobby checkbox "Orbital layer" turns it on for every player.
+# Space is support, not a second army. One building (the Orbital Uplink, after any radar) gives five powers:
+#   Satellite pass  reveals a strip of the map along a chosen direction          (escalation +2)
+#   GPS jamming     enemy units in the area lose range and accuracy for 20 s     (escalation +6)
+#   ASAT strike     empties every enemy's orbital charges, but leaves debris     (escalation +30, debris +55)
+#   Glide strike    a conventional strategic strike, only at ALERT or above      (escalation +25)
+#   Hotline         costs $1500 and talks everyone down                          (escalation -30)
+# Debris at 40+ closes the sky for everyone: satellite passes and glide strikes stop until it thins.
+# The escalation meter is shared by everyone; when it reaches the top the match ends as a mutual loss.
+
+# The AI uses the targeted orbital powers it is given (satellite pass, jamming, glide strike).
+# It never fires the ASAT strike or calls the hotline: restraint is the default, and those are the player's call.
+Player:
+	LobbyPrerequisiteCheckbox@ORBITAL:
+		ID: orbital
+		Label: checkbox-orbital-layer.label
+		Description: checkbox-orbital-layer.description
+		Enabled: False
+		DisplayOrder: 20
+		Prerequisites: global-orbital
+	SupportPowerBotModule@normal:
+		Decisions:
+			orbitalpass:
+				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitaljam:
+				OrderName: OrbitalJam
+				MinimumAttractiveness: 3
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 3c0
+			orbitalglide:
+				OrderName: OrbitalGlide
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@medium:
+		Decisions:
+			orbitalpass:
+				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitaljam:
+				OrderName: OrbitalJam
+				MinimumAttractiveness: 3
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 3c0
+			orbitalglide:
+				OrderName: OrbitalGlide
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@rush:
+		Decisions:
+			orbitalpass:
+				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitaljam:
+				OrderName: OrbitalJam
+				MinimumAttractiveness: 3
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 3c0
+			orbitalglide:
+				OrderName: OrbitalGlide
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@turtle:
+		Decisions:
+			orbitalpass:
+				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitaljam:
+				OrderName: OrbitalJam
+				MinimumAttractiveness: 3
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 3c0
+			orbitalglide:
+				OrderName: OrbitalGlide
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@naval:
+		Decisions:
+			orbitalpass:
+				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitaljam:
+				OrderName: OrbitalJam
+				MinimumAttractiveness: 3
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 3c0
+			orbitalglide:
+				OrderName: OrbitalGlide
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+
+World:
+	OrbitalLayer:
+		EscalationDecayInterval: 60
+		DebrisDecayInterval: 100
+		ClosedThreshold: 40
+
+^OrbitalJammable:
+	ExternalCondition@orbitaljam:
+		Condition: orbital-jammed
+	RangeMultiplier@orbitaljam:
+		Modifier: 70
+		RequiresCondition: orbital-jammed
+	InaccuracyMultiplier@orbitaljam:
+		Modifier: 300
+		RequiresCondition: orbital-jammed
+	WithColoredOverlay@orbitaljam:
+		Color: 6A3FD080
+		RequiresCondition: orbital-jammed
+	TimedConditionBar@orbitaljam:
+		Condition: orbital-jammed
+		Color: 9C7BFF
+
+^Infantry:
+	Inherits@orbitaljam: ^OrbitalJammable
+
+^Vehicle:
+	Inherits@orbitaljam: ^OrbitalJammable
+
+^Ship:
+	Inherits@orbitaljam: ^OrbitalJammable
+
+^Plane:
+	Inherits@orbitaljam: ^OrbitalJammable
+
+orbuplink:
+	Inherits: ^BaseBuilding
+	Inherits@shape: ^2x2Shape
+	Buildable:
+		Queue: Building
+		BuildPaletteOrder: 65
+		Prerequisites: radar, global-orbital
+		BuildLimit: 1
+		Description: actor-orbuplink-description
+	Valued:
+		Cost: 1500
+	Tooltip:
+		Name: actor-orbuplink-name
+	RenderSprites:
+		Image: radr-china
+		PlayerPalette: kitplayer
+		FactionImages:
+			china: radr-china
+			iran: radr-iran
+			turkey: radr-turkey
+			saudi: radr-saudi
+			israel: radr-israel
+			yemen: radr-yemen
+			lebanon: radr-lebanon
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	IsometricSelectable:
+		Height: 90
+	Health:
+		HP: 900
+	Armor:
+		Type: Wood
+	RevealsShroud:
+		Range: 6c0
+	Power:
+		Amount: -100
+	GrantConditionOnPowerState@LOWPOWER:
+		Condition: lowpower
+		ValidPowerStates: Low, Critical
+	WithIdleOverlay@dish:
+		Sequence: idle-dish
+		PauseOnCondition: lowpower
+		RequiresCondition: !build-incomplete
+	Targetable:
+		TargetTypes: Ground, C4, DetonateAttack, Structure, SpyInfiltrate
+	InfiltrateForSupportPowerReset:
+		Types: SpyInfiltrate
+	SupportPowerChargeBar:
+	GrantConditionOnOrbitalState@closed:
+		Condition: orbital-sky-closed
+		WhileSkyClosed: true
+	GrantConditionOnOrbitalState@alert:
+		Condition: orbital-alert
+		MinEscalationState: 2
+	AirstrikePower@pass:
+		OrderName: OrbitalPass
+		IconImage: orbital-icon
+		Icon: pass
+		ChargeInterval: 1500
+		StartFullyCharged: true
+		Name: orbital-pass-name
+		Description: orbital-pass-description
+		UnitType: orbsat
+		SquadSize: 1
+		QuantizedFacings: 8
+		Cordon: 2c0
+		CameraActor: camera
+		CameraRemoveDelay: 100
+		DisplayBeacon: false
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		PauseOnCondition: lowpower || orbital-sky-closed
+		SupportPowerPaletteOrder: 40
+	GrantExternalConditionPower@jam:
+		OrderName: OrbitalJam
+		IconImage: orbital-icon
+		Icon: jam
+		ChargeInterval: 1125
+		StartFullyCharged: true
+		Name: orbital-jam-name
+		Description: orbital-jam-description
+		Condition: orbital-jammed
+		Duration: 500
+		Sequence: idle-dish
+		ValidRelationships: Enemy
+		Dimensions: 7, 7
+		Footprint: _xxxxx_ xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx _xxxxx_
+		DisplayRadarPing: True
+		PauseOnCondition: lowpower
+		BlockedCursor: move-blocked
+		SupportPowerPaletteOrder: 41
+	OrbitalStrikePower@asat:
+		OrderName: OrbitalAsat
+		IconImage: orbital-icon
+		Icon: asat
+		ChargeInterval: 3000
+		Name: orbital-asat-name
+		Description: orbital-asat-description
+		ResetEnemyPowers: OrbitalPass, OrbitalJam, OrbitalGlide
+		FiredText: ASAT away. Their satellites are down, and the debris is everyone's problem now.
+		EnemyText: An enemy ASAT strike knocked out our satellites. All orbital charges lost.
+		LaunchSound: snuklaun.wav
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 42
+	NukePower@glide:
+		OrderName: OrbitalGlide
+		IconImage: orbital-icon
+		Icon: glide
+		Cursor: nuke
+		ChargeInterval: 2250
+		Name: orbital-glide-name
+		Description: orbital-glide-description
+		MissileWeapon: OrbitalGlideStrike
+		MissileImage: atomic
+		MissilePalette: player
+		IsPlayerPalette: true
+		MissileDelay: 0
+		FlightDelay: 100
+		SpawnOffset: 0,0,-1c0
+		LaunchSound: snuklaun.wav
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayBeacon: true
+		DisplayRadarPing: true
+		CameraRange: 6
+		CameraRemoveDelay: 60
+		ArrowSequence: arrow
+		CircleRanges: 3c0, 2c0, 1c0
+		PauseOnCondition: lowpower || orbital-sky-closed || !orbital-alert
+		SupportPowerPaletteOrder: 43
+	OrbitalStrikePower@hotline:
+		OrderName: OrbitalHotline
+		IconImage: orbital-icon
+		Icon: hotline
+		ChargeInterval: 1500
+		StartFullyCharged: true
+		Name: orbital-hotline-name
+		Description: orbital-hotline-description
+		Cost: 1500
+		FiredText: Hotline call made. $1500 spent to talk everyone down.
+		SupportPowerPaletteOrder: 44
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			OrbitalPass: 2
+			OrbitalJam: 6
+			OrbitalAsat: 30
+			OrbitalGlide: 25
+			OrbitalHotline: -30
+		Debris:
+			OrbitalAsat: 55
+		Labels:
+			OrbitalPass: satellite pass
+			OrbitalJam: GPS jamming
+			OrbitalAsat: ASAT strike
+			OrbitalGlide: glide strike
+			OrbitalHotline: hotline call
+	SpawnSurvivors:
+		DeathTypes: ExplosionDeath, BulletDeath
+		Actors: e1, e1
+
+# The satellite on a pass: an unseen, untouchable high flier that reveals a strip as it crosses the map.
+orbsat:
+	Inherits: pdplane
+	-ParaDrop:
+	-Cargo:
+	-SpawnActorOnDeath:
+	-WithVoxelBody:
+	-RenderVoxels:
+	-WithFacingSpriteBody:
+	-Targetable@ground:
+	-Targetable@REPAIR:
+	-MustBeDestroyed:
+	-AppearsOnRadar:
+	-ActorLostNotification:
+	-DeathSounds:
+	-GrantConditionOnDamageState@DAMAGED:
+	Tooltip:
+		Name: actor-orbsat-name
+	Targetable@airborne:
+		TargetTypes: Orbit
+	Aircraft:
+		CruiseAltitude: 9c0
+		Speed: 420
+		TurnSpeed: 40
+	AttackBomber:
+		FacingTolerance: 512
+	Armament:
+		Weapon: OrbitalNoop
+	AmmoPool:
+		Ammo: 1
+	RevealsShroud:
+		Range: 7c0
+		Type: GroundPosition
+		ValidRelationships: Ally
+

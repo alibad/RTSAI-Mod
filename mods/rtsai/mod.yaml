@@ -32,6 +32,7 @@ FileSystem: DefaultFileSystem
 		~ra2|standalone/audio/music
 		ra2|bits
 		ra2|bits/cameos
+		ra2|orbital/icons
 
 MapFolders:
 	ra2|campaigns/maps: System
@@ -126,6 +127,7 @@ Rules:
 	ra2|unit-overrides/ra2-web.yaml
 	ra2|rules/selection-fit.yaml
 	ra2|standalone/editor-world/rules.yaml
+	ra2|orbital/rules.yaml
 
 Sequences:
 	ra2|sequences/aircraft.yaml
@@ -174,6 +176,7 @@ Sequences:
 
 	ra2|campaigns/country-sequences.yaml
 	ra2|standalone/editor-world/sequences.yaml
+	ra2|orbital/sequences.yaml
 
 ModelSequences:
 	ra2|sequences/voxels.yaml
@@ -271,6 +274,7 @@ Weapons:
 	ra2|modern-factions/lebanon-weapons.yaml
 	ra2|modern-factions/art-vehicles-fx-weapons.yaml
 	ra2|unit-overrides/ra2-web-weapons.yaml
+	ra2|orbital/weapons.yaml
 
 Voices:
 	ra2|modern-factions/levant-voices.yaml
@@ -332,6 +336,7 @@ FluentMessages:
 	ra2|modern-factions/lebanon-messages.ftl
 	ra2|modern-factions/loading-tips.ftl
 	ra2|standalone/names.ftl
+	ra2|orbital/orbital.ftl
 
 Hotkeys:
 	common|hotkeys/game.yaml
