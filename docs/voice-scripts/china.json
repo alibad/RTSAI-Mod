@@ -1,0 +1,676 @@
+{
+  "faction": "china",
+  "nativeLanguage": "zh-CN",
+  "voiceDirection": "Crisp, disciplined Standard Mandarin with a working-class ease underneath: procedural, synchronised and calm, where the humour comes from schedules, quotas, rehearsals and double-checked pictures, never from slogans.",
+  "edge": "Everything is planned to the second (five-year-plan style): units quote quotas, finish early, log everything and are thrown when something is not in the plan.",
+  "sets": [
+    {
+      "voiceSet": "R2ChinainfantryVoice",
+      "units": [
+        "r2cnrifle",
+        "r2cnportable",
+        "r2cnnetwork"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The always-online squad",
+        "who": "A squad of early-twenties riflemen and technicians: earnest, quick, a little nerdy, forever checking their signal bars.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Catalog motto 'Many hands. One network.' and the Network Technician's reload link; dossier: the kill web is the faction's spine."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Squad online. Full bars.",
+          "native": "小组在线，信号满格。",
+          "translit": "xiǎozǔ zàixiàn, xìnhào mǎngé.",
+          "literal": "Team online, signal full grid."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Linked up. Give us a job.",
+          "native": "已入网，派活儿吧。",
+          "translit": "yǐ rùwǎng, pài huór ba.",
+          "literal": "Already joined the network, hand out the work.",
+          "note": "Colloquial 派活儿 keeps it young and casual."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Synced. Just waiting on you.",
+          "native": "同步完成，就等您了。",
+          "translit": "tóngbù wánchéng, jiù děng nín le.",
+          "literal": "Sync complete, only waiting for you."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Move together. No stragglers.",
+          "native": "一起走，别掉队。",
+          "translit": "yìqǐ zǒu, bié diàoduì.",
+          "literal": "Go together, don't fall behind."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Route loaded. Going.",
+          "native": "路线收到，出发。",
+          "translit": "lùxiàn shōudào, chūfā.",
+          "literal": "Route received, set off."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Stay inside the signal.",
+          "native": "跟紧点，别出信号区。",
+          "translit": "gēn jǐn diǎn, bié chū xìnhào qū.",
+          "literal": "Follow closer, don't leave the signal zone."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target shared. Engaging.",
+          "native": "目标已共享，开火。",
+          "translit": "mùbiāo yǐ gòngxiǎng, kāihuǒ.",
+          "literal": "Target already shared, open fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Everyone, same target.",
+          "native": "全组，打同一个。",
+          "translit": "quán zǔ, dǎ tóng yí gè.",
+          "literal": "Whole team, hit the same one."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "On my mark. Now!",
+          "native": "听我口令，打！",
+          "translit": "tīng wǒ kǒulìng, dǎ!",
+          "literal": "Listen to my command, fire!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Taking fire! Spread out!",
+          "native": "遭到射击！散开！",
+          "translit": "zāodào shèjī! sànkāi!",
+          "literal": "Coming under fire! Scatter!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Link's down! Cover us!",
+          "native": "掉线了！快掩护！",
+          "translit": "diàoxiàn le! kuài yǎnhù!",
+          "literal": "Dropped offline! Quick, cover!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My noodles are going soggy.",
+          "native": "我的泡面要泡烂了。",
+          "translit": "wǒ de pàomiàn yào pào làn le.",
+          "literal": "My instant noodles are about to over-soak.",
+          "note": "Barracks humour: someone left a cup of instant noodles brewing."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Real commander, or ghost track?",
+          "native": "您是真指挥官，还是幽灵航迹？",
+          "translit": "nín shì zhēn zhǐhuīguān, háishì yōulíng hángjì?",
+          "literal": "Are you the real commander, or a ghost track?",
+          "note": "Story-bible tie: the Directorate spoofs pictures, so they double-check even the player."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2ChinavehicleVoice",
+      "units": [
+        "r2qilin",
+        "r2lynx",
+        "r2mantis",
+        "r2phl",
+        "r2zbd"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The crew chief who beats the schedule",
+        "who": "A forty-something vehicle commander who runs every fight like a factory shift: proud of new kit, dry, obsessed with finishing early.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Framework edge (everything is planned, the voice quotes quotas) and the dossier's industrial scale and precision timing."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Crew ready. Engine's warm.",
+          "native": "车组就位，发动机热着呢。",
+          "translit": "chēzǔ jiùwèi, fādòngjī rè zhe ne.",
+          "literal": "Crew in position, engine is still hot."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Ahead of schedule, as usual.",
+          "native": "照例，提前完成。",
+          "translit": "zhàolì, tíqián wánchéng.",
+          "literal": "As usual, finished early."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "What's today's quota?",
+          "native": "今天的指标是多少？",
+          "translit": "jīntiān de zhǐbiāo shì duōshao?",
+          "literal": "What is today's target figure?",
+          "note": "The faction's edge, played as workplace humour."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Rolling, per the plan.",
+          "native": "按计划，开动。",
+          "translit": "àn jìhuà, kāidòng.",
+          "literal": "According to plan, start moving."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Route confirmed. Rolling out.",
+          "native": "路线确认，出车。",
+          "translit": "lùxiàn quèrèn, chū chē.",
+          "literal": "Route confirmed, vehicle out."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "We'll be two minutes early.",
+          "native": "看着吧，提前两分钟到。",
+          "translit": "kàn zhe ba, tíqián liǎng fēnzhōng dào.",
+          "literal": "Just watch, arriving two minutes early."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target logged. Firing.",
+          "native": "目标登记，开火。",
+          "translit": "mùbiāo dēngjì, kāihuǒ.",
+          "literal": "Target registered, open fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Salvo, right on the second.",
+          "native": "齐射，分秒不差。",
+          "translit": "qíshè, fēnmiǎo bú chà.",
+          "literal": "Volley, not off by a minute or a second.",
+          "note": "Fits the Longbow rocket barrage; the 'salvo window' fantasy."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "That goes in the report.",
+          "native": "这个写进报表。",
+          "translit": "zhège xiě jìn bàobiǎo.",
+          "literal": "This one gets written into the report sheet."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Armor hit. Still running.",
+          "native": "装甲中弹，还能跑。",
+          "translit": "zhuāngjiǎ zhòngdàn, hái néng pǎo.",
+          "literal": "Armor struck, can still run."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "This was not in the plan!",
+          "native": "计划里可没这一项！",
+          "translit": "jìhuà lǐ kě méi zhè yí xiàng!",
+          "literal": "The plan sure has no such item!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Don't rush me. Forms first.",
+          "native": "别催，先填表。",
+          "translit": "bié cuī, xiān tián biǎo.",
+          "literal": "Don't hurry me, fill in the form first."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Fresh off the line. Smells new.",
+          "native": "刚下线的，还有新车味儿。",
+          "translit": "gāng xiàxiàn de, hái yǒu xīn chē wèir.",
+          "literal": "Just came off the production line, still has the new-car smell.",
+          "note": "Pride in kit and in how fast it is built."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2ChinaairVoice",
+      "units": [
+        "r2cloud",
+        "r2crane",
+        "r2skyspear"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The cloud-top operator",
+        "who": "A late-twenties pilot and drone operator: cool, unhurried, quietly vain about altitude and about checking the picture twice.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "Dossier motto idea 'First see, then strike' and the kill web; story bible: the Directorate's ghost tracks make every picture suspect."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Above the weather. Go ahead.",
+          "native": "云层之上，请讲。",
+          "translit": "yúncéng zhī shàng, qǐng jiǎng.",
+          "literal": "Above the cloud layer, please speak."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Picture checked twice.",
+          "native": "画面核对两遍了。",
+          "translit": "huàmiàn héduì liǎng biàn le.",
+          "literal": "The picture has been cross-checked two times."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Up here, and idle.",
+          "native": "在天上，闲着呢。",
+          "translit": "zài tiānshang, xián zhe ne.",
+          "literal": "In the sky, idling."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Heading received.",
+          "native": "航向收到。",
+          "translit": "hángxiàng shōudào.",
+          "literal": "Heading received."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Climbing. Nice view.",
+          "native": "爬升，风景不错。",
+          "translit": "páshēng, fēngjǐng búcuò.",
+          "literal": "Climbing, the scenery is not bad."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "On the way. Smooth air.",
+          "native": "在路上，气流平稳。",
+          "translit": "zài lùshang, qìliú píngwěn.",
+          "literal": "On the road, airflow steady."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Seen first. Struck first.",
+          "native": "先看见，先出手。",
+          "translit": "xiān kànjiàn, xiān chūshǒu.",
+          "literal": "See first, act first."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Locked. Weapons away.",
+          "native": "锁定，发射。",
+          "translit": "suǒdìng, fāshè.",
+          "literal": "Locked, launch."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Real target, not a ghost.",
+          "native": "真目标，不是幽灵。",
+          "translit": "zhēn mùbiāo, bú shì yōulíng.",
+          "literal": "Real target, not a ghost."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Missile warning! Breaking left!",
+          "native": "导弹告警！左转规避！",
+          "translit": "dǎodàn gàojǐng! zuǒ zhuǎn guībì!",
+          "literal": "Missile alert! Turn left, evade!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "I'm hit. Still flying.",
+          "native": "中弹了！还能飞！",
+          "translit": "zhòngdàn le! hái néng fēi!",
+          "literal": "Hit! Can still fly!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Forecast says sunny. I trust radar.",
+          "native": "天气预报说晴，我只信雷达。",
+          "translit": "tiānqì yùbào shuō qíng, wǒ zhǐ xìn léidá.",
+          "literal": "Weather forecast says clear, I only trust radar."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "From up here, your base looks tidy.",
+          "native": "从上面看，您的基地挺整齐。",
+          "translit": "cóng shàngmiàn kàn, nín de jīdì tǐng zhěngqí.",
+          "literal": "Seen from above, your base is quite neat.",
+          "note": "Teases the player; neat ranks are part of the faction's look."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2ChinanavalVoice",
+      "units": [
+        "r2luyang",
+        "r2haiying",
+        "r2jiaolong",
+        "r2haiwang",
+        "r2kunlun"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The old bosun",
+        "who": "A senior chief in his fifties, thirty years at sea: unhurried, warm, a thermos of tea always on the bridge.",
+        "delivery": "warm",
+        "expressive": false,
+        "groundedIn": "Catalog story: 'we fight so that the sea brings trade to our shores, never invaders'; story bible: lifelines and open sea lanes."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Bridge here. Tea's still hot.",
+          "native": "舰桥收到，茶还热着。",
+          "translit": "jiànqiáo shōudào, chá hái rè zhe.",
+          "literal": "Bridge copies, the tea is still hot."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Steady keel. Go ahead.",
+          "native": "船稳着呢，您说。",
+          "translit": "chuán wěn zhe ne, nín shuō.",
+          "literal": "The ship is steady, you speak."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Sea's calm. For now.",
+          "native": "海面平静，暂时的。",
+          "translit": "hǎimiàn píngjìng, zànshí de.",
+          "literal": "The sea surface is calm, temporarily."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Coming about. No rush.",
+          "native": "转向，慢慢来。",
+          "translit": "zhuǎnxiàng, mànmàn lái.",
+          "literal": "Turning, take it slowly."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Two thirds ahead.",
+          "native": "三分之二航速前进。",
+          "translit": "sān fēn zhī èr hángsù qiánjìn.",
+          "literal": "Advance at two-thirds speed."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Keeping the lane open.",
+          "native": "航道我们守着。",
+          "translit": "hángdào wǒmen shǒu zhe.",
+          "literal": "The sea lane, we are guarding it.",
+          "note": "Lines of Hope: lifelines and sea lanes."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Firing solution set.",
+          "native": "射击诸元已定。",
+          "translit": "shèjī zhūyuán yǐ dìng.",
+          "literal": "Firing data already fixed.",
+          "note": "射击诸元 is the real gunnery term."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Weapons free. Steady hands.",
+          "native": "开火，手要稳。",
+          "translit": "kāihuǒ, shǒu yào wěn.",
+          "literal": "Open fire, hands must be steady."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Bearing locked. Engaging.",
+          "native": "方位锁定，攻击。",
+          "translit": "fāngwèi suǒdìng, gōngjī.",
+          "literal": "Bearing locked, attack."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hull hit! Damage control!",
+          "native": "船体中弹！损管上！",
+          "translit": "chuántǐ zhòngdàn! sǔnguǎn shàng!",
+          "literal": "Hull struck! Damage control, go!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Taking water. Holding course.",
+          "native": "进水了，航向不变。",
+          "translit": "jìnshuǐ le, hángxiàng bú biàn.",
+          "literal": "Water coming in, heading unchanged."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I've seen worse typhoons than you.",
+          "native": "比您厉害的台风我见多了。",
+          "translit": "bǐ nín lìhai de táifēng wǒ jiàn duō le.",
+          "literal": "Typhoons fiercer than you, I have seen plenty.",
+          "note": "Affectionate cheek at the player for over-clicking."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Thirty years, never seasick. Well, once.",
+          "native": "三十年没晕过船。就一次。",
+          "translit": "sānshí nián méi yūn guo chuán. jiù yí cì.",
+          "literal": "Thirty years never seasick. Just once."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2ChinaredspearVoice",
+      "units": [
+        "r2redspear"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "Red Spear, the walking relay",
+        "who": "A thirty-something elite rifleman who is also the squad's network node: quiet, exact, vain about precision, counts everything in seconds and never improvises.",
+        "delivery": "intense",
+        "expressive": true,
+        "groundedIn": "Dossier: China's hero is a coordinator, not a lone commando, and the PLA prizes rehearsal over improvisation; unit is a mobile relay that detects concealed infantry."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Red Spear. Linked.",
+          "native": "赤矛，已接入。",
+          "translit": "chìmáo, yǐ jiērù.",
+          "literal": "Red Spear, already connected.",
+          "note": "Call sign 赤矛 as fixed on 6 Oct 2026; do not use 红矛."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "I am the network. Go ahead.",
+          "native": "我就是网络，请讲。",
+          "translit": "wǒ jiù shì wǎngluò, qǐng jiǎng.",
+          "literal": "I am the network, please speak."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Every second is planned.",
+          "native": "每一秒都有安排。",
+          "translit": "měi yì miǎo dōu yǒu ānpái.",
+          "literal": "Every single second has an arrangement."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Nobody hides near me.",
+          "native": "在我附近，谁也藏不住。",
+          "translit": "zài wǒ fùjìn, shéi yě cáng bú zhù.",
+          "literal": "Near me, nobody can stay hidden.",
+          "note": "Matches the concealed-infantry detection."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Moving the relay.",
+          "native": "中继转移。",
+          "translit": "zhōngjì zhuǎnyí.",
+          "literal": "Relay relocating."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Moving. Stay on my signal.",
+          "native": "移动，跟住我的信号。",
+          "translit": "yídòng, gēn zhù wǒ de xìnhào.",
+          "literal": "Moving, keep hold of my signal."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "There in eleven seconds.",
+          "native": "十一秒后到。",
+          "translit": "shíyī miǎo hòu dào.",
+          "literal": "Arrive after eleven seconds."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Marked. Whole network sees it.",
+          "native": "已标记，全网可见。",
+          "translit": "yǐ biāojì, quán wǎng kějiàn.",
+          "literal": "Already marked, visible to the whole network."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "One shot. As planned.",
+          "native": "一枪，计划之内。",
+          "translit": "yì qiāng, jìhuà zhī nèi.",
+          "literal": "One shot, within the plan."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Found you. Not a ghost.",
+          "native": "找到了。不是幽灵。",
+          "translit": "zhǎodào le. bú shì yōulíng.",
+          "literal": "Found it. Not a ghost."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Network, fire together.",
+          "native": "全网，齐射。",
+          "translit": "quán wǎng, qíshè.",
+          "literal": "Whole network, volley."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Relay hit! Still online!",
+          "native": "中继中弹！还在线！",
+          "translit": "zhōngjì zhòngdàn! hái zàixiàn!",
+          "literal": "Relay struck! Still online!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "I need armor here, now!",
+          "native": "这里要装甲，马上！",
+          "translit": "zhèlǐ yào zhuāngjiǎ, mǎshàng!",
+          "literal": "Here needs armor, immediately!",
+          "note": "Red Spear needs anti-armour support."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I don't improvise. I rehearse.",
+          "native": "我不临场发挥，我只彩排。",
+          "translit": "wǒ bù línchǎng fāhuī, wǒ zhǐ cǎipái.",
+          "literal": "I don't perform on the spot, I only rehearse.",
+          "note": "The faction's edge owned as a vanity."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Clean picture? I'll check it myself.",
+          "native": "干净的画面？我自己核实。",
+          "translit": "gānjìng de huàmiàn? wǒ zìjǐ héshí.",
+          "literal": "A clean picture? I verify it myself.",
+          "note": "Story bible: the Broker sells 'clean pictures'."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "I'm always counting seconds.",
+          "native": "我一直在数秒。",
+          "translit": "wǒ yìzhí zài shǔ miǎo.",
+          "literal": "I am always counting the seconds."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "Thirty-one clicks. I logged them.",
+          "native": "您点了我三十一次，我记着呢。",
+          "translit": "nín diǎn le wǒ sānshíyī cì, wǒ jì zhe ne.",
+          "literal": "You clicked me thirty-one times, I am keeping count."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "Red Spear's call sign is 赤矛 (chì máo), chosen on 6 Oct 2026 to avoid the slur homophone 红毛; 赤毛 ('red hair') is an exact homophone but not a slur. A native ear should confirm it reads as a call sign.",
+    "The quota/plan/paperwork humour (指标, 按计划, 填表, 报表) is meant as affectionate workplace teasing, not mockery of China's planned-economy history; please check the tone lands as warm with mainland and Taiwanese listeners.",
+    "Deliberately avoided 同志 (comrade), 首长 and any slogan or Party phrasing; the player is addressed with polite 您.",
+    "幽灵航迹 is our rendering of the story bible's 'ghost tracks'; check it sounds natural as radar jargon (alternative: 假目标).",
+    "No place names are used, so nothing points at the Taiwan Strait or Haitan/Pingtan.",
+    "射击诸元 and 损管 are genuine naval terms; confirm the TTS reads 诸元 (zhūyuán) and 损管 (sǔnguǎn) correctly.",
+    "Pinyin in translit uses tone marks with tone sandhi applied for 不 and 一 (bú chà, yí gè)."
+  ]
+}

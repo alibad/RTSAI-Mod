@@ -1,0 +1,954 @@
+{
+ "faction": "israel",
+ "nativeLanguage": "he-IL",
+ "voiceDirection": "Terse, calm radio Hebrew from a citizen army: dry reservist humour instead of bravado, pride in heavy kit, and a habit of checking everything twice before anyone fires. Volume rises only under fire.",
+ "edge": "Trusts nothing it hasn't seen twice: the paranoid perfectionist (framework section 3, 'The Layered Shield'); every shot is counted and costed.",
+ "sets": [
+  {
+   "voiceSet": "R2IsraelinfantryVoice",
+   "units": [
+    "r2ilrifle",
+    "r2ilat"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The reservists",
+    "who": "Rifle and anti-armour reservists in their thirties: a teacher, an engineer, a farmer, called away from the family table; wry, tired, loyal to each other.",
+    "delivery": "wry",
+    "expressive": false,
+    "groundedIn": "Catalog identity (reservists leave the family table; nobody moves alone) and the dossier's 'reservist humour rather than bravado'."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Reservists. Present, mostly.",
+     "native": "מילואים. כמעט כולם פה.",
+     "native_tts": "מִלּוּאִים. כִּמְעַט כֻּלָּם פֹּה.",
+     "translit": "Miluim. Kim'at kulam po.",
+     "literal": "Reserve duty. Almost everyone here."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "They called. We came.",
+     "native": "קראו לנו, באנו.",
+     "native_tts": "קָרְאוּ לָנוּ, בָּאנוּ.",
+     "translit": "Kar'u lanu, banu.",
+     "literal": "They called us, we came."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Squad's here. What's the plan?",
+     "native": "החוליה פה. מה התוכנית?",
+     "native_tts": "הַחֻלְיָה פֹּה. מָה הַתָּכְנִית?",
+     "translit": "Ha-khulya po. Ma ha-tokhnit?",
+     "literal": "The squad is here. What is the plan?"
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Moving. Nobody walks alone.",
+     "native": "זזים. אף אחד לא הולך לבד.",
+     "native_tts": "זָזִים. אַף אֶחָד לֹא הוֹלֵךְ לְבַד.",
+     "translit": "Zazim. Af ekhad lo holekh levad.",
+     "literal": "Moving. No one walks alone.",
+     "note": "Echoes the catalog line 'nobody moves alone'."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Sure. Then home for dinner?",
+     "native": "סבבה. ואז הביתה לארוחת ערב?",
+     "native_tts": "סַבַּבָּה. וְאָז הַבַּיְתָה לַאֲרוּחַת עֶרֶב?",
+     "translit": "Sababa. Ve-az ha-bayta la-arukhat erev?",
+     "literal": "Cool. And then home for supper?"
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Going. Watch my left.",
+     "native": "הולכים. תשמור לי על השמאל.",
+     "native_tts": "הוֹלְכִים. תִּשְׁמֹר לִי עַל הַשְּׂמֹאל.",
+     "translit": "Holkhim. Tishmor li al ha-smol.",
+     "literal": "Going. Guard my left for me."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Contact! Is it real? Okay, firing.",
+     "native": "מגע! זה אמיתי? טוב, יורים.",
+     "native_tts": "מַגָּע! זֶה אֲמִתִּי? טוֹב, יוֹרִים.",
+     "translit": "Maga! Ze amiti? Tov, yorim.",
+     "literal": "Contact! Is it real? Fine, shooting.",
+     "note": "The faction edge: check before firing, even in a hurry."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Got it in my sights.",
+     "native": "יש לי אותו בכוונת.",
+     "native_tts": "יֵשׁ לִי אוֹתוֹ בַּכַּוֶּנֶת.",
+     "translit": "Yesh li oto ba-kavenet.",
+     "literal": "I have it in the sight."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Engaging. Short bursts, guys.",
+     "native": "פותחים באש. צרורות קצרים, חבר'ה.",
+     "native_tts": "פּוֹתְחִים בָּאֵשׁ. צְרוֹרוֹת קְצָרִים, חֶבְרֶ'ה.",
+     "translit": "Potkhim ba-esh. Tsrorot ktsarim, khevre.",
+     "literal": "Opening fire. Short bursts, guys."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Taking fire! Get down!",
+     "native": "יורים עלינו! לרדת!",
+     "native_tts": "יוֹרִים עָלֵינוּ! לָרֶדֶת!",
+     "translit": "Yorim aleinu! Laredet!",
+     "literal": "They are shooting at us! Get down!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "I'm a teacher, not a target!",
+     "native": "אני מורה, לא מטרה!",
+     "native_tts": "אֲנִי מוֹרֶה, לֹא מַטָּרָה!",
+     "translit": "Ani more, lo matara!",
+     "literal": "I am a teacher, not a target!",
+     "note": "Reservist humour under fire."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "My kids think I'm at work.",
+     "native": "הילדים חושבים שאני בעבודה.",
+     "native_tts": "הַיְּלָדִים חוֹשְׁבִים שֶׁאֲנִי בָּעֲבוֹדָה.",
+     "translit": "Ha-yeladim khoshvim she-ani ba-avoda.",
+     "literal": "The children think I am at work."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Third call-up this year. Still smiling.",
+     "native": "צו שלישי השנה. עדיין מחייך.",
+     "native_tts": "צַו שְׁלִישִׁי הַשָּׁנָה. עֲדַיִן מְחַיֵּךְ.",
+     "translit": "Tsav shlishi ha-shana. Adayin mekhayekh.",
+     "literal": "Third order this year. Still smiling.",
+     "note": "'Tsav' is the call-up order; light, not bitter."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IsraelvehicleVoice",
+   "units": [
+    "r2merkava",
+    "r2namer",
+    "r2ilhowitzer",
+    "r2ilshield",
+    "r2ilsentry",
+    "r2ilbattery",
+    "r2ilatpost"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The heavy crews",
+    "who": "A veteran armour commander in his fifties who has sat in the same hatch for decades; gruff, unhurried, proud of his steel and fussy about keeping the formation tight.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "Dossier: protected armour moving with infantry and shields ('formation under a bubble'), and the 2026 lesson that cheap drones forced improvised nets."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Heavy and ready.",
+     "native": "כבד ומוכן.",
+     "native_tts": "כָּבֵד וּמוּכָן.",
+     "translit": "Kaved u-mukhan.",
+     "literal": "Heavy and ready."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Hatch shut. Go ahead.",
+     "native": "צוהר סגור. דבר.",
+     "native_tts": "צֹהַר סָגוּר. דַּבֵּר.",
+     "translit": "Tsohar sagur. Daber.",
+     "literal": "Hatch closed. Speak."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Steel's warm. Where to?",
+     "native": "הפלדה חמה. לאן?",
+     "native_tts": "הַפְּלָדָה חַמָּה. לְאָן?",
+     "translit": "Ha-plada khama. Le'an?",
+     "literal": "The steel is warm. To where?"
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Rolling. Tight formation.",
+     "native": "מתגלגלים. מבנה צמוד.",
+     "native_tts": "מִתְגַּלְגְּלִים. מִבְנֶה צָמוּד.",
+     "translit": "Mitgalgelim. Mivne tsamud.",
+     "literal": "Rolling. Close formation."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Slow and sure. On the way.",
+     "native": "לאט ובטוח. בדרך.",
+     "native_tts": "לְאַט וּבָטוּחַ. בַּדֶּרֶךְ.",
+     "translit": "Le'at u-vatuakh. Ba-derekh.",
+     "literal": "Slowly and safely. On the way."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Infantry, stay on me.",
+     "native": "הרגלים, צמוד אליי.",
+     "native_tts": "הָרַגְלִים, צָמוּד אֵלַי.",
+     "translit": "Ha-raglim, tsamud elai.",
+     "literal": "The foot soldiers, close to me.",
+     "note": "'Raglim' is army slang for infantry."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Target. Main gun. Fire.",
+     "native": "מטרה. תותח. אש.",
+     "native_tts": "מַטָּרָה. תּוֹתָח. אֵשׁ.",
+     "translit": "Matara. Totakh. Esh.",
+     "literal": "Target. Cannon. Fire.",
+     "note": "Clipped fire-command rhythm."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Confirmed twice. Send it.",
+     "native": "אומת פעמיים. שלח.",
+     "native_tts": "אֻמַּת פַּעֲמַיִם. שְׁלַח.",
+     "translit": "Umat pa'amayim. Shlakh.",
+     "literal": "Verified twice. Send."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Let them try. We're armoured.",
+     "native": "שינסו. יש לנו שריון.",
+     "native_tts": "שֶׁיְּנַסּוּ. יֵשׁ לָנוּ שִׁרְיוֹן.",
+     "translit": "She-yenasu. Yesh lanu shiryon.",
+     "literal": "Let them try. We have armour."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Hit! Armour held!",
+     "native": "פגיעה! השריון החזיק!",
+     "native_tts": "פְּגִיעָה! הַשִּׁרְיוֹן הֶחֱזִיק!",
+     "translit": "Pgi'a! Ha-shiryon hekhezik!",
+     "literal": "A hit! The armour held!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Drone overhead! Somebody, a net!",
+     "native": "רחפן מעלינו! מישהו, רשת!",
+     "native_tts": "רַחְפָן מֵעָלֵינוּ! מִישֶׁהוּ, רֶשֶׁת!",
+     "translit": "Rakhfan me'aleinu! Mishehu, reshet!",
+     "literal": "A drone above us! Someone, a net!",
+     "note": "Nods to the 2026 improvised anti-drone nets."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Don't rush me. I'm heavy.",
+     "native": "אל תלחיץ אותי. אני כבד.",
+     "native_tts": "אַל תַּלְחִיץ אוֹתִי. אֲנִי כָּבֵד.",
+     "translit": "Al talkhits oti. Ani kaved.",
+     "literal": "Don't pressure me. I am heavy."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Thirty years in this hatch.",
+     "native": "שלושים שנה בצוהר הזה.",
+     "native_tts": "שְׁלוֹשִׁים שָׁנָה בַּצֹּהַר הַזֶּה.",
+     "translit": "Shloshim shana ba-tsohar ha-ze.",
+     "literal": "Thirty years in this hatch."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IsraelairVoice",
+   "units": [
+    "r2ilfalcon",
+    "r2ilgunship"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The missile counters",
+    "who": "A precise, dry aircrew pilot in her or his thirties who knows exactly how many missiles are left and what each one cost.",
+    "delivery": "clipped",
+    "expressive": false,
+    "groundedIn": "Dossier: finite-ammunition aviation and 'the shield is a budget, not a wall' (interceptor stocks rationed in 2026)."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Airborne. Give me a target.",
+     "native": "באוויר. תן מטרה.",
+     "native_tts": "בָּאֲוִיר. תֵּן מַטָּרָה.",
+     "translit": "Ba-avir. Ten matara.",
+     "literal": "In the air. Give a target."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Fuel good. Missiles counted.",
+     "native": "דלק תקין. טילים ספורים.",
+     "native_tts": "דֶּלֶק תָּקִין. טִילִים סְפוּרִים.",
+     "translit": "Delek takin. Tilim sfurim.",
+     "literal": "Fuel in order. Missiles counted (also: few).",
+     "note": "'Sfurim' means both counted and few: a pun on scarcity."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Above you. Always.",
+     "native": "מעליך. תמיד.",
+     "native_tts": "מֵעָלֶיךָ. תָּמִיד.",
+     "translit": "Me'alekha. Tamid.",
+     "literal": "Above you. Always."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Heading set. Low and quiet.",
+     "native": "כיוון נקבע. נמוך ושקט.",
+     "native_tts": "כִּוּוּן נִקְבַּע. נָמוּךְ וְשָׁקֵט.",
+     "translit": "Kivun nikba. Namukh ve-shaket.",
+     "literal": "Direction set. Low and quiet."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Turning in. Weather's ugly.",
+     "native": "מסתובב. מזג אוויר מכוער.",
+     "native_tts": "מִסְתּוֹבֵב. מֶזֶג אֲוִיר מְכֹעָר.",
+     "translit": "Mistovev. Mezeg avir mekho'ar.",
+     "literal": "Turning around. Ugly weather."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Copy. Two minutes, not three.",
+     "native": "קיבלתי. שתי דקות, לא שלוש.",
+     "native_tts": "קִבַּלְתִּי. שְׁתֵּי דַּקּוֹת, לֹא שָׁלוֹשׁ.",
+     "translit": "Kibalti. Shtei dakot, lo shalosh.",
+     "literal": "Received. Two minutes, not three.",
+     "note": "Perfectionist about timing."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "One missile. One target.",
+     "native": "טיל אחד. מטרה אחת.",
+     "native_tts": "טִיל אֶחָד. מַטָּרָה אַחַת.",
+     "translit": "Til ekhad. Matara akhat.",
+     "literal": "One missile. One target."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Going in. Don't waste me.",
+     "native": "נכנס. אל תבזבזו אותי.",
+     "native_tts": "נִכְנָס. אַל תְּבַזְבְּזוּ אוֹתִי.",
+     "translit": "Nikhnas. Al tevazbezu oti.",
+     "literal": "Entering. Don't waste me."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Locked. Confirm it, then I fire.",
+     "native": "נעול. תאשרו, ואז אני יורה.",
+     "native_tts": "נָעוּל. תְּאַשְּׁרוּ, וְאָז אֲנִי יוֹרֶה.",
+     "translit": "Na'ul. Te'ashru, ve-az ani yore.",
+     "literal": "Locked. Confirm, and then I shoot."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "They've locked me! Breaking right!",
+     "native": "נעלו עליי! שובר ימינה!",
+     "native_tts": "נָעֲלוּ עָלַי! שׁוֹבֵר יָמִינָה!",
+     "translit": "Na'alu alai! Shover yamina!",
+     "literal": "They locked on me! Breaking right!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hit! Still flying, barely!",
+     "native": "נפגעתי! עוד טס, בקושי!",
+     "native_tts": "נִפְגַּעְתִּי! עוֹד טָס, בְּקֹשִׁי!",
+     "translit": "Nifga'ti! Od tas, be-koshi!",
+     "literal": "I'm hit! Still flying, hardly!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Each missile costs someone's salary.",
+     "native": "כל טיל, משכורת של מישהו.",
+     "native_tts": "כָּל טִיל, מַשְׂכֹּרֶת שֶׁל מִישֶׁהוּ.",
+     "translit": "Kol til, maskoret shel mishehu.",
+     "literal": "Every missile, someone's salary.",
+     "note": "Interceptor economy as personality."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Landing soon? My coffee's going cold.",
+     "native": "נוחת בקרוב? הקפה שלי מתקרר.",
+     "native_tts": "נוֹחֵת בְּקָרוֹב? הַקָּפֶה שֶׁלִּי מִתְקָרֵר.",
+     "translit": "Nokhet be-karov? Ha-kafe sheli mitkarer.",
+     "literal": "Landing soon? My coffee is cooling."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IsraelnavalVoice",
+   "units": [
+    "r2ilpatrol",
+    "r2ilfrigate",
+    "r2iltender"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The coastal sailors",
+    "who": "A warm, salty bosun in his forties on the Mediterranean coast, fond of his crew, teasing the seasick reservists, proud of his interceptor magazine.",
+    "delivery": "warm",
+    "expressive": false,
+    "groundedIn": "Dossier roster sketch (coastal craft and Shield Frigate as naval screen) and the motto idea 'Nothing gets through'."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Bridge here. Sea's calm.",
+     "native": "גשר כאן. הים רגוע.",
+     "native_tts": "גֶּשֶׁר כָּאן. הַיָּם רָגוּעַ.",
+     "translit": "Gesher kan. Ha-yam ragua.",
+     "literal": "Bridge here. The sea is calm."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "On deck. Smell that salt.",
+     "native": "על הסיפון. תריח את המלח.",
+     "native_tts": "עַל הַסִּפּוּן. תָּרִיחַ אֶת הַמֶּלַח.",
+     "translit": "Al ha-sipun. Tari'akh et ha-melakh.",
+     "literal": "On the deck. Smell the salt."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Crew's up. Most aren't seasick.",
+     "native": "הצוות ער. רובם לא מקיאים.",
+     "native_tts": "הַצֶּוֶת עֵר. רֻבָּם לֹא מְקִיאִים.",
+     "translit": "Ha-tsevet er. Rubam lo meki'im.",
+     "literal": "The crew is awake. Most are not throwing up."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Changing course. Hold on.",
+     "native": "משנים נתיב. תחזיקו חזק.",
+     "native_tts": "מְשַׁנִּים נָתִיב. תַּחְזִיקוּ חָזָק.",
+     "translit": "Meshanim nativ. Takhziku khazak.",
+     "literal": "Changing route. Hold on tight."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Full steam. Mind the waves.",
+     "native": "קדימה, מלוא הקיטור. זהירות, גלים.",
+     "native_tts": "קָדִימָה, מְלוֹא הַקִּיטוֹר. זְהִירוּת, גַּלִּים.",
+     "translit": "Kadima, melo ha-kitor. Zehirut, galim.",
+     "literal": "Forward, full steam. Careful, waves."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Hugging the coast.",
+     "native": "צמודים לחוף.",
+     "native_tts": "צְמוּדִים לַחוֹף.",
+     "translit": "Tsmudim la-khof.",
+     "literal": "Close to the shore."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Gun's up. Firing.",
+     "native": "התותח מוכן. אש.",
+     "native_tts": "הַתּוֹתָח מוּכָן. אֵשׁ.",
+     "translit": "Ha-totakh mukhan. Esh.",
+     "literal": "The gun is ready. Fire."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Contact on the water. Engaging.",
+     "native": "מגע על המים. תוקפים.",
+     "native_tts": "מַגָּע עַל הַמַּיִם. תּוֹקְפִים.",
+     "translit": "Maga al ha-mayim. Tokfim.",
+     "literal": "Contact on the water. Attacking."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Interceptors up. Nothing gets through.",
+     "native": "מיירטים באוויר. שום דבר לא עובר.",
+     "native_tts": "מְיַרְטִים בָּאֲוִיר. שׁוּם דָּבָר לֹא עוֹבֵר.",
+     "translit": "Meyartim ba-avir. Shum davar lo over.",
+     "literal": "Interceptors in the air. Nothing passes.",
+     "note": "Shield fantasy; the tender is unarmed and will not use attack lines."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Hull hit! Pumps on!",
+     "native": "פגיעה בגוף! להפעיל משאבות!",
+     "native_tts": "פְּגִיעָה בַּגּוּף! לְהַפְעִיל מַשְׁאֵבוֹת!",
+     "translit": "Pgi'a ba-guf! Lehaf'il mash'evot!",
+     "literal": "Hit in the hull! Turn on the pumps!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Taking water! Hold together!",
+     "native": "נכנסים מים! להחזיק מעמד!",
+     "native_tts": "נִכְנָסִים מַיִם! לְהַחֲזִיק מַעֲמָד!",
+     "translit": "Nikhnasim mayim! Lehakhazik ma'amad!",
+     "literal": "Water is coming in! Hold out!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "The sea doesn't care about rank.",
+     "native": "לים לא אכפת מדרגות.",
+     "native_tts": "לַיָּם לֹא אִכְפַּת מִדַּרְגּוֹת.",
+     "translit": "La-yam lo ikhpat mi-dargot.",
+     "literal": "The sea does not care about ranks."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Cook's seasick again. Sandwiches.",
+     "native": "הטבח שוב חולה ים. כריכים.",
+     "native_tts": "הַטַּבָּח שׁוּב חוֹלֵה יָם. כְּרִיכִים.",
+     "translit": "Ha-tabakh shuv khole yam. Krikhim.",
+     "literal": "The cook is seasick again. Sandwiches."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IsraelobserverVoice",
+   "units": [
+    "r2ilobserver"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The one who looks twice",
+    "who": "A patient forward observer in her forties, once a birdwatcher, who trusts the hill over the screen and will not confirm anything she has seen only once (female voice; Hebrew verbs are feminine).",
+    "delivery": "calm",
+    "expressive": true,
+    "groundedIn": "Framework edge 'trusts nothing it hasn't seen twice'; dossier 'verify before firing' and the chapter Ghosts on the Glass; story bible ghost tracks and the Broker's 'clean picture'."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Eyes open. Both of them.",
+     "native": "העיניים פתוחות. שתיהן.",
+     "native_tts": "הָעֵינַיִם פְּתוּחוֹת. שְׁתֵּיהֶן.",
+     "translit": "Ha-einayim ptukhot. Shteihen.",
+     "literal": "The eyes are open. Both of them."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Seen once. Not yet true.",
+     "native": "ראיתי פעם אחת. עוד לא אמת.",
+     "native_tts": "רָאִיתִי פַּעַם אַחַת. עוֹד לֹא אֱמֶת.",
+     "translit": "Ra'iti pa'am akhat. Od lo emet.",
+     "literal": "I saw once. Not truth yet.",
+     "note": "The edge in five words."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Observer. Don't trust the screen.",
+     "native": "תצפית. אל תסמכו על המסך.",
+     "native_tts": "תַּצְפִּית. אַל תִּסְמְכוּ עַל הַמָּסָךְ.",
+     "translit": "Tatspit. Al tismekhu al ha-masakh.",
+     "literal": "Observation post. Don't rely on the screen."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "Quiet, please. I'm counting.",
+     "native": "שקט. אני סופרת.",
+     "native_tts": "שֶׁקֶט. אֲנִי סוֹפֶרֶת.",
+     "translit": "Sheket. Ani soferet.",
+     "literal": "Quiet. I am counting."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Higher ground. Better picture.",
+     "native": "גבוה יותר. תמונה טובה יותר.",
+     "native_tts": "גָּבוֹהַּ יוֹתֵר. תְּמוּנָה טוֹבָה יוֹתֵר.",
+     "translit": "Gavoha yoter. Tmuna tova yoter.",
+     "literal": "Higher. A better picture."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Moving. Low, slow, unseen.",
+     "native": "זזה. נמוך, לאט, בלי שיראו.",
+     "native_tts": "זָזָה. נָמוּךְ, לְאַט, בְּלִי שֶׁיִּרְאוּ.",
+     "translit": "Zaza. Namukh, le'at, bli she-yir'u.",
+     "literal": "Moving. Low, slowly, without them seeing."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "New angle. Old habit.",
+     "native": "זווית חדשה. הרגל ישן.",
+     "native_tts": "זָוִית חֲדָשָׁה. הֶרְגֵּל יָשָׁן.",
+     "translit": "Zavit khadasha. Hergel yashan.",
+     "literal": "A new angle. An old habit."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Real. Seen twice. Confirmed.",
+     "native": "אמיתי. נראה פעמיים. מאומת.",
+     "native_tts": "אֲמִתִּי. נִרְאָה פַּעֲמַיִם. מְאֻמָּת.",
+     "translit": "Amiti. Nir'a pa'amayim. Me'umat.",
+     "literal": "Real. Seen twice. Verified."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "That one's no ghost.",
+     "native": "זה לא רוח רפאים.",
+     "native_tts": "זֶה לֹא רוּחַ רְפָאִים.",
+     "translit": "Ze lo ru'akh refa'im.",
+     "literal": "This is not a ghost.",
+     "note": "Ghost tracks from the story bible."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Painting it. Guns, your turn.",
+     "native": "מסמנת. תותחים, תורכם.",
+     "native_tts": "מְסַמֶּנֶת. תּוֹתָחִים, תּוֹרְכֶם.",
+     "translit": "Mesamenet. Totakhim, torkhem.",
+     "literal": "Marking. Cannons, your turn."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Wait... yes. That's real.",
+     "native": "רגע... כן. זה אמיתי.",
+     "native_tts": "רֶגַע... כֵּן. זֶה אֲמִתִּי.",
+     "translit": "Rega... ken. Ze amiti.",
+     "literal": "Moment... yes. This is real.",
+     "note": "Let the pause breathe."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "They've seen me! Relocating!",
+     "native": "ראו אותי! מחליפה עמדה!",
+     "native_tts": "רָאוּ אוֹתִי! מַחְלִיפָה עֶמְדָּה!",
+     "translit": "Ra'u oti! Makhlifa emda!",
+     "literal": "They saw me! Changing position!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Under fire! Not my job!",
+     "native": "יורים עליי! זה לא התפקיד שלי!",
+     "native_tts": "יוֹרִים עָלַי! זֶה לֹא הַתַּפְקִיד שֶׁלִּי!",
+     "translit": "Yorim alai! Ze lo ha-tafkid sheli!",
+     "literal": "They're shooting at me! That's not my role!",
+     "note": "She has no weapon; indignant, not scared."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "The screen lies. The hill doesn't.",
+     "native": "המסך משקר. הגבעה לא.",
+     "native_tts": "הַמָּסָךְ מְשַׁקֵּר. הַגִּבְעָה לֹא.",
+     "translit": "Ha-masakh meshaker. Ha-giv'a lo.",
+     "literal": "The screen lies. The hill does not."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Clean picture? I'll be the judge.",
+     "native": "תמונה נקייה? אני אחליט.",
+     "native_tts": "תְּמוּנָה נְקִיָּה? אֲנִי אַחְלִיט.",
+     "translit": "Tmuna nekiya? Ani akhlit.",
+     "literal": "A clean picture? I will decide.",
+     "note": "A jab at the Broker's 'clean picture' pitch."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "Twice. I always look twice.",
+     "native": "פעמיים. אני תמיד מסתכלת פעמיים.",
+     "native_tts": "פַּעֲמַיִם. אֲנִי תָּמִיד מִסְתַּכֶּלֶת פַּעֲמַיִם.",
+     "translit": "Pa'amayim. Ani tamid mistakelet pa'amayim.",
+     "literal": "Twice. I always look twice."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "I used to count birds. Same job.",
+     "native": "פעם ספרתי ציפורים. אותה עבודה.",
+     "native_tts": "פַּעַם סָפַרְתִּי צִפֳּרִים. אוֹתָהּ עֲבוֹדָה.",
+     "translit": "Pa'am safarti tsiporim. Ota avoda.",
+     "literal": "Once I counted birds. The same work.",
+     "note": "Local texture: the region is a great bird-migration route."
+    },
+    {
+     "id": "ability-1",
+     "slot": "ability",
+     "en": "Target marked. Eight seconds.",
+     "native": "המטרה מסומנת. שמונה שניות.",
+     "native_tts": "הַמַּטָּרָה מְסֻמֶּנֶת. שְׁמוֹנֶה שְׁנִיּוֹת.",
+     "translit": "Ha-matara mesumenet. Shmone shniyot.",
+     "literal": "The target is marked. Eight seconds.",
+     "note": "Matches the unit's eight-second mark."
+    },
+    {
+     "id": "ability-2",
+     "slot": "ability",
+     "en": "Painted. Make it count.",
+     "native": "מסומן. שיהיה שווה.",
+     "native_tts": "מְסֻמָּן. שֶׁיִּהְיֶה שָׁוֶה.",
+     "translit": "Mesuman. She-yihye shave.",
+     "literal": "Marked. Let it be worth it."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IsraelreconVoice",
+   "units": [
+    "r2ilrecon"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The man who's already there",
+    "who": "A laconic recon specialist in his late twenties who has been lying in a bush for days and is quietly very pleased with himself; never seen, never hurried.",
+    "delivery": "wry",
+    "expressive": true,
+    "groundedIn": "Dossier tactic 'strike before the war' turned into the pre-positioned cell, and the unit's double-tap, demolition and timed air strike."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Already here. Been a while.",
+     "native": "כבר פה. מזמן.",
+     "native_tts": "כְּבָר פֹּה. מִזְּמַן.",
+     "translit": "Kvar po. Mi-zman.",
+     "literal": "Already here. For a long time."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "You didn't see me. Good.",
+     "native": "לא ראית אותי. יופי.",
+     "native_tts": "לֹא רָאִיתָ אוֹתִי. יֹפִי.",
+     "translit": "Lo ra'ita oti. Yofi.",
+     "literal": "You didn't see me. Nice."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Whisper, please. I'm working.",
+     "native": "בלחישה, בבקשה. אני עובד.",
+     "native_tts": "בִּלְחִישָׁה, בְּבַקָּשָׁה. אֲנִי עוֹבֵד.",
+     "translit": "Bi-lkhisha, be-vakasha. Ani oved.",
+     "literal": "In a whisper, please. I am working."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "One man. Plenty.",
+     "native": "אדם אחד. מספיק.",
+     "native_tts": "אָדָם אֶחָד. מַסְפִּיק.",
+     "translit": "Adam ekhad. Maspik.",
+     "literal": "One person. Enough."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Through the brush. Quietly.",
+     "native": "דרך השיחים. בשקט.",
+     "native_tts": "דֶּרֶךְ הַשִּׂיחִים. בְּשֶׁקֶט.",
+     "translit": "Derekh ha-sikhim. Be-sheket.",
+     "literal": "Through the bushes. Quietly."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Gone. Look again.",
+     "native": "נעלמתי. תסתכל שוב.",
+     "native_tts": "נֶעֱלַמְתִּי. תִּסְתַּכֵּל שׁוּב.",
+     "translit": "Ne'elamti. Tistakel shuv.",
+     "literal": "I disappeared. Look again."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Moving. Don't wait up.",
+     "native": "זז. אל תחכו לי.",
+     "native_tts": "זָז. אַל תְּחַכּוּ לִי.",
+     "translit": "Zaz. Al tekhaku li.",
+     "literal": "Moving. Don't wait for me."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Two rounds. Done.",
+     "native": "שני כדורים. גמרנו.",
+     "native_tts": "שְׁנֵי כַּדּוּרִים. גָּמַרְנוּ.",
+     "translit": "Shnei kadurim. Gamarnu.",
+     "literal": "Two bullets. We're finished.",
+     "note": "The precision double-tap; matter-of-fact, no gloating."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Contact. Quiet and quick.",
+     "native": "מגע. שקט ומהיר.",
+     "native_tts": "מַגָּע. שָׁקֵט וּמָהִיר.",
+     "translit": "Maga. Shaket u-mahir.",
+     "literal": "Contact. Quiet and fast."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "They won't know where from.",
+     "native": "הם לא ידעו מאיפה.",
+     "native_tts": "הֵם לֹא יֵדְעוּ מֵאֵיפֹה.",
+     "translit": "Hem lo yed'u me-eifo.",
+     "literal": "They will not know from where."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Breathe out. Squeeze.",
+     "native": "נשיפה. לחיצה.",
+     "native_tts": "נְשִׁיפָה. לְחִיצָה.",
+     "translit": "Neshifa. Lekhitsa.",
+     "literal": "Exhale. Press.",
+     "note": "Marksman's craft, almost whispered."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Spotted! Didn't like that!",
+     "native": "גילו אותי! לא אהבתי!",
+     "native_tts": "גִּלּוּ אוֹתִי! לֹא אָהַבְתִּי!",
+     "translit": "Gilu oti! Lo ahavti!",
+     "literal": "They found me! I didn't like it!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hit! Just a scratch. Mostly.",
+     "native": "נפגעתי! רק שריטה. בערך.",
+     "native_tts": "נִפְגַּעְתִּי! רַק שְׂרִיטָה. בְּעֵרֶךְ.",
+     "translit": "Nifga'ti! Rak srita. Be-erekh.",
+     "literal": "I'm hit! Only a scratch. Roughly."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "My best work? Nobody saw it.",
+     "native": "העבודה הכי טובה שלי? אף אחד לא ראה.",
+     "native_tts": "הָעֲבוֹדָה הֲכִי טוֹבָה שֶׁלִּי? אַף אֶחָד לֹא רָאָה.",
+     "translit": "Ha-avoda hakhi tova sheli? Af ekhad lo ra'a.",
+     "literal": "My best work? No one saw."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Three days in a bush. Loved it.",
+     "native": "שלושה ימים בשיח. נהניתי.",
+     "native_tts": "שְׁלוֹשָׁה יָמִים בְּשִׂיחַ. נֶהֱנֵיתִי.",
+     "translit": "Shlosha yamim be-si'akh. Nehe'neti.",
+     "literal": "Three days in a bush. I enjoyed it."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "Hummus later. Work now.",
+     "native": "חומוס אחר כך. עכשיו עבודה.",
+     "native_tts": "חוּמוּס אַחַר כָּךְ. עַכְשָׁו עֲבוֹדָה.",
+     "translit": "Khumus akhar kakh. Akhshav avoda.",
+     "literal": "Hummus afterwards. Now work."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "Stop clicking. You'll give me away.",
+     "native": "תפסיק ללחוץ. אתה תסגיר אותי.",
+     "native_tts": "תַּפְסִיק לִלְחֹץ. אַתָּה תַּסְגִּיר אוֹתִי.",
+     "translit": "Tafsik lilkhots. Ata tasgir oti.",
+     "literal": "Stop pressing. You will betray my position."
+    },
+    {
+     "id": "ability-1",
+     "slot": "ability",
+     "en": "Charge set. Walk away slowly.",
+     "native": "המטען מונח. מתרחקים לאט.",
+     "native_tts": "הַמִּטְעָן מֻנָּח. מִתְרַחֲקִים לְאַט.",
+     "translit": "Ha-mit'an munakh. Mitrakhakim le'at.",
+     "literal": "The charge is placed. Moving away slowly.",
+     "note": "Demolition."
+    },
+    {
+     "id": "ability-2",
+     "slot": "ability",
+     "en": "Air strike called. Heads down.",
+     "native": "תקיפה אווירית בדרך. ראשים למטה.",
+     "native_tts": "תְּקִיפָה אֲוִירִית בַּדֶּרֶךְ. רָאשִׁים לְמַטָּה.",
+     "translit": "Tkifa avirit ba-derekh. Rashim le-mata.",
+     "literal": "Air attack on the way. Heads down.",
+     "note": "Timed precision air strike."
+    }
+   ]
+  }
+ ],
+ "sensitivityNotes": [
+  "native_tts niqqud was written by hand; a native Hebrew speaker should check every pointed line, especially qamatz katan (הַתָּכְנִית, צֹהַר, בְּקֹשִׁי) and צִפֳּרִים.",
+  "The observer persona is female, so her Hebrew verbs are feminine (סוֹפֶרֶת, זָזָה, מְסַמֶּנֶת, מַחְלִיפָה, מִסְתַּכֶּלֶת); cast a female TTS voice or switch the forms to masculine.",
+  "The vehicle set also serves static emplacements (sentry, battery, anti-armour post) and the naval set the unarmed tender; move/attack lines were kept generic enough, but the 'hatch' and 'gun' lines suit the Merkava/frigate best.",
+  "Deliberately avoided the phrase 'tag mechir' (price tag) because of its charged meaning in Israeli politics. 'Tsav' (call-up order) is written without its number so the TTS reads it cleanly.",
+  "No lines touch Gaza, Lebanon, Iran, hostages, operations, real units or leaders; enemies are only 'contact', 'target' or 'ghost'. 'Hummus' is shared regional food, flagged in case a reviewer finds it a contested symbol.",
+  "Reservist jokes (third call-up this year, kids think I'm at work) touch a real strain on reservist families; they are meant warm, not bitter: a reviewer should confirm the tone lands that way."
+ ]
+}

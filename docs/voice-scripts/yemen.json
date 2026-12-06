@@ -1,0 +1,867 @@
+{
+  "faction": "yemen",
+  "nativeLanguage": "ar-YE",
+  "voiceDirection": "Laconic, sun-dried Yemeni voices with dry humour and a streak of showing off: highland men who own the mountain, young drivers who own the road, old skippers who own the reef. Radios crackle; nobody hurries except the pickup crews.",
+  "edge": "Reckless and theatrical (storytelling framework, 'Mountain Pirates of the Strait'): every unit is a little too proud of its rock, its truck, its reef or its cheap machine, and says so.",
+  "sets": [
+    {
+      "voiceSet": "R2YemeninfantryVoice",
+      "units": [
+        "r2ymr",
+        "r2yrpg"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The terrace men",
+        "who": "Highland riflemen and RPG hunters, forties and up, sun-dried and unhurried; they think the mountain belongs to them and say so.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Dossier: 'outlast the bombing', mountains and dispersal, terraced stone villages, coffee terraces; catalog motto 'Steadfast as the mountains'. Edge: theatrical pride in their own ground."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Up here. Always up here.",
+          "native": "فوق. دايم فوق.",
+          "translit": "fōg. dāyim fōg.",
+          "literal": "Above. Always above.",
+          "note": "Pride in the high ground; Yemeni q/g in fōg."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Coffee's hot. Go on.",
+          "native": "القشر حامي، قل.",
+          "translit": "al-gishr ḥāmī, gul.",
+          "literal": "The qishr is hot, say it.",
+          "note": "Qishr: the Yemeni coffee-husk drink. Local texture."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Rifle's clean. Mostly.",
+          "native": "البندق نظيف... تقريباً.",
+          "translit": "al-bundug naẓīf... tagrīban.",
+          "literal": "The rifle is clean... almost."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Shortest path. Steepest, too.",
+          "native": "أقرب طريق، وأصعب طريق.",
+          "translit": "agrab ṭarīg, wa aṣʿab ṭarīg.",
+          "literal": "Nearest road, and hardest road."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "The goat path will do.",
+          "native": "طريق الغنم يكفينا.",
+          "translit": "ṭarīg al-ghanam yikfīnā.",
+          "literal": "The goats' path is enough for us."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Down the terraces, quiet.",
+          "native": "ننزل المدرجات بهدوء.",
+          "translit": "ninzil al-mudarrajāt bi-hudūʾ.",
+          "literal": "We go down the terraces calmly."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Wait... now.",
+          "native": "اصبر... دحين.",
+          "translit": "iṣbir... daḥīn.",
+          "literal": "Be patient... now.",
+          "note": "Ambush timing; daḥīn is Yemeni for 'now'. Leave a real pause."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "From the rocks. Fire.",
+          "native": "من بين الصخر، اضرب.",
+          "translit": "min bēn aṣ-ṣakhr, iḍrib.",
+          "literal": "From between the rocks, strike."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "One shot. Then gone.",
+          "native": "طلقة، ونختفي.",
+          "translit": "ṭalga, wa nikhtafī.",
+          "literal": "A shot, and we vanish.",
+          "note": "Fits the camouflage mechanic: firing reveals him."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They found the rock!",
+          "native": "كشفوا الصخرة!",
+          "translit": "kashafū aṣ-ṣakhra!",
+          "literal": "They exposed the rock!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Back up the hill!",
+          "native": "ارجعوا للجبل!",
+          "translit": "irjaʿū lil-jabal!",
+          "literal": "Go back to the mountain!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My grandfather held this terrace too.",
+          "native": "جدي مسك هذي المدرجة قبلي.",
+          "translit": "jiddī misik hādhī al-mudarraja gablī.",
+          "literal": "My grandfather held this terrace before me.",
+          "note": "Endurance, not grievance. Said with a shrug."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Who drank my coffee?",
+          "native": "من شرب قشري؟",
+          "translit": "man shirib gishrī?",
+          "literal": "Who drank my qishr?",
+          "note": "Comic, mock-offended."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2YemenvehicleVoice",
+      "units": [
+        "r2technical",
+        "r2ymlr",
+        "r2ytechrr",
+        "r2yzu"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The pickup crews",
+        "who": "Young drivers and gunners in their twenties, reckless and showing off, in love with trucks held together by wire.",
+        "delivery": "shouted",
+        "expressive": true,
+        "groundedIn": "Dossier: the armed technical is the iconic vehicle of Yemen's wars; 'khaki pickups with tarps'; sound plan: diesel technicals, rattling metal. Framework edge: reckless, theatrical."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Engine's hot, let's go!",
+          "native": "المكينة حامية، يلا!",
+          "translit": "al-makīna ḥāmya, yallā!",
+          "literal": "The engine is hot, come on!"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Who's driving? Me. Always me.",
+          "native": "من السواق؟ أنا، دايم أنا.",
+          "translit": "man as-sawwāg? anā, dāyim anā.",
+          "literal": "Who's the driver? Me, always me.",
+          "note": "Vanity."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Full tank. Half the brakes.",
+          "native": "الخزان مليان، والفرامل نص.",
+          "translit": "al-khazzān malyān, wal-farāmil nuṣṣ.",
+          "literal": "The tank is full, and the brakes half.",
+          "note": "Reckless edge; grinning delivery."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Hold on to something!",
+          "native": "تمسّكوا بشي!",
+          "translit": "tamassakū bi-shī!",
+          "literal": "Hold on to something!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Road? Who needs a road?",
+          "native": "طريق؟ ما نشتي طريق!",
+          "translit": "ṭarīg? mā nishtī ṭarīg!",
+          "literal": "Road? We don't want a road!",
+          "note": "nishtī: Yemeni 'we want'."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Watch the dust fly!",
+          "native": "شوف الغبار كيف يطير!",
+          "translit": "shūf al-ghubār kayf yṭīr!",
+          "literal": "See how the dust flies!"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Hit and go!",
+          "native": "اضرب وسير!",
+          "translit": "iḍrib wa sīr!",
+          "literal": "Strike and go!",
+          "note": "Hit-and-relocate playstyle; sīr is Yemeni 'go'."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Swing around, open up!",
+          "native": "لف عليهم وافتح!",
+          "translit": "liff ʿalayhum wa iftaḥ!",
+          "literal": "Circle around them and open (fire)!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Everything we've got!",
+          "native": "كل اللي معانا!",
+          "translit": "kull illī maʿānā!",
+          "literal": "Everything that is with us!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Truck's on fire. A bit.",
+          "native": "السيارة تحترق... شوية.",
+          "translit": "as-sayyāra tiḥtarig... shwayya.",
+          "literal": "The car is burning... a little.",
+          "note": "Dry understatement."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Floor it, floor it!",
+          "native": "دوس، دوس!",
+          "translit": "dūs, dūs!",
+          "literal": "Press, press!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Held together with wire and pride.",
+          "native": "مربوطة بسلك وكرامة.",
+          "translit": "marbūṭa bi-silk wa karāma.",
+          "literal": "Tied with wire and dignity.",
+          "note": "Catalog keywords: dignity, ingenuity."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Did you see that turn? Tell everyone!",
+          "native": "شفت اللفة؟ قول للكل!",
+          "translit": "shuft al-laffa? gūl lil-kull!",
+          "literal": "Did you see the turn? Tell everyone!",
+          "note": "Theatrical edge."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2YemennavalVoice",
+      "units": [
+        "r2hodeidah",
+        "r2mokha"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The reef skippers",
+        "who": "Old fishermen turned boat crews, fifties, warm and slow-talking, who trust the reef over any chart or screen.",
+        "delivery": "warm",
+        "expressive": false,
+        "groundedIn": "Dossier: 'The Fisherman', a coastal skipper who knows every reef and fights the Directorate, not shipping; fishing skiffs and coastal cliffs; story bible: Captain Nabil Haidar's story is rescue. Lines speak only of the sea, the reef and the link, never of merchant ships."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Sea's calm. I'm listening.",
+          "native": "البحر هادي، أسمعك.",
+          "translit": "al-baḥr hādī, asmaʿak.",
+          "literal": "The sea is calm, I hear you."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Skipper here. Talk slow.",
+          "native": "الريّس معك، تكلم على مهلك.",
+          "translit": "ar-rayyis maʿak, takallam ʿala mahlak.",
+          "literal": "The skipper is with you, speak at your ease.",
+          "note": "Rayyis: the usual word for a boat's skipper."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Salt on the screen again.",
+          "native": "الملح على الشاشة مرة ثانية.",
+          "translit": "al-milḥ ʿala ash-shāsha marra thānya.",
+          "literal": "The salt is on the screen a second time.",
+          "note": "For the Mokha's sensors; tired, fond."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "I know a channel.",
+          "native": "أعرف ممر.",
+          "translit": "aʿrif mamarr.",
+          "literal": "I know a passage."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Around the reef, not over it.",
+          "native": "نلف حول الشعب، ما نمر فوقه.",
+          "translit": "nliff ḥawl ash-shiʿb, mā nmurr fōgah.",
+          "literal": "We go around the reef, we don't pass over it.",
+          "note": "shiʿb: coral reef in Red Sea usage."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Hugging the coast.",
+          "native": "لاصقين بالساحل.",
+          "translit": "lāṣgīn bis-sāḥil.",
+          "literal": "Stuck to the coast."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Missile away. Count to ten.",
+          "native": "الصاروخ طلع، عِدّ لعشرة.",
+          "translit": "aṣ-ṣārūkh ṭiliʿ, ʿidd li-ʿashara.",
+          "literal": "The missile went up, count to ten."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Link holds. Launch.",
+          "native": "الاتصال ثابت، أطلق.",
+          "translit": "al-ittiṣāl thābit, aṭlig.",
+          "literal": "The connection is steady, launch.",
+          "note": "Uses al-ittiṣāl rather than ar-rābiṭ, per the earlier review note."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Marked. Sending it.",
+          "native": "الهدف معلّم، أرسل.",
+          "translit": "al-hadaf muʿallam, arsil.",
+          "literal": "Target marked, I'm sending."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Water in the boat!",
+          "native": "الماء دخل القارب!",
+          "translit": "al-mā dakhal al-gārib!",
+          "literal": "The water got into the boat!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "They see us. Hard turn!",
+          "native": "شافونا، لف بقوة!",
+          "translit": "shāfūnā, liff bi-gūwa!",
+          "literal": "They saw us, turn hard!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Charts lie. The reef doesn't.",
+          "native": "الخرايط تكذب، الشعب ما يكذب.",
+          "translit": "al-kharāyiṭ tikdhib, ash-shiʿb mā yikdhib.",
+          "literal": "Maps lie, the reef doesn't lie.",
+          "note": "Quiet nod to the Directorate's edited pictures."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Too hot for fish today.",
+          "native": "الحر اليوم ما يخلي سمك.",
+          "translit": "al-ḥarr al-yōm mā yikhallī samak.",
+          "literal": "The heat today leaves no fish."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2YemendroneVoice",
+      "units": [
+        "r2sahaab",
+        "r2samad"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The workshop operator",
+        "who": "A self-taught tinkerer in his twenties on the remote controls, who built the thing from spare parts and narrates its run like a sports commentator.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Dossier: 'assembled, not invented' (commercial components, local assembly), drones and kits that cost very little, the long indirect route of the Samad; framework edge: theatrical."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Built Tuesday. Ready Wednesday.",
+          "native": "ركّبته الثلوث، جاهز الربوع.",
+          "translit": "rakkabtuh ath-thalūth, jāhiz ar-rabūʿ.",
+          "literal": "I assembled it Tuesday, ready Wednesday.",
+          "note": "ath-thalūth / ar-rabūʿ: colloquial Yemeni and Gulf day names."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Cheaper than your lunch.",
+          "native": "أرخص من غداك.",
+          "translit": "arkhaṣ min ghadāk.",
+          "literal": "Cheaper than your lunch.",
+          "note": "Pride in cheapness."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Battery green. Hands steady.",
+          "native": "البطارية مليانة، والإيد ثابتة.",
+          "translit": "al-baṭṭāriyya malyāna, wal-īd thābta.",
+          "literal": "The battery is full, and the hand is steady."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Taking the long way round.",
+          "native": "ناخذ اللفة الطويلة.",
+          "translit": "nākhudh al-laffa aṭ-ṭawīla.",
+          "literal": "We take the long loop.",
+          "note": "The dossier's 'long way round' tactic."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Low and quiet.",
+          "native": "واطي وساكت.",
+          "translit": "wāṭī wa sākit.",
+          "literal": "Low and silent."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Waypoint set. Patience.",
+          "native": "النقطة محددة، صبر.",
+          "translit": "an-nugṭa muḥaddada, ṣabr.",
+          "literal": "The point is set, patience."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "One-way ticket.",
+          "native": "تذكرة ذهاب بس.",
+          "translit": "tadhkarat dhahāb bas.",
+          "literal": "A one-way ticket only.",
+          "note": "About the uncrewed machine, which is consumed by its attack. Dry, not gleeful."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Look at it go!",
+          "native": "شوفه كيف رايح!",
+          "translit": "shūfuh kayf rāyiḥ!",
+          "literal": "Look at how it goes!",
+          "note": "Theatrical."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Final dive. Hands off.",
+          "native": "الغطسة الأخيرة، شيل يدك.",
+          "translit": "al-ghaṭsa al-akhīra, shīl yadak.",
+          "literal": "The last dive, take your hand off."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Signal's breaking up!",
+          "native": "الإشارة تقطّع!",
+          "translit": "al-ishāra tgaṭṭiʿ!",
+          "literal": "The signal is cutting out!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Someone's playing with the picture!",
+          "native": "فيه أحد يلعب بالصورة!",
+          "translit": "fīh aḥad yilʿab biṣ-ṣūra!",
+          "literal": "Someone is playing with the picture!",
+          "note": "Directorate spoofing (story bible)."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Spare parts, big dreams.",
+          "native": "قطع غيار، وأحلام كبيرة.",
+          "translit": "giṭaʿ ghiyār, wa aḥlām kabīra.",
+          "literal": "Spare parts, and big dreams."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Don't tell anyone what it cost.",
+          "native": "لا تقول لحد كم كلّف.",
+          "translit": "lā tgūl li-ḥad kam kallaf.",
+          "literal": "Don't tell anyone how much it cost.",
+          "note": "Conspiratorial whisper."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2YemenspotterVoice",
+      "units": [
+        "r2yspot"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The watcher on the rock",
+        "who": "A thirty-something drone spotter perched on a cliff with a tablet and a small quadcopter, calm and smug, who sees everything and gossips about it.",
+        "delivery": "calm",
+        "expressive": true,
+        "groundedIn": "Inventory: long sight, cloak detection, guides RPG Hunters and missile trucks. Dossier counterplay 'hunt spotters (no mark, no hit)'; story bible: ghost tracks and the clean picture. Edge: vanity about seeing everything."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "I see you. I see everyone.",
+          "native": "أشوفك، وأشوف الكل.",
+          "translit": "ashūfak, wa ashūf al-kull.",
+          "literal": "I see you, and I see everyone."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Eye's up. Talk to me.",
+          "native": "العين فوق، كلمني.",
+          "translit": "al-ʿayn fōg, kallimnī.",
+          "literal": "The eye is up, talk to me."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Picture's clean. For now.",
+          "native": "الصورة صافية... لحد الآن.",
+          "translit": "aṣ-ṣūra ṣāfya... li-ḥadd al-ān.",
+          "literal": "The picture is clear... until now.",
+          "note": "Echoes the Directorate's 'clean picture', with suspicion."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Who needs me to look?",
+          "native": "من يشتيني أشوف؟",
+          "translit": "man yishtīnī ashūf?",
+          "literal": "Who wants me to look?"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Higher. I see more.",
+          "native": "أعلى، أشوف أكثر.",
+          "translit": "aʿlā, ashūf akthar.",
+          "literal": "Higher, I see more."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Moving the antenna.",
+          "native": "أنقل الهوائي.",
+          "translit": "angul al-hawāʾī.",
+          "literal": "I'm moving the antenna."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Finding a better rock.",
+          "native": "أدوّر صخرة أحسن.",
+          "translit": "adawwir ṣakhra aḥsan.",
+          "literal": "I'm looking for a better rock."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Marked. Hunters, it's yours.",
+          "native": "علّمته، يا صيادين، حقكم.",
+          "translit": "ʿallamtuh, yā ṣayyādīn, ḥaggakum.",
+          "literal": "I marked it, hunters, it's yours.",
+          "note": "Guides the RPG Hunters."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Launchers, take the numbers.",
+          "native": "يا أهل الصواريخ، خذوا الإحداثيات.",
+          "translit": "yā ahl aṣ-ṣawārīkh, khudhū al-iḥdāthiyyāt.",
+          "literal": "O missile folk, take the coordinates.",
+          "note": "Guides the missile trucks."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Left a bit... perfect.",
+          "native": "يسار شوية... تمام.",
+          "translit": "yisār shwayya... tamām.",
+          "literal": "Left a little... fine."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "That one's real. Hit it.",
+          "native": "هذا حقيقي، اضربه.",
+          "translit": "hādhā ḥagīgī, iḍribuh.",
+          "literal": "This is real, hit it.",
+          "note": "He sorts real contacts from ghost tracks."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They spotted the spotter!",
+          "native": "شافوا اللي يشوف!",
+          "translit": "shāfū illī yshūf!",
+          "literal": "They saw the one who sees!",
+          "note": "Wordplay works in both languages."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Drone's down. I'm blind!",
+          "native": "الدرون طاح، أنا أعمى!",
+          "translit": "ad-drōn ṭāḥ, anā aʿmā!",
+          "literal": "The drone fell, I'm blind!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "That's a ghost track. Ignore it.",
+          "native": "هذا أثر وهمي، خلّه.",
+          "translit": "hādhā athar wahmī, khallih.",
+          "literal": "This is a false trace, leave it.",
+          "note": "Story bible term 'ghost tracks'."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "I know who's late, and why.",
+          "native": "أعرف من تأخر، وليش.",
+          "translit": "aʿrif man taʾakhkhar, wa lēsh.",
+          "literal": "I know who was late, and why.",
+          "note": "Gossip."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "Someone's burning the bread over there.",
+          "native": "واحد هناك حرق الخبز.",
+          "translit": "wāḥid hināk ḥarag al-khubz.",
+          "literal": "Someone there burned the bread.",
+          "note": "Harmless gossip from the high ground; no target implied."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "Valley fog. Give me a minute.",
+          "native": "غيم على الوادي، اصبر دقيقة.",
+          "translit": "ghaym ʿala al-wādī, iṣbir dagīga.",
+          "literal": "Clouds over the valley, wait a minute.",
+          "note": "Highland weather."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2YemenghostVoice",
+      "units": [
+        "r2wadighost"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The Wadi Ghost",
+        "who": "A lean infiltrator of indeterminate age who speaks in whispers and is deeply vain about his own legend, and offended whenever anyone notices him.",
+        "delivery": "clipped",
+        "expressive": true,
+        "groundedIn": "Inventory: camouflaged while moving, suppressed double-tap, remote charge with a three-second fuse, maximum one. Framework edge: theatrical; dry desert-and-wadi texture from the dossier."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "You found me? Impressive.",
+          "native": "لقيتني؟ شاطر.",
+          "translit": "lagaytanī? shāṭir.",
+          "literal": "You found me? Clever.",
+          "note": "Whispered, amused."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "I was here the whole time.",
+          "native": "كنت هنا من الأول.",
+          "translit": "kunt hinā min al-awwal.",
+          "literal": "I was here from the start."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Whisper. Always whisper.",
+          "native": "بهمس... دايماً بهمس.",
+          "translit": "bi-hams... dāyman bi-hams.",
+          "literal": "In a whisper... always in a whisper."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Say my name softly.",
+          "native": "قول اسمي بشويش.",
+          "translit": "gūl ismī bi-shwēsh.",
+          "literal": "Say my name gently.",
+          "note": "Vanity."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Into the wadi.",
+          "native": "على الوادي.",
+          "translit": "ʿala al-wādī.",
+          "literal": "To the wadi."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Like a shadow.",
+          "native": "مثل الظل.",
+          "translit": "mithl aẓ-ẓill.",
+          "literal": "Like the shadow."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "No footprints.",
+          "native": "ولا أثر.",
+          "translit": "wa lā athar.",
+          "literal": "And not a trace."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Two. Quiet ones.",
+          "native": "ثنتين، بهدوء.",
+          "translit": "thintēn, bi-hudūʾ.",
+          "literal": "Two, quietly.",
+          "note": "The suppressed double-tap."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "They won't hear this.",
+          "native": "ما راح يسمعوها.",
+          "translit": "mā rāḥ yismaʿūhā.",
+          "literal": "They won't hear it."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Close. Very close.",
+          "native": "قريب، قريب مرة.",
+          "translit": "garīb, garīb marra.",
+          "literal": "Near, very near."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Quick and tidy.",
+          "native": "بسرعة وبنظافة.",
+          "translit": "bi-surʿa wa bi-naẓāfa.",
+          "literal": "Quickly and cleanly.",
+          "note": "Professional, not gleeful."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "I'm seen! That never happens!",
+          "native": "شافوني! هذا ما يحصل!",
+          "translit": "shāfūnī! hādhā mā yiḥṣal!",
+          "literal": "They saw me! This doesn't happen!",
+          "note": "Wounded pride, not fear."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Losing them in the dust.",
+          "native": "أضيّعهم في الغبار.",
+          "translit": "aḍayyiʿhum fil-ghubār.",
+          "literal": "I lose them in the dust."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "They tell stories about me. All true.",
+          "native": "يحكوا عني قصص... كلها صح.",
+          "translit": "yiḥkū ʿannī giṣaṣ... kulluhā ṣaḥḥ.",
+          "literal": "They tell stories about me... all of them true."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Stop pointing at me. Rude.",
+          "native": "لا تأشّر عليّ، عيب.",
+          "translit": "lā t'ashshir ʿalayy, ʿēb.",
+          "literal": "Don't point at me, it's shameful.",
+          "note": "Clicking him is 'pointing'; ʿēb is a mild social rebuke."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "I've been behind you for a while.",
+          "native": "أنا واقف وراك من زمان.",
+          "translit": "anā wāgif warāk min zamān.",
+          "literal": "I've been standing behind you for a long time.",
+          "note": "Playful, to the player."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "Ghosts don't drink coffee. Usually.",
+          "native": "الشبح ما يشتي قهوة... غالباً.",
+          "translit": "ash-shabaḥ mā yishtī gahwa... ghāliban.",
+          "literal": "The ghost doesn't want coffee... usually.",
+          "note": "Check the ḥ in ash-shabaḥ (earlier TTS heard الشبه)."
+        },
+        {
+          "id": "ability-1",
+          "slot": "ability",
+          "en": "Charge set. Three seconds.",
+          "native": "العبوة جاهزة، ثلاث ثواني.",
+          "translit": "al-ʿubwa jāhza, thalāth thawānī.",
+          "literal": "The device is ready, three seconds.",
+          "note": "Remote charge on a structure; العبوة per earlier review note."
+        },
+        {
+          "id": "ability-2",
+          "slot": "ability",
+          "en": "Planted. Don't look back.",
+          "native": "زرعتها، لا تلتفت.",
+          "translit": "zaraʿtahā, lā tiltafit.",
+          "literal": "I planted it, don't turn around."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "The catalog label 'Yemen' plays as the Houthi movement; the lines avoid any movement, slogan, leader, place-as-target or merchant-shipping reference so they work under any relabel. Naval lines speak of reefs, coast and the link only.",
+    "No religious phrases or oaths (no inshallah, wallah, ya Allah). The Ghost's move line uses 'like a shadow' rather than 'afternoon shadow' to avoid the prayer-time word al-ʿaṣr.",
+    "Dialect markers a Yemeni reviewer should confirm: daḥīn (now), nishtī / yishtī (want), sīr (go), qāf as g (gishr, ṭarīg, gūl), ath-thalūth / ar-rabūʿ for Tuesday / Wednesday, shiʿb for coral reef, rayyis for skipper, bundug for rifle. 'lēsh' (why) and 'mā rāḥ' (won't) are pan-Gulf/Levantine; Sanaani speech might prefer lamah and a šā- future; reviewer may localise.",
+    "Qishr (coffee-husk drink) is used as local texture; qat and the jambiya were deliberately left out to avoid stereotype.",
+    "Drone set 'One-way ticket' and 'Final dive' refer to the uncrewed machine being consumed; check they read as dry engineering humour, not celebration.",
+    "Ghost ability uses العبوة (explosive device) rather than الشحنة (also 'shipment'), following the voice-review note. Ghost lines say الشبح: listen for the final ḥ in TTS.",
+    "'Rude / ʿēb' (Ghost flavour 2) is a mild social rebuke; confirm the tone is playful in Yemeni usage.",
+    "TTS: Arabic has no vowel points; if the engine misreads شوية, بشويش or ثنتين, add tashkeel."
+  ]
+}

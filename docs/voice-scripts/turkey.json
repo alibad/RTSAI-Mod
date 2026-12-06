@@ -1,0 +1,688 @@
+{
+  "faction": "turkey",
+  "nativeLanguage": "tr-TR",
+  "voiceDirection": "Confident, quick Turkish radio with a maker's pride: crews who built their own kit and can't stop mentioning it. Warm and jokey rather than grim; each class from a different walk of life (showman pilot, loud tank crew, young conscripts, old sea captain, quiet veteran).",
+  "edge": "Proud, loud, flags its export sales; rivals mock it as an arms bazaar. Units brag about home-built kit and price tags, and own the bazaar joke with a wink.",
+  "sets": [
+    {
+      "voiceSet": "R2TurkeyairVoice",
+      "units": [
+        "r2kuzgun",
+        "r2sahin",
+        "r2turna"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The air-show test pilot",
+        "who": "A thirty-something test pilot turned drone and gunship flyer, smooth and showy, who talks like he is presenting at a defence fair.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Dossier: drones as the main air arm, export deals with 40 countries; framework face 'a test pilot turned drone squadron commander' and edge 'flags its export sales'."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Airborne. We built every bit.",
+          "native": "Havadayız. Her parçasını biz yaptık.",
+          "translit": "Havadayiz. Her parcasini biz yaptik.",
+          "literal": "We are in the air. We made every part of it.",
+          "note": "Showman pride; the faction edge, said smoothly."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Bird's-eye ready. Where to?",
+          "native": "Kuşbakışı hazır. Nereye?",
+          "translit": "Kusbakisi hazir. Nereye?",
+          "literal": "Bird's-eye view ready. Where to?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Test range was harder than this.",
+          "native": "Test sahası bundan zordu.",
+          "translit": "Test sahasi bundan zordu.",
+          "literal": "The test range was harder than this.",
+          "note": "Test-pilot swagger."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Heading set.",
+          "native": "Rota tamam.",
+          "translit": "Rota tamam.",
+          "literal": "Route OK."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Climbing out. Smooth as butter.",
+          "native": "Tırmanıyorum. Yağ gibi.",
+          "translit": "Tirmaniyorum. Yag gibi.",
+          "literal": "I am climbing. Like butter.",
+          "note": "'Yağ gibi' is the everyday Turkish idiom for smooth."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Low and quiet.",
+          "native": "Alçaktan, sessizce.",
+          "translit": "Alcaktan, sessizce.",
+          "literal": "From low, quietly."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target in the sights.",
+          "native": "Hedef nişangâhta.",
+          "translit": "Hedef nisangahta.",
+          "literal": "The target is in the sight."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Rolling in.",
+          "native": "Dalışa geçiyorum.",
+          "translit": "Dalisa geciyorum.",
+          "literal": "I am going into the dive."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Weapons free. Clean pass.",
+          "native": "Atış serbest. Temiz geçiş.",
+          "translit": "Atis serbest. Temiz gecis.",
+          "literal": "Firing free. Clean pass."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Taking hits. Airframe holding.",
+          "native": "Darbe alıyoruz. Gövde dayanıyor.",
+          "translit": "Darbe aliyoruz. Govde dayaniyor.",
+          "literal": "We are taking blows. The body is holding."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "That wasn't in the brochure!",
+          "native": "Bu broşürde yoktu!",
+          "translit": "Bu brosurde yoktu!",
+          "literal": "This was not in the brochure!",
+          "note": "The salesman caught out; self-mocking edge."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Forty countries want one of these.",
+          "native": "Kırk ülke bundan istiyor.",
+          "translit": "Kirk ulke bundan istiyor.",
+          "literal": "Forty countries want (one) of this.",
+          "note": "The export brag from the framework's edge."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Brochure? I've got plenty.",
+          "native": "Broşür ister misiniz? Bende çok.",
+          "translit": "Brosur ister misiniz? Bende cok.",
+          "literal": "Would you like a brochure? I have lots.",
+          "note": "Owns the 'arms bazaar' mockery with a wink."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2TurkeygreywolfVoice",
+      "units": [
+        "r2greywolf"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The quiet veteran",
+        "who": "A sergeant-major in his fifties, patient and low-voiced, who mentors the young infantry around him and would rather wait an hour than miss once.",
+        "delivery": "calm",
+        "expressive": true,
+        "groundedIn": "Unit: elite commando that conceals while still and makes nearby infantry reload faster; written as a mentor and hunter of patience, with no symbolism tied to the unit's provisional name."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "I'm listening.",
+          "native": "Dinliyorum.",
+          "translit": "Dinliyorum.",
+          "literal": "I am listening."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Speak softly. I hear fine.",
+          "native": "Yavaş konuş, duyuyorum.",
+          "translit": "Yavas konus, duyuyorum.",
+          "literal": "Speak quietly, I can hear."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Boys, keep your heads down.",
+          "native": "Çocuklar, başınızı eğin.",
+          "translit": "Cocuklar, basinizi egin.",
+          "literal": "Kids, lower your heads.",
+          "note": "The mentor: his aura makes nearby infantry reload faster."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Tea's gone cold. Must be work.",
+          "native": "Çay soğudu. Demek iş var.",
+          "translit": "Cay sogudu. Demek is var.",
+          "literal": "The tea got cold. So there is work."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Quiet steps.",
+          "native": "Sessiz adımlarla.",
+          "translit": "Sessiz adimlarla.",
+          "literal": "With quiet steps."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Following the ridge.",
+          "native": "Sırtı takip ediyorum.",
+          "translit": "Sirti takip ediyorum.",
+          "literal": "I am following the ridge."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "You won't see me go.",
+          "native": "Gittiğimi görmeyeceksin.",
+          "translit": "Gittigimi gormeyeceksin.",
+          "literal": "You will not see that I went.",
+          "note": "He conceals while still."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Now. On my mark.",
+          "native": "Şimdi. İşaretimle.",
+          "translit": "Simdi. Isaretimle.",
+          "literal": "Now. With my mark.",
+          "note": "Uses 'işaretimle', the natural 'on my mark' flagged in voice-review.csv."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Patience paid off.",
+          "native": "Sabır işe yaradı.",
+          "translit": "Sabir ise yaradi.",
+          "literal": "Patience worked."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Steady, boys. Breathe, then fire.",
+          "native": "Sakin çocuklar. Nefes al, sonra ateş.",
+          "translit": "Sakin cocuklar. Nefes al, sonra ates.",
+          "literal": "Calm, kids. Take a breath, then fire.",
+          "note": "Coaching the squad around him."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Been waiting an hour for you.",
+          "native": "Bir saattir seni bekliyorum.",
+          "translit": "Bir saattir seni bekliyorum.",
+          "literal": "I have been waiting for you for an hour.",
+          "note": "Ambush from concealment; dry, not cruel."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They've seen me. Shifting.",
+          "native": "Gördüler beni. Yer değiştiriyorum.",
+          "translit": "Gorduler beni. Yer degistiriyorum.",
+          "literal": "They saw me. I am changing position."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Only a graze. Keep firing.",
+          "native": "Sıyırdı sadece. Ateşe devam.",
+          "translit": "Siyirdi sadece. Atese devam.",
+          "literal": "It only grazed. Continue firing."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Thirty years. No medal for patience.",
+          "native": "Otuz yıl oldu. Sabra madalya yok.",
+          "translit": "Otuz yil oldu. Sabra madalya yok.",
+          "literal": "It has been thirty years. No medal for patience."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "The young ones shoot fast. I shoot once.",
+          "native": "Gençler hızlı atar. Ben bir kere.",
+          "translit": "Gencler hizli atar. Ben bir kere.",
+          "literal": "The young ones fire fast. Me, once."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "Somebody brew the tea.",
+          "native": "Biri çayı demlesin.",
+          "translit": "Biri cayi demlesin.",
+          "literal": "Someone brew the tea."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "Clean picture? I trust my own eyes.",
+          "native": "Temiz görüntü mü? Ben gözüme güvenirim.",
+          "translit": "Temiz goruntu mu? Ben gozume guvenirim.",
+          "literal": "Clean picture? I trust my eye.",
+          "note": "Nod to the Directorate's sold 'clean picture'."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2TurkeyinfantryVoice",
+      "units": [
+        "r2trat",
+        "r2trdroneop",
+        "r2trrifle"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The Mehmetçik section",
+        "who": "Young soldiers in their early twenties, cheerful and hungry, with a sergeant keeping them in line and a drone operator who marks targets.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Catalog identity: 'We call every soldier Mehmetçik'; units: Mechanized Rifleman (bonus near Aras-8), Forward Drone Operator (marks targets), Portable AT Specialist."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Section ready, sir.",
+          "native": "Tim hazır, komutanım.",
+          "translit": "Tim hazir, komutanim.",
+          "literal": "Team ready, my commander.",
+          "note": "'Komutanım' is how every Turkish soldier addresses a superior."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Your orders, sir!",
+          "native": "Emret, komutanım!",
+          "translit": "Emret, komutanim!",
+          "literal": "Order, my commander!",
+          "note": "The standard Turkish soldier's reply; shouted, young."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Who called? We're here.",
+          "native": "Kim çağırdı? Buradayız.",
+          "translit": "Kim cagirdi? Buradayiz.",
+          "literal": "Who called? We are here."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "On the move.",
+          "native": "Yürüyoruz.",
+          "translit": "Yuruyoruz.",
+          "literal": "We are marching."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Double time, lads!",
+          "native": "Koşar adım, arkadaşlar!",
+          "translit": "Kosar adim, arkadaslar!",
+          "literal": "At a running step, friends!"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Stay close to the carrier.",
+          "native": "Zırhlıya yakın durun.",
+          "translit": "Zirhliya yakin durun.",
+          "literal": "Stay close to the armoured one.",
+          "note": "They fight better near the Aras-8 or Deniz Kaplan."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Contact! Fire!",
+          "native": "Temas var! Ateş!",
+          "translit": "Temas var! Ates!",
+          "literal": "There is contact! Fire!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Marked it. Your turn.",
+          "native": "İşaretledim. Sıra sizde.",
+          "translit": "Isaretledim. Sira sizde.",
+          "literal": "I marked it. The turn is yours.",
+          "note": "The drone operator's mark."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Anti-armour ready!",
+          "native": "Tanksavar hazır!",
+          "translit": "Tanksavar hazir!",
+          "literal": "Anti-tank ready!",
+          "note": "The AT specialist."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Under fire! Get down!",
+          "native": "Ateş altındayız! Yere yatın!",
+          "translit": "Ates altindayiz! Yere yatin!",
+          "literal": "We are under fire! Lie on the ground!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Medic! Medic!",
+          "native": "Sıhhiye! Sıhhiye!",
+          "translit": "Sihhiye! Sihhiye!",
+          "literal": "Medical corps! Medical corps!",
+          "note": "'Sıhhiye' is the Turkish army's call for a medic."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Sir, when's lunch?",
+          "native": "Komutanım, yemek ne zaman?",
+          "translit": "Komutanim, yemek ne zaman?",
+          "literal": "My commander, when is the food?"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Mum thinks I'm safe in barracks.",
+          "native": "Annem beni kışlada sanıyor.",
+          "translit": "Annem beni kislada saniyor.",
+          "literal": "My mother thinks I am in the barracks.",
+          "note": "Young, homesick, cheerful."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2TurkeynavalVoice",
+      "units": [
+        "r2ege",
+        "r2marmara",
+        "r2poyraz"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The old sea captain",
+        "who": "A weathered captain in his late fifties who reads the wind, keeps tea brewing on the bridge, and trusts his own eyes over the radar.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "Dossier: sea control from a small deck, the coasts as faction setting; story bible: Kemal's coastal command and the Directorate's radar ghost tracks."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Bridge, listening.",
+          "native": "Köprüüstü dinliyor.",
+          "translit": "Kopruustu dinliyor.",
+          "literal": "The bridge is listening."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Engines warm. Tea's brewed.",
+          "native": "Makineler sıcak. Çay demde.",
+          "translit": "Makineler sicak. Cay demde.",
+          "literal": "The engines are warm. The tea is steeped."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Sea's calm. For now.",
+          "native": "Deniz sakin. Şimdilik.",
+          "translit": "Deniz sakin. Simdilik.",
+          "literal": "The sea is calm. For now."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Coming onto course.",
+          "native": "Rotaya giriyoruz.",
+          "translit": "Rotaya giriyoruz.",
+          "literal": "We are entering the course."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Full ahead. Mind the swell.",
+          "native": "Tam yol ileri. Dalgaya dikkat.",
+          "translit": "Tam yol ileri. Dalgaya dikkat.",
+          "literal": "Full way ahead. Careful of the wave.",
+          "note": "'Tam yol ileri' is the real engine-order phrase."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Hugging the coast.",
+          "native": "Kıyıyı takip ediyoruz.",
+          "translit": "Kiyiyi takip ediyoruz.",
+          "literal": "We are following the shore."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target locked. Fire.",
+          "native": "Hedef kilitlendi. Ateş.",
+          "translit": "Hedef kilitlendi. Ates.",
+          "literal": "The target is locked. Fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Battery, commence fire.",
+          "native": "Batarya, atışa başla.",
+          "translit": "Batarya, atisa basla.",
+          "literal": "Battery, begin the firing."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Something on sonar. Charges ready.",
+          "native": "Sonarda bir şey var. Bombalar hazır.",
+          "translit": "Sonarda bir sey var. Bombalar hazir.",
+          "literal": "There is something on sonar. The bombs are ready.",
+          "note": "Ege and Poyraz hunt submarines."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hit on the hull! Damage control!",
+          "native": "Gövdeye isabet! Hasar kontrol!",
+          "translit": "Govdeye isabet! Hasar kontrol!",
+          "literal": "Hit to the hull! Damage control!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Taking water. Hold steady.",
+          "native": "Su alıyoruz. Sağlam durun.",
+          "translit": "Su aliyoruz. Saglam durun.",
+          "literal": "We are taking water. Stand firm."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "North wind's up. Fishermen stay home.",
+          "native": "Poyraz çıktı. Balıkçılar evde.",
+          "translit": "Poyraz cikti. Balikcilar evde.",
+          "literal": "The north-easter got up. The fishermen are at home.",
+          "note": "Poyraz is the cold north-east wind, also the patrol craft's name."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Radar says a ship. I say seagulls.",
+          "native": "Radar gemi diyor, ben martı diyorum.",
+          "translit": "Radar gemi diyor, ben marti diyorum.",
+          "literal": "Radar says ship, I say seagull.",
+          "note": "Old salt doubting the Directorate's ghost tracks."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2TurkeyvehicleVoice",
+      "units": [
+        "r2aras",
+        "r2bozkir",
+        "r2deniz",
+        "r2gokkalkan",
+        "r2sancak",
+        "r2yildirim"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The loud tank crew",
+        "who": "A rowdy armour crew in their thirties, proud of their home-built engine and their paint job, who joke about price tags and haggling.",
+        "delivery": "shouted",
+        "expressive": true,
+        "groundedIn": "Dossier: 'build our own' self-reliance (domestic engines, 70%+ domestic industry); framework edge: rivals mock it as an arms bazaar."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Engine's purring! Home-built!",
+          "native": "Motor tıkır tıkır! Yerli motor!",
+          "translit": "Motor tikir tikir! Yerli motor!",
+          "literal": "The engine is ticking along! Domestic engine!",
+          "note": "'Tıkır tıkır' means running perfectly; loud pride in kit."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Crew's up! Where's the fight?",
+          "native": "Mürettebat hazır! Kavga nerede?",
+          "translit": "Murettebat hazir! Kavga nerede?",
+          "literal": "The crew is ready! Where is the brawl?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Steel's polished, sir.",
+          "native": "Çelik parlatıldı, komutanım.",
+          "translit": "Celik parlatildi, komutanim.",
+          "literal": "The steel has been polished, my commander."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Step on it!",
+          "native": "Gazla!",
+          "translit": "Gazla!",
+          "literal": "Give it gas!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Into the dust, out the other side.",
+          "native": "Tozun içinden, öbür taraftan.",
+          "translit": "Tozun icinden, obur taraftan.",
+          "literal": "Through the dust, out the other side.",
+          "note": "Steppe texture."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Road's ours!",
+          "native": "Yol bizim!",
+          "translit": "Yol bizim!",
+          "literal": "The road is ours!"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Gunner, fire!",
+          "native": "Nişancı, ateş!",
+          "translit": "Nisanci, ates!",
+          "literal": "Gunner, fire!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "In the sights! Let it fly!",
+          "native": "Nişangâhta! Bırak gitsin!",
+          "translit": "Nisangahta! Birak gitsin!",
+          "literal": "In the sight! Let it go!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "This one's on the house!",
+          "native": "Bu da bizden!",
+          "translit": "Bu da bizden!",
+          "literal": "And this one is from us!",
+          "note": "The waiter's 'on the house' phrase; cocky trader joke, not about harm."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Armour's holding! Barely!",
+          "native": "Zırh dayanıyor! Zar zor!",
+          "translit": "Zirh dayaniyor! Zar zor!",
+          "literal": "The armour is holding! Barely!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Hey, that's fresh paint!",
+          "native": "Hey, boya daha yeni!",
+          "translit": "Hey, boya daha yeni!",
+          "literal": "Hey, the paint is still new!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Export model's never this good.",
+          "native": "İhraç modeli bu kadar iyi değil.",
+          "translit": "Ihrac modeli bu kadar iyi degil.",
+          "literal": "The export model is not this good.",
+          "note": "The edge: proud maker, loud about sales."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Ask the price. We haggle.",
+          "native": "Fiyatı sorun. Pazarlık var.",
+          "translit": "Fiyati sorun. Pazarlik var.",
+          "literal": "Ask the price. There is bargaining.",
+          "note": "Owns the rivals' 'arms bazaar' jab."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "Hero set: the unit is still called Grey Wolf in the catalog and a name review is pending. His lines contain no wolf, howl, pack, hand-salute or movement imagery and never say his own name, so they survive a rename.",
+    "Avoided all sea and place names tied to disputes (Aegean, Cyprus, the straits by name); naval lines use only weather words (poyraz) and generic coast.",
+    "'Mehmetçik' is used only in the persona label (from the catalog identity), not in any spoken line.",
+    "Vehicle attack-3 'Bu da bizden!' ('This one's on the house') is a waiter's or trader's phrase; a reviewer should confirm it reads as a cocky joke, not as gloating over harm.",
+    "Infantry select-2 'Emret, komutanım!' is the standard soldier's reply, not a slogan; confirm a native reviewer agrees.",
+    "translit is an ASCII fold of the Turkish (c, s, g, i, o, u for ç, ş, ğ, ı, ö, ü), since Turkish already uses Latin script; TTS should read the native field.",
+    "Grey Wolf has no special action (no demolition; concealment is passive), so no ability lines were written."
+  ]
+}

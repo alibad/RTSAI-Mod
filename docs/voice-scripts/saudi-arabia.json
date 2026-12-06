@@ -1,0 +1,872 @@
+{
+  "faction": "saudi-arabia",
+  "nativeLanguage": "ar-SA",
+  "voiceDirection": "Crisp, unhurried professionals with money in their kit and pride in their manners: air-traffic-control calm on the radio, Najdi voices on land and a Hejazi voice at sea, with a dry wit about how much everything costs.",
+  "edge": "The Fortress of Wealth: expensive and fragile without supply, it pays to win. Units are vain about premium kit and anxious not to waste a single costly shot.",
+  "sets": [
+    {
+      "voiceSet": "R2SaudiinfantryVoice",
+      "units": [
+        "r2sang",
+        "r2saat"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The Guard line",
+        "who": "Najdi guardsmen in their thirties, unhurried and proud, the kind who pour coffee for a guest before they speak; the ATGM gunner among them never forgets what each missile cost.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Catalog identity (generosity to the guest, steadfastness, 'where the line must not break'), the Guard's brace ability, and the framework edge: expensive kit you must not waste."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Guard here. The line holds.",
+          "native": "الحرس حاضر، والخط ما ينكسر.",
+          "translit": "al-ḥaras ḥāḍir, wil-khaṭṭ mā yinkisir.",
+          "literal": "The Guard is present, and the line does not break."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Say the word, Commander.",
+          "native": "آمر يا قايد.",
+          "translit": "āmir yā gāyid.",
+          "literal": "Command [me], O leader.",
+          "note": "'Āmir' is the everyday Saudi 'at your order'."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Coffee's hot. We're ready.",
+          "native": "القهوة حارة، وحنا جاهزين.",
+          "translit": "al-gahwa ḥārra, w-ḥinna jāhzīn.",
+          "literal": "The coffee is hot, and we are ready.",
+          "note": "Najdi 'ḥinna' for 'we'; gahwa = Arabic coffee."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Consider it done. Moving.",
+          "native": "أبشر، رايحين.",
+          "translit": "abshir, rāyḥīn.",
+          "literal": "Rejoice [it's done], we're going.",
+          "note": "'Abshir' is the signature Saudi yes-sir; not religious."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Through the heat. No complaints.",
+          "native": "مع الحر، ولا نتشكّى.",
+          "translit": "maʿ al-ḥarr, w-lā nitshakkā.",
+          "literal": "With the heat, and we don't complain."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "New ground. We'll hold it.",
+          "native": "أرض جديدة، ونمسكها.",
+          "translit": "arḍ jidīda, w-nimsikha.",
+          "literal": "New ground, and we'll hold it."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Engaging. Three at a time.",
+          "native": "نشتغل عليهم، ثلاث ثلاث.",
+          "translit": "nishtaghil ʿalēhum, thalāth thalāth.",
+          "literal": "We work on them, three by three.",
+          "note": "Nods to the three-round burst."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Missile away. Worth every riyal.",
+          "native": "الصاروخ طلع، يستاهل كل ريال.",
+          "translit": "aṣ-ṣārūkh ṭilaʿ, yistāhil kill riyāl.",
+          "literal": "The missile went out, it deserves every riyal.",
+          "note": "ATGM gunner; the faction's price-tag edge."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Brace, then answer.",
+          "native": "ثبّتوا، وبعدين ردّوا.",
+          "translit": "thabbitū, w-baʿdēn raddū.",
+          "literal": "Steady yourselves, then reply.",
+          "note": "Ties to the deploy-to-brace ability."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Taking fire! Dig in!",
+          "native": "علينا ضرب! ثبّتوا!",
+          "translit": "ʿalēna ḍarb! thabbitū!",
+          "literal": "Fire on us! Brace!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "We bend. We don't break.",
+          "native": "ننحني، وما ننكسر.",
+          "translit": "ninḥinī, w-mā ninkisir.",
+          "literal": "We bend, and we don't break."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Guests get coffee. Hostiles don't.",
+          "native": "الضيف له قهوة، والعدو لا.",
+          "translit": "aḍ-ḍēf lah gahwa, wil-ʿadū lā.",
+          "literal": "The guest gets coffee, and the enemy no.",
+          "note": "Hospitality pride turned dry joke."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "That missile costs a car. Aim.",
+          "native": "الصاروخ بقيمة سيارة، صوّب زين.",
+          "translit": "aṣ-ṣārūkh b-gīmat sayyāra, ṣawwib zēn.",
+          "literal": "The missile is worth a car, aim well.",
+          "note": "Older guardsman to the ATGM gunner."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2SaudijtacVoice",
+      "units": [
+        "r2sajtac"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The Spotter who counts",
+        "who": "A young, sharp air controller in his late twenties, part engineer, part accountant: he marks targets so nothing expensive is wasted, and he trusts his laser over any radar picture.",
+        "delivery": "clipped",
+        "expressive": true,
+        "groundedIn": "Dossier motto idea 'Every shot counts' and air-defence operators who are 'tense and numerical'; story bible's Directorate selling a spoofed 'clean picture'; unit marks for eight seconds and detects cloaked units."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Observer up. Laser warm.",
+          "native": "المراقب معك، والليزر شغّال.",
+          "translit": "al-murāgib maʿak, wil-layzar shaghghāl.",
+          "literal": "The observer is with you, and the laser is working."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Point me somewhere useful.",
+          "native": "ودّني مكان يفيد.",
+          "translit": "waddinī makān yifīd.",
+          "literal": "Take me to a place that's useful."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Eyes on. No wasted shots.",
+          "native": "عيني عليه، ولا طلقة ضايعة.",
+          "translit": "ʿēnī ʿalēh, w-lā ṭalga ḍāyʿa.",
+          "literal": "My eye is on it, and not one lost shot."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Clean picture? I'll check twice.",
+          "native": "صورة نظيفة؟ أشيّك مرتين.",
+          "translit": "ṣūra naḍhīfa? ashayyik marratēn.",
+          "literal": "Clean picture? I check twice.",
+          "note": "Story-bible hook: the Directorate's spoofed 'clean picture'."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Finding a high spot.",
+          "native": "أدوّر مكان عالي.",
+          "translit": "adawwir makān ʿālī.",
+          "literal": "I'm looking for a high place."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Moving. Tell the pilots wait.",
+          "native": "ماشي، قل للطيارين يصبرون.",
+          "translit": "māshī, gul liṭ-ṭayyārīn yiṣbirūn.",
+          "literal": "Going, tell the pilots to be patient."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Quiet steps. Long view.",
+          "native": "خطوة هادية، ونظرة بعيدة.",
+          "translit": "khaṭwa hādya, w-naḍhra bʿīda.",
+          "literal": "A quiet step, and a far look."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Marked. Eight seconds, use them.",
+          "native": "علّمته. ثمان ثواني، استغلّوها.",
+          "translit": "ʿallamtah. thamān thawānī, istaghillūha.",
+          "literal": "I marked it. Eight seconds, make use of them.",
+          "note": "Matches the eight-second mark."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Lased. Send the expensive one.",
+          "native": "عليه الليزر، أرسلوا الغالي.",
+          "translit": "ʿalēh al-layzar, arsilū al-ghālī.",
+          "literal": "The laser is on it, send the expensive one."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Target painted. Don't miss.",
+          "native": "الهدف معلّم، لا تخطون.",
+          "translit": "al-hadaf mʿallam, lā tikhṭūn.",
+          "literal": "The target is marked, don't miss."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Laser on. Guided shots only.",
+          "native": "الليزر عليه، بس الموجّه.",
+          "translit": "al-layzar ʿalēh, bass al-muwajjah.",
+          "literal": "The laser is on it, only the guided [ones].",
+          "note": "Only Saudi guided weapons benefit from the mark."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They found my position!",
+          "native": "كشفوا مكاني!",
+          "translit": "kashafū makānī!",
+          "literal": "They uncovered my place!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "No gun here! Pull me out!",
+          "native": "ما معي سلاح! طلّعوني!",
+          "translit": "mā maʿī silāḥ! ṭalliʿūnī!",
+          "literal": "I have no weapon! Get me out!",
+          "note": "The unit deals no damage."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "That bomb costs more than my house.",
+          "native": "هالقنبلة أغلى من بيتي.",
+          "translit": "hal-gunbula aghlā min bētī.",
+          "literal": "This bomb is more expensive than my house.",
+          "note": "The faction edge: pays to win, can't afford to miss."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Pilots get the glory. I get sand.",
+          "native": "الطيارين لهم المجد، وأنا لي الرمل.",
+          "translit": "aṭ-ṭayyārīn lahum al-majd, w-anā lī ar-ramil.",
+          "literal": "The pilots have the glory, and I have the sand."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "Trust the laser, not the radar.",
+          "native": "أثق بالليزر، مو بالرادار.",
+          "translit": "athig bil-layzar, mū bir-rādār.",
+          "literal": "I trust the laser, not the radar.",
+          "note": "Radar pictures are what the Directorate spoofs."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "Stop clicking. I'm calculating.",
+          "native": "خلّني، قاعد أحسب.",
+          "translit": "khallnī, gāʿid aḥsib.",
+          "literal": "Leave me, I'm busy calculating."
+        },
+        {
+          "id": "ability-1",
+          "slot": "ability",
+          "en": "Mark's fading! Fire now!",
+          "native": "العلامة بتروح! اضربوا الحين!",
+          "translit": "al-ʿalāma b-trūḥ! iḍribū al-ḥīn!",
+          "literal": "The mark is about to go! Strike now!",
+          "note": "For the last seconds of a laser mark."
+        },
+        {
+          "id": "ability-2",
+          "slot": "ability",
+          "en": "Something's hiding there. Not anymore.",
+          "native": "فيه شي مستخبي... انكشف.",
+          "translit": "fīh shay mistakhbī... inkashaf.",
+          "literal": "There's something hidden... it's exposed.",
+          "note": "Cloak detection cue."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2SaudifalconVoice",
+      "units": [
+        "r2falcon"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "Falcon One, the falconer",
+        "who": "A commando in his forties who flies hunting falcons on weekends; slow-spoken, sure of himself, a little vain about his birds, and certain that patience beats speed.",
+        "delivery": "intense",
+        "expressive": true,
+        "groundedIn": "Dossier hero fantasy ('Falcon Lead') and the existing Falcon One; falconry as Gulf desert heritage (local texture, not politics); the unit's suppressed double-tap, C4 and one F-15SA strike every seventy-two seconds; maximum one."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Falcon One. Patient as ever.",
+          "native": "الصقر واحد، وصبره طويل.",
+          "translit": "aṣ-ṣagr wāḥid, w-ṣabrah ṭawīl.",
+          "literal": "Falcon One, and his patience is long."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "You called. I'm already here.",
+          "native": "ناديت؟ أنا واصل من زمان.",
+          "translit": "nādēt? anā wāṣil min zamān.",
+          "literal": "You called? I arrived long ago."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Hood off. Eyes open.",
+          "native": "شلنا البرقع، والعين مفتوحة.",
+          "translit": "shilna al-burgaʿ, wil-ʿēn maftūḥa.",
+          "literal": "We took off the hood, and the eye is open.",
+          "note": "Burgaʿ = the falcon's leather hood."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Speak softly. I hear fine.",
+          "native": "تكلّم بهدوء، أسمعك زين.",
+          "translit": "takallam b-hudūʾ, asmaʿak zēn.",
+          "literal": "Speak calmly, I hear you well."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Low and slow.",
+          "native": "واطي، وعلى مهلي.",
+          "translit": "wāṭī, w-ʿala mahlī.",
+          "literal": "Low, and at my own pace."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Gone before the dust settles.",
+          "native": "أختفي قبل ما يهدا الغبار.",
+          "translit": "akhtifī gabl mā yihdā al-ghubār.",
+          "literal": "I vanish before the dust calms."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Circling. Picking my moment.",
+          "native": "أحوم، وأختار وقتي.",
+          "translit": "aḥūm, w-akhtār wagtī.",
+          "literal": "I circle, and choose my time."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Two shots. That's plenty.",
+          "native": "طلقتين، وتكفي.",
+          "translit": "ṭalgatēn, w-tikfī.",
+          "literal": "Two shots, and they suffice.",
+          "note": "Suppressed double-tap."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Diving in now.",
+          "native": "الحين أنقضّ.",
+          "translit": "al-ḥīn angaḍḍ.",
+          "literal": "Now I stoop [dive like a falcon]."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Quiet work.",
+          "native": "شغل هادي.",
+          "translit": "shughl hādī.",
+          "literal": "Quiet work."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "They won't hear this one.",
+          "native": "هذي ما راح يسمعونها.",
+          "translit": "hādhī mā rāḥ yismaʿūnha.",
+          "literal": "This one they will not hear.",
+          "note": "About the suppressor, not about death."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Feathers ruffled. Still flying.",
+          "native": "انتتف الريش شوي، بس طاير.",
+          "translit": "intataf ar-rīsh shwayy, bass ṭāyir.",
+          "literal": "The feathers got plucked a little, but flying."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Too loud here! Pulling out!",
+          "native": "صار فيه إزعاج! بطلع!",
+          "translit": "ṣār fīh izʿāj! baṭlaʿ!",
+          "literal": "It got noisy! I'm getting out!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My falcon cost more than your tank.",
+          "native": "صقري أغلى من دبابتك.",
+          "translit": "ṣagrī aghlā min dabbābtak.",
+          "literal": "My falcon is pricier than your tank.",
+          "note": "Vanity line; the faction's price-tag edge, personal."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Falcons don't rush. Neither do I.",
+          "native": "الصقر ما يستعجل، ولا أنا.",
+          "translit": "aṣ-ṣagr mā yistaʿjil, w-lā anā.",
+          "literal": "The falcon doesn't hurry, nor do I."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "One of me is enough.",
+          "native": "واحد مثلي يكفي.",
+          "translit": "wāḥid mithlī yikfī.",
+          "literal": "One like me suffices.",
+          "note": "Maximum one on the field."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "The desert taught me patience. Mostly.",
+          "native": "الصحراء علّمتني الصبر... تقريبًا.",
+          "translit": "aṣ-ṣaḥrā ʿallamatnī aṣ-ṣabr... tagrīban.",
+          "literal": "The desert taught me patience... almost."
+        },
+        {
+          "id": "ability-1",
+          "slot": "ability",
+          "en": "Eagle inbound. Step back.",
+          "native": "النسر جاي، ابعدوا.",
+          "translit": "an-nisr jāy, ibʿidū.",
+          "literal": "The eagle is coming, get away.",
+          "note": "Calls the F-15SA Eagle precision strike (catalog name)."
+        },
+        {
+          "id": "ability-2",
+          "slot": "ability",
+          "en": "Charge set. Walk, don't run.",
+          "native": "الشحنة ركّبتها، امشِ لا تركض.",
+          "translit": "ash-shiḥna rakkabtha, imshi lā tirkuḍ.",
+          "literal": "I fitted the charge, walk don't run.",
+          "note": "C4 placed."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2SaudivehicleVoice",
+      "units": [
+        "r2m1a2s",
+        "r2bradley",
+        "r2caesar",
+        "r2sads"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The new-kit crews",
+        "who": "Riyadh crews in their late twenties who got the newest vehicles money can buy and treat them like a new car: proud of the air conditioning, fussy about the paint, wry about the sand.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Framework edge ('whatever money can buy, layered and gold-plated'), sound-plan palette of smooth hydraulics and expensive Western kit, and the dossier's 300 new tanks and Vision 2030 shine."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Fresh out of the box. Ready.",
+          "native": "جديدة من الكرتون، وجاهزين.",
+          "translit": "jdīda min al-kartōn, w-jāhzīn.",
+          "literal": "New from the box, and ready."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Engine purring. Air con too.",
+          "native": "المكينة تدندن، والمكيّف بعد.",
+          "translit": "al-makīna tdandin, wil-mukayyif baʿad.",
+          "literal": "The engine hums, and the air conditioner too."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Armour here. Show us the road.",
+          "native": "المدرعات حاضرة، دلّنا الطريق.",
+          "translit": "al-mudarraʿāt ḥāḍra, dillna aṭ-ṭarīg.",
+          "literal": "The armour is present, guide us the road."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Rolling. Mind the paint.",
+          "native": "ماشين، انتبهوا للصبغ.",
+          "translit": "māshīn, intibhū liṣ-ṣubugh.",
+          "literal": "Moving, watch the paint."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Over the dunes, smoothly.",
+          "native": "نقطع الطعوس، بنعومة.",
+          "translit": "nigṭaʿ aṭ-ṭuʿūs, b-nuʿūma.",
+          "literal": "We cross the dunes, smoothly.",
+          "note": "Ṭuʿūs = Najdi word for sand dunes."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "On the move. Fuel's paid for.",
+          "native": "ماشين، والوقود مدفوع.",
+          "translit": "māshīn, wil-wagūd madfūʿ.",
+          "literal": "Moving, and the fuel is paid."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Gun on target. Firing.",
+          "native": "المدفع عليه، نرمي.",
+          "translit": "al-madfaʿ ʿalēh, nirmī.",
+          "literal": "The gun is on it, we fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Best gun money can buy. Firing.",
+          "native": "أحسن مدفع بالسوق، نرمي.",
+          "translit": "aḥsan madfaʿ bis-sūg, nirmī.",
+          "literal": "The best cannon on the market, we fire.",
+          "note": "For the air-defence vehicle, 'gun' still reads fine as the crew's brag."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Engaging. Steady hands.",
+          "native": "نشتبك، والإيد ثابتة.",
+          "translit": "nishtabik, wil-īd thābta.",
+          "literal": "We engage, and the hand is steady."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hit! Just a scratch!",
+          "native": "انضربنا! خدش بس!",
+          "translit": "inḍarabna! khadsh bass!",
+          "literal": "We got hit! Only a scratch!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Taking damage! Call the workshop!",
+          "native": "فينا ضرر! كلّموا الورشة!",
+          "translit": "fīna ḍarar! kallimū al-warsha!",
+          "literal": "There's damage on us! Call the workshop!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Warranty doesn't cover rockets.",
+          "native": "الضمان ما يغطّي الصواريخ.",
+          "translit": "aḍ-ḍamān mā yghaṭṭī aṣ-ṣawārīkh.",
+          "literal": "The warranty doesn't cover rockets."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Brand-new seats. Already sandy.",
+          "native": "كراسي جديدة، ومليانة رمل.",
+          "translit": "karāsī jdīda, w-malyāna ramil.",
+          "literal": "New seats, and full of sand."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2SaudiairVoice",
+      "units": [
+        "r2ah64sa",
+        "r2f15sa"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The air-traffic-calm pilots",
+        "who": "Fighter and gunship pilots in their thirties who talk like air traffic control and swagger like it too; vain about the helmet, honest that most of the job is refuelling.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "Dossier voice direction ('air-traffic-control calm ... pilots are confident') and doctrine 'Air power first'; the F-15SA returns to Airforce Command to rearm; Apache rockets hit laser-marked targets harder."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Airborne and comfortable.",
+          "native": "في الجو، ومرتاحين.",
+          "translit": "fil-jaw, w-mirtāḥīn.",
+          "literal": "In the air, and comfortable."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Tower, we hear you.",
+          "native": "سامعينك يا برج.",
+          "translit": "sāmʿīnak yā burj.",
+          "literal": "We hear you, O tower."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Sky's clear. Where to?",
+          "native": "السما صافية، وين نروح؟",
+          "translit": "as-samā ṣāfya, wēn nrūḥ?",
+          "literal": "The sky is clear, where do we go?"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Heading set. Smooth air.",
+          "native": "الاتجاه مضبوط، والجو هادي.",
+          "translit": "al-ittijāh maḍbūṭ, wil-jaw hādī.",
+          "literal": "The heading is set, and the air is calm."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "On our way. Watching fuel.",
+          "native": "في الطريق، وعيني على الوقود.",
+          "translit": "fiṭ-ṭarīg, w-ʿēnī ʿala al-wagūd.",
+          "literal": "On the way, and my eye on the fuel."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Low over the sand.",
+          "native": "واطين فوق الرمل.",
+          "translit": "wāṭīn fōg ar-ramil.",
+          "literal": "Low over the sand."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "In hot. Guided and paid for.",
+          "native": "داخلين، موجّه ومدفوع ثمنه.",
+          "translit": "dākhlīn, muwajjah w-madfūʿ thamanah.",
+          "literal": "Going in, guided and its price paid."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Locked. Releasing.",
+          "native": "مقفّل عليه، أطلق.",
+          "translit": "mgaffil ʿalēh, aṭlig.",
+          "literal": "Locked on it, I release."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Show me the laser. Then watch.",
+          "native": "وروني الليزر، وشوفوا.",
+          "translit": "warrūnī al-layzar, w-shūfū.",
+          "literal": "Show me the laser, and watch.",
+          "note": "Laser-marked bonus."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Taking hits! Breaking off!",
+          "native": "انضربنا! بنبتعد!",
+          "translit": "inḍarabna! b-nibtiʿid!",
+          "literal": "We got hit! We'll pull away!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Warning lights. Coming home.",
+          "native": "الإنذارات شغّالة، راجعين.",
+          "translit": "al-indhārāt shaghghāla, rājʿīn.",
+          "literal": "The warnings are on, we're returning."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Visor down. Chin up.",
+          "native": "الخوذة نازلة، والراس مرفوع.",
+          "translit": "al-khūdha nāzla, war-rās marfūʿ.",
+          "literal": "The helmet is down, and the head is held high."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Glamour job. Mostly refuelling.",
+          "native": "شغلة فخمة... أغلبها تعبئة وقود.",
+          "translit": "shaghla fakhma... aghlabha taʿbiyat wagūd.",
+          "literal": "A luxurious job... most of it is refuelling."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2SaudinavalVoice",
+      "units": [
+        "r2riyadh",
+        "r2sadiq",
+        "r2jubail"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The Jeddah bridge",
+        "who": "A Hejazi bridge officer in his forties, sun-browned and unhurried, who knows every reef by name and talks to his ship like an old friend.",
+        "delivery": "warm",
+        "expressive": false,
+        "groundedIn": "Catalog identity 'children of the desert and the sea' and 'Guard the lifeline'; frigate active radar that reveals it; support ship repairs; Directorate ghost tracks from the story bible. Hejazi dialect contrasts with the Najdi land units."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Bridge here. Sea's kind today.",
+          "native": "الجسر معاك، والبحر رايق اليوم.",
+          "translit": "al-jisr maʿāk, wal-baḥr rāyig al-yōm.",
+          "literal": "The bridge is with you, and the sea is calm today."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Yes, the Captain's listening.",
+          "native": "إيوه، القبطان يسمع.",
+          "translit": "īwa, al-gubṭān yismaʿ.",
+          "literal": "Yes, the captain hears.",
+          "note": "'Īwa' is the Hejazi yes."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Sensors up. Decks dry.",
+          "native": "الحساسات شغّالة، والسطح ناشف.",
+          "translit": "al-ḥassāsāt shaghghāla, wis-saṭḥ nāshif.",
+          "literal": "The sensors are working, and the deck is dry."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Coming about. Easy now.",
+          "native": "نلف دحين، على راحتنا.",
+          "translit": "nliff daḥḥīn, ʿala rāḥatna.",
+          "literal": "We turn now, at our ease.",
+          "note": "'Daḥḥīn' is Hejazi for now."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Mind the reef. Moving.",
+          "native": "انتبهوا للشعاب، ماشيين.",
+          "translit": "intabhū lish-shiʿāb, māshyīn.",
+          "literal": "Watch the reefs, moving."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Ahead, nice and easy.",
+          "native": "قدّام، بس بشويش.",
+          "translit": "giddām, bass b-shwēsh.",
+          "literal": "Forward, but gently."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Guns free. Engaging.",
+          "native": "المدافع جاهزة، نشتبك.",
+          "translit": "al-madāfiʿ jāhza, nishtabik.",
+          "literal": "The guns are ready, we engage."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Contacts are real. Firing.",
+          "native": "الأهداف حقيقية، نرمي.",
+          "translit": "al-ahdāf ḥagīgiyya, nirmī.",
+          "literal": "The targets are real, we fire.",
+          "note": "Checked against Directorate ghost tracks."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Firing. Hold her steady.",
+          "native": "نرمي، خلّوها ثابتة.",
+          "translit": "nirmī, khallūha thābta.",
+          "literal": "We fire, keep her steady."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hull hit! Patch her up!",
+          "native": "انضرب البدن! رقّعوه!",
+          "translit": "inḍarab al-badan! raggiʿūh!",
+          "literal": "The hull got hit! Patch it!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Taking water! Need support!",
+          "native": "الموية داخلة! نبغى دعم!",
+          "translit": "al-mōya dākhla! nibgha daʿm!",
+          "literal": "The water is coming in! We want support!",
+          "note": "Calls for the support ship."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Salt in everything. Even the radar.",
+          "native": "الملح في كل شي، حتى الرادار.",
+          "translit": "al-milḥ fī kull shī, ḥatta ar-rādār.",
+          "literal": "Salt in everything, even the radar."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Radar on. Now we're a lighthouse.",
+          "native": "شغّلنا الرادار، وصرنا منارة.",
+          "translit": "shaghghalna ar-rādār, w-ṣirna manāra.",
+          "literal": "We turned on the radar, and became a lighthouse.",
+          "note": "Frigate's active radar reveals it."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "Dialect split is deliberate: land units Najdi (ḥinna, ṭuʿūs, g for qāf), sea unit Hejazi (īwa, daḥḥīn, nibgha, shiʿāb). A Saudi reviewer should confirm each line sounds natural and not mixed.",
+    "'Abshir' (Saudi 'consider it done') and 'Āmir' (at your order) are colloquial and non-religious; no 'yalla', 'wallah', 'inshallah', 'ṭāl ʿumrak' or other invocations were used.",
+    "Infantry select-1 uses 'al-Ḥaras' (the Guard), echoing the catalog unit Saudi National Guard, a real organisation; it is not its full name or motto, but swap for 'al-khaṭṭ' (the line) if the reviewer prefers.",
+    "Falcon ability-1 says 'Eagle'/'an-nisr' for the catalog's F-15SA Eagle; check the Arabic does not read as an emblem or insignia.",
+    "No place names were used (no Red Sea, Yemen, Jizan, Mecca, Medina); 'riyal' (currency) is the only national marker.",
+    "Price-tag jokes (missile 'costs a car', bomb 'costs more than my house', warranty) are the faction's edge; reviewer should check they read as self-mocking pride, not as a jab at Saudis.",
+    "Feedback/attack lines avoid any death taunt; Falcon attack-4 'They won't hear this one' is about the suppressor and should be delivered as dry, not menacing.",
+    "TTS: 'CAESAR', 'JTAC' and digits avoided in lines; 'layzar' (ليزر) and 'rādār' are standard Gulf loanwords."
+  ]
+}

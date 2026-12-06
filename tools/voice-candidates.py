@@ -1,0 +1,296 @@
+#!/usr/bin/env python3
+"""Candidate voice packs with personality for the seven modern factions, for the owner's Review inbox.
+
+The scripts are docs/voice-scripts/<faction>.json (one persona per voice set; select, move, attack, feedback and
+flavour lines, each in English and the faction's language). This tool speaks them with the same licensed local
+engines as the shipped sets (companion/scripts/voice_engines.py: Kokoro for English, Chatterbox for Arabic, Hebrew,
+Turkish and Mandarin, MOSS for Persian, Whisper QA), and films one short clip per voice set for /admin/review.
+
+Nothing here touches the game. Drafts stay outside git (default D:/Generated/RTSAI/voice-candidates-20261206) until
+the owner approves them; shipping approved lines is a later step through the usual voice YAML.
+
+  python tools/voice-candidates.py generate [--faction yemen] [--set R2YemenghostVoice] [--device cuda]
+  python tools/voice-candidates.py films --cards <folder of card PNGs>
+  python tools/voice-candidates.py list
+
+Run `generate` in the voice environment described in voice_engines.py (GPU recommended; read
+AI/logs/gpu-claim.txt first). It is resumable: lines whose WAV exists are skipped. `films` needs ffmpeg only and
+writes <out>/review/clips.json for `node tools/review.mjs add <out>/review` in RTSAI-Web.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import shutil
+import subprocess
+import sys
+import wave
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS = ROOT / "docs" / "voice-scripts"
+DEFAULT_OUT = Path(os.environ.get("RTSAI_VOICE_CANDIDATES", "D:/Generated/RTSAI/voice-candidates-20261206"))
+ICONS = ROOT / "mods" / "rtsai" / "modern-factions" / "icons"
+
+# A distinct synthetic speaker per voice set (Kokoro voicepacks or their mean; no real person), so each persona sounds
+# like a different person. The observer's Hebrew is written in the feminine, so she gets a female blend.
+SET_SPEAKERS: dict[str, tuple[tuple[str, ...], str]] = {
+    "R2ChinainfantryVoice": (("am_puck", "am_liam"), "a"),
+    "R2ChinavehicleVoice": (("am_fenrir", "am_onyx"), "a"),
+    "R2ChinaairVoice": (("am_eric",), "a"),
+    "R2ChinanavalVoice": (("bm_george", "am_santa"), "b"),
+    "R2ChinaredspearVoice": (("am_onyx", "am_echo"), "a"),
+    "R2IraninfantryVoice": (("am_michael", "am_liam"), "a"),
+    "R2IranvehicleVoice": (("am_michael", "bm_george"), "b"),
+    "R2IrandroneVoice": (("am_puck", "am_echo"), "a"),
+    "R2IranairVoice": (("am_eric", "bm_lewis"), "b"),
+    "R2IrannavalVoice": (("bm_daniel", "am_santa"), "b"),
+    "R2IranshadowVoice": (("bm_fable", "am_onyx"), "b"),
+    "R2IsraelinfantryVoice": (("am_puck", "bm_lewis"), "a"),
+    "R2IsraelvehicleVoice": (("am_onyx", "am_adam"), "a"),
+    "R2IsraelairVoice": (("am_eric", "am_adam"), "a"),
+    "R2IsraelnavalVoice": (("bm_george", "am_michael"), "b"),
+    "R2IsraelobserverVoice": (("af_nicole", "bf_emma"), "a"),
+    "R2IsraelreconVoice": (("am_echo", "bm_daniel"), "a"),
+    "R2LebanoninfantryVoice": (("am_fenrir", "am_michael"), "a"),
+    "R2LebanonvehicleVoice": (("bm_george", "am_puck"), "b"),
+    "R2LebanonnavalVoice": (("am_santa", "bm_lewis"), "b"),
+    "R2LebanonspotterVoice": (("bm_daniel", "am_echo"), "b"),
+    "R2LebanonscoutVoice": (("am_liam", "am_fenrir"), "a"),
+    "R2LebanonfpvVoice": (("am_puck",), "a"),
+    "R2LebanondroneVoice": (("am_onyx", "bm_fable"), "b"),
+    "R2SaudiinfantryVoice": (("bm_george",), "b"),
+    "R2SaudijtacVoice": (("am_liam", "bm_lewis"), "b"),
+    "R2SaudifalconVoice": (("bm_fable", "am_onyx"), "b"),
+    "R2SaudivehicleVoice": (("am_adam", "am_eric"), "a"),
+    "R2SaudiairVoice": (("am_eric", "bm_daniel"), "a"),
+    "R2SaudinavalVoice": (("bm_fable", "am_santa"), "b"),
+    "R2TurkeyairVoice": (("am_eric", "am_puck"), "a"),
+    "R2TurkeygreywolfVoice": (("bm_george", "am_onyx"), "b"),
+    "R2TurkeyinfantryVoice": (("am_liam", "am_puck"), "a"),
+    "R2TurkeynavalVoice": (("am_santa", "bm_george"), "b"),
+    "R2TurkeyvehicleVoice": (("am_fenrir",), "a"),
+    "R2YemeninfantryVoice": (("am_fenrir", "bm_fable"), "a"),
+    "R2YemenvehicleVoice": (("am_puck", "am_fenrir"), "a"),
+    "R2YemennavalVoice": (("bm_lewis", "am_santa"), "b"),
+    "R2YemendroneVoice": (("am_liam", "am_echo"), "a"),
+    "R2YemenspotterVoice": (("bm_daniel", "am_puck"), "b"),
+    "R2YemenghostVoice": (("bm_fable", "am_echo"), "b"),
+}
+
+# Crews talk over radio; infantry and the single-unit specialists are heard in the field.
+RADIO_WORDS = ("vehicle", "air", "naval", "drone", "fpv")
+RADIO = ("highpass=f=220,lowpass=f=5400,acompressor=threshold=-20dB:ratio=2.7:attack=6:release=90,"
+         "loudnorm=I=-18:TP=-2:LRA=7")
+FIELD = ("highpass=f=110,lowpass=f=7600,acompressor=threshold=-22dB:ratio=2.2:attack=5:release=80,"
+         "loudnorm=I=-17:TP=-1.5:LRA=8")
+SLOT_ORDER = ("select", "move", "attack", "ability", "feedback", "flavour")
+FRONT = "look-and-sound"
+
+
+def unit_names() -> dict[str, str]:
+    import re
+    names = {}
+    for ftl in (ROOT / "mods" / "rtsai" / "modern-factions").glob("*messages.ftl"):
+        for m in re.finditer(r"^[a-z0-9]+-(r2[a-z0-9]+)-name = (.+)$", ftl.read_text(encoding="utf-8"), re.M):
+            names[m.group(1)] = m.group(2).strip()
+    return names
+
+
+def load_scripts(faction: str | None = None) -> list[dict]:
+    out = []
+    for path in sorted(SCRIPTS.glob("*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if faction and data["faction"] != faction:
+            continue
+        out.append(data)
+    return out
+
+
+def is_radio(voice_set: str) -> bool:
+    name = voice_set.lower()
+    return any(word in name for word in RADIO_WORDS)
+
+
+def speaker_id(voice_set: str) -> str:
+    return "cand-" + voice_set.lower()
+
+
+def wav_seconds(path: Path) -> float:
+    with wave.open(str(path), "rb") as f:
+        return f.getnframes() / f.getframerate()
+
+
+def generate(args) -> int:
+    sys.path.insert(0, str(ROOT / "companion" / "scripts"))
+    import voice_engines as V  # noqa: E402
+
+    for voice_set, (packs, accent) in SET_SPEAKERS.items():
+        V.SPEAKERS[speaker_id(voice_set)] = V.Speaker(packs, accent)
+    ffmpeg = shutil.which("ffmpeg") or sys.exit("ffmpeg is required")
+    out: Path = args.out
+    synth = V.Synthesizer(device=args.device, seeds=args.seeds)
+    manifest_path = out / "manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {"lines": {}}
+    try:
+        for script in load_scripts(args.faction):
+            native_lang = script["nativeLanguage"]
+            for s in script["sets"]:
+                if args.set and s["voiceSet"] not in args.set:
+                    continue
+                expressive_set = bool(s["persona"].get("expressive"))
+                for line in s["lines"]:
+                    for lang in ("en", "native"):
+                        language = "en-US" if lang == "en" else native_lang
+                        key = f"{script['faction']}/{s['voiceSet']}/{line['id']}-{'en' if lang == 'en' else language}"
+                        dest = out / "wav" / (key + ".wav")
+                        if dest.exists() and not args.force:
+                            continue
+                        script_text = line["en"] if lang == "en" else line["native"]
+                        tts_text = line.get("native_tts") if lang == "native" and line.get("native_tts") else script_text
+                        expressive = expressive_set or line["slot"] == "feedback"
+                        raw = out / "raw" / (key + ".wav")
+                        raw.parent.mkdir(parents=True, exist_ok=True)
+                        print(f"{key}: {script_text}", flush=True)
+                        try:
+                            record = synth.render(tts_text, language, speaker_id(s["voiceSet"]), raw,
+                                                  expressive=expressive, script=script_text)
+                        except Exception as error:  # keep going; the manifest says what failed
+                            print(f"  FAILED: {error}", flush=True)
+                            manifest["lines"][key] = {"error": str(error), "text": script_text}
+                            continue
+                        dest.parent.mkdir(parents=True, exist_ok=True)
+                        chain = RADIO if is_radio(s["voiceSet"]) else FIELD
+                        subprocess.run([ffmpeg, "-hide_banner", "-loglevel", "error", "-y", "-i", str(raw), "-af", chain,
+                                        "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", str(dest)], check=True)
+                        record.update({"faction": script["faction"], "voiceSet": s["voiceSet"], "lineId": line["id"],
+                                       "slot": line["slot"], "en": line["en"], "processing": "ffmpeg " + chain,
+                                       "seconds": round(wav_seconds(dest), 3), "synthetic_voice_disclosed": True,
+                                       "status": "candidate, not approved"})
+                        manifest["lines"][key] = record
+                        manifest_path.parent.mkdir(parents=True, exist_ok=True)
+                        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+    finally:
+        synth.close()
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+    bad = {k: v for k, v in manifest["lines"].items() if "error" in v or (v.get("qa") or {}).get("cer", 0) > 0.25}
+    print(f"done: {len(manifest['lines'])} lines, {len(bad)} failed or doubtful (CER > 0.25)")
+    return 0
+
+
+def films(args) -> int:
+    ffmpeg = shutil.which("ffmpeg") or sys.exit("ffmpeg is required")
+    out: Path = args.out
+    cards: Path = args.cards
+    review = out / "review"
+    review.mkdir(parents=True, exist_ok=True)
+    manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))["lines"]
+    gap = 0.35
+    names = unit_names()
+    factions = {f["id"]: f["name"] for f in json.loads((ROOT / "catalog" / "factions.json").read_text(encoding="utf-8"))["factions"]}
+    clips = []
+    for script in load_scripts(args.faction):
+        native_lang = script["nativeLanguage"]
+        for s in script["sets"]:
+            if args.set and s["voiceSet"] not in args.set:
+                continue
+            vs = s["voiceSet"]
+            work = out / "film" / vs
+            work.mkdir(parents=True, exist_ok=True)
+            concat_v, concat_a = [], []
+            # Title card, then per line: English, then the native take, over the line's card.
+            title = cards / script["faction"] / vs / "title.png"
+            concat_v.append((title, 2.2))
+            concat_a.append(("silence", 2.2))
+            suspects, t = [], 2.2
+            lines = sorted(s["lines"], key=lambda l: (SLOT_ORDER.index(l["slot"]) if l["slot"] in SLOT_ORDER else 9, l["id"]))
+            for line in lines:
+                card = cards / script["faction"] / vs / f"{line['id']}.png"
+                for lang in ("en", native_lang):
+                    key = f"{script['faction']}/{vs}/{line['id']}-{lang}"
+                    wav = out / "wav" / (key + ".wav")
+                    rec = manifest.get(key, {})
+                    if not wav.exists():
+                        continue
+                    seconds = wav_seconds(wav) + gap
+                    concat_v.append((card, seconds))
+                    concat_a.append((wav, seconds))
+                    cer = (rec.get("qa") or {}).get("cer")
+                    if cer is not None and cer > 0.25 and len(suspects) < 4:
+                        suspects.append({"t": round(t, 1), "text": f"Speech engine may have garbled this {lang} take "
+                                                                 f"(heard: {rec['qa']['asr_transcript'][:40]})."})
+                    t += seconds
+            if len(concat_a) < 3:
+                print(f"skip {vs}: no audio")
+                continue
+            # Video: image sequence via the concat demuxer; audio: each WAV padded to its slot.
+            vlist = work / "video.txt"
+            vlist.write_text("".join(f"file '{p.as_posix()}'\nduration {d:.3f}\n" for p, d in concat_v)
+                             + f"file '{concat_v[-1][0].as_posix()}'\n", encoding="utf-8")
+            parts = []
+            for i, (src, d) in enumerate(concat_a):
+                part = work / f"a{i:03d}.wav"
+                if src == "silence":
+                    cmd = [ffmpeg, "-y", "-loglevel", "error", "-f", "lavfi", "-i", "anullsrc=r=44100:cl=mono",
+                           "-t", f"{d:.3f}", "-c:a", "pcm_s16le", str(part)]
+                else:
+                    cmd = [ffmpeg, "-y", "-loglevel", "error", "-i", str(src), "-af", f"apad,atrim=0:{d:.3f}",
+                           "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", str(part)]
+                subprocess.run(cmd, check=True)
+                parts.append(part)
+            alist = work / "audio.txt"
+            alist.write_text("".join(f"file '{p.as_posix()}'\n" for p in parts), encoding="utf-8")
+            name = f"{script['faction']}-{vs.lower()}"
+            mp4 = review / f"{name}.mp4"
+            subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(vlist),
+                            "-f", "concat", "-safe", "0", "-i", str(alist), "-r", "30", "-vf", "format=yuv420p",
+                            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-tune", "stillimage",
+                            "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", str(mp4)], check=True)
+            poster = review / f"{name}.jpg"
+            subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", str(title), str(poster)], check=True)
+            p = s["persona"]
+            clips.append({
+                "id": f"voice-{script['faction']}-{vs.lower().removeprefix('r2').removesuffix('voice')}",
+                "front": FRONT,
+                "title": f"{p['name']}: new voice lines",
+                "file": mp4.name, "poster": poster.name, "seconds": round(t, 1),
+                "shows": "Do these lines give this unit a personality you'd want to hear 50 times a match?",
+                "facts": {"who": f"{factions.get(script['faction'], script['faction'])}: {', '.join(names.get(u, u) for u in s['units'])}", "what": p["who"],
+                          "build": "candidate voices, not in the game"},
+                "chips": [{"label": "Lines", "value": str(len(s["lines"]))},
+                          {"label": "Languages", "value": f"English, then {native_lang}"}],
+                "suspected": suspects,
+            })
+    (review / "clips.json").write_text(json.dumps({"by": "voice personality thread, 6 Dec 2026", "clips": clips},
+                                                  ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"{len(clips)} clips in {review}; next: node tools/review.mjs add {review}  (in RTSAI-Web)")
+    return 0
+
+
+def list_(args) -> int:
+    total = 0
+    for script in load_scripts(args.faction):
+        for s in script["sets"]:
+            total += len(s["lines"])
+            print(f"{script['faction']:13} {s['voiceSet']:26} {len(s['lines']):3}  {s['persona']['name']}")
+    print(f"{total} lines, {total * 2} takes (English + native)")
+    return 0
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("command", choices=("generate", "films", "list"))
+    ap.add_argument("--faction")
+    ap.add_argument("--set", action="append", help="voice set id (repeatable)")
+    ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
+    ap.add_argument("--cards", type=Path, help="card PNGs: <cards>/<faction>/<voiceSet>/<lineId>.png and title.png")
+    ap.add_argument("--device")
+    ap.add_argument("--seeds", type=int, default=4)
+    ap.add_argument("--force", action="store_true")
+    args = ap.parse_args()
+    return {"generate": generate, "films": films, "list": list_}[args.command](args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

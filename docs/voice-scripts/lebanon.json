@@ -1,0 +1,1077 @@
+{
+ "faction": "lebanon",
+ "nativeLanguage": "ar-LB",
+ "voiceDirection": "Levantine Arabic, low and calm: unhurried veterans who have waited out worse, with dry Beirut-style wit, young operators who code-switch into English, and a quiet pride in doing a lot with simple kit.",
+ "edge": "Stubborn and dug-in: patient to a fault, happy to wait anyone out, and a little vain about how little it needs (a rock, a welded pickup, a drone built in a bedroom).",
+ "sets": [
+  {
+   "voiceSet": "R2LebanoninfantryVoice",
+   "units": [
+    "r2hzrifle",
+    "r2hzat"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The ridge veterans",
+    "who": "A late-thirties veteran rifleman who has dug in on the same ridge for years: low voice, unhurried, dry, and in no rush to move until he is ready.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "Doctrine 'Veteran from the barracks', hill fighters (less damage on rough ground) and stationary concealment; framework edge 'stubborn and dug-in'; motto 'Patience is our armor. The hills are our walls.'"
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Yes? Go on, we're comfy here.",
+     "native": "إي؟ قول، مرتاحين هون.",
+     "translit": "ee? ul, mertaa7in hon.",
+     "literal": "Yes? Say, we are comfortable here.",
+     "note": "Stubborn, dug-in edge: settled and in no hurry."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Talk to me. I'm listening.",
+     "native": "احكيني، سامعك.",
+     "translit": "e7kini, saame'ak.",
+     "literal": "Speak to me, I hear you."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "We've seen worse. Go on.",
+     "native": "شفنا أصعب. كمّل.",
+     "translit": "shifna as'ab. kammil.",
+     "literal": "We saw harder. Continue."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Moving. No hurry.",
+     "native": "ماشيين. ما في عجلة.",
+     "translit": "mashyin. ma fi 'ajle.",
+     "literal": "We are walking. There is no hurry."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Up the terraces.",
+     "native": "طالعين عالجلول.",
+     "translit": "taal'in 'al-jlool.",
+     "literal": "Going up onto the terraces.",
+     "note": "جلول: mountain farming terraces; local texture."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Rocks are friends. Let's go.",
+     "native": "الصخر رفيقنا. يلّا.",
+     "translit": "es-sakhr rfee'na. yalla.",
+     "literal": "The rock is our companion. Come on."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "From behind the rock. Steady.",
+     "native": "من ورا الصخرة. على مهلنا.",
+     "translit": "min wara es-sakhra. 'ala mahlna.",
+     "literal": "From behind the rock. At our own slow pace."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Let them come a little closer.",
+     "native": "خلّيهن يقرّبوا شوي.",
+     "translit": "khalliyon y'arrbo shway.",
+     "literal": "Let them come closer a bit.",
+     "note": "Ambush patience; stationary concealment."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "One shot, then we vanish.",
+     "native": "طلقة، ومنختفي.",
+     "translit": "tal'a, w-mnikhtefi.",
+     "literal": "A shot, and we disappear."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Under fire! Find a rock!",
+     "native": "عم يقوّصوا علينا! دبّروا صخرة!",
+     "translit": "'am y'awwso 'alayna! dabbro sakhra!",
+     "literal": "They are shooting at us! Get yourselves a rock!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "A scratch. Still standing.",
+     "native": "انجرحنا شوي. بعدنا واقفين.",
+     "translit": "njara7na shway. ba'dna waa'fin.",
+     "literal": "We got hurt a little. We are still standing."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Patience. My grandmother's recipe.",
+     "native": "الصبر. وصفة ستّي.",
+     "translit": "es-sabr. wasfet sitti.",
+     "literal": "Patience. My grandmother's recipe.",
+     "note": "Owns the edge with a smile."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Twenty years, same rock, same coffee.",
+     "native": "عشرين سنة، نفس الصخرة، نفس القهوة.",
+     "translit": "'ishrin sene, nafs es-sakhra, nafs el-ahwe.",
+     "literal": "Twenty years, the same rock, the same coffee."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2LebanonvehicleVoice",
+   "units": [
+    "r2hzaanest",
+    "r2hzbunker",
+    "r2hzcoastal",
+    "r2hzescort",
+    "r2hzrail",
+    "r2hzrecoilless",
+    "r2hzrockets",
+    "r2hztechnical"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The garage crew",
+    "who": "A forty-something driver-mechanic who welded half these launchers onto pickups himself: wry, a bit loud, proud of making junk work, allergic to staying in one place.",
+    "delivery": "wry",
+    "expressive": false,
+    "groundedIn": "Rail Technical and the technicals (cheap volume over precision), the 'salvo from the ridge, then move' tactic, and the dossier's 'poor but resilient, ingenuity over money'. Lines kept generic enough for the bunker, AA nest and coastal emplacement that share the set."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Engine's warm. Mostly.",
+     "native": "الموتور سخن. تقريباً.",
+     "translit": "el-motor sukhn. ta'riban.",
+     "literal": "The engine is hot. Almost."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Who's driving? Me. Always me.",
+     "native": "مين سايق؟ أنا. دايماً أنا.",
+     "translit": "meen saa'e'? ana. dayman ana.",
+     "literal": "Who is driving? Me. Always me."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Welded it myself. Go on.",
+     "native": "لحمتها بإيدي. قول.",
+     "translit": "la7amta b-iydi. ool.",
+     "literal": "I welded it with my hand. Say it.",
+     "note": "Pride in kit."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "I know a shortcut. Trust me.",
+     "native": "بعرف طريق أقصر. اتّكل عليّي.",
+     "translit": "ba'rif taree' a'sar. ttikel 'alayyi.",
+     "literal": "I know a shorter road. Rely on me."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Moving. Mind the potholes.",
+     "native": "ماشيين. انتبه عالجوَر.",
+     "translit": "mashyin. ntibeh 'al-juwar.",
+     "literal": "We are going. Watch out for the potholes."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Hit and go. Always.",
+     "native": "منضرب ومنفلّ.",
+     "translit": "mnidrob w-mnfill.",
+     "literal": "We strike and we leave.",
+     "note": "فلّ: Lebanese 'to take off, leave'. Shoot-and-move doctrine."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Volley's out! Now we drive.",
+     "native": "الرشقة طلعت! هلّق منسوق.",
+     "translit": "er-rash'a til'it! halla' mnsoo'.",
+     "literal": "The volley went out! Now we drive."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Many rockets. Few worries.",
+     "native": "صواريخ كتير. وهمّ قليل.",
+     "translit": "swareekh kteer. w-hamm 'aleel.",
+     "literal": "Many rockets. And little worry."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Rack's full. Say when.",
+     "native": "الرف مليان. قلّي إيمتى.",
+     "translit": "ir-raff malyān. ʾullī ēmta.",
+     "literal": "The rack is full. Tell me when.",
+     "note": "Replaced 'Let it rain' (rocket rain) for sensitivity."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "We're hit! There goes the paint!",
+     "native": "انضربنا! راح الدهان!",
+     "translit": "ndarabna! raa7 ed-dihan!",
+     "literal": "We got hit! The paint is gone!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Smoke! Keep driving!",
+     "native": "في دخّان! منكفّي سواقة!",
+     "translit": "fi dikhkhan! mnkaffi swaa'a!",
+     "literal": "There is smoke! We continue driving!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Spare parts? Never heard of them.",
+     "native": "قطع غيار؟ ما سمعت فيهن.",
+     "translit": "ita' ghiyar? ma smi't fiyon.",
+     "literal": "Spare parts? I have not heard of them."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Traffic jams trained me for this.",
+     "native": "عجقة السير علّمتني.",
+     "translit": "'aj'et es-seer 'allamitni.",
+     "literal": "The traffic jam taught me.",
+     "note": "عجقة: Lebanese for a traffic jam; everyday city humour."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2LebanonnavalVoice",
+   "units": [
+    "r2hzmissileboat",
+    "r2hzskiff",
+    "r2hzsurvey"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The harbour crew",
+    "who": "A fifty-something fisherman turned boat skipper from an old stone harbour: warm, weather-wise, thinks about lunch and his father's boat.",
+    "delivery": "warm",
+    "expressive": false,
+    "groundedIn": "Catalog identity ('harbours older than any empire that claimed them') and the coastal missile boat and survey boat roles. Lines avoid the skiff's one-way strike."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Sea's calm. For now.",
+     "native": "البحر هادي. لهلّق.",
+     "translit": "el-ba7r hadi. la-halla'.",
+     "literal": "The sea is calm. Until now."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Aboard and ready.",
+     "native": "عالمركب وجاهزين.",
+     "translit": "'al-markab w-jahzin.",
+     "literal": "On the boat and ready."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Smell that salt? Good day.",
+     "native": "شامم الملح؟ نهار حلو.",
+     "translit": "shamem el-mil7? nhar 7ilw.",
+     "literal": "Do you smell the salt? A sweet day."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Hugging the coast.",
+     "native": "لازقين عالشط.",
+     "translit": "laz'in 'ash-shatt.",
+     "literal": "Stuck to the shore."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Changing course, gently.",
+     "native": "عم نغيّر الخط، على مهل.",
+     "translit": "'am nghayyir el-khatt, 'ala mahl.",
+     "literal": "We are changing the line, slowly.",
+     "note": "Uses عم نغيّر, not منغيّر, after the ASR confusion noted in voice-review.csv."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Out past the lighthouse.",
+     "native": "لبعد المنارة.",
+     "translit": "la-ba'd el-manara.",
+     "literal": "To beyond the lighthouse."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Missiles away!",
+     "native": "طلعت الصواريخ!",
+     "translit": "til'it es-swareekh!",
+     "literal": "The missiles went out!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Contact on the water. Engaging.",
+     "native": "في هدف عالمَي. عم نشتبك.",
+     "translit": "fi hadaf 'al-mayy. 'am nishtibik.",
+     "literal": "There is a target on the water. We are engaging."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "One salvo, then home for lunch.",
+     "native": "رشقة، وعالبيت عالغدا.",
+     "translit": "rash'a, w-'al-beit 'al-ghada.",
+     "literal": "A volley, and to the house for lunch."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Taking water! Bail it out!",
+     "native": "عم تفوت المَي! نزّحوها!",
+     "translit": "'am tfoot el-mayy! nazz7uha!",
+     "literal": "The water is coming in! Drain it!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hit! She'll hold.",
+     "native": "انضربنا! بتتحمّل.",
+     "translit": "ndarabna! btit7ammal.",
+     "literal": "We got hit! She endures."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "My father fished these waters.",
+     "native": "بيّي كان يصطاد بهالمَي.",
+     "translit": "bayyi kan yistaad b-hal-mayy.",
+     "literal": "My father used to fish in this water."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Fresh fish tonight, if we're quick.",
+     "native": "سمك طازة الليلة، إذا لحّقنا.",
+     "translit": "samak taaza el-leile, iza la77a'na.",
+     "literal": "Fresh fish tonight, if we make it in time."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2LebanonspotterVoice",
+   "units": [
+    "r2hzspotter"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The patient watcher",
+    "who": "A soft-spoken spotter in his forties who grew up herding on the slopes: whispers, notices everything, and is quietly smug that he sees what the radar misses.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "Field Spotter: detects cloaked units, guides missile teams and rocket trucks, relays the FPV link, weak weapon. Story bible: the Directorate spoofs the radar picture with ghost tracks; human eyes are the clean picture."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Shh. I'm watching.",
+     "native": "هسّ. عم راقب.",
+     "translit": "hiss. 'am raa'ib.",
+     "literal": "Hush. I am watching.",
+     "note": "Whispered."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Binoculars up. Go ahead.",
+     "native": "المنظار عا عيوني. قول.",
+     "translit": "el-manzar 'a-'yooni. ool.",
+     "literal": "The binoculars are on my eyes. Say it."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "I see the hawk before it flies.",
+     "native": "بشوف الصقر قبل ما يطير.",
+     "translit": "bshoof es-sa'r abl ma yteer.",
+     "literal": "I see the falcon before it flies."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "Quiet eyes. Talkative rockets.",
+     "native": "عيون ساكتة، وصواريخ بتحكي.",
+     "translit": "'yoon sakte, w-swareekh bti7ki.",
+     "literal": "Silent eyes, and rockets that talk."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "To the high rock.",
+     "native": "عالصخرة العالية.",
+     "translit": "'as-sakhra el-'aalye.",
+     "literal": "To the high rock."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Low and slow.",
+     "native": "واطي وعلى مهل.",
+     "translit": "waati w-'ala mahl.",
+     "literal": "Low and at a slow pace."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Higher. Always higher.",
+     "native": "لفوق. دايماً لفوق.",
+     "translit": "la-fo'. dayman la-fo'.",
+     "literal": "Upwards. Always upwards."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Marked. Rockets, your turn.",
+     "native": "علّمتو. دوركن يا صواريخ.",
+     "translit": "'allamto. dawrkon ya swareekh.",
+     "literal": "I marked it. Your turn, oh rockets."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Coordinates sent. Count to five.",
+     "native": "بعتت الإحداثيات. عدّوا لخمسة.",
+     "translit": "ba'att el-i7daasiyyaat. 'iddo la-khamse.",
+     "literal": "I sent the coordinates. Count to five."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Small rifle. Don't laugh.",
+     "native": "سلاحي زغير. ما تضحكوا.",
+     "translit": "slaa7i zgheer. ma tid7ako.",
+     "literal": "My weapon is small. Do not laugh.",
+     "note": "Self-aware about the weak weapon."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Not a ghost. It's real. Fire.",
+     "native": "هيدا مش شبح. حقيقي، اضربوا.",
+     "translit": "hayda mish shab7. 7a'ee'i, idrabo.",
+     "literal": "This is not a ghost. Real, strike.",
+     "note": "Story bible: ghost tracks."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Spotted! I need an escort!",
+     "native": "انكشفت! بدّي حماية!",
+     "translit": "nkashaft! baddi 7imaaye!",
+     "literal": "I was uncovered! I want protection!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hit. Still watching.",
+     "native": "انصبت. بس بعدني عم راقب.",
+     "translit": "nsabt. bass ba'dni 'am raa'ib.",
+     "literal": "I was hit. But I am still watching."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Every ridge has a story. I listen.",
+     "native": "كل تلّة إلها قصة. وأنا بسمع.",
+     "translit": "kill talle ilha 2isse. w-ana bisma'.",
+     "literal": "Every hill has a story. And I listen."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Ghost tracks again. Someone's lying.",
+     "native": "أشباح عالشاشة كمان مرّة. في حدا عم يكذب.",
+     "translit": "ashbaa7 'ash-shaashe kamaan marra. fi 7ada 'am yikzob.",
+     "literal": "Ghosts on the screen another time. There is someone lying.",
+     "note": "Directorate spoofing."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "I counted the goats. Forty-two.",
+     "native": "عدّيت المعزات. اتنين وأربعين.",
+     "translit": "'addeit el-m'azaat. tnein w-arb'een.",
+     "literal": "I counted the goats. Two and forty."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "Patience. Even the snow waits.",
+     "native": "الصبر. حتى التلج بينطر.",
+     "translit": "es-sabr. 7atta et-talj byintor.",
+     "literal": "Patience. Even the snow waits."
+    },
+    {
+     "id": "ability-1",
+     "slot": "ability",
+     "en": "Link's up. Launchers, follow me.",
+     "native": "الربط شغّال. يا منصّات، الحقوني.",
+     "translit": "er-rabt shaghghaal. ya mansaat, il7a'uni.",
+     "literal": "The link is working. Oh launchers, follow me.",
+     "note": "Guidance / FPV link relay."
+    },
+    {
+     "id": "ability-2",
+     "slot": "ability",
+     "en": "Coordinates locked. Fire when ready.",
+     "native": "الإحداثيات مثبّتة. اضربوا وقت ما بدكن.",
+     "translit": "el-i7daasiyyaat msabbate. idrabo wa't ma baddkon.",
+     "literal": "The coordinates are fixed. Strike whenever you want.",
+     "note": "Mark target."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2LebanonscoutVoice",
+   "units": [
+    "r2hzscout"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The mountain guide",
+    "who": "The Cedar Scout: a charming thirty-something mountain guide who knows every path and goat track, vain about it, teasing, never hurried.",
+    "delivery": "wry",
+    "expressive": true,
+    "groundedIn": "Dossier: 'Hero fantasy: the Cedar Scout as a mountain guide who knows every path, not an assassin'; framework face 'the Cedar Scout, given a name and a voice'. Concealed, suppressed carbine, demolition."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Need a guide? Lucky you.",
+     "native": "بدّك دليل؟ محظوظ.",
+     "translit": "baddak daleel? ma7zooz.",
+     "literal": "You want a guide? Lucky."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Every path. Every goat track.",
+     "native": "كل درب. كل طريق معزة.",
+     "translit": "kill darb. kill taree' mi'ze.",
+     "literal": "Every trail. Every goat road."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "The cedars know me.",
+     "native": "الأرز بيعرفني.",
+     "translit": "el-arz bya'rifni.",
+     "literal": "The cedar knows me.",
+     "note": "Vanity."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "Quiet, please. I'm working.",
+     "native": "هدوء، لو سمحت. عم إشتغل.",
+     "translit": "hdoo', law sama7t. 'am ishtighil.",
+     "literal": "Quiet, if you allow. I am working."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Follow me. Don't get lost.",
+     "native": "الحقني. ولا تضيع.",
+     "translit": "il7a'ni. w-la tdee'.",
+     "literal": "Follow me. And do not get lost."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "The long way. It's shorter.",
+     "native": "الطريق الطويل. هو الأقصر.",
+     "translit": "et-taree' et-taweel. huwwe el-a'sar.",
+     "literal": "The long road. It is the shortest."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Through the valley, under the snow line.",
+     "native": "من الوادي، تحت خط التلج.",
+     "translit": "min el-waadi, ta7t khatt et-talj.",
+     "literal": "From the valley, under the snow line."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Quiet shot. Very quiet.",
+     "native": "طلقة ساكتة. كتير ساكتة.",
+     "translit": "tal'a sakte. kteer sakte.",
+     "literal": "A silent shot. Very silent."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Wrong mountain, my friend.",
+     "native": "غلطت بالجبل يا صاحبي.",
+     "translit": "ghlitt bil-jabal ya saa7bi.",
+     "literal": "You erred in the mountain, my friend.",
+     "note": "Light taunt, no death reference."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "From the trees. Engaging.",
+     "native": "من بين الشجر. عم إشتبك.",
+     "translit": "min bein esh-shajar. 'am ishtibik.",
+     "literal": "From between the trees. I am engaging."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Didn't hear me? Good.",
+     "native": "ما سمعتني؟ منيح.",
+     "translit": "ma smi'tni? mnee7.",
+     "literal": "You did not hear me? Good."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "They found me? Impossible!",
+     "native": "كشفوني؟ مستحيل!",
+     "translit": "kashafooni? musta7eel!",
+     "literal": "They uncovered me? Impossible!",
+     "note": "Wounded vanity."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hit. Honestly, embarrassing.",
+     "native": "انصبت. بصراحة، فشلة.",
+     "translit": "nsabt. b-saraa7a, fashle.",
+     "literal": "I got hit. Frankly, a disgrace.",
+     "note": "فشلة: Lebanese 'how embarrassing'."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Walked these paths since childhood.",
+     "native": "بمشي هالجبل من أنا وزغير.",
+     "translit": "bimshi hal-jabal min ana w-zgheer.",
+     "literal": "I walk this mountain since I was small."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Tourists used to pay me for this.",
+     "native": "كانوا السيّاح يدفعولي على هيدا.",
+     "translit": "kaano es-siyyaa7 yidfa'ooli 'a hayda.",
+     "literal": "The tourists used to pay me for this."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "Za'atar, water, patience. Enough.",
+     "native": "زعتر، مَي، وصبر. بيكفّوا.",
+     "translit": "za'tar, mayy, w-sabr. bikaffu.",
+     "literal": "Thyme, water, and patience. They suffice.",
+     "note": "Za'atar: thyme mix, everyday food."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "No map. The mountain is the map.",
+     "native": "ما في خريطة. الجبل هو الخريطة.",
+     "translit": "ma fi khareeta. el-jabal huwwe el-khareeta.",
+     "literal": "There is no map. The mountain is the map."
+    },
+    {
+     "id": "ability-1",
+     "slot": "ability",
+     "en": "Charge set. We leave calmly.",
+     "native": "الشحنة محطوطة. منفلّ بهدوء.",
+     "translit": "esh-shi7ne ma7toota. mnfill b-hdoo'.",
+     "literal": "The charge is placed. We leave calmly.",
+     "note": "Demolition. Uses شحنة (charge) rather than عبوة, which suggests a roadside bomb."
+    },
+    {
+     "id": "ability-2",
+     "slot": "ability",
+     "en": "Bring it down. Clean.",
+     "native": "منوقّعها. نضيف.",
+     "translit": "mnwa''i'ha. ndeef.",
+     "literal": "We make it fall. Clean.",
+     "note": "Demolition."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2LebanonfpvVoice",
+   "units": [
+    "r2hzfpv"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The goggle kid",
+    "who": "A twenty-something FPV pilot in goggles who built his quads in his bedroom: fast-talking, excitable, code-switches into English, obsessed with wind, signal and battery.",
+    "delivery": "intense",
+    "expressive": true,
+    "groundedIn": "Doctrine FPV Team: three one-way micro-drones that regenerate and crash outside the operator's link; dossier on 2026 FPV use and 'ingenuity over money'; framework 'Toy: the FPV team'."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Goggles on. Yalla.",
+     "native": "النضّارات عا عيوني. يلّا.",
+     "translit": "en-naddaraat 'a-'yooni. yalla.",
+     "literal": "The glasses are on my eyes. Come on."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Battery full. Mood full.",
+     "native": "البطارية فُل. والمود فُل.",
+     "translit": "el-battariyye full. w-el-mood full.",
+     "literal": "The battery is full. And the mood is full.",
+     "note": "Lebanese code-switching to English 'full' and 'mood'."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Three birds, one pilot.",
+     "native": "تلات عصافير، وطيّار واحد.",
+     "translit": "tlet 'asaafeer, w-tayyaar waa7ad.",
+     "literal": "Three sparrows, and one pilot."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "Talk fast. I fly faster.",
+     "native": "احكي بسرعة. أنا بطير أسرع.",
+     "translit": "i7ki b-sir'a. ana bteer asra'.",
+     "literal": "Speak quickly. I fly faster."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Moving. Watch the signal.",
+     "native": "ماشيين. انتبهوا عالإشارة.",
+     "translit": "mashyin. ntibho 'al-ishaara.",
+     "literal": "We are going. Pay attention to the signal."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Stay close or they drop.",
+     "native": "خلّيكن قراب، وإلّا بيوقعوا.",
+     "translit": "khalleekon 'raab, w-illa byoo'a'o.",
+     "literal": "Stay near, or else they fall.",
+     "note": "Teaches the link mechanic."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "New spot. Better view.",
+     "native": "محل جديد. شوفة أحسن.",
+     "translit": "ma7all jdeed. shoofe a7san.",
+     "literal": "A new place. A better view."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Diving! Hands steady!",
+     "native": "نازلة! الإيدين ثابتين!",
+     "translit": "naazle! el-iydein saabteen!",
+     "literal": "She is going down! The hands are steady!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Bzzz. Surprise.",
+     "native": "بززز. مفاجأة.",
+     "translit": "bzzzz. mufaaja'a.",
+     "literal": "Bzzz. A surprise.",
+     "note": "Onomatopoeia; TTS may need the buzz added as a sound."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Through the gap. Beautiful!",
+     "native": "من الفتحة. حلوة!",
+     "translit": "min el-fat7a. 7ilwe!",
+     "literal": "From the opening. Nice one!"
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Small wing, big problem.",
+     "native": "جناح زغير، مشكل كبير.",
+     "translit": "jnaa7 zgheer, mishkil kbeer.",
+     "literal": "A small wing, a big problem.",
+     "note": "Echoes the catalog voice idea 'Small wings, many eyes'."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Signal's breaking! Come closer!",
+     "native": "الإشارة عم تقطّع! قرّبوا!",
+     "translit": "el-ishaara 'am t'atti'! 'arrbo!",
+     "literal": "The signal is cutting! Come closer!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "They're shooting my birds!",
+     "native": "عم يقوّصوا عالعصافير تبعي!",
+     "translit": "'am y'awwso 'al-'asaafeer taba'i!",
+     "literal": "They are shooting at my sparrows!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Wind again? Seriously?",
+     "native": "هوا كمان مرّة؟ عن جد؟",
+     "translit": "hawa kamaan marra? 'an jadd?",
+     "literal": "Wind another time? Seriously?"
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "I built these in my bedroom.",
+     "native": "ركّبتهن بأوضة نومي.",
+     "translit": "rakkabton b-ooDet noomi.",
+     "literal": "I assembled them in my sleeping room."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "Three minutes of battery. Plenty.",
+     "native": "تلات دقايق بطارية. بيكفّوا وزيادة.",
+     "translit": "tlet da'aaye' battariyye. bikaffu w-zyaade.",
+     "literal": "Three minutes of battery. Enough and more."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "Mum thinks I play video games.",
+     "native": "الماما مفكّرتني عم بلعب ألعاب فيديو.",
+     "translit": "el-mama mfakkritni 'am bil'ab al'aab video.",
+     "literal": "Mama is thinking I am playing video games."
+    },
+    {
+     "id": "ability-1",
+     "slot": "ability",
+     "en": "Launching! Three away!",
+     "native": "عم طيّرهن! تلاتة طلعوا!",
+     "translit": "'am tayyiron! tleete til'o!",
+     "literal": "I am flying them! Three went out!",
+     "note": "Launch."
+    },
+    {
+     "id": "ability-2",
+     "slot": "ability",
+     "en": "Rack's reloaded. Again!",
+     "native": "الرّف تعبّى. كمان!",
+     "translit": "er-raff t'abba. kamaan!",
+     "literal": "The rack filled up. Again!",
+     "note": "Regeneration."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2LebanondroneVoice",
+   "units": [
+    "r2hzdrone"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The long-shift pilot",
+    "who": "A deadpan operator in his fifties flying the slow Loiter Drone from a chair, coffee in hand: sleepy, dry, talks to the drone like an old car.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "Loiter Drone: slow long-reach one-way strike that anti-air can stop; edge 'stubborn' and patience; story bible ghost tracks. Single-unit set, so it gets the specialist line count; no special action, so no ability lines."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Pilot here. Coffee's hot.",
+     "native": "الطيّار معك. القهوة سخنة.",
+     "translit": "et-tayyaar ma'ak. el-ahwe sukhne.",
+     "literal": "The pilot is with you. The coffee is hot."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "A long flight? My favourite.",
+     "native": "رحلة طويلة؟ بحبها.",
+     "translit": "ri7le taweele? b7ibba.",
+     "literal": "A long trip? I love it."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Small, slow, stubborn. Like me.",
+     "native": "زغيرة، بطيئة، وعنيدة. متلي.",
+     "translit": "zgheere, batee'a, w-'aneede. mitli.",
+     "literal": "Small, slow, and stubborn. Like me.",
+     "note": "Owns the edge."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "Screen's on. Go ahead.",
+     "native": "الشاشة شغّالة. تفضّل.",
+     "translit": "esh-shaashe shaghghaale. tfaddal.",
+     "literal": "The screen is working. Please, go ahead."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Climbing. Quietly.",
+     "native": "عم نطلع. بهدوء.",
+     "translit": "'am nitla'. b-hdoo'.",
+     "literal": "We are rising. Calmly."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "The long way round. Patient.",
+     "native": "من اللفّة. على رواق.",
+     "translit": "min el-laffe. 'ala rawaa'.",
+     "literal": "By the detour. At ease."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Over the hills, under the clouds.",
+     "native": "فوق التلال، تحت الغيم.",
+     "translit": "fo' et-tlaal, ta7t el-gheim.",
+     "literal": "Above the hills, under the clouds."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Target on screen. Committing.",
+     "native": "الهدف عالشاشة. ماشية عليه.",
+     "translit": "el-hadaf 'ash-shaashe. maashye 'alei.",
+     "literal": "The target is on the screen. She is going at it.",
+     "note": "Echoes the current line الهدف عالشاشة."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "One-way ticket. Diving.",
+     "native": "تذكرة ذهاب بس. نازلة.",
+     "translit": "tazkara zahaab bass. naazle.",
+     "literal": "A going-only ticket. She is descending.",
+     "note": "About the drone itself, not the target."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "This one isn't coming back.",
+     "native": "هيدي ما بترجع.",
+     "translit": "haydi ma btirja'.",
+     "literal": "This one does not return.",
+     "note": "About the drone."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Patience over. Going in.",
+     "native": "خلص الصبر. فايتة.",
+     "translit": "khalas es-sabr. faayte.",
+     "literal": "The patience is finished. She is entering."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Flak! Keep her steady.",
+     "native": "مضادّات! خلّيها ثابتة.",
+     "translit": "mudaaddaat! khalleeha saabte.",
+     "literal": "Anti-aircraft! Keep her steady."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Wing's hit. Still flying.",
+     "native": "انضرب الجناح. بعدها طايرة.",
+     "translit": "ndarab ej-jnaa7. ba'dha taayra.",
+     "literal": "The wing got hit. She is still flying."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Six hours staring at clouds.",
+     "native": "ست ساعات عم بتطلّع بالغيم.",
+     "translit": "sitt saa'aat 'am bittalla' bil-gheim.",
+     "literal": "Six hours I am looking at the clouds."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "She hums. I hum back.",
+     "native": "هي بتدندن. وأنا بدندن معها.",
+     "translit": "hiyye bitdandin. w-ana bdandin ma'ha.",
+     "literal": "She hums. And I hum with her."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "Another ghost on radar. Ignore it.",
+     "native": "شبح تاني عالرادار. طنّشو.",
+     "translit": "shab7 taani 'ar-raadaar. tannisho.",
+     "literal": "Another ghost on the radar. Ignore it.",
+     "note": "طنّش: Lebanese 'ignore'. Story bible ghost tracks."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "The generator cut out again.",
+     "native": "قطع الموتور كمان مرّة.",
+     "translit": "'ata' el-motoor kamaan marra.",
+     "literal": "The generator cut off another time.",
+     "note": "موتور: the neighbourhood generator everyone in Lebanon relies on during power cuts; everyday humour."
+    }
+   ]
+  }
+ ],
+ "sensitivityNotes": [
+  "No religious phrases, no 'resistance' (مقاومة) or 'martyr' (شهيد) vocabulary, no border, south, river or real town names, and no sectarian markers: the voices should sound like any Lebanese, matching the dossier's multi-confessional guidance.",
+  "Steadfastness rhetoric ('we are still here', بعدنا هون) was deliberately avoided because it reads as a political slogan in the Levant; the stubbornness is played as comfort and humour instead. Reviewer: check 'Twenty years, same rock, same coffee' does not read that way either.",
+  "Generator line (قطع الموتور) and 'Tourists used to pay me for this' are everyday Lebanese humour (power cuts, lost tourism); check they read as warm, not as a jab at the state or the country's crises.",
+  "'Battery full. Mood full.' writes English 'full' as فُل; a TTS may read it as fūl (fava beans). Check pronunciation; the pun is harmless if it slips through.",
+  "Demolition line uses شحنة (charge) rather than عبوة, which suggests a roadside bomb. Drone attack lines talk about the drone being consumed, never about the target.",
+  "All voices are written masculine to match the existing Lebanese reference voice; drones are grammatically feminine (مسيّرة) in the drone and FPV lines. A female spotter or FPV pilot would need gender changes (for example رايح → رايحة, زغير → زغيرة, انصبت stays but some adjectives and participles change).",
+  "Transliteration uses 2 for hamza/qaf glottal stop, 7 for ح and ' for ع, in Lebanese chat style; the qaf is written as a glottal stop (Beirut pronunciation), e.g. 'ool' for قول."
+ ]
+}

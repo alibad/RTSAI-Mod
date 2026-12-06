@@ -1,0 +1,826 @@
+{
+ "faction": "iran",
+ "nativeLanguage": "fa-IR",
+ "voiceDirection": "Colloquial Tehrani-style Persian, steady and unhurried on the radio and dry or warm between orders: people who wait for a living and are proud that cheap, home-built kit still works. Images and small jokes, never slogans.",
+ "edge": "It spends quantity to buy quality: units brag about being cheap, many and patient, and about kit they built and fixed themselves (framework section 3, 'Missile Mountain').",
+ "sets": [
+  {
+   "voiceSet": "R2IraninfantryVoice",
+   "units": [
+    "r2basij",
+    "r2toophan"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The pass-keepers",
+    "who": "Young riflemen and patient anti-tank ambushers from mountain villages, early twenties, wry, used to waiting in the cold and proud of being cheap.",
+    "delivery": "wry",
+    "expressive": false,
+    "groundedIn": "Dossier: Basij as cheap mass infantry, Toophan teams that conceal and wait; framework edge 'spends quantity to buy quality'; catalog 'every mountain pass'."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Ready. Tea can wait.",
+     "native": "آماده‌ایم. چایی بمونه واسه بعد.",
+     "translit": "Āmāde-im. Chāyi bemune vāse ba'd.",
+     "literal": "We're ready. Let the tea stay for later."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "The pass is ours. Say where.",
+     "native": "گردنه دست ماست. بگو کجا.",
+     "translit": "Gardane dast-e māst. Begu kojā.",
+     "literal": "The mountain pass is in our hands. Say where."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Cheap rifles, steady hands.",
+     "native": "تفنگ ارزون، دست محکم.",
+     "translit": "Tofang-e arzun, dast-e mohkam.",
+     "literal": "Cheap rifle, firm hand.",
+     "note": "The faction's edge, said with pride."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Up the hill, quietly.",
+     "native": "بریم بالای تپه، آروم.",
+     "translit": "Berim bālā-ye tappe, ārum.",
+     "literal": "Let's go to the top of the hill, quietly."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "On foot. We're used to it.",
+     "native": "پیاده می‌ریم. عادت داریم.",
+     "translit": "Piyāde mirim. Ādat dārim.",
+     "literal": "We go on foot. We're used to it.",
+     "note": "Dry, a little tired."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Right away, commander.",
+     "native": "رو چشم، فرمانده.",
+     "translit": "Ru-ye cheshm, farmānde.",
+     "literal": "On my eye, commander.",
+     "note": "Everyday polite 'gladly'; not religious."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Wait for it... now!",
+     "native": "صبر کن... حالا!",
+     "translit": "Sabr kon... hālā!",
+     "literal": "Wait... now!",
+     "note": "Ambush timing: a held pause before 'now'."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Let it come closer.",
+     "native": "بذار نزدیک‌تر بیاد.",
+     "translit": "Bezār nazdik-tar biyād.",
+     "literal": "Let it come closer."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Cheap round, expensive target.",
+     "native": "گلوله ارزون، هدف گرون.",
+     "translit": "Golule-ye arzun, hadaf-e gerun.",
+     "literal": "Cheap bullet, expensive target.",
+     "note": "Edge line: quantity buys quality."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Heads down! Heavy fire!",
+     "native": "سرا پایین! آتیش سنگینه!",
+     "translit": "Sarā pāyin! Ātish sangine!",
+     "literal": "Heads down! The fire is heavy!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "We need cover, now!",
+     "native": "پناه می‌خوایم، زود!",
+     "translit": "Panāh mikhāym, zud!",
+     "literal": "We want cover, quick!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "My mother packed too much bread.",
+     "native": "مادرم زیادی نون گذاشته.",
+     "translit": "Mādar-am ziyādi nun gozāshte.",
+     "literal": "My mother has packed too much bread.",
+     "note": "Warm, a little embarrassed."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Three hours in a hole. Still smiling.",
+     "native": "سه ساعت تو چاله. هنوز سرحالم.",
+     "translit": "Se sā'at tu chāle. Hanuz sarhāl-am.",
+     "literal": "Three hours in a pit. I'm still in good spirits.",
+     "note": "The ambush team's patience, as a joke."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IranvehicleVoice",
+   "units": [
+    "r2coast",
+    "r2fajr",
+    "r2karrar",
+    "r2raad"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The diesel uncles",
+    "who": "Older tank, rocket and launcher crews in their forties, slow-spoken and formal, vain about kit they built and fixed themselves.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "Catalog identity 'taught us to build our own tanks, our own air defense'; dossier on home-built Karrar and Raad and ripple salvos; sound plan 'heavy diesel'."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Our own make. Runs fine.",
+     "native": "ساخت خودمونه. سالمِ سالم.",
+     "translit": "Sākht-e khodemune. Sālem-e sālem.",
+     "literal": "It's our own make. Perfectly sound.",
+     "note": "Proud, unhurried."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Engine warm. Crew awake.",
+     "native": "موتور گرمه. خدمه بیدارن.",
+     "translit": "Motor garme. Khadame bidāran.",
+     "literal": "The engine is warm. The crew is awake."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Heavy, slow, and certain.",
+     "native": "سنگین، آروم، ولی مطمئن.",
+     "translit": "Sangin, ārum, vali motma'en.",
+     "literal": "Heavy, slow, but sure."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Rolling. Give her time.",
+     "native": "راه افتادیم. بهش وقت بدید.",
+     "translit": "Rāh oftādim. Behesh vaqt bedid.",
+     "literal": "We've set off. Give it time.",
+     "note": "Persian has no gender; 'her' is only in the English."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Column moving. Slow and steady.",
+     "native": "ستون، آهسته و پیوسته.",
+     "translit": "Sotun, āheste va peyvaste.",
+     "literal": "Column, slow and continuous.",
+     "note": "Echoes the proverb 'slow and steady'."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Diesel's singing. Moving.",
+     "native": "دیزل داره آواز می‌خونه. می‌ریم.",
+     "translit": "Dizel dāre āvāz mikhune. Mirim.",
+     "literal": "The diesel is singing. We're going."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "All tubes. One after another.",
+     "native": "همه لوله‌ها. پشت سر هم.",
+     "translit": "Hame-ye lule-hā. Posht-e sar-e ham.",
+     "literal": "All the tubes. Back to back.",
+     "note": "The rippling rocket salvo."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Target locked. Fire.",
+     "native": "هدف قفل شد. آتش.",
+     "translit": "Hadaf qofl shod. Ātash.",
+     "literal": "The target got locked. Fire."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "No need to get close.",
+     "native": "لازم نیست نزدیک بریم.",
+     "translit": "Lāzem nist nazdik berim.",
+     "literal": "It's not necessary that we go close.",
+     "note": "Long-range pride."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Armour's holding. Barely.",
+     "native": "زره داره تحمل می‌کنه. به زور.",
+     "translit": "Zereh dāre tahammol mikone. Be zur.",
+     "literal": "The armour is enduring. By force."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "We're hit! Pull back!",
+     "native": "خوردیم! عقب بکش!",
+     "translit": "Khordim! Aqab bekesh!",
+     "literal": "We got hit! Pull back!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Every bolt, we made ourselves.",
+     "native": "هر پیچ و مهره‌ش کار خودمونه.",
+     "translit": "Har pich-o mohre-sh kār-e khodemune.",
+     "literal": "Every screw and nut of it is our own work.",
+     "note": "Vanity about home-built kit; not politics."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Slow? We call it dignified.",
+     "native": "کُند؟ ما می‌گیم باوقار.",
+     "translit": "Kond? Mā migim bā-vaqār.",
+     "literal": "Slow? We say dignified.",
+     "note": "Deadpan."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IrandroneVoice",
+   "units": [
+    "r2dronecontrol",
+    "r2loiter",
+    "r2mohajer"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The moped crew",
+    "who": "Young drone operators in their twenties, cheerful and fast-talking, who count everything and love that their drones are cheap and many.",
+    "delivery": "wry",
+    "expressive": false,
+    "groundedIn": "Dossier: cheap one-way drones in mass salvos, 'moped-like buzz'; framework edge 'spends quantity to buy quality'; story bible ghost tracks and clean picture."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Link's up. Picture's ours.",
+     "native": "لینک وصله. تصویر مال خودمونه.",
+     "translit": "Link vasle. Tasvir māl-e khodemune.",
+     "literal": "The link is connected. The picture is our own.",
+     "note": "A quiet dig at the Directorate's sold pictures."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "How many do you want?",
+     "native": "چندتا می‌خوای؟",
+     "translit": "Chand-tā mikhāy?",
+     "literal": "How many do you want?",
+     "note": "Edge line, eager."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Operator here. Batteries full.",
+     "native": "اپراتورم. باتری‌ها پُره.",
+     "translit": "Operātor-am. Bātri-hā pore.",
+     "literal": "I'm the operator. The batteries are full."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Buzzing that way.",
+     "native": "داریم وزوزکنان می‌ریم.",
+     "translit": "Dārim vez-vez-konān mirim.",
+     "literal": "We're going, buzzing."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Low and slow. Like always.",
+     "native": "پایین و آروم. مثل همیشه.",
+     "translit": "Pāyin-o ārum. Mesl-e hamishe.",
+     "literal": "Low and slow. Like always."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Path updated. Off she goes.",
+     "native": "مسیر عوض شد. رفت.",
+     "translit": "Masir avaz shod. Raft.",
+     "literal": "The route changed. It's gone."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "One for each. Plenty spare.",
+     "native": "برای هرکدوم یکی. یدکی هم داریم.",
+     "translit": "Barā-ye har-kodum yeki. Yadaki ham dārim.",
+     "literal": "One for each one. We have spares too.",
+     "note": "Edge line."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Marked. Sending the cheap one.",
+     "native": "علامت خورد. ارزونه رو می‌فرستم.",
+     "translit": "Alāmat khord. Arzune-ro mifrestam.",
+     "literal": "It got marked. I'm sending the cheap one."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Eyes on. It can't hide.",
+     "native": "دیدمش. قایم نمی‌شه.",
+     "translit": "Didam-esh. Qāyem nemishe.",
+     "literal": "I saw it. It doesn't get hidden."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Anti-air! Drop low!",
+     "native": "پدافند! بیا پایین!",
+     "translit": "Padāfand! Biyā pāyin!",
+     "literal": "Air defence! Come down!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Losing link! Picture's breaking!",
+     "native": "لینک داره می‌پره! تصویر خراب شد!",
+     "translit": "Link dāre mipare! Tasvir kharāb shod!",
+     "literal": "The link is jumping off! The picture broke!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Sounds like a moped. On purpose.",
+     "native": "صدای موتورگازی میده. عمداً.",
+     "translit": "Sedā-ye motor-gāzi mide. Amdan.",
+     "literal": "It gives the sound of a moped. Deliberately.",
+     "note": "Proud of the cheap engine."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Ghost track? Not on my screen.",
+     "native": "ردِ شبح؟ رو مانیتور من نیست.",
+     "translit": "Radd-e shabah? Ru monitor-e man nist.",
+     "literal": "Ghost's trace? It isn't on my monitor.",
+     "note": "Directorate spoofing, story bible term."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IranairVoice",
+   "units": [
+    "r2azar",
+    "r2toufan"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The few pilots",
+    "who": "A small, tight-knit group of strike and gunship pilots in their thirties who know they are outnumbered in the sky and are proud of it.",
+    "delivery": "clipped",
+    "expressive": false,
+    "groundedIn": "Dossier weakness 'weak air force (Iran's real gap)'; unit cards: fast strafing passes with a long reload, low gunship rocket runs."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "The air arm. All three of us.",
+     "native": "نیروی هوایی حاضره. هر سه نفرمون.",
+     "translit": "Niru-ye havāyi hāzer-e. Har se nafar-emun.",
+     "literal": "The air force is present. All three of us.",
+     "note": "Self-mocking about a small air arm."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Tank full. Sky's empty.",
+     "native": "باک پُره. آسمون خالیه.",
+     "translit": "Bāk pore. Āsemun khāliye.",
+     "literal": "The tank is full. The sky is empty."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Pilot here. One proper pass.",
+     "native": "خلبانم. یه دور حسابی.",
+     "translit": "Khalabān-am. Ye dowr-e hesābi.",
+     "literal": "I'm the pilot. One proper round."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Low over the hills.",
+     "native": "پایین، روی تپه‌ها.",
+     "translit": "Pāyin, ru-ye tappe-hā.",
+     "literal": "Low, over the hills."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Hugging the valley.",
+     "native": "از توی دره می‌رم.",
+     "translit": "Az tu-ye darre miram.",
+     "literal": "I'm going through the valley."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Heading out. Don't wait up.",
+     "native": "رفتم. منتظرم نمونید.",
+     "translit": "Raftam. Montazer-am namunid.",
+     "literal": "I'm gone. Don't stay waiting for me."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "One pass. Make it count.",
+     "native": "فقط یه دور. خوب بزنیم.",
+     "translit": "Faqat ye dowr. Khub bezanim.",
+     "literal": "Only one round. Let's hit well.",
+     "note": "Long reload: every pass matters."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Rockets away.",
+     "native": "راکت‌ها رفتن.",
+     "translit": "Rāket-hā raftan.",
+     "literal": "The rockets went."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Diving!",
+     "native": "شیرجه!",
+     "translit": "Shirje!",
+     "literal": "Dive!"
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Missile on my tail!",
+     "native": "موشک پشتمه!",
+     "translit": "Mushak posht-ame!",
+     "literal": "A missile is behind me!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hit! Still flying!",
+     "native": "خوردم! هنوز تو هوام!",
+     "translit": "Khordam! Hanuz tu havā-m!",
+     "literal": "I got hit! I'm still in the air!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Reloading takes forever. I know.",
+     "native": "پر کردنش طول می‌کشه. می‌دونم.",
+     "translit": "Por kardan-esh tul mikeshe. Midunam.",
+     "literal": "Reloading it takes long. I know.",
+     "note": "Owns the unit's long reload."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Old bird. Still proud.",
+     "native": "پرنده پیره. ولی هنوز مغروره.",
+     "translit": "Parande pire. Vali hanuz maqrure.",
+     "literal": "The bird is old. But it's still proud."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IrannavalVoice",
+   "units": [
+    "r2ghadir",
+    "r2peykaap"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The strait boatmen",
+    "who": "Sunburnt southern sailors from fishing families, thirties, warm and joking, who fight fast and leave faster.",
+    "delivery": "warm",
+    "expressive": false,
+    "groundedIn": "Dossier: the mosquito fleet of fast boats and concealed submarines, hit-and-run sea denial; Gulf heat and fishing coast."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Boat's ready. Sea's calm.",
+     "native": "قایق آماده‌ست. دریا آرومه.",
+     "translit": "Qāyeq āmāde-st. Daryā ārume.",
+     "literal": "The boat is ready. The sea is calm."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Salt in our eyes. Ready.",
+     "native": "نمک تو چشممون. آماده‌ایم.",
+     "translit": "Namak tu cheshm-emun. Āmāde-im.",
+     "literal": "Salt in our eyes. We're ready."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Crew here, listening.",
+     "native": "خدمه، گوش به فرمان.",
+     "translit": "Khadame, gush be farmān.",
+     "literal": "The crew, ear to the command."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Full throttle, over the waves.",
+     "native": "گاز کامل، از روی موج.",
+     "translit": "Gāz-e kāmel, az ru-ye mowj.",
+     "literal": "Full gas, over the wave."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Hugging the coast.",
+     "native": "از کنار ساحل می‌ریم.",
+     "translit": "Az kenār-e sāhel mirim.",
+     "literal": "We go along the shore."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Quiet water. Going under.",
+     "native": "آب آرومه. می‌ریم زیر.",
+     "translit": "Āb ārume. Mirim zir.",
+     "literal": "The water is calm. We go under.",
+     "note": "For the submarine."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Hit fast, leave faster.",
+     "native": "سریع بزن، سریع‌تر برو.",
+     "translit": "Sari' bezan, sari'-tar boro.",
+     "literal": "Hit fast, go faster.",
+     "note": "Hit-and-run doctrine."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Torpedo in the water.",
+     "native": "اژدر تو آبه.",
+     "translit": "Azhdar tu ābe.",
+     "literal": "The torpedo is in the water."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Fire, then vanish.",
+     "native": "شلیک، بعد غیب.",
+     "translit": "Shellik, ba'd qeyb.",
+     "literal": "Fire, then absent."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Taking water! Hold on!",
+     "native": "داره آب می‌گیره! محکم بچسبید!",
+     "translit": "Dāre āb migire! Mohkam bechasbid!",
+     "literal": "It's taking water! Hold on tight!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hull's hit! Turn away!",
+     "native": "بدنه خورد! دور بزن!",
+     "translit": "Badane khord! Dowr bezan!",
+     "literal": "The hull got hit! Turn around!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Forty-eight in the shade. What shade?",
+     "native": "چهل و هشت درجه زیر سایه. سایه کجا بود؟",
+     "translit": "Chehel-o hasht daraje zir-e sāye. Sāye kojā bud?",
+     "literal": "Forty-eight degrees in the shade. Where was the shade?"
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "My uncle fished these waters.",
+     "native": "عموم تو همین آبا ماهی می‌گرفت.",
+     "translit": "Amu-m tu hamin ābā māhi migereft.",
+     "literal": "My uncle used to catch fish in these very waters.",
+     "note": "Warm, nostalgic."
+    }
+   ]
+  },
+  {
+   "voiceSet": "R2IranshadowVoice",
+   "units": [
+    "r2shadowone"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "Shadow One, the night poet",
+    "who": "A lone stealth commando in his late thirties, soft-spoken and amused, vain about the bad verse he writes on long nights.",
+    "delivery": "calm",
+    "expressive": true,
+    "groundedIn": "Dossier voice direction 'calm, formal, poetic... quote verse, not slogans'; unit card: conceals while idle, close-range structure sabotage; story bible clean picture."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Shadow. I was already here.",
+     "native": "سایه. من از قبل اینجا بودم.",
+     "translit": "Sāye. Man az qabl injā budam.",
+     "literal": "Shadow. I was here from before.",
+     "note": "Whispered, amused."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Speak softly. I hear fine.",
+     "native": "آروم بگو. خوب می‌شنوم.",
+     "translit": "Ārum begu. Khub mishnavam.",
+     "literal": "Say it quietly. I hear well."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "The night is a good friend.",
+     "native": "شب رفیق خوبیه.",
+     "translit": "Shab rafiq-e khubiye.",
+     "literal": "Night is a good friend."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "Yes? I'm right behind you.",
+     "native": "بله؟ پشت سرتم.",
+     "translit": "Bale? Posht-e sar-et-am.",
+     "literal": "Yes? I'm behind your head.",
+     "note": "Playful."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Like smoke.",
+     "native": "مثل دود.",
+     "translit": "Mesl-e dud.",
+     "literal": "Like smoke."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "No footprints.",
+     "native": "بی ردِ پا.",
+     "translit": "Bi radd-e pā.",
+     "literal": "Without a footprint."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Where the light isn't.",
+     "native": "از جایی که نور نیست.",
+     "translit": "Az jāyi ke nur nist.",
+     "literal": "From a place where there is no light."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "They won't see me.",
+     "native": "منو نمی‌بینن.",
+     "translit": "Man-o nemibinan.",
+     "literal": "They don't see me."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Quietly, now.",
+     "native": "حالا، بی‌صدا.",
+     "translit": "Hālā, bi-sedā.",
+     "literal": "Now, without sound."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Close enough to whisper.",
+     "native": "اون‌قدر نزدیک که پچ‌پچ کنم.",
+     "translit": "Un-qadr nazdik ke pech-pech konam.",
+     "literal": "So close that I could whisper."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "One breath. Done.",
+     "native": "یه نفس. تموم.",
+     "translit": "Ye nafas. Tamum.",
+     "literal": "One breath. Finished."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Seen! Breaking away!",
+     "native": "دیده شدم! دارم جدا می‌شم!",
+     "translit": "Dide shodam! Dāram jodā misham!",
+     "literal": "I was seen! I'm separating!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Wounded. Still a shadow.",
+     "native": "زخمی‌ام. هنوز سایه‌ام.",
+     "translit": "Zakhmi-am. Hanuz sāye-am.",
+     "literal": "I'm wounded. I'm still a shadow."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "I write verse. Badly. At night.",
+     "native": "شعر می‌گم. بد. شب‌ها.",
+     "translit": "She'r migam. Bad. Shab-hā.",
+     "literal": "I compose poetry. Badly. At nights.",
+     "note": "His vanity, owned with a smile."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "The moon is my only witness.",
+     "native": "ماه تنها شاهد منه.",
+     "translit": "Māh tanhā shāhed-e mane.",
+     "literal": "The moon is my only witness.",
+     "note": "Says it like a line of his own verse."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "A clean picture? I'm the smudge.",
+     "native": "تصویر تمیز؟ من لکه‌شم.",
+     "translit": "Tasvir-e tamiz? Man lakke-sh-am.",
+     "literal": "A clean picture? I'm its stain.",
+     "note": "Jab at the Directorate's 'clean picture'."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "Please stop clicking. I'm hiding.",
+     "native": "لطفاً اینقدر صدام نکن. قایم شدم.",
+     "translit": "Lotfan inqadr sedā-m nakon. Qāyem shodam.",
+     "literal": "Please don't call me so much. I've hidden.",
+     "note": "Natively 'stop calling me'; the click joke is the English's."
+    },
+    {
+     "id": "ability-1",
+     "slot": "ability",
+     "en": "Charge set. Back away slowly.",
+     "native": "مواد کار گذاشتم. آروم برو عقب.",
+     "translit": "Mavād kār gozāshtam. Ārum boro aqab.",
+     "literal": "I planted the material. Go back slowly.",
+     "note": "Structure sabotage."
+    },
+    {
+     "id": "ability-2",
+     "slot": "ability",
+     "en": "This building sleeps tonight.",
+     "native": "این ساختمون امشب می‌خوابه.",
+     "translit": "In sākhtemun emshab mikhābe.",
+     "literal": "This building sleeps tonight.",
+     "note": "Means shut down; a structure, never people."
+    }
+   ]
+  }
+ ],
+ "sensitivityNotes": [
+  "Native lines are written in spoken (colloquial) spelling (می‌ریم، خودمونه، آماده‌ست). Check the TTS reads these well; if not, swap to written forms (می‌رویم، خودمان است).",
+  "The Basij Rifleman unit name is a real organisation's name from the catalog; no line uses it. Lines avoid real places tied to the 2026 war (no Hormuz), real leaders, operation names and religious phrases.",
+  "Air set select-1 'All three of us' jokes about a small air arm (the dossier's stated weakness). Reviewer: confirm it reads as crew self-mockery, not a jab at the country.",
+  "رو چشم (ru-ye cheshm, 'on my eye') is an everyday polite 'gladly'; check it fits a soldier answering a commander.",
+  "Naval lines never mention merchant ships or tolls (dossier: do not reward attacking neutral shipping).",
+  "Shadow One flavour-4 is a meta joke; the Persian says 'stop calling me' rather than 'clicking'. Ability-2 'this building sleeps tonight' means a structure is shut down; confirm it does not read as harm to people.",
+  "Check translit consistency and that 'ردِ شبح' (ghost track) and 'تصویر تمیز' (clean picture) are the terms the Persian campaign text uses, if any."
+ ]
+}
