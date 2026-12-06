@@ -201,3 +201,5 @@ test: all
 	@python3 tools/standalone-audio.py check
 	@echo "Checking the standalone game's neutral names (tools/standalone-names.py)..."
 	@python3 tools/standalone-names.py --check
+	@echo "Checking that units draw in front of the ground (tools/unit-depth.py)..."
+	@python3 tools/unit-depth.py check

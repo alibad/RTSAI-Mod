@@ -122,6 +122,8 @@ function Test-Command
 		InvokeCommand "& '$($python.Source)' tools/standalone-audio.py check"
 		Write-Host "Checking the standalone game's neutral names (tools/standalone-names.py)..." -ForegroundColor Cyan
 		InvokeCommand "& '$($python.Source)' tools/standalone-names.py --check"
+		Write-Host "Checking that units draw in front of the ground (tools/unit-depth.py)..." -ForegroundColor Cyan
+		InvokeCommand "& '$($python.Source)' tools/unit-depth.py check"
 	}
 }
 

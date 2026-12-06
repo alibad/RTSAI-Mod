@@ -532,6 +532,15 @@ def map_generator_data(text: str) -> str:
                       json.loads((data / "mapgen-risers.json").read_text(encoding="utf-8")))
 
 
+# The RA2 table's ZOffset (-15) pairs with TMP tiles that carry per-pixel depth. Our tiles are flat and depth-free
+# (EnableDepth: false), so each tile draws at one depth. At 0 that is its centre's (7 Oct 2026), which put the north
+# half of every tile in front of what stands there: a unit's lower body sank into the next tile (the dog and ore
+# trucks of 6 Dec 2026). Half a tile back (positive ZOffset is further) puts each tile at its top corner, the
+# farthest ground it shows, so ground never covers what stands on it; resources and smudges stay in front as well.
+# Units still need their own Offset z down to their lowest pixel: tools/unit-depth.py (make test) holds that rule.
+FLAT_TILE_ZOFFSET = 15   # half the 60x30 tile height
+
+
 def tileset_yaml(head: str, templates, extras, images, radar):
     def hexc(c):
         return "".join(f"{int(v):02X}" for v in c)
@@ -547,9 +556,7 @@ def tileset_yaml(head: str, templates, extras, images, radar):
         b = re.sub(r"(?m)^\t\tImages: .*$", "\t\tImages: " + ", ".join(images[t.id]), b)
         b = re.sub(r"(?m)^\t\tDepthImages: .*\n", "", b)
         b = re.sub(r"(?m)^\t\tFrames: .*\n", "", b)
-        # The RA2 table's ZOffset (-15) pairs with TMP tiles that carry per-pixel depth. Our tiles are flat and
-        # depth-free (EnableDepth: false); that offset would hide the resource layer (ore, gems) behind them.
-        b = re.sub(r"(?m)^\t\t\t\tZOffset: -?\d+$", "\t\t\t\tZOffset: 0", b)
+        b = re.sub(r"(?m)^\t\t\t\tZOffset: -?\d+$", f"\t\t\t\tZOffset: {FLAT_TILE_ZOFFSET}", b)
 
         def recolor(m):
             k = int(m[1])
@@ -566,7 +573,7 @@ def tileset_yaml(head: str, templates, extras, images, radar):
         r = radar[t.id][0]
         out.append(f"\tTemplate@{t.id}:\n\t\tCategories: {t.category}\n\t\tId: {t.id}\n\t\tImages: {', '.join(images[t.id])}\n"
                    f"\t\tSize: 1, 1\n\t\tTiles:\n\t\t\t0: {tile.type}\n\t\t\t\tMinColor: {hexc(r[0])}\n\t\t\t\tMaxColor: {hexc(r[1])}\n"
-                   f"\t\t\t\tZOffset: 0\n\t\t\t\tZRamp: 0\n")
+                   f"\t\t\t\tZOffset: {FLAT_TILE_ZOFFSET}\n\t\t\t\tZRamp: 0\n")
     return map_generator_data("".join(out))
 
 
