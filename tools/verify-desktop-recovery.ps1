@@ -34,4 +34,7 @@ Check 'rtsai' @('--check-yaml')
 Check 'rtsai-classic-core' @('--check-yaml')
 Check 'rtsai-ra2' @('--check-yaml')
 Check 'rtsai-library' @('--check-yaml')
+# Units must draw in front of the ground they stand on (6 Dec 2026): tools/unit-depth.py.
+& python (Join-Path $PSScriptRoot 'unit-depth.py') check
+if ($LASTEXITCODE -ne 0) { throw 'Native verification failed: tools/unit-depth.py check' }
 Write-Host 'Native rules, settings and standalone checks passed. Rendered acceptance is tools/recovery-smoke.py.'

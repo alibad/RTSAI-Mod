@@ -99,6 +99,16 @@ function Version-Command
 
 function Test-Command
 {
+	# A local desktop build (tools/build-desktop-recovery.ps1, make.cmd all) is the current engine; ./engine is the
+	# template's automatic copy and goes stale beside it (it crashed this test on 6 Dec 2026). Test that build, as
+	# make.cmd test does.
+	if (Test-Path "recovery.local.json")
+	{
+		Write-Host "Testing the local desktop build (recovery.local.json)..." -ForegroundColor Cyan
+		InvokeCommand "powershell -NoProfile -ExecutionPolicy Bypass -File tools/verify-desktop-recovery.ps1"
+		return
+	}
+
 	if ((CheckForUtility) -eq 1)
 	{
 		return
