@@ -200,13 +200,13 @@ def films(args) -> int:
             work.mkdir(parents=True, exist_ok=True)
             concat_v, concat_a = [], []
             # Title card, then per line: English, then the native take, over the line's card.
-            title = cards / script["faction"] / vs / "title.png"
+            title = cards / script["faction"] / vs / "title.jpg"
             concat_v.append((title, 2.2))
             concat_a.append(("silence", 2.2))
             suspects, t = [], 2.2
             lines = sorted(s["lines"], key=lambda l: (SLOT_ORDER.index(l["slot"]) if l["slot"] in SLOT_ORDER else 9, l["id"]))
             for line in lines:
-                card = cards / script["faction"] / vs / f"{line['id']}.png"
+                card = cards / script["faction"] / vs / f"{line['id']}.jpg"
                 for lang in ("en", native_lang):
                     key = f"{script['faction']}/{vs}/{line['id']}-{lang}"
                     wav = out / "wav" / (key + ".wav")
@@ -284,7 +284,7 @@ def main() -> int:
     ap.add_argument("--faction")
     ap.add_argument("--set", action="append", help="voice set id (repeatable)")
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
-    ap.add_argument("--cards", type=Path, help="card PNGs: <cards>/<faction>/<voiceSet>/<lineId>.png and title.png")
+    ap.add_argument("--cards", type=Path, help="card images: <cards>/<faction>/<voiceSet>/<lineId>.jpg and title.jpg")
     ap.add_argument("--device")
     ap.add_argument("--seeds", type=int, default=4)
     ap.add_argument("--force", action="store_true")
