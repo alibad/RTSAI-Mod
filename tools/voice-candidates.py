@@ -25,6 +25,7 @@ import os
 import shutil
 import subprocess
 import sys
+import time
 import wave
 from pathlib import Path
 
@@ -98,14 +99,42 @@ def unit_names() -> dict[str, str]:
     return names
 
 
-def load_scripts(faction: str | None = None) -> list[dict]:
+def load_scripts(factions: list[str] | str | None = None) -> list[dict]:
+    if isinstance(factions, str):
+        factions = [factions]
     out = []
     for path in sorted(SCRIPTS.glob("*.json")):
         data = json.loads(path.read_text(encoding="utf-8"))
-        if faction and data["faction"] != faction:
+        if factions and data["faction"] not in factions:
             continue
         out.append(data)
     return out
+
+
+def faction_manifest(out: Path, faction: str) -> Path:
+    return out / "manifests" / f"{faction}.json"
+
+
+def load_manifest(out: Path) -> dict[str, dict]:
+    """Every take's record. Each generate process writes one file per faction (manifests/<faction>.json), so several
+    processes can run at once; the older single manifest.json is still read. A record whose WAV rendered wins over an
+    error record for the same take."""
+    merged: dict[str, dict] = {}
+    files = [out / "manifest.json"] + sorted((out / "manifests").glob("*.json"))
+    for path in files:
+        if not path.exists():
+            continue
+        for key, rec in json.loads(path.read_text(encoding="utf-8")).get("lines", {}).items():
+            if key not in merged or "error" in merged[key] or "error" not in rec:
+                merged[key] = rec
+    return merged
+
+
+def write_json(path: Path, data) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    os.replace(tmp, path)
 
 
 def is_radio(voice_set: str) -> bool:
@@ -131,11 +160,18 @@ def generate(args) -> int:
     ffmpeg = shutil.which("ffmpeg") or sys.exit("ffmpeg is required")
     out: Path = args.out
     synth = V.Synthesizer(device=args.device, seeds=args.seeds)
-    manifest_path = out / "manifest.json"
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {"lines": {}}
+    scripts = load_scripts(args.faction)
+    if args.reverse:
+        scripts.reverse()
+    manifests: dict[str, dict] = {}
+    locks = out / "locks"
+    locks.mkdir(parents=True, exist_ok=True)
     try:
-        for script in load_scripts(args.faction):
+        for script in scripts:
             native_lang = script["nativeLanguage"]
+            manifest_path = faction_manifest(out, script["faction"])
+            manifest = manifests[script["faction"]] = (json.loads(manifest_path.read_text(encoding="utf-8"))
+                                                       if manifest_path.exists() else {"lines": {}})
             for s in script["sets"]:
                 if args.set and s["voiceSet"] not in args.set:
                     continue
@@ -147,35 +183,52 @@ def generate(args) -> int:
                         dest = out / "wav" / (key + ".wav")
                         if dest.exists() and not args.force:
                             continue
-                        script_text = line["en"] if lang == "en" else line["native"]
-                        tts_text = line.get("native_tts") if lang == "native" and line.get("native_tts") else script_text
-                        expressive = expressive_set or line["slot"] == "feedback"
-                        raw = out / "raw" / (key + ".wav")
-                        raw.parent.mkdir(parents=True, exist_ok=True)
-                        print(f"{key}: {script_text}", flush=True)
+                        # Another generate process may be on this take: skip it unless its lock is over 30 minutes old.
+                        lock = locks / (key.replace("/", "__") + ".lock")
+                        if lock.exists() and time.time() - lock.stat().st_mtime > 1800:
+                            lock.unlink(missing_ok=True)
                         try:
-                            record = synth.render(tts_text, language, speaker_id(s["voiceSet"]), raw,
-                                                  expressive=expressive, script=script_text)
-                        except Exception as error:  # keep going; the manifest says what failed
-                            print(f"  FAILED: {error}", flush=True)
-                            manifest["lines"][key] = {"error": str(error), "text": script_text}
+                            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+                        except FileExistsError:
                             continue
-                        dest.parent.mkdir(parents=True, exist_ok=True)
-                        chain = RADIO if is_radio(s["voiceSet"]) else FIELD
-                        subprocess.run([ffmpeg, "-hide_banner", "-loglevel", "error", "-y", "-i", str(raw), "-af", chain,
-                                        "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", str(dest)], check=True)
-                        record.update({"faction": script["faction"], "voiceSet": s["voiceSet"], "lineId": line["id"],
-                                       "slot": line["slot"], "en": line["en"], "processing": "ffmpeg " + chain,
-                                       "seconds": round(wav_seconds(dest), 3), "synthetic_voice_disclosed": True,
-                                       "status": "candidate, not approved"})
-                        manifest["lines"][key] = record
-                        manifest_path.parent.mkdir(parents=True, exist_ok=True)
-                        manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+                        os.write(fd, str(os.getpid()).encode())
+                        os.close(fd)
+                        try:
+                            if dest.exists() and not args.force:
+                                continue
+                            script_text = line["en"] if lang == "en" else line["native"]
+                            tts_text = line.get("native_tts") if lang == "native" and line.get("native_tts") else script_text
+                            expressive = expressive_set or line["slot"] == "feedback"
+                            raw = out / "raw" / (key + ".wav")
+                            raw.parent.mkdir(parents=True, exist_ok=True)
+                            print(f"{key}: {script_text}", flush=True)
+                            try:
+                                record = synth.render(tts_text, language, speaker_id(s["voiceSet"]), raw,
+                                                      expressive=expressive, script=script_text)
+                            except Exception as error:  # keep going; the manifest says what failed
+                                print(f"  FAILED: {error}", flush=True)
+                                manifest["lines"][key] = {"error": str(error), "text": script_text}
+                                write_json(manifest_path, manifest)
+                                continue
+                            dest.parent.mkdir(parents=True, exist_ok=True)
+                            chain = RADIO if is_radio(s["voiceSet"]) else FIELD
+                            part = dest.with_name(dest.stem + ".part.wav")
+                            subprocess.run([ffmpeg, "-hide_banner", "-loglevel", "error", "-y", "-i", str(raw), "-af",
+                                            chain, "-ar", "44100", "-ac", "1", "-c:a", "pcm_s16le", str(part)], check=True)
+                            os.replace(part, dest)
+                            record.update({"faction": script["faction"], "voiceSet": s["voiceSet"], "lineId": line["id"],
+                                           "slot": line["slot"], "en": line["en"], "processing": "ffmpeg " + chain,
+                                           "seconds": round(wav_seconds(dest), 3), "synthetic_voice_disclosed": True,
+                                           "status": "candidate, not approved"})
+                            manifest["lines"][key] = record
+                            write_json(manifest_path, manifest)
+                        finally:
+                            lock.unlink(missing_ok=True)
     finally:
         synth.close()
-    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
-    bad = {k: v for k, v in manifest["lines"].items() if "error" in v or (v.get("qa") or {}).get("cer", 0) > 0.25}
-    print(f"done: {len(manifest['lines'])} lines, {len(bad)} failed or doubtful (CER > 0.25)")
+    lines = {k: v for k, v in load_manifest(out).items() if k.split("/")[0] in {s["faction"] for s in scripts}}
+    bad = {k: v for k, v in lines.items() if "error" in v or (v.get("qa") or {}).get("cer", 0) > 0.25}
+    print(f"done: {len(lines)} lines, {len(bad)} failed or doubtful (CER > 0.25)")
     return 0
 
 
@@ -185,7 +238,7 @@ def films(args) -> int:
     cards: Path = args.cards
     review = out / "review"
     review.mkdir(parents=True, exist_ok=True)
-    manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))["lines"]
+    manifest = load_manifest(out)
     gap = 0.35
     names = unit_names()
     factions = {f["id"]: f["name"] for f in json.loads((ROOT / "catalog" / "factions.json").read_text(encoding="utf-8"))["factions"]}
@@ -281,7 +334,8 @@ def list_(args) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=("generate", "films", "list"))
-    ap.add_argument("--faction")
+    ap.add_argument("--faction", action="append", help="faction id (repeatable)")
+    ap.add_argument("--reverse", action="store_true", help="generate: last faction first (for a second process)")
     ap.add_argument("--set", action="append", help="voice set id (repeatable)")
     ap.add_argument("--out", type=Path, default=DEFAULT_OUT)
     ap.add_argument("--cards", type=Path, help="card images: <cards>/<faction>/<voiceSet>/<lineId>.jpg and title.jpg")
