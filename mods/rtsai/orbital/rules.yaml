@@ -243,16 +243,7 @@ orbuplink:
 	Tooltip:
 		Name: actor-orbuplink-name
 	RenderSprites:
-		Image: radr-china
-		PlayerPalette: kitplayer
-		FactionImages:
-			china: radr-china
-			iran: radr-iran
-			turkey: radr-turkey
-			saudi: radr-saudi
-			israel: radr-israel
-			yemen: radr-yemen
-			lebanon: radr-lebanon
+		Image: naradr
 	Building:
 		Footprint: xx xx
 		Dimensions: 2,2
@@ -388,28 +379,17 @@ orbuplink:
 
 # The satellite on a pass: an unseen, untouchable high flier that reveals a strip as it crosses the map.
 orbsat:
-	Inherits: pdplane
-	-ParaDrop:
-	-Cargo:
-	-SpawnActorOnDeath:
-	-WithVoxelBody:
-	-RenderVoxels:
-	-WithFacingSpriteBody:
-	-Targetable@ground:
-	-Targetable@REPAIR:
-	-MustBeDestroyed:
-	-AppearsOnRadar:
-	-ActorLostNotification:
-	-DeathSounds:
-	-GrantConditionOnDamageState@DAMAGED:
+	Interactable:
 	Tooltip:
 		Name: actor-orbsat-name
-	Targetable@airborne:
-		TargetTypes: Orbit
+	BodyOrientation:
+		QuantizedFacings: 8
 	Aircraft:
 		CruiseAltitude: 9c0
 		Speed: 420
 		TurnSpeed: 40
+		Repulsable: false
+	RejectsOrders:
 	AttackBomber:
 		FacingTolerance: 512
 	Armament:
@@ -420,4 +400,3 @@ orbsat:
 		Range: 7c0
 		Type: GroundPosition
 		ValidRelationships: Ally
-

@@ -1,0 +1,14 @@
+# The Orbital Uplink (orbital layer prototype, mods/rtsai/orbital) in the standalone game: the radar's kit art
+# until it has its own. Loaded after orbital/rules.yaml; the Classic add-on keeps the radar's original art.
+orbuplink:
+	RenderSprites:
+		Image: radr-china
+		PlayerPalette: kitplayer
+		FactionImages:
+			china: radr-china
+			iran: radr-iran
+			turkey: radr-turkey
+			saudi: radr-saudi
+			israel: radr-israel
+			yemen: radr-yemen
+			lebanon: radr-lebanon
