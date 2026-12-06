@@ -33,6 +33,10 @@ r2dirphantom:
 	FirepowerMultiplier@phantom:
 		Modifier: 5
 	-MustBeDestroyed:
+	# The voxel body traits stay on (disabled) from mtnk and still load their model when the actor is created, so
+	# they must read mtnk's voxels: without this the tank crashed the game as soon as it was spawned with a renderer.
+	RenderVoxels:
+		Image: mtnk
 	RTSAIVoiced:
 		VoiceSet: R2DirectoratevehicleVoice
 	StrategicRole:
