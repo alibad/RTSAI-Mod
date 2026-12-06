@@ -1,5 +1,6 @@
-import { chromium } from 'playwright';
-import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import { createRequire } from 'module';
+// ESM imports ignore NODE_PATH, so resolve Playwright through require (which honours it).
+const { chromium } = createRequire(import.meta.url)('playwright');
 // Subtitle cards for tools/voice-candidates.py films. Usage: node tools/voice-candidate-cards.mjs <out folder>
 // Needs Playwright's Chromium (resolvable from this folder, e.g. NODE_PATH pointing at RTSAI-WebGame/node_modules).
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
