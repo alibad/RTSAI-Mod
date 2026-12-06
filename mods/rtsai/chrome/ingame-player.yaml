@@ -11,8 +11,8 @@ Container@PLAYER_WIDGETS:
 			Font: Bold
 			Text: button-rtsai-paused-resume
 		OrbitalStatus@ORBITAL_STATUS:
-			X: (WINDOW_WIDTH - 250) / 2 - WIDTH / 2
-			Y: 44
+			X: WINDOW_WIDTH - 250 - WIDTH - 12
+			Y: 8
 			Width: 360
 			Height: 74
 		Background@AI_COMPANION_STRIP:
