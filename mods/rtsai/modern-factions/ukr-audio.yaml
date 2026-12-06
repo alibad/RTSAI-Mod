@@ -1,0 +1,169 @@
+# Ukraine voices (sets in ukr-voices.yaml).
+
+r2ukfpv:
+	RTSAIVoiced:
+		VoiceSet: R2UkrfpvVoice
+
+r2ukhornet:
+	RTSAIVoiced:
+		VoiceSet: R2UkrdroneVoice
+
+r2ukseadrone:
+	RTSAIVoiced:
+		VoiceSet: R2UkrnavalVoice
+
+r2ukmule:
+	RTSAIVoiced:
+		VoiceSet: R2UkrvehicleVoice
+
+# The Swarm tree's units speak this army's English sets while Ukraine owns them (an owner with faction.ukr);
+# for Turkiye they keep their own sets and language setting (turkey-audio.yaml).
+r2trrifle:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrinfantryVoice
+		RequiresCondition: r2-ukr-voice
+
+r2trat:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrinfantryVoice
+		RequiresCondition: r2-ukr-voice
+
+r2trdroneop:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrinfantryVoice
+		RequiresCondition: r2-ukr-voice
+
+r2bozkir:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrvehicleVoice
+		RequiresCondition: r2-ukr-voice
+
+r2aras:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrvehicleVoice
+		RequiresCondition: r2-ukr-voice
+
+r2yildirim:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrvehicleVoice
+		RequiresCondition: r2-ukr-voice
+
+r2gokkalkan:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrvehicleVoice
+		RequiresCondition: r2-ukr-voice
+
+r2sancak:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrvehicleVoice
+		RequiresCondition: r2-ukr-voice
+
+r2deniz:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrvehicleVoice
+		RequiresCondition: r2-ukr-voice
+
+r2kuzgun:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrdroneVoice
+		RequiresCondition: r2-ukr-voice
+
+r2turna:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrdroneVoice
+		RequiresCondition: r2-ukr-voice
+
+r2sahin:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrdroneVoice
+		RequiresCondition: r2-ukr-voice
+
+r2marmara:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrnavalVoice
+		RequiresCondition: r2-ukr-voice
+
+r2ege:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrnavalVoice
+		RequiresCondition: r2-ukr-voice
+
+r2poyraz:
+	GrantConditionOnPrerequisite@ukr-voice:
+		Condition: r2-ukr-voice
+		Prerequisites: faction.ukr
+	RTSAIVoiced:
+		RequiresCondition: !r2-ukr-voice
+	RTSAIVoiced@ukr:
+		VoiceSet: R2UkrnavalVoice
+		RequiresCondition: r2-ukr-voice

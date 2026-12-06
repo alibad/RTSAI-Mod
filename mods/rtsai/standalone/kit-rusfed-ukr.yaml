@@ -1,0 +1,215 @@
+# The base kit for the Russian Federation and Ukraine (6 Dec 2026). Standalone only, like base-kit.yaml
+# (tools/standalone-kit-rules.py), which paints the kit for the seven original modern factions. The RA2-country
+# model: each new faction builds the tree of a faction in its family (the Russian Federation China's, Ukraine
+# Turkiye's), so it takes that faction's kit painting, in the player's own colour. Replace with bespoke paintings
+# when the kit has them. Rows copied from base-kit.yaml's china and turkey rows.
+
+gacnst:
+	RenderSprites:
+		FactionImages:
+			rusfed: cnst-china
+			ukr: cnst-turkey
+
+nacnst:
+	RenderSprites:
+		FactionImages:
+			rusfed: cnst-china
+			ukr: cnst-turkey
+
+gapowr:
+	RenderSprites:
+		FactionImages:
+			rusfed: powr-china
+			ukr: powr-turkey
+
+napowr:
+	RenderSprites:
+		FactionImages:
+			rusfed: powr-china
+			ukr: powr-turkey
+
+garefn:
+	RenderSprites:
+		FactionImages:
+			rusfed: refn-china
+			ukr: refn-turkey
+
+narefn:
+	RenderSprites:
+		FactionImages:
+			rusfed: refn-china
+			ukr: refn-turkey
+
+gapile:
+	RenderSprites:
+		FactionImages:
+			rusfed: barr-china
+			ukr: barr-turkey
+
+nahand:
+	RenderSprites:
+		FactionImages:
+			rusfed: barr-china
+			ukr: barr-turkey
+
+gaweap:
+	RenderSprites:
+		FactionImages:
+			rusfed: weap-china
+			ukr: weap-turkey
+
+naweap:
+	RenderSprites:
+		FactionImages:
+			rusfed: weap-china
+			ukr: weap-turkey
+
+naradr:
+	RenderSprites:
+		FactionImages:
+			rusfed: radr-china
+			ukr: radr-turkey
+
+gaairc:
+	RenderSprites:
+		FactionImages:
+			rusfed: airf-china
+			ukr: airf-turkey
+
+gayard:
+	RenderSprites:
+		FactionImages:
+			rusfed: yard-china
+			ukr: yard-turkey
+
+nayard:
+	RenderSprites:
+		FactionImages:
+			rusfed: yard-china
+			ukr: yard-turkey
+
+gadept:
+	RenderSprites:
+		FactionImages:
+			rusfed: dept-china
+			ukr: dept-turkey
+
+nadept:
+	RenderSprites:
+		FactionImages:
+			rusfed: dept-china
+			ukr: dept-turkey
+
+gatech:
+	RenderSprites:
+		FactionImages:
+			rusfed: tech-china
+			ukr: tech-turkey
+
+natech:
+	RenderSprites:
+		FactionImages:
+			rusfed: tech-china
+			ukr: tech-turkey
+
+gacsph:
+	RenderSprites:
+		FactionImages:
+			rusfed: sw1-china
+			ukr: sw1-turkey
+
+nairon:
+	RenderSprites:
+		FactionImages:
+			rusfed: sw2-china
+			ukr: sw2-turkey
+
+gawall:
+	RenderSprites:
+		FactionImages:
+			rusfed: wall-china
+			ukr: wall-turkey
+
+nawall:
+	RenderSprites:
+		FactionImages:
+			rusfed: wall-china
+			ukr: wall-turkey
+
+nanrct:
+	RenderSprites:
+		FactionImages:
+			rusfed: hpwr-china
+			ukr: hpwr-turkey
+
+amcv:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-mcv-china
+			ukr: unit-mcv-turkey
+
+smcv:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-mcv-china
+			ukr: unit-mcv-turkey
+
+cmin:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-harv-china
+			ukr: unit-harv-turkey
+
+harv:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-harv-china
+			ukr: unit-harv-turkey
+
+htk:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-htk-china
+			ukr: unit-htk-turkey
+
+sapc:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-sapc-china
+			ukr: unit-sapc-turkey
+
+lcrf:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-lcrf-china
+			ukr: unit-lcrf-turkey
+
+spy:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-spy-china
+			ukr: unit-spy-turkey
+
+dog:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-dog-china
+			ukr: unit-dog-turkey
+
+engineer:
+	RenderSprites:
+		FactionImages:
+			rusfed: unit-engineer-china
+			ukr: unit-engineer-turkey
+
+r2kunlun:
+	RenderSprites:
+		FactionImages:
+			rusfed: r2kunlun
+			ukr: r2kunlun
+
+gapurifier:
+	RenderSprites:
+		FactionImages:
+			rusfed: purifier-china
+			ukr: purifier-turkey

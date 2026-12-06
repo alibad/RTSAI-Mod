@@ -1,0 +1,173 @@
+# Orchid Shield's base kit (standalone only, like base-kit.yaml): the faction builds with the Türkiye kit's approved
+# buildings and base units until it has its own. Without this the kit's default (China's) would show. Listed after
+# base-kit.yaml in each manifest that loads the kit; the classic add-on drops it with the other standalone files.
+
+gacnst:
+	RenderSprites:
+		FactionImages:
+			orchid: cnst-turkey
+
+nacnst:
+	RenderSprites:
+		FactionImages:
+			orchid: cnst-turkey
+
+gapowr:
+	RenderSprites:
+		FactionImages:
+			orchid: powr-turkey
+
+napowr:
+	RenderSprites:
+		FactionImages:
+			orchid: powr-turkey
+
+garefn:
+	RenderSprites:
+		FactionImages:
+			orchid: refn-turkey
+
+narefn:
+	RenderSprites:
+		FactionImages:
+			orchid: refn-turkey
+
+gapile:
+	RenderSprites:
+		FactionImages:
+			orchid: barr-turkey
+
+nahand:
+	RenderSprites:
+		FactionImages:
+			orchid: barr-turkey
+
+gaweap:
+	RenderSprites:
+		FactionImages:
+			orchid: weap-turkey
+
+naweap:
+	RenderSprites:
+		FactionImages:
+			orchid: weap-turkey
+
+naradr:
+	RenderSprites:
+		FactionImages:
+			orchid: radr-turkey
+
+gaairc:
+	RenderSprites:
+		FactionImages:
+			orchid: airf-turkey
+
+gayard:
+	RenderSprites:
+		FactionImages:
+			orchid: yard-turkey
+
+nayard:
+	RenderSprites:
+		FactionImages:
+			orchid: yard-turkey
+
+gadept:
+	RenderSprites:
+		FactionImages:
+			orchid: dept-turkey
+
+nadept:
+	RenderSprites:
+		FactionImages:
+			orchid: dept-turkey
+
+gatech:
+	RenderSprites:
+		FactionImages:
+			orchid: tech-turkey
+
+natech:
+	RenderSprites:
+		FactionImages:
+			orchid: tech-turkey
+
+gacsph:
+	RenderSprites:
+		FactionImages:
+			orchid: sw1-turkey
+
+nairon:
+	RenderSprites:
+		FactionImages:
+			orchid: sw2-turkey
+
+gawall:
+	RenderSprites:
+		FactionImages:
+			orchid: wall-turkey
+
+nawall:
+	RenderSprites:
+		FactionImages:
+			orchid: wall-turkey
+
+nanrct:
+	RenderSprites:
+		FactionImages:
+			orchid: hpwr-turkey
+
+amcv:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-mcv-turkey
+
+smcv:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-mcv-turkey
+
+cmin:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-harv-turkey
+
+harv:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-harv-turkey
+
+htk:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-htk-turkey
+
+sapc:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-sapc-turkey
+
+lcrf:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-lcrf-turkey
+
+spy:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-spy-turkey
+
+dog:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-dog-turkey
+
+engineer:
+	RenderSprites:
+		FactionImages:
+			orchid: unit-engineer-turkey
+
+gapurifier:
+	RenderSprites:
+		FactionImages:
+			orchid: purifier-turkey

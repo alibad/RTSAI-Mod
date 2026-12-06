@@ -1,0 +1,182 @@
+# Russian Federation weapons (rusfed-roster.yaml, rusfed-strategic.yaml). First-pass numbers, balanced against the
+# Steel tree they join; tune with tools/balance-harness.py (docs/balance.md).
+
+# Assault Detachment: a short, heavy burst; the group bonus is armor, not range.
+R2RfAssaultRifle:
+	Inherits: R2ServiceRifle
+	Range: 4c512
+	ReloadDelay: 32
+	Warhead@1Dam: SpreadDamage
+		Damage: 8
+
+# Avalanche: one heavy shell from far away, deliberately loose (Inaccuracy), with a wide blast.
+R2RfHeavyShell:
+	Inherits: 155mm
+	Range: 15c0
+	MinRange: 5c0
+	ReloadDelay: 210
+	Projectile: Bullet
+		LaunchAngle: 72
+		Speed: 220
+		Inaccuracy: 1c0
+	Warhead@1Dam: SpreadDamage
+		Damage: 130
+		Spread: 512
+	Warhead@2Eff: CreateEffect
+		Explosions: large_grey_explosion
+
+# Moth: a heavy charge that wrecks vehicles and buildings and does little to infantry in the open.
+R2RfMothCharge:
+	Inherits: R2LoiterCharge
+	ReloadDelay: 100
+	Warhead@1Dam: SpreadDamage
+		Damage: 170
+		Spread: 341
+		Versus:
+			None: 15
+			Flak: 15
+			Plate: 15
+			Light: 100
+			Medium: 100
+			Heavy: 100
+			Wood: 90
+			Steel: 85
+			Concrete: 75
+
+# Glide-bomb run (Air Force Command): three glide bombs released from far outside the target's air defense; they
+# arrive one after another over a small area. Conventional: no orbital escalation.
+R2RfGlideBus:
+	ValidTargets: Ground, Water, Air
+	Warhead@1Bombs: FireCluster
+		Weapon: R2RfGlideBomb
+		RandomClusterCount: 3
+		Dimensions: 3,3
+		Footprint: xxx xxx xxx
+		ValidTargets: Ground, Water, Air
+
+R2RfGlideBomb:
+	Inherits: ^Missile
+	Range: 6c0
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-f15-missile.wav
+	Projectile: Missile
+		Speed: 300
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+		CruiseAltitude: 0c512
+		VerticalRateOfTurn: 512
+		HorizontalRateOfTurn: 512
+		RangeLimit: 8c0
+		ContrailLength: 8
+		ContrailStartColor: D8DEE8
+		Jammable: false
+	Warhead@1Dam: SpreadDamage
+		Spread: 640
+		Damage: 180
+		Falloff: 100, 60, 25, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 60
+			Flak: 60
+			Plate: 60
+			Light: 100
+			Medium: 100
+			Heavy: 90
+			Wood: 100
+			Steel: 90
+			Concrete: 75
+			Drone: 100
+			Rocket: 100
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: large_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: large_watersplash
+		ImpactSounds: gexpwala.wav
+		ValidTargets: Water
+	Warhead@4Smu: LeaveSmudge
+		SmudgeType: MediumCrater
+
+# Winter Hammer: one heavy conventional ballistic missile. A big central blast, then a ring of submunitions; strong
+# against a base section or a parked army, never a whole base (RA2-style superweapon balance, superweapons.yaml).
+R2WinterHammerBus:
+	ValidTargets: Ground, Water, Air
+	Warhead@1Main: SpreadDamage
+		Spread: 1c0
+		Damage: 600
+		Falloff: 100, 70, 40, 15, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 60
+			Flak: 60
+			Plate: 60
+			Light: 100
+			Medium: 100
+			Heavy: 90
+			Wood: 100
+			Steel: 90
+			Concrete: 70
+			Drone: 100
+			Rocket: 100
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: large_explosion
+		Image: explosion
+		ImpactSounds: snukexpl.wav
+		ValidTargets: Ground, Water, Air
+	Warhead@3Submunitions: FireCluster
+		Weapon: R2WinterHammerSubmunition
+		RandomClusterCount: 10
+		Dimensions: 7,7
+		Footprint: __xxx__ _xxxxx_ xxx_xxx xx___xx xxx_xxx _xxxxx_ __xxx__
+		Delay: 15
+		ValidTargets: Ground, Water, Air
+	Warhead@4Smu: LeaveSmudge
+		SmudgeType: LargeCrater
+	Warhead@5Shake: ShakeScreen
+		Duration: 15
+		Intensity: 4
+		Multiplier: 1,1
+
+R2WinterHammerSubmunition:
+	Inherits: ^Missile
+	Range: 6c0
+	ValidTargets: Ground, Water
+	Projectile: Missile
+		Speed: 280
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+		CruiseAltitude: 0c512
+		VerticalRateOfTurn: 512
+		HorizontalRateOfTurn: 512
+		RangeLimit: 8c0
+		ContrailLength: 0
+		Jammable: false
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 120
+		Falloff: 100, 50, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 70
+			Flak: 70
+			Plate: 70
+			Light: 100
+			Medium: 90
+			Heavy: 75
+			Wood: 100
+			Steel: 80
+			Concrete: 60
+			Drone: 100
+			Rocket: 100
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: small_watersplash
+		ImpactSounds: gexpwasa.wav
+		ValidTargets: Water

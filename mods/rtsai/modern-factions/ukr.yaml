@@ -1,0 +1,85 @@
+# Ukraine (modern), Swarm family: "The Garage Air Force" (research dossier ukraine, 6 Dec 2026).
+# Engine id ukr (no other faction, country, actor or prerequisite uses it), catalog id ukraine.
+#
+# The RA2-country model: Ukraine builds the whole Swarm tree Turkiye's drone army fields (it receives the
+# faction.turkey prerequisite below, so every Turkiye unit, defense and stock-unit gate applies to it too) and adds four
+# signature units and one strategic power (ukr-roster.yaml, ukr-strategic.yaml): FPV Garage Teams whose drones get
+# better the longer they fight, Hornet interceptor drones that hunt drones and missiles, Wave sea drones that hunt
+# ships, Mule supply robots, and the Spiderweb: hidden launcher trucks parked across the map wake up together and
+# release their drones. Turkiye's own hero (Kartal) and strategic power (Hive Storm) stay Turkiye's.
+#
+# NEVER PAIRED: Ukraine and the Russian Federation (rusfed.yaml) must never meet in authored content: no campaign,
+# mission, skirmish preset, map, trailer, loading tip or rival view sets them against each other or on the same
+# battlefield. Both fight only fictional enemies (the story bible's rule for real nations in a war with real
+# victims). Lobby players may still pick any two factions; nothing here builds that pairing in.
+World:
+	Faction@ukr:
+		Name: ra2-modern-ukr-name
+		InternalName: ukr
+		Side: Swarm
+		Description: ra2-modern-ukr-description
+	StartingUnits@ukr-none:
+		Class: none
+		ClassName: options-starting-units.mcv-only
+		Factions: ukr
+		BaseActor: amcv
+		BaseActorFacing: 896
+	StartingUnits@ukr-light:
+		Class: light
+		ClassName: options-starting-units.light
+		Factions: ukr
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: r2trrifle, r2trrifle, r2trat
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@ukr-medium:
+		Class: medium
+		ClassName: options-starting-units.medium
+		Factions: ukr
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: r2trrifle, r2trrifle, r2trat, r2ukfpv, r2bozkir, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@ukr-heavy:
+		Class: heavy
+		ClassName: options-starting-units.heavy
+		Factions: ukr
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: r2trrifle, r2trrifle, r2trat, r2ukfpv, r2ukfpv, r2bozkir, r2ukmule, r2gokkalkan, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+
+Player:
+	ProvidesPrerequisite@ukr:
+		Prerequisite: faction.ukr
+		Factions: ukr
+	# The Swarm tree: everything gated on faction.turkey (positively or negatively) treats Ukraine as Turkiye.
+	# ukr-roster.yaml keeps Turkiye's hero and strategic power for Turkiye.
+	ProvidesPrerequisite@ukr-tree:
+		Prerequisite: faction.turkey
+		Factions: ukr
+	# A destroyed building drops the tree's own riflemen, not the original GI.
+	SurvivorReplacements@ukr:
+		Factions: ukr
+		Replacements:
+			e1: r2trrifle
+			e2: r2trrifle
+
+# The Swarm tree's country gate that names the classic Allied countries, as Turkiye has it.
+gaairc:
+	ProvidesPrerequisite@harrier-ukr:
+		Prerequisite: aircraft.harrier
+		Factions: ukr
+
+gaweap:
+	GrantConditionOnProduction@ukr-drone:
+		Actors: r2ukhornet
+		Condition: roof-open
+		Duration: 50
+		ShowSelectionBar: false

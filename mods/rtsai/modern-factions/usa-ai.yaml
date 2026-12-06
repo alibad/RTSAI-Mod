@@ -1,0 +1,159 @@
+# United States bot unit lists and the Dark Eagle strike decision (the Coalition tree's own units come from
+# rules/ai.yaml and combined-arms-ai.yaml). Bots field the kill web in small numbers: one F-47 quarterback, a pair
+# of CCA wingmen, a few Typhon launchers and LUCAS drones in bulk.
+Player:
+	DoctrineUnitBuilderBotModule@normal:
+		UnitsToBuild:
+			r2uslucas: 18
+			r2ustyphon: 10
+			r2uscca: 6
+			r2usf47: 4
+		UnitLimits:
+			r2uslucas: 6
+			r2ustyphon: 3
+			r2uscca: 2
+			r2usf47: 1
+	SupportPowerBotModule@normal:
+		Decisions:
+			# The Dark Eagle strike: the most valuable visible enemy structures or vehicles within 2 cells, never
+			# within 3 cells of own or allied units (the bot can only aim at what it sees).
+			killchain-usa:
+				OrderName: R2UsKillChain
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@medium:
+		UnitsToBuild:
+			r2uslucas: 18
+			r2ustyphon: 10
+			r2uscca: 6
+			r2usf47: 4
+		UnitLimits:
+			r2uslucas: 6
+			r2ustyphon: 3
+			r2uscca: 2
+			r2usf47: 1
+	SupportPowerBotModule@medium:
+		Decisions:
+			# The Dark Eagle strike: the most valuable visible enemy structures or vehicles within 2 cells, never
+			# within 3 cells of own or allied units (the bot can only aim at what it sees).
+			killchain-usa:
+				OrderName: R2UsKillChain
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@rush:
+		UnitsToBuild:
+			r2uslucas: 18
+			r2ustyphon: 10
+			r2uscca: 6
+			r2usf47: 4
+		UnitLimits:
+			r2uslucas: 6
+			r2ustyphon: 3
+			r2uscca: 2
+			r2usf47: 1
+	SupportPowerBotModule@rush:
+		Decisions:
+			# The Dark Eagle strike: the most valuable visible enemy structures or vehicles within 2 cells, never
+			# within 3 cells of own or allied units (the bot can only aim at what it sees).
+			killchain-usa:
+				OrderName: R2UsKillChain
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@turtle:
+		UnitsToBuild:
+			r2uslucas: 18
+			r2ustyphon: 10
+			r2uscca: 6
+			r2usf47: 4
+		UnitLimits:
+			r2uslucas: 6
+			r2ustyphon: 3
+			r2uscca: 2
+			r2usf47: 1
+	SupportPowerBotModule@turtle:
+		Decisions:
+			# The Dark Eagle strike: the most valuable visible enemy structures or vehicles within 2 cells, never
+			# within 3 cells of own or allied units (the bot can only aim at what it sees).
+			killchain-usa:
+				OrderName: R2UsKillChain
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@naval:
+		UnitsToBuild:
+			r2uslucas: 18
+			r2ustyphon: 10
+			r2uscca: 6
+			r2usf47: 4
+		UnitLimits:
+			r2uslucas: 6
+			r2ustyphon: 3
+			r2uscca: 2
+			r2usf47: 1
+	SupportPowerBotModule@naval:
+		Decisions:
+			# The Dark Eagle strike: the most valuable visible enemy structures or vehicles within 2 cells, never
+			# within 3 cells of own or allied units (the bot can only aim at what it sees).
+			killchain-usa:
+				OrderName: R2UsKillChain
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0

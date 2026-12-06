@@ -1,0 +1,9 @@
+# Joins Random and its doctrine family's random pool (world.yaml). The family pool names this faction directly too:
+# a selectable pool needs one listed member, and every active member also registers via RandomFactionMemberOf.
+World:
+	Faction@orchid:
+		Selectable: true
+		RandomFactionMemberOf: Random, random-swarm
+	Faction@randomswarm:
+		Selectable: true
+		RandomFactionMembers: orchid

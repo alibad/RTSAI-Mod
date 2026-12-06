@@ -1,0 +1,9 @@
+# Russian Federation sequences.
+# The glide-bomb run reuses the orbital layer's generic trajectory icon
+# (orbital/icons/orbital-glide.png) under its own image name, so the power
+# also has an icon in mods that do not load the orbital layer (rtsai-topdown).
+
+r2rfglide:
+	icon:
+		Filename: ra2|orbital/icons/orbital-glide.png
+		Offset: 0, 0

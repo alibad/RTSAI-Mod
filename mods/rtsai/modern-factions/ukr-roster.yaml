@@ -1,0 +1,334 @@
+# Ukraine signature units. Everything else is the Swarm tree Turkiye fields (ukr.yaml); the Spiderweb and its
+# launcher trucks are in ukr-strategic.yaml. Art is reused from approved units until bespoke art is commissioned (each
+# actor names its source); the icons are the source units' icons, with their generic labels.
+
+# Turkiye keeps its own hero: Ukraine receives faction.turkey for the tree, so Kartal is closed to it here
+# (prerequisites restated from turkey-roster.yaml).
+r2greywolf:
+	Buildable:
+		Prerequisites: ~faction.turkey, ~!faction.ukr, gapile, gatech
+
+# Supply: a Mule within 4 cells (ukr Mule Supply UGV) gives 15% faster reloads and repairs 1% of health a second
+# out of combat. Infantry of the Swarm tree, every modern vehicle and Ukraine's own units can take it.
+^R2UkrSupplied:
+	ExternalCondition@uksupply:
+		Condition: r2-uk-supply
+	ReloadDelayMultiplier@uksupply:
+		Modifier: 85
+		RequiresCondition: r2-uk-supply
+	ChangesHealth@uksupply:
+		Step: 0
+		PercentageStep: 1
+		Delay: 25
+		StartIfBelow: 100
+		DamageCooldown: 125
+		RequiresCondition: r2-uk-supply
+
+^R2TurkishInfantry:
+	Inherits@uksupply: ^R2UkrSupplied
+
+^R2ModernVehicle:
+	Inherits@uksupply: ^R2UkrSupplied
+
+# ----------------------------------------------------------------------------------------------- FPV Garage Team
+# An operator with three FPV micro-drones on a rack, like the Cedar Guard's FPV Team, but the garage keeps iterating:
+# every 40 launches the team fields a better design (MK II: +20% drone damage; MK III: drones 25% faster and 20%
+# tougher), and a Tech Center adds one more iteration for every team (MK IV: another +20% damage). The team shares
+# its design with every allied FPV drone in its 8-cell link. Art: the Cedar Guard's FPV Team (r2hzfpv) and its drone.
+r2ukfpv:
+	Inherits: ^R2TurkishInfantry
+	StrategicRole:
+		Domain: infantry
+		Roles: drone-swarm
+	Tooltip:
+		Name: ra2-r2ukfpv-name
+	Buildable:
+		Prerequisites: ~faction.ukr, gapile, radar
+		BuildPaletteOrder: 50
+		Description: ra2-r2ukfpv-description
+	Valued:
+		Cost: 450
+	Health:
+		HP: 100
+	Mobile:
+		Speed: 60
+	Armament:
+		Weapon: R2HZSpotterCarbine
+	Armament@launcher:
+		Name: launcher
+		Weapon: R2HZFPVLink
+	AttackFrontal:
+		Armaments: primary, launcher
+	CarrierParent:
+		Actors: r2ukquad, r2ukquad, r2ukquad
+		RespawnTicks: 110
+		RearmTicks: 40
+		ArmamentNames: launcher
+		ChildDisposalOnKill: KillChildren
+		ChildDisposalOnOwnerChange: KillChildren
+	WithCarrierParentPipsDecoration:
+		Position: BottomLeft
+		Palette: pips
+		RequiresSelection: true
+	# The drone link (r2hzquad crashes outside every link; the Cedar Guard's teams and posts use the same link).
+	ProximityExternalCondition@fpvlink:
+		Condition: r2-hz-fpvlink
+		Range: 8c0
+		ValidRelationships: Ally
+	WithRangeCircle@fpvlink:
+		Range: 8c0
+		Color: F2C23080
+	RevealsShroud:
+		Range: 7c0
+	GrantConditionOnAttack@iterate:
+		Condition: r2-uk-garage
+		ArmamentNames: launcher
+		RequiredShotsPerInstance: 40
+		MaximumInstances: 2
+		RevokeDelay: 2000000000
+	GrantConditionOnPrerequisite@garage:
+		Condition: r2-uk-garage
+		Prerequisites: gatech
+	ProximityExternalCondition@mk2:
+		Condition: r2-uk-mk2
+		Range: 8c0
+		ValidRelationships: Ally
+		RequiresCondition: r2-uk-garage >= 1
+	ProximityExternalCondition@mk3:
+		Condition: r2-uk-mk3
+		Range: 8c0
+		ValidRelationships: Ally
+		RequiresCondition: r2-uk-garage >= 2
+	ProximityExternalCondition@mk4:
+		Condition: r2-uk-mk4
+		Range: 8c0
+		ValidRelationships: Ally
+		RequiresCondition: r2-uk-garage >= 3
+	WithTextDecoration@mk2:
+		Text: MK II
+		Position: Top
+		Margin: 0, -14
+		Color: F2C230
+		RequiresSelection: true
+		RequiresCondition: r2-uk-garage == 1
+	WithTextDecoration@mk3:
+		Text: MK III
+		Position: Top
+		Margin: 0, -14
+		Color: F2C230
+		RequiresSelection: true
+		RequiresCondition: r2-uk-garage == 2
+	WithTextDecoration@mk4:
+		Text: MK IV
+		Position: Top
+		Margin: 0, -14
+		Color: F2C230
+		RequiresSelection: true
+		RequiresCondition: r2-uk-garage >= 3
+	RenderSprites:
+		Image: r2hzfpv
+		PlayerPalette: r2hzfpv-glb-player
+	TakeCover:
+		ProneSequencePrefix: prone-
+	WithDeathAnimation@normal:
+		DeathSequencePalette: r2hzfpv-glb-player
+		DeathPaletteIsPlayerPalette: true
+
+# The Garage Team's micro-drone: the Cedar Guard's drone (r2hzquad) plus the garage's iterations.
+r2ukquad:
+	Inherits: r2hzquad
+	Tooltip:
+		Name: ra2-r2ukquad-name
+	RenderSprites:
+		Image: r2hzquad
+	ExternalCondition@mk2:
+		Condition: r2-uk-mk2
+	ExternalCondition@mk3:
+		Condition: r2-uk-mk3
+	ExternalCondition@mk4:
+		Condition: r2-uk-mk4
+	FirepowerMultiplier@mk2:
+		Modifier: 120
+		RequiresCondition: r2-uk-mk2
+	SpeedMultiplier@mk3:
+		Modifier: 125
+		RequiresCondition: r2-uk-mk3
+	DamageMultiplier@mk3:
+		Modifier: 80
+		RequiresCondition: r2-uk-mk3
+	FirepowerMultiplier@mk4:
+		Modifier: 120
+		RequiresCondition: r2-uk-mk4
+
+# ------------------------------------------------------------------------------------- Hornet Interceptor Drone
+# A cheap drone that hunts drones: it attacks only aircraft (FPV micro-drones included) and, with a magazine of four,
+# knocks enemy missiles out of the air within 4 cells (one a second; the magazine refills one round every 5 seconds).
+# Art: the Cedar Guard's one-way drone (r2hzdrone).
+r2ukhornet:
+	Inherits: ^R2ModernDrone
+	Inherits@AUTOTARGET: ^AutoTargetAir
+	StrategicRole:
+		Domain: air
+		Roles: anti-air
+	Tooltip:
+		Name: ra2-r2ukhornet-name
+	Buildable:
+		Prerequisites: ~faction.ukr, gaweap, radar
+		BuildPaletteOrder: 86
+		Description: ra2-r2ukhornet-description
+	Valued:
+		Cost: 400
+	Health:
+		HP: 70
+	Aircraft:
+		Speed: 230
+		CruiseAltitude: 1536
+		TurnSpeed: 48
+	RevealsShroud:
+		Range: 9c0
+	AutoTargetPriority@microdrone:
+		ValidTargets: MicroDrone
+		InvalidTargets: NoAutoTarget
+	Armament:
+		Weapon: R2UkInterceptCharge
+		LocalOffset: 62,-15,76
+	AmmoPool@intercept:
+		Name: intercept
+		Armaments: intercept-magazine
+		Ammo: 4
+	ReloadAmmoPool@intercept:
+		AmmoPool: intercept
+		Delay: 125
+		Count: 1
+	JamsMissiles@hunt:
+		Range: 4c0
+		Chance: 75
+		DeflectionRelationships: Enemy, Neutral
+		AmmoPool: intercept
+		AmmoUsage: 1
+		InterceptCooldown: 25
+		InterceptSound: ra2|modern-factions/audio/naval-ciws-burst.wav
+	WithRangeCircle@hunt:
+		Range: 4c0
+		Color: F2C23080
+	WithAmmoPipsDecoration:
+		Position: BottomLeft
+		RequiresSelection: true
+		FullSequence: pip-ammo
+		EmptySequence: pip-ammoempty
+		Palette: pips
+	SpawnActorOnDeath:
+		Actor: r2hzdronehusk
+	-RenderVoxels:
+	RenderSprites:
+		Image: r2hzdrone
+		PlayerPalette: r2prerender-lebanonplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+
+# ----------------------------------------------------------------------------------------------- Wave Sea Drone
+# An explosive uncrewed boat that hunts ships: fast, low and hidden while it waits; it attacks only ships and is
+# destroyed by its own charge. Art: the Cedar Guard's Skiff (r2hzskiff).
+r2ukseadrone:
+	Inherits: ^R2TurkishShip
+	StrategicRole:
+		Domain: naval
+		Roles: naval-screen
+	Tooltip:
+		Name: ra2-r2ukseadrone-name
+	Buildable:
+		Prerequisites: ~faction.ukr, gayard
+		BuildPaletteOrder: 12
+		Description: ra2-r2ukseadrone-description
+	Valued:
+		Cost: 350
+	Health:
+		HP: 90
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 150
+		TurnSpeed: 40
+	Selectable:
+		Bounds: 1000, 1500, 0, -200
+	-Turreted:
+	-AttackTurreted:
+	-DetectCloaked:
+	-RenderDetectionCircle:
+	AttackFrontal:
+		Voice: Attack
+		FacingTolerance: 24
+	Armament:
+		Weapon: R2UkSeaDroneCharge
+		LocalOffset: 520,0,434
+	GrantConditionOnAttack@trigger:
+		Condition: usv-triggered
+	KillsSelf:
+		RequiresCondition: usv-triggered
+	Cloak:
+		InitialDelay: 75
+		CloakDelay: 75
+		UncloakOn: Attack, Move, Damage
+		DetectionTypes: Cloak
+		IsPlayerPalette: true
+	RevealsShroud:
+		Range: 5c0
+	-RenderVoxels:
+	RenderSprites:
+		Image: r2hzskiff
+		PlayerPalette: r2prerender-lebanonplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+
+# ------------------------------------------------------------------------------------------- Mule Supply UGV
+# An uncrewed ground vehicle that carries ammunition and spare parts: allies within 4 cells reload 15% faster and
+# repair 1% of their health a second out of combat (^R2UkrSupplied). A remote machine gun for its own defense.
+# Art: the Tidebreakers' Technical (r2technical).
+r2ukmule:
+	Inherits: ^R2ModernVehicle
+	StrategicRole:
+		Domain: ground
+		Roles: support
+	Tooltip:
+		Name: ra2-r2ukmule-name
+	Buildable:
+		BuildPaletteOrder: 42
+		Prerequisites: ~faction.ukr, gaweap
+		Description: ra2-r2ukmule-description
+	Valued:
+		Cost: 400
+	Health:
+		HP: 150
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 120
+		Locomotor: wheeled
+	Turreted:
+		TurnSpeed: 40
+		Offset: -186,0,0
+	Armament:
+		Weapon: R2ReconGun
+		MuzzleSequence: muzzle
+		LocalOffset: 374,2,1056
+	ProximityExternalCondition@supply:
+		Condition: r2-uk-supply
+		Range: 4c0
+		ValidRelationships: Ally
+		AffectsParent: True
+	WithRangeCircle@supply:
+		Range: 4c0
+		Color: F2C23080
+	RevealsShroud:
+		Range: 7c0
+	-RenderVoxels:
+	RenderSprites:
+		Image: r2technical
+		PlayerPalette: r2prerender-yemenplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+	WithSpriteTurret:

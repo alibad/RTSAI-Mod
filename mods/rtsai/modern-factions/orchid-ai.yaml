@@ -1,0 +1,149 @@
+# Orchid Shield bot unit lists, squad types and the Hellscape decision (the Coalition tree's own units come from
+# rules/ai.yaml and combined-arms-ai.yaml; the doctrine itself is BotDoctrine@orchid in doctrines.yaml). Bots muster
+# reservists in bulk, keep a few Quill launchers and Sea Thorns, and spend Fireflies in small swarms.
+Player:
+	DoctrineUnitBuilderBotModule@normal:
+		UnitsToBuild:
+			r2orreserve: 60
+			r2orquill: 12
+			r2orfirefly: 14
+			r2orthorn: 8
+		UnitLimits:
+			r2orquill: 4
+			r2orfirefly: 8
+			r2orthorn: 4
+	DoctrineSquadManagerBotModule@normal:
+		AdditionalAirUnitsTypes:
+			orchid: r2orfirefly
+		AdditionalNavalUnitsTypes:
+			orchid: r2orthorn
+	SupportPowerBotModule@normal:
+		Decisions:
+			# The Hellscape: where the known enemy troops, vehicles and ships within 5 cells are worth the most. It
+			# never harms own or allied units, so it needs no penalty for them.
+			hellscape-orchid:
+				OrderName: R2OrchidHellscape
+				MinimumAttractiveness: 1500
+				FineScanRadius: 2
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+	DoctrineUnitBuilderBotModule@medium:
+		UnitsToBuild:
+			r2orreserve: 60
+			r2orquill: 12
+			r2orfirefly: 14
+			r2orthorn: 8
+		UnitLimits:
+			r2orquill: 4
+			r2orfirefly: 8
+			r2orthorn: 4
+	DoctrineSquadManagerBotModule@medium:
+		AdditionalAirUnitsTypes:
+			orchid: r2orfirefly
+		AdditionalNavalUnitsTypes:
+			orchid: r2orthorn
+	SupportPowerBotModule@medium:
+		Decisions:
+			# The Hellscape: where the known enemy troops, vehicles and ships within 5 cells are worth the most. It
+			# never harms own or allied units, so it needs no penalty for them.
+			hellscape-orchid:
+				OrderName: R2OrchidHellscape
+				MinimumAttractiveness: 1500
+				FineScanRadius: 2
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+	DoctrineUnitBuilderBotModule@rush:
+		UnitsToBuild:
+			r2orreserve: 70
+			r2orquill: 8
+			r2orfirefly: 16
+			r2orthorn: 4
+		UnitLimits:
+			r2orquill: 3
+			r2orfirefly: 8
+			r2orthorn: 2
+	DoctrineSquadManagerBotModule@rush:
+		AdditionalAirUnitsTypes:
+			orchid: r2orfirefly
+		AdditionalNavalUnitsTypes:
+			orchid: r2orthorn
+	SupportPowerBotModule@rush:
+		Decisions:
+			# The Hellscape: where the known enemy troops, vehicles and ships within 5 cells are worth the most. It
+			# never harms own or allied units, so it needs no penalty for them.
+			hellscape-orchid:
+				OrderName: R2OrchidHellscape
+				MinimumAttractiveness: 1500
+				FineScanRadius: 2
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+	DoctrineUnitBuilderBotModule@turtle:
+		UnitsToBuild:
+			r2orreserve: 55
+			r2orquill: 16
+			r2orfirefly: 12
+			r2orthorn: 8
+		UnitLimits:
+			r2orquill: 5
+			r2orfirefly: 6
+			r2orthorn: 4
+	DoctrineSquadManagerBotModule@turtle:
+		AdditionalAirUnitsTypes:
+			orchid: r2orfirefly
+		AdditionalNavalUnitsTypes:
+			orchid: r2orthorn
+	SupportPowerBotModule@turtle:
+		Decisions:
+			# The Hellscape: where the known enemy troops, vehicles and ships within 5 cells are worth the most. It
+			# never harms own or allied units, so it needs no penalty for them.
+			hellscape-orchid:
+				OrderName: R2OrchidHellscape
+				MinimumAttractiveness: 1500
+				FineScanRadius: 2
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+	DoctrineUnitBuilderBotModule@naval:
+		UnitsToBuild:
+			r2orreserve: 45
+			r2orquill: 14
+			r2orfirefly: 12
+			r2orthorn: 20
+		UnitLimits:
+			r2orquill: 5
+			r2orfirefly: 6
+			r2orthorn: 8
+	DoctrineSquadManagerBotModule@naval:
+		AdditionalAirUnitsTypes:
+			orchid: r2orfirefly
+		AdditionalNavalUnitsTypes:
+			orchid: r2orthorn
+	SupportPowerBotModule@naval:
+		Decisions:
+			# The Hellscape: where the known enemy troops, vehicles and ships within 5 cells are worth the most. It
+			# never harms own or allied units, so it needs no penalty for them.
+			hellscape-orchid:
+				OrderName: R2OrchidHellscape
+				MinimumAttractiveness: 1500
+				FineScanRadius: 2
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0

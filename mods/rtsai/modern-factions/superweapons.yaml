@@ -1,0 +1,1179 @@
+# The modern factions' own strategic powers (owner plan, 6 December 2026: every modern faction gets one signature
+# power; no faction fires a nuclear weapon; nuclear weapons exist only as the orbital layer's shared escalation meter).
+# Each faction keeps the one shared superweapon its construction yard already gives it (the Strategic Uplink,
+# ex-Chronosphere, for the gacnst factions; the EW Array, ex-Iron Curtain, for the nacnst factions) and adds its own
+# building, drawn with its own unused base-kit superweapon sprite (sw1-<faction> or sw2-<faction>, approved art).
+#
+#   china   Sky Lance Array      sw2-china    Sky Lance       NukePower from orbit: six glide vehicles on a tight area
+#   iran    Missile City         sw1-iran     Mountain Salvo  NukePower from the silo: 12 missiles, then 8 drones, wide area
+#   turkey  Drone Hive           sw2-turkey   Hive Storm      SpawnActorPower: 30 s of jamming and ~40 diving munitions
+#   saudi   Shield Night Command sw2-saudi    Shield Night    GrantExternalConditionPower: 60 s of half damage, wide area
+#   israel  Beam Lance Director  sw2-israel   Beam Lance      AirstrikePower: a laser line through the target, your direction
+#   yemen   Strait Fire Battery  sw1-yemen    Strait Fire     SpawnActorPower: 40 s of anti-ship missiles; slows ships
+#   lebanon Ridge Battery        sw1-lebanon  Ridge Barrage   WeatherControlSupportPower: 125 light rockets in 10 s
+#
+# Balance like RA2's superweapons: 5-7 minute charges, a timer everyone sees, a text warning to the enemy when the
+# building goes up and when the power fires, strong but survivable effects (no one-shot base kills).
+# With the orbital layer on (lobby checkbox, mods/rtsai/orbital), firing any of them raises the shared escalation
+# meter through the same OrbitalTensionOnSupportPower trait the Orbital Uplink uses; without it the trait does nothing.
+# Names and texts: the faction's *-messages.ftl. Weapons: superweapons-weapons.yaml.
+
+^R2Strategic:
+	Inherits: ^BaseBuilding
+	Buildable:
+		Queue: Support
+		BuildPaletteOrder: 85
+		BuildLimit: 1
+	Valued:
+		Cost: 3500
+	Health:
+		HP: 1000
+	Armor:
+		Type: Concrete
+	RevealsShroud:
+		Range: 5c0
+	Power:
+		Amount: -200
+	RenderSprites:
+		PlayerPalette: kitplayer
+	GrantConditionOnPowerState@LOWPOWER:
+		Condition: lowpower
+		ValidPowerStates: Low, Critical
+	SupportPowerChargeBar:
+	InfiltrateForSupportPowerReset:
+		Types: SpyInfiltrate
+	Targetable:
+		TargetTypes: Ground, C4, DetonateAttack, Structure, SpyInfiltrate
+	# The owner's own riflemen (SurvivorReplacements in modern-scope.yaml).
+	SpawnSurvivors:
+		DeathTypes: ExplosionDeath, BulletDeath
+		Actors: e1, e1, e1, e1
+
+# The 4x3 launch platform (sw1-<faction>: a ring platform with four emitter pylons; its lights chase while powered).
+^R2StrategicSw1:
+	Inherits: ^R2Strategic
+	Inherits@shape: ^4x3Shape
+	Building:
+		Footprint: xxx xxx xxx xxx
+		Dimensions: 4,3
+	IsometricSelectable:
+		Height: 45
+	WithIdleOverlay@dome:
+		Sequence: idle-dome
+		RequiresCondition: !build-incomplete
+		PauseOnCondition: lowpower
+
+# The 3x3 array tower (sw2-<faction>: an octagonal base with a mast of four array panels that turn when it fires).
+^R2StrategicSw2:
+	Inherits: ^R2Strategic
+	Inherits@shape: ^3x3Shape
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+	IsometricSelectable:
+		Height: 75
+	WithSupportPowerActivationAnimation:
+		Sequence: active
+
+# China: Sky Lance (forge concept sw-china; dossier "Joint Fire Strike"). The kill web from orbit: no launch from the
+# building, the glide vehicles fall straight out of the sky after a short warning and the target is revealed.
+r2swchina:
+	Inherits: ^R2StrategicSw2
+	Tooltip:
+		Name: ra2-r2swchina-name
+	Buildable:
+		Prerequisites: ~faction.china, gatech, ~techlevel.unrestricted
+		Description: ra2-r2swchina-description
+	Valued:
+		Cost: 4000
+	RenderSprites:
+		Image: sw2-china
+	NukePower@skylance:
+		OrderName: R2SkyLance
+		IconImage: sw2-china
+		Icon: icon
+		Cursor: nuke
+		ChargeInterval: 9000
+		Name: ra2-r2swchina-power-name
+		Description: ra2-r2swchina-power-description
+		MissileWeapon: R2SkyLanceBus
+		MissileImage: atomic
+		MissilePalette: player
+		IsPlayerPalette: true
+		SkipAscent: true
+		FlightDelay: 125
+		DetonationAltitude: 3c0
+		CameraRange: 8c0
+		CameraRemoveDelay: 200
+		DisplayBeacon: true
+		ArrowSequence: arrow
+		CircleRanges: 3c0, 2c0
+		LaunchSound: snuklaun.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swchina-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swchina-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swchina-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swchina-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2SkyLance: 25
+		Labels:
+			R2SkyLance: Sky Lance
+
+# Iran: Mountain Salvo (forge concept sw-iran; dossier "full salvo", renamed, conventional). One launch everyone sees,
+# a ten-second flight, then twelve missiles saturate a wide area and eight one-way drones follow on what is left.
+r2swiran:
+	Inherits: ^R2StrategicSw1
+	Tooltip:
+		Name: ra2-r2swiran-name
+	Buildable:
+		Prerequisites: ~faction.iran, natech, ~techlevel.unrestricted
+		Description: ra2-r2swiran-description
+	Valued:
+		Cost: 4000
+	RenderSprites:
+		Image: sw1-iran
+	NukePower@salvo:
+		OrderName: R2MountainSalvo
+		IconImage: sw1-iran
+		Icon: icon
+		Cursor: nuke
+		ChargeInterval: 10500
+		Name: ra2-r2swiran-power-name
+		Description: ra2-r2swiran-power-description
+		MissileWeapon: R2MountainSalvoBus
+		MissileImage: atomic
+		MissilePalette: player
+		IsPlayerPalette: true
+		MissileDelay: 25
+		SpawnOffset: 0,0,-1c0
+		FlightDelay: 250
+		DetonationAltitude: 4c0
+		CameraRange: 6c0
+		CameraRemoveDelay: 125
+		DisplayBeacon: true
+		ArrowSequence: arrow
+		CircleRanges: 4c0, 3c0, 2c0, 1c0
+		LaunchSound: snuklaun.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swiran-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swiran-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swiran-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swiran-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2MountainSalvo: 30
+		Labels:
+			R2MountainSalvo: Mountain Salvo
+
+# Turkiye: Hive Storm (forge concept sw-turkey). A storm that stays: for 30 seconds enemy weapons in the zone lose
+# range and accuracy (the jamming wave) while loitering munitions dive on whatever moves there (r2swhive below).
+r2swturkey:
+	Inherits: ^R2StrategicSw2
+	Tooltip:
+		Name: ra2-r2swturkey-name
+	Buildable:
+		Prerequisites: ~faction.turkey, gatech, ~techlevel.unrestricted
+		Description: ra2-r2swturkey-description
+	RenderSprites:
+		Image: sw2-turkey
+	SpawnActorPower@hive:
+		OrderName: R2HiveStorm
+		IconImage: sw2-turkey
+		Icon: icon
+		Cursor: ability
+		BlockedCursor: move-blocked
+		ChargeInterval: 9000
+		Name: ra2-r2swturkey-power-name
+		Description: ra2-r2swturkey-power-description
+		Actor: r2swhive
+		LifeTime: -1
+		DeploySound: ra2|modern-factions/audio/redsea-drone-strike.wav
+		EffectImage: explosion
+		EffectSequence: medium_grey_explosion
+		EffectPalette: effect
+		LaunchSound: snuklaun.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swturkey-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swturkey-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swturkey-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swturkey-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2HiveStorm: 15
+		Labels:
+			R2HiveStorm: Hive Storm
+
+# The Hive Storm over its zone: never seen, never targeted, gone after 30 seconds (KillsSelf). Its munitions start
+# three cells up and dive (LocalOffset); the jamming is a ProximityExternalCondition on enemies in the same radius.
+r2swhive:
+	Interactable:
+	Immobile:
+		OccupiesSpace: false
+	BodyOrientation:
+		QuantizedFacings: 1
+	RevealsShroud:
+		Range: 7c0
+		Type: CenterPosition
+	AttackOmni:
+	Armament:
+		Weapon: R2HiveMunition
+		LocalOffset: 0,0,3c0
+	AutoTarget:
+		InitialStance: AttackAnything
+		ScanRadius: 6
+	AutoTargetPriority@DEFAULT:
+		ValidTargets: Infantry, Vehicle, Water, Defense
+		InvalidTargets: NoAutoTarget
+	AutoTargetPriority@structures:
+		ValidTargets: Structure
+		InvalidTargets: NoAutoTarget
+		Priority: 0
+	ProximityExternalCondition@jam:
+		Condition: r2-hive-jammed
+		Range: 6c0
+		ValidRelationships: Enemy, Neutral
+	WithRangeCircle@storm:
+		Range: 6c0
+		Visible: Always
+		Color: D8A02880
+	KillsSelf:
+		Delay: 750
+		RemoveInstead: true
+
+# Saudi Arabia: Shield Night (forge concept sw-saudi; dossier "Shield Night"). A superweapon that defends: for 60
+# seconds every allied unit and building in a wide circle takes half damage, and Patriot Batteries inside reload twice
+# as fast and reach half as far again. Bots fire it over their most valuable army group in combat
+# (SuperweaponBotModule@shieldnight-*, below), like the EW Shield.
+r2swsaudi:
+	Inherits: ^R2StrategicSw2
+	Tooltip:
+		Name: ra2-r2swsaudi-name
+	Buildable:
+		Prerequisites: ~faction.saudi, gatech, ~techlevel.unrestricted
+		Description: ra2-r2swsaudi-description
+	Valued:
+		Cost: 3000
+	RenderSprites:
+		Image: sw2-saudi
+	GrantExternalConditionPower@shieldnight:
+		OrderName: R2ShieldNight
+		IconImage: sw2-saudi
+		Icon: icon
+		BlockedCursor: move-blocked
+		ChargeInterval: 7500
+		Name: ra2-r2swsaudi-power-name
+		Description: ra2-r2swsaudi-power-description
+		Condition: r2-shield-night
+		Duration: 1500
+		Dimensions: 9, 9
+		Footprint: ___xxx___ _xxxxxxx_ _xxxxxxx_ xxxxxxxxx xxxxxxxxx xxxxxxxxx _xxxxxxx_ _xxxxxxx_ ___xxx___
+		ValidRelationships: Ally
+		OnFireSound: siroon.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swsaudi-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swsaudi-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swsaudi-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swsaudi-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2ShieldNight: 5
+		Labels:
+			R2ShieldNight: Shield Night
+
+# Who Shield Night covers. Inert until a Saudi player grants the condition (ValidRelationships: Ally).
+^R2ShieldNightCover:
+	ExternalCondition@shieldnight:
+		Condition: r2-shield-night
+	DamageMultiplier@shieldnight:
+		Modifier: 50
+		RequiresCondition: r2-shield-night
+	WithColoredOverlay@shieldnight:
+		Color: 3C8CE050
+		RequiresCondition: r2-shield-night
+	TimedConditionBar@shieldnight:
+		Condition: r2-shield-night
+		Color: 5AB4FF
+
+r2sapatriot:
+	ReloadDelayMultiplier@shieldnight:
+		Modifier: 50
+		RequiresCondition: r2-shield-night
+	RangeMultiplier@shieldnight:
+		Modifier: 150
+		RequiresCondition: r2-shield-night
+
+# Israel: Beam Lance (forge concept sw-israel). A laser line, not a blast: drag to choose its direction, and an unseen
+# director in high orbit (r2swbeam) burns a 40-cell line through the target, one strike every few ticks. Infantry and
+# light vehicles on the line die, armour and buildings are scorched, a step off the line is safe.
+r2swisrael:
+	Inherits: ^R2StrategicSw2
+	Tooltip:
+		Name: ra2-r2swisrael-name
+	Buildable:
+		Prerequisites: ~faction.israel, gatech, ~techlevel.unrestricted
+		Description: ra2-r2swisrael-description
+	Valued:
+		Cost: 4000
+	RenderSprites:
+		Image: sw2-israel
+	AirstrikePower@beam:
+		OrderName: R2BeamLance
+		IconImage: sw2-israel
+		Icon: icon
+		ChargeInterval: 9000
+		Name: ra2-r2swisrael-power-name
+		Description: ra2-r2swisrael-power-description
+		UseDirectionalTarget: true
+		UnitType: r2swbeam
+		SquadSize: 1
+		QuantizedFacings: 16
+		Cordon: 2c0
+		CameraActor: camera
+		CameraRemoveDelay: 100
+		DisplayBeacon: true
+		ArrowSequence: arrow
+		LaunchSound: snuklaun.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swisrael-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swisrael-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swisrael-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swisrael-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2BeamLance: 20
+		Labels:
+			R2BeamLance: Beam Lance
+
+# The Beam Lance's director: an unseen, untouchable high flier. AttackBomber fires while the target is within the
+# weapon's 20-cell range, so its strikes draw a 40-cell line along the chosen direction; each strike drops straight
+# down from the director (GravityBomb), not onto the target point.
+r2swbeam:
+	Interactable:
+	RejectsOrders:
+	BodyOrientation:
+		QuantizedFacings: 1
+	Aircraft:
+		CruiseAltitude: 3c0
+		Speed: 180
+		TurnSpeed: 512
+		Repulsable: false
+		IdleBehavior: None
+	AttackBomber:
+	Armament:
+		Weapon: R2BeamLanceStrike
+	RevealsShroud:
+		Range: 3c0
+		Type: CenterPosition
+
+# Tidebreakers (yemen): Strait Fire (forge concept sw-yemen). Closes a strip of water for 40 seconds: anti-ship
+# missiles on every enemy ship in the zone, which is slowed to half speed; light rockets on ground targets, so the
+# power is not wasted on a map without water (r2swstrait below).
+r2swyemen:
+	Inherits: ^R2StrategicSw1
+	Tooltip:
+		Name: ra2-r2swyemen-name
+	Buildable:
+		Prerequisites: ~faction.yemen, natech, ~techlevel.unrestricted
+		Description: ra2-r2swyemen-description
+	Valued:
+		Cost: 3000
+	RenderSprites:
+		Image: sw1-yemen
+	SpawnActorPower@strait:
+		OrderName: R2StraitFire
+		IconImage: sw1-yemen
+		Icon: icon
+		Cursor: ability
+		BlockedCursor: move-blocked
+		ChargeInterval: 7500
+		Name: ra2-r2swyemen-power-name
+		Description: ra2-r2swyemen-power-description
+		Actor: r2swstrait
+		LifeTime: -1
+		DeploySound: ra2|modern-factions/audio/naval-naval-alarm.wav
+		EffectImage: explosion
+		EffectSequence: medium_grey_explosion
+		EffectPalette: effect
+		LaunchSound: snuklaun.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swyemen-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swyemen-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swyemen-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swyemen-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2StraitFire: 15
+		Labels:
+			R2StraitFire: Strait Fire
+
+r2swstrait:
+	Interactable:
+	Immobile:
+		OccupiesSpace: false
+	BodyOrientation:
+		QuantizedFacings: 1
+	RevealsShroud:
+		Range: 8c0
+		Type: CenterPosition
+	AttackOmni:
+	Armament@ships:
+		Weapon: R2StraitAntiShip
+		LocalOffset: 0,0,2c0
+	Armament@shore:
+		Weapon: R2StraitRocket
+		LocalOffset: 0,0,2c0
+	AutoTarget:
+		InitialStance: AttackAnything
+		ScanRadius: 7
+	AutoTargetPriority@ships:
+		ValidTargets: Water
+		InvalidTargets: NoAutoTarget
+		Priority: 10
+	AutoTargetPriority@DEFAULT:
+		ValidTargets: Infantry, Vehicle, Defense
+		InvalidTargets: NoAutoTarget
+	AutoTargetPriority@structures:
+		ValidTargets: Structure
+		InvalidTargets: NoAutoTarget
+		Priority: 0
+	ProximityExternalCondition@strait:
+		Condition: r2-strait-fire
+		Range: 7c0
+		ValidRelationships: Enemy, Neutral
+	WithRangeCircle@strait:
+		Range: 7c0
+		Visible: Always
+		Color: E0603080
+	KillsSelf:
+		Delay: 1000
+		RemoveInstead: true
+
+# Cedar Guard (lebanon): Ridge Barrage (forge concept sw-lebanon). Nothing heavy, everything everywhere: concealed racks
+# carpet a 10x10-cell area with 125 light rockets over ten seconds, the first landing three seconds after the launch.
+r2swlebanon:
+	Inherits: ^R2StrategicSw1
+	Tooltip:
+		Name: ra2-r2swlebanon-name
+	Buildable:
+		Prerequisites: ~faction.lebanon, natech, ~techlevel.unrestricted
+		Description: ra2-r2swlebanon-description
+	RenderSprites:
+		Image: sw1-lebanon
+	WeatherControlSupportPower@ridge:
+		OrderName: R2RidgeBarrage
+		IconImage: sw1-lebanon
+		Icon: icon
+		Cursor: nuke
+		ChargeInterval: 7500
+		Name: ra2-r2swlebanon-power-name
+		Description: ra2-r2swlebanon-power-description
+		Weapon: R2RidgeBarrageRocket
+		Duration: 250
+		HitDelay: 100000
+		ScatterDelay: 2
+		ScatterCount: 1
+		OffsetsX: -5120, 5120
+		OffsetsY: -5120, 5120
+		LaunchSound: ra2|modern-factions/audio/redsea-mobile-launch.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swlebanon-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swlebanon-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swlebanon-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swlebanon-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2RidgeBarrage: 20
+		Labels:
+			R2RidgeBarrage: Ridge Barrage
+
+# Enemy weapons inside a Hive Storm lose range and accuracy, as under the orbital layer's GPS jamming.
+^R2HiveJammable:
+	ExternalCondition@hivejam:
+		Condition: r2-hive-jammed
+	RangeMultiplier@hivejam:
+		Modifier: 60
+		RequiresCondition: r2-hive-jammed
+	InaccuracyMultiplier@hivejam:
+		Modifier: 250
+		RequiresCondition: r2-hive-jammed
+	WithColoredOverlay@hivejam:
+		Color: D8A02850
+		RequiresCondition: r2-hive-jammed
+
+# Ships inside a Strait Fire zone are slowed to half speed.
+^R2StraitFireSlowed:
+	ExternalCondition@straitfire:
+		Condition: r2-strait-fire
+	SpeedMultiplier@straitfire:
+		Modifier: 50
+		RequiresCondition: r2-strait-fire
+	WithColoredOverlay@straitfire:
+		Color: E0603050
+		RequiresCondition: r2-strait-fire
+
+^Infantry:
+	Inherits@shieldnight: ^R2ShieldNightCover
+	Inherits@hivejam: ^R2HiveJammable
+
+^Vehicle:
+	Inherits@shieldnight: ^R2ShieldNightCover
+	Inherits@hivejam: ^R2HiveJammable
+
+^Ship:
+	Inherits@shieldnight: ^R2ShieldNightCover
+	Inherits@hivejam: ^R2HiveJammable
+	Inherits@straitfire: ^R2StraitFireSlowed
+
+^Building:
+	Inherits@shieldnight: ^R2ShieldNightCover
+	Inherits@hivejam: ^R2HiveJammable
+
+# Bots: each builds its faction's strategic building once it has a tech centre (BuildingFractions 1, limit 1) and
+# fires the power through SupportPowerBotModule like the stock superweapons. Shield Night uses a second
+# SuperweaponBotModule per profile, whose protection-field logic picks the most valuable own army group in combat.
+Player:
+	SupportPowerBotModule@normal:
+		Decisions:
+			# The modern factions' own strategic powers (superweapons.yaml). Scored like the stock nuclear missile:
+			# the value of known enemy targets in the power's footprint; never where own units would be hit.
+			r2skylance:
+				OrderName: R2SkyLance
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2mountainsalvo:
+				OrderName: R2MountainSalvo
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2hivestorm:
+				OrderName: R2HiveStorm
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 6c0
+				Consideration@2:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@3:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+			# The beam burns only hostile targets (R2BeamLanceStrike), so it needs no friendly-fire check.
+			r2beamlance:
+				OrderName: R2BeamLance
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+			r2straitfire:
+				OrderName: R2StraitFire
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Water
+					Attractiveness: 2
+					TargetMetric: Value
+					CheckRadius: 7c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2ridgebarrage:
+				OrderName: R2RidgeBarrage
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Infantry, Vehicle, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+	SuperweaponBotModule@shieldnight-normal:
+		RequiresCondition: enable-normal-ai
+		TeleportOrderName: R2ShieldNightHasNoTeleport
+		ShieldOrderName: R2ShieldNight
+		ExcludeTypes: cmin, harv, amcv, smcv
+	DoctrineBaseBuilderBotModule@normal:
+		BuildingFractions:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+		BuildingLimits:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+	SupportPowerBotModule@medium:
+		Decisions:
+			# The modern factions' own strategic powers (superweapons.yaml). Scored like the stock nuclear missile:
+			# the value of known enemy targets in the power's footprint; never where own units would be hit.
+			r2skylance:
+				OrderName: R2SkyLance
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2mountainsalvo:
+				OrderName: R2MountainSalvo
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2hivestorm:
+				OrderName: R2HiveStorm
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 6c0
+				Consideration@2:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@3:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+			# The beam burns only hostile targets (R2BeamLanceStrike), so it needs no friendly-fire check.
+			r2beamlance:
+				OrderName: R2BeamLance
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+			r2straitfire:
+				OrderName: R2StraitFire
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Water
+					Attractiveness: 2
+					TargetMetric: Value
+					CheckRadius: 7c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2ridgebarrage:
+				OrderName: R2RidgeBarrage
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Infantry, Vehicle, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+	SuperweaponBotModule@shieldnight-medium:
+		RequiresCondition: enable-medium-ai
+		TeleportOrderName: R2ShieldNightHasNoTeleport
+		ShieldOrderName: R2ShieldNight
+		ExcludeTypes: cmin, harv, amcv, smcv
+	DoctrineBaseBuilderBotModule@medium:
+		BuildingFractions:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+		BuildingLimits:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+	SupportPowerBotModule@rush:
+		Decisions:
+			# The modern factions' own strategic powers (superweapons.yaml). Scored like the stock nuclear missile:
+			# the value of known enemy targets in the power's footprint; never where own units would be hit.
+			r2skylance:
+				OrderName: R2SkyLance
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2mountainsalvo:
+				OrderName: R2MountainSalvo
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2hivestorm:
+				OrderName: R2HiveStorm
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 6c0
+				Consideration@2:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@3:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+			# The beam burns only hostile targets (R2BeamLanceStrike), so it needs no friendly-fire check.
+			r2beamlance:
+				OrderName: R2BeamLance
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+			r2straitfire:
+				OrderName: R2StraitFire
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Water
+					Attractiveness: 2
+					TargetMetric: Value
+					CheckRadius: 7c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2ridgebarrage:
+				OrderName: R2RidgeBarrage
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Infantry, Vehicle, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+	SuperweaponBotModule@shieldnight-rush:
+		RequiresCondition: enable-rush-ai
+		TeleportOrderName: R2ShieldNightHasNoTeleport
+		ShieldOrderName: R2ShieldNight
+		ExcludeTypes: cmin, harv, amcv, smcv
+	DoctrineBaseBuilderBotModule@rush:
+		BuildingFractions:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+		BuildingLimits:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+	SupportPowerBotModule@turtle:
+		Decisions:
+			# The modern factions' own strategic powers (superweapons.yaml). Scored like the stock nuclear missile:
+			# the value of known enemy targets in the power's footprint; never where own units would be hit.
+			r2skylance:
+				OrderName: R2SkyLance
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2mountainsalvo:
+				OrderName: R2MountainSalvo
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2hivestorm:
+				OrderName: R2HiveStorm
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 6c0
+				Consideration@2:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@3:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+			# The beam burns only hostile targets (R2BeamLanceStrike), so it needs no friendly-fire check.
+			r2beamlance:
+				OrderName: R2BeamLance
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+			r2straitfire:
+				OrderName: R2StraitFire
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Water
+					Attractiveness: 2
+					TargetMetric: Value
+					CheckRadius: 7c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2ridgebarrage:
+				OrderName: R2RidgeBarrage
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Infantry, Vehicle, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+	SuperweaponBotModule@shieldnight-turtle:
+		RequiresCondition: enable-turtle-ai
+		TeleportOrderName: R2ShieldNightHasNoTeleport
+		ShieldOrderName: R2ShieldNight
+		ExcludeTypes: cmin, harv, amcv, smcv
+	DoctrineBaseBuilderBotModule@turtle:
+		BuildingFractions:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+		BuildingLimits:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+	SupportPowerBotModule@naval:
+		Decisions:
+			# The modern factions' own strategic powers (superweapons.yaml). Scored like the stock nuclear missile:
+			# the value of known enemy targets in the power's footprint; never where own units would be hit.
+			r2skylance:
+				OrderName: R2SkyLance
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2mountainsalvo:
+				OrderName: R2MountainSalvo
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2hivestorm:
+				OrderName: R2HiveStorm
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 6c0
+				Consideration@2:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@3:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+			# The beam burns only hostile targets (R2BeamLanceStrike), so it needs no friendly-fire check.
+			r2beamlance:
+				OrderName: R2BeamLance
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+			r2straitfire:
+				OrderName: R2StraitFire
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Water
+					Attractiveness: 2
+					TargetMetric: Value
+					CheckRadius: 7c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 7c0
+			r2ridgebarrage:
+				OrderName: R2RidgeBarrage
+				MinimumAttractiveness: 3000
+				Consideration@1:
+					Against: Enemy
+					Types: Infantry, Vehicle, Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 7c0
+	SuperweaponBotModule@shieldnight-naval:
+		RequiresCondition: enable-naval-ai
+		TeleportOrderName: R2ShieldNightHasNoTeleport
+		ShieldOrderName: R2ShieldNight
+		ExcludeTypes: cmin, harv, amcv, smcv
+	DoctrineBaseBuilderBotModule@naval:
+		BuildingFractions:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1
+		BuildingLimits:
+			r2swchina: 1
+			r2swiran: 1
+			r2swturkey: 1
+			r2swsaudi: 1
+			r2swisrael: 1
+			r2swyemen: 1
+			r2swlebanon: 1

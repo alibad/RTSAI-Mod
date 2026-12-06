@@ -1,0 +1,361 @@
+# Weapons of the modern factions' strategic powers (superweapons.yaml). All conventional: no fallout, no radiation.
+# The munition sprite is the shared ^Missile image every modern faction's missiles use.
+
+# Sky Lance: the carrier opens three cells up; one glide vehicle on the aim point and five more within two cells of
+# it (a diamond), so the heavy hits land together.
+R2SkyLanceBus:
+	ValidTargets: Ground, Water, Air
+	Warhead@1Cluster: FireCluster
+		Weapon: R2SkyLanceGlider
+		RandomClusterCount: 5
+		Dimensions: 5,5
+		Footprint: __x__ _xxx_ xxXxx _xxx_ __x__
+		ValidTargets: Ground, Water, Air
+
+# The glide vehicles and the salvo's munitions are straight-line projectiles from the burst point, so every one lands
+# on its cluster cell (a homing missile released above its own target can burst in the air).
+R2SkyLanceGlider:
+	Range: 8c0
+	ValidTargets: Ground, Water
+	Report: snuklaun.wav
+	Projectile: Bullet
+		Speed: 300
+		Blockable: false
+		Image: DRAGON
+		Palette: ra
+		Shadow: true
+		ContrailLength: 10
+		ContrailStartWidth: 24
+		ContrailStartColor: FFE0C0
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 600
+		Falloff: 100, 50, 15, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 80
+			Flak: 80
+			Plate: 80
+			Light: 100
+			Medium: 100
+			Heavy: 100
+			Wood: 100
+			Steel: 90
+			Concrete: 80
+			Drone: 100
+			Rocket: 100
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: large_explosion
+		ImpactSounds: snukexpl.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: huge_watersplash
+		ImpactSounds: gexpwala.wav
+		ValidTargets: Water
+	Warhead@4Smu: LeaveSmudge
+		SmudgeType: MediumCrater
+	Warhead@5Shake: ShakeScreen
+		Duration: 8
+		Intensity: 2
+		Multiplier: 1,1
+
+# Mountain Salvo: twelve missiles at once on a 7x7 circle, then eight one-way drones two seconds later on 9x9.
+R2MountainSalvoBus:
+	ValidTargets: Ground, Water, Air
+	Warhead@1Missiles: FireCluster
+		Weapon: R2MountainSalvoMissile
+		RandomClusterCount: 12
+		Dimensions: 7,7
+		Footprint: __xxx__ _xxxxx_ xxxxxxx xxxxxxx xxxxxxx _xxxxx_ __xxx__
+		ValidTargets: Ground, Water, Air
+	Warhead@2Drones: FireCluster
+		Weapon: R2MountainSalvoDrone
+		RandomClusterCount: 8
+		Dimensions: 9,9
+		Footprint: ___xxx___ _xxxxxxx_ _xxxxxxx_ xxxxxxxxx xxxxxxxxx xxxxxxxxx _xxxxxxx_ _xxxxxxx_ ___xxx___
+		Delay: 50
+		ValidTargets: Ground, Water, Air
+
+R2MountainSalvoMissile:
+	Range: 10c0
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-mobile-launch.wav
+	Projectile: Bullet
+		Speed: 300
+		Blockable: false
+		Image: DRAGON
+		Palette: ra
+		Shadow: true
+		ContrailLength: 8
+		ContrailStartWidth: 24
+	Warhead@1Dam: SpreadDamage
+		Spread: 1c0
+		Damage: 300
+		Falloff: 100, 50, 20, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 60
+			Flak: 60
+			Plate: 60
+			Light: 90
+			Medium: 80
+			Heavy: 70
+			Wood: 100
+			Steel: 80
+			Concrete: 70
+			Drone: 100
+			Rocket: 100
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: large_grey_explosion
+		ImpactSounds: snukexpl.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: large_watersplash
+		ImpactSounds: gexpwala.wav
+		ValidTargets: Water
+	Warhead@4Smu: LeaveSmudge
+		SmudgeType: MediumCrater
+
+R2MountainSalvoDrone:
+	Range: 10c0
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-drone-strike.wav
+	Projectile: Bullet
+		Speed: 160
+		Blockable: false
+		Image: DRAGON
+		Palette: ra
+		Shadow: true
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 160
+		Falloff: 100, 50, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 40
+			Flak: 40
+			Plate: 40
+			Light: 110
+			Medium: 100
+			Heavy: 100
+			Wood: 80
+			Steel: 70
+			Concrete: 50
+			Drone: 100
+			Rocket: 100
+		DamageTypes: ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: small_watersplash
+		ImpactSounds: gexpwasa.wav
+		ValidTargets: Water
+
+# Hive Storm: a loitering munition dives from the storm (r2swhive's LocalOffset) on a unit inside it.
+R2HiveMunition:
+	Inherits: ^Missile
+	Range: 6c0
+	ReloadDelay: 36
+	Burst: 2
+	BurstDelays: 10
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-drone-strike.wav
+	Projectile: Missile
+		Speed: 260
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+		CruiseAltitude: 1c0
+		VerticalRateOfTurn: 320
+		HorizontalRateOfTurn: 320
+		RangeLimit: 12c0
+		ContrailLength: 0
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 110
+		Falloff: 100, 50, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 80
+			Flak: 80
+			Plate: 80
+			Light: 110
+			Medium: 100
+			Heavy: 85
+			Wood: 60
+			Steel: 60
+			Concrete: 40
+			Drone: 100
+			Rocket: 100
+		DamageTypes: ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: small_watersplash
+		ImpactSounds: gexpwasa.wav
+		ValidTargets: Water
+
+# Beam Lance: one strike every four ticks, dropped straight down from the director; the bolt sprite is the beam.
+R2BeamLanceStrike:
+	ReloadDelay: 4
+	Range: 20c0
+	ValidTargets: Ground, Water
+	Projectile: GravityBomb
+		Velocity: 0, 0, -600
+		Acceleration: 0, 0, -200
+	Warhead@1Dam: SpreadDamage
+		Spread: 1c0
+		Damage: 90
+		Falloff: 100, 60, 25, 0
+		ValidTargets: Ground, Water
+		# Fire control: the beam burns only hostile targets along its ~39-cell line.
+		ValidRelationships: Enemy
+		Versus:
+			None: 120
+			Flak: 110
+			Plate: 100
+			Light: 100
+			Medium: 80
+			Heavy: 60
+			Wood: 60
+			Steel: 50
+			Concrete: 30
+			Drone: 150
+			Rocket: 100
+		DamageTypes: Prone100Percent, TriggerProne, FireDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: weatherbolt1, weatherbolt2, weatherbolt3
+		ImpactSounds: bpriat1a.wav
+		ValidTargets: Ground, Water
+	Warhead@3Eff: CreateEffect
+		Explosions: weatherboltexplosion
+		ValidTargets: Ground, Water
+	Warhead@4Smu: LeaveSmudge
+		SmudgeType: SmallScorch
+
+# Strait Fire: anti-ship missiles for ships, light rockets for anything on land.
+R2StraitAntiShip:
+	Inherits: ^Missile
+	Range: 7c0
+	ReloadDelay: 75
+	Burst: 2
+	BurstDelays: 12
+	ValidTargets: Water
+	Report: ra2|modern-factions/audio/naval-missile-launch.wav
+	Projectile: Missile
+		Speed: 300
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+		CruiseAltitude: 0c512
+		VerticalRateOfTurn: 320
+		HorizontalRateOfTurn: 320
+		RangeLimit: 12c0
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 180
+		Falloff: 100, 50, 0
+		ValidTargets: Water
+		Versus:
+			None: 60
+			Flak: 60
+			Plate: 60
+			Light: 100
+			Medium: 100
+			Heavy: 100
+			Wood: 100
+			Steel: 100
+			Concrete: 80
+			Drone: 100
+			Rocket: 100
+		DamageTypes: ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: large_watersplash
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Water
+	Warhead@3Eff: CreateEffect
+		Explosions: medium_clsn
+		ValidTargets: Water
+
+R2StraitRocket:
+	Inherits: ^Missile
+	Range: 7c0
+	ReloadDelay: 40
+	Burst: 3
+	BurstDelays: 5
+	ValidTargets: Ground
+	Report: ra2|modern-factions/audio/redsea-rpg-launch.wav
+	Projectile: Missile
+		Speed: 320
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+		CruiseAltitude: 0c512
+		VerticalRateOfTurn: 320
+		HorizontalRateOfTurn: 320
+		RangeLimit: 12c0
+		Inaccuracy: 768
+		ContrailLength: 0
+	Warhead@1Dam: SpreadDamage
+		Spread: 768
+		Damage: 50
+		Falloff: 100, 50, 0
+		ValidTargets: Ground
+		Versus:
+			None: 100
+			Flak: 100
+			Plate: 90
+			Light: 90
+			Medium: 70
+			Heavy: 50
+			Wood: 70
+			Steel: 50
+			Concrete: 30
+			Drone: 100
+			Rocket: 100
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: small_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground
+
+# Ridge Barrage: one light rocket per impact; damage and blast land three seconds after each impact point is picked,
+# so the first rockets arrive three seconds after the launch and units can still move out.
+R2RidgeBarrageRocket:
+	ValidTargets: Ground, Water
+	Projectile: InstantHit
+		Blockable: false
+	Warhead@1Dam: SpreadDamage
+		Delay: 75
+		Spread: 1c0
+		Damage: 50
+		Falloff: 100, 50, 25, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 100
+			Flak: 100
+			Plate: 90
+			Light: 90
+			Medium: 70
+			Heavy: 50
+			Wood: 80
+			Steel: 60
+			Concrete: 30
+			Drone: 100
+			Rocket: 100
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Delay: 75
+		Explosions: small_grey_explosion, medium_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground
+	Warhead@3EffWater: CreateEffect
+		Delay: 75
+		Explosions: small_watersplash
+		ValidTargets: Water
+	Warhead@4Smu: LeaveSmudge
+		Delay: 75
+		SmudgeType: SmallCrater

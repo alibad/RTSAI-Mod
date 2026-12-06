@@ -1,0 +1,15 @@
+# Orchid Shield voice sets. First pass: the English lines of an existing Swarm voice family (the Cedar Guard's
+# infantry, vehicle, drone and boat crews: "We're ready", "Target in range. Firing", "Drone ready", "Boat ready"), so
+# the faction speaks English in both voice-language settings. Replace with bespoke Orchid Shield lines when they are
+# recorded.
+R2OrchidinfantryVoice:
+	Inherits: R2LebanoninfantryVoice__en
+
+R2OrchidvehicleVoice:
+	Inherits: R2LebanonvehicleVoice__en
+
+R2OrchiddroneVoice:
+	Inherits: R2LebanondroneVoice__en
+
+R2OrchidnavalVoice:
+	Inherits: R2LebanonnavalVoice__en

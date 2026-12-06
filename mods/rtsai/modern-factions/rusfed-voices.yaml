@@ -1,0 +1,18 @@
+# Russian Federation voice sets until the faction has its own voice pack: English crews of its Steel family, with no
+# national words (Iran's English infantry, vehicle and drone lines: patient, cheap, many, home-built; China's English
+# air and naval lines). Always English: the sets have no __faction/__en variants (voice-language.yaml), so no other
+# nation's language plays for this army. Lines: docs/voice-scripts/iran.json and china.json.
+R2RusfedinfantryVoice:
+	Inherits: R2IraninfantryVoice__en
+
+R2RusfedvehicleVoice:
+	Inherits: R2IranvehicleVoice__en
+
+R2RusfeddroneVoice:
+	Inherits: R2IrandroneVoice__en
+
+R2RusfedairVoice:
+	Inherits: R2ChinaairVoice__en
+
+R2RusfednavalVoice:
+	Inherits: R2ChinanavalVoice__en

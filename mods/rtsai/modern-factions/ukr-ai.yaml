@@ -1,0 +1,77 @@
+# Ukraine bots: the Swarm tree's lists (turkey-ai.yaml, turkey.yaml) plus the signature units. A bot builds only
+# what its faction can, so Turkiye's units in those lists are Ukraine's tree here. Bots do not hide Spiderweb
+# Trucks (ukr-strategic.yaml); they fire the Spiderweb at a chosen target instead.
+Player:
+	DoctrineUnitBuilderBotModule@normal:
+		UnitsToBuild:
+			r2ukfpv: 30
+			r2ukhornet: 10
+			r2ukmule: 6
+			r2ukseadrone: 6
+		UnitLimits:
+			r2ukfpv: 6
+			r2ukhornet: 4
+			r2ukmule: 2
+			r2ukseadrone: 6
+	DoctrineUnitBuilderBotModule@medium:
+		UnitsToBuild:
+			r2ukfpv: 30
+			r2ukhornet: 10
+			r2ukmule: 6
+			r2ukseadrone: 6
+		UnitLimits:
+			r2ukfpv: 6
+			r2ukhornet: 4
+			r2ukmule: 2
+			r2ukseadrone: 6
+	DoctrineUnitBuilderBotModule@rush:
+		UnitsToBuild:
+			r2ukfpv: 35
+			r2ukhornet: 8
+			r2ukmule: 4
+			r2ukseadrone: 4
+		UnitLimits:
+			r2ukfpv: 6
+			r2ukhornet: 4
+			r2ukmule: 2
+			r2ukseadrone: 6
+	DoctrineUnitBuilderBotModule@turtle:
+		UnitsToBuild:
+			r2ukfpv: 25
+			r2ukhornet: 12
+			r2ukmule: 8
+			r2ukseadrone: 6
+		UnitLimits:
+			r2ukfpv: 6
+			r2ukhornet: 4
+			r2ukmule: 2
+			r2ukseadrone: 6
+	DoctrineUnitBuilderBotModule@naval:
+		UnitsToBuild:
+			r2ukfpv: 25
+			r2ukhornet: 10
+			r2ukmule: 6
+			r2ukseadrone: 20
+		UnitLimits:
+			r2ukfpv: 6
+			r2ukhornet: 4
+			r2ukmule: 2
+			r2ukseadrone: 6
+	# Garage swarm (doctrines.yaml explains the fields): FPV Garage Teams and anti-armor infantry lead, interceptor
+	# drones answer enemy drones and aircraft, Mules keep the line supplied, armor stays light. Squads run larger
+	# because the units are cheap.
+	BotDoctrine@ukr:
+		Factions: ukr
+		Doctrine: garage-swarm
+		AirDefenseShare: 40
+		InitialBuildOrder: gapowr, garefn, gapile, gaweap, garefn
+		SquadSizeModifier: 115
+		RoleShareModifiers:
+			drone-swarm: 150
+			line-infantry: 120
+			anti-armor: 130
+			anti-air: 40
+			support: 70
+			main-battle-tank: 80
+			transport: 60
+			strike-aircraft: 60

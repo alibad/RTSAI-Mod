@@ -1,0 +1,279 @@
+# Ukraine's strategic power, the Spiderweb (superweapons.yaml model), and its hidden launcher trucks. Loaded only
+# where superweapons.yaml is (rtsai, rtsai-topdown and the generated classic manifest).
+
+# Turkiye keeps its own strategic power: Ukraine receives faction.turkey for the tree (ukr.yaml).
+r2swturkey:
+	Buildable:
+		Prerequisites: ~faction.turkey, ~!faction.ukr, gatech, ~techlevel.unrestricted
+
+# Spiderweb (dossier: hidden launchers wake across the map and release drones). Two halves:
+# - the power opens a 20-second drone strike over the target zone (r2ukweb), like a launcher nobody saw arrive;
+# - for those same 20 seconds every Spiderweb Truck Ukraine has hidden anywhere on the map wakes up (the zone actor
+#   provides the r2-spiderweb-awake prerequisite), uncloaks and releases its drones at whatever military target is in
+#   range, then is spent and gone.
+# So the power hits one chosen point, and as many others as the player has prepared. With the orbital layer on it
+# raises escalation by 10 (no missile, no satellite: a drone strike). The building reuses the Swarm family's battery
+# sprite, the Cedar Guard's Ridge Battery (sw1-lebanon), because the Turkiye kit's two superweapon sprites are both
+# taken (Strategic Uplink, Hive Storm); replace it with bespoke art.
+r2swukr:
+	Inherits: ^R2StrategicSw1
+	Tooltip:
+		Name: ra2-r2swukr-name
+	Buildable:
+		Prerequisites: ~faction.ukr, gatech, ~techlevel.unrestricted
+		Description: ra2-r2swukr-description
+	RenderSprites:
+		Image: sw1-lebanon
+	# The Spiderweb Truck's prerequisite.
+	ProvidesPrerequisite@relay:
+	SpawnActorPower@spiderweb:
+		OrderName: R2Spiderweb
+		IconImage: sw1-lebanon
+		Icon: icon
+		Cursor: ability
+		BlockedCursor: move-blocked
+		ChargeInterval: 9000
+		Name: ra2-r2swukr-power-name
+		Description: ra2-r2swukr-power-description
+		Actor: r2ukweb
+		LifeTime: -1
+		DeploySound: ra2|modern-factions/audio/redsea-drone-strike.wav
+		EffectImage: explosion
+		EffectSequence: medium_grey_explosion
+		EffectPalette: effect
+		LaunchSound: snuklaun.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swukr-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swukr-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swukr-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swukr-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2Spiderweb: 10
+		Labels:
+			R2Spiderweb: Spiderweb
+
+# The Spiderweb over its zone: never seen, never targeted, gone after 20 seconds (KillsSelf). Its drones start two
+# cells up and dive on military targets (vehicles, ships, defenses, buildings); while it exists every hidden truck wakes.
+r2ukweb:
+	Interactable:
+	Immobile:
+		OccupiesSpace: false
+	BodyOrientation:
+		QuantizedFacings: 1
+	RevealsShroud:
+		Range: 6c0
+		Type: CenterPosition
+	AttackOmni:
+	Armament:
+		Weapon: R2UkWebDrone
+		LocalOffset: 0,0,2c0
+	AutoTarget:
+		InitialStance: AttackAnything
+		ScanRadius: 6
+	AutoTargetPriority@DEFAULT:
+		ValidTargets: Vehicle, Water, Defense, Structure
+		InvalidTargets: NoAutoTarget
+	ProvidesPrerequisite@wake:
+		Prerequisite: r2-spiderweb-awake
+	WithRangeCircle@web:
+		Range: 6c0
+		Visible: Always
+		Color: F2C23080
+	KillsSelf:
+		Delay: 500
+		RemoveInstead: true
+
+# ------------------------------------------------------------------------------------------- Spiderweb Truck
+# A launcher truck that looks like nothing: cloaked from the moment it leaves the factory, even while it drives
+# (cloak detectors still see it), unarmed until the Spiderweb fires. Then it uncloaks, releases its drones at
+# military targets within 8 cells for 20 seconds and is spent. Up to six at a time; needs the Spiderweb Relay.
+# Art: the Tidebreakers' SSM Truck (r2ymlr), whose erector shows empty while it reloads.
+r2ukcache:
+	Inherits: ^R2ModernVehicle
+	StrategicRole:
+		Domain: ground
+		Roles: support
+	Tooltip:
+		Name: ra2-r2ukcache-name
+	Buildable:
+		BuildPaletteOrder: 90
+		Prerequisites: ~faction.ukr, gaweap, r2swukr
+		BuildLimit: 6
+		Description: ra2-r2ukcache-description
+	Valued:
+		Cost: 600
+	Health:
+		HP: 150
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 95
+		Locomotor: wheeled
+	-Turreted:
+	-AttackTurreted:
+	AttackOmni:
+		Voice: Attack
+		PauseOnCondition: !r2-uk-awake
+	Armament:
+		Weapon: R2UkWebDrone
+		LocalOffset: 168,0,1163
+		ReloadingCondition: reloading
+		PauseOnCondition: !r2-uk-awake
+	GrantConditionOnPrerequisite@wake:
+		Condition: r2-uk-awake
+		Prerequisites: r2-spiderweb-awake
+	Cloak:
+		InitialDelay: 0
+		CloakDelay: 50
+		UncloakOn: Attack, Damage
+		DetectionTypes: Cloak
+		IsPlayerPalette: true
+		RequiresCondition: !r2-uk-awake
+	KillsSelf@spent:
+		RequiresCondition: r2-uk-awake
+		Delay: 480
+		RemoveInstead: true
+	WithTextDecoration@dormant:
+		Text: HIDDEN
+		Position: Top
+		Margin: 0, -14
+		Color: F2C230
+		RequiresSelection: true
+		RequiresCondition: !r2-uk-awake
+	RevealsShroud:
+		Range: 6c0
+	RTSAIVoiced:
+		VoiceSet: R2UkrvehicleVoice
+	-RenderVoxels:
+	RenderSprites:
+		Image: r2ymlr
+		PlayerPalette: r2prerender-yemenplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+		RequiresCondition: !reloading
+	WithFacingSpriteBody@empty:
+		Name: empty
+		Sequence: empty
+		RequiresCondition: reloading
+
+# Bots build the Spiderweb Relay with a tech centre and fire the power. They do not hide launcher trucks.
+Player:
+	DoctrineBaseBuilderBotModule@normal:
+		BuildingFractions:
+			r2swukr: 1
+		BuildingLimits:
+			r2swukr: 1
+	DoctrineBaseBuilderBotModule@medium:
+		BuildingFractions:
+			r2swukr: 1
+		BuildingLimits:
+			r2swukr: 1
+	DoctrineBaseBuilderBotModule@rush:
+		BuildingFractions:
+			r2swukr: 1
+		BuildingLimits:
+			r2swukr: 1
+	DoctrineBaseBuilderBotModule@turtle:
+		BuildingFractions:
+			r2swukr: 1
+		BuildingLimits:
+			r2swukr: 1
+	DoctrineBaseBuilderBotModule@naval:
+		BuildingFractions:
+			r2swukr: 1
+		BuildingLimits:
+			r2swukr: 1
+	SupportPowerBotModule@normal:
+		Decisions:
+			r2spiderweb:
+				OrderName: R2Spiderweb
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@medium:
+		Decisions:
+			r2spiderweb:
+				OrderName: R2Spiderweb
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@rush:
+		Decisions:
+			r2spiderweb:
+				OrderName: R2Spiderweb
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@turtle:
+		Decisions:
+			r2spiderweb:
+				OrderName: R2Spiderweb
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@naval:
+		Decisions:
+			r2spiderweb:
+				OrderName: R2Spiderweb
+				MinimumAttractiveness: 2500
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle, Water
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+				Consideration@2:
+					Against: Ally
+					Types: Ground, Water
+					Attractiveness: -2
+					TargetMetric: Value
+					CheckRadius: 4c0

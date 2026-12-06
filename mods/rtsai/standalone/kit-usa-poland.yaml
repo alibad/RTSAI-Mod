@@ -1,0 +1,215 @@
+# The base kit for the United States and Poland (Sky family, 6 Dec 2026). Standalone only, like base-kit.yaml
+# (tools/standalone-kit-rules.py), which paints the kit for the seven original modern factions: the kit has no
+# United States or Poland painting yet, so they reuse the pairing the classic countries already use
+# (campaigns/countries.yaml: america takes the Saudi Arabia painting, england the Turkiye one).
+# Replace with bespoke paintings when the kit has them.
+
+gacnst:
+	RenderSprites:
+		FactionImages:
+			usa: cnst-saudi
+			poland: cnst-turkey
+
+nacnst:
+	RenderSprites:
+		FactionImages:
+			usa: cnst-saudi
+			poland: cnst-turkey
+
+gapowr:
+	RenderSprites:
+		FactionImages:
+			usa: powr-saudi
+			poland: powr-turkey
+
+napowr:
+	RenderSprites:
+		FactionImages:
+			usa: powr-saudi
+			poland: powr-turkey
+
+garefn:
+	RenderSprites:
+		FactionImages:
+			usa: refn-saudi
+			poland: refn-turkey
+
+narefn:
+	RenderSprites:
+		FactionImages:
+			usa: refn-saudi
+			poland: refn-turkey
+
+gapile:
+	RenderSprites:
+		FactionImages:
+			usa: barr-saudi
+			poland: barr-turkey
+
+nahand:
+	RenderSprites:
+		FactionImages:
+			usa: barr-saudi
+			poland: barr-turkey
+
+gaweap:
+	RenderSprites:
+		FactionImages:
+			usa: weap-saudi
+			poland: weap-turkey
+
+naweap:
+	RenderSprites:
+		FactionImages:
+			usa: weap-saudi
+			poland: weap-turkey
+
+naradr:
+	RenderSprites:
+		FactionImages:
+			usa: radr-saudi
+			poland: radr-turkey
+
+gaairc:
+	RenderSprites:
+		FactionImages:
+			usa: airf-saudi
+			poland: airf-turkey
+
+gayard:
+	RenderSprites:
+		FactionImages:
+			usa: yard-saudi
+			poland: yard-turkey
+
+nayard:
+	RenderSprites:
+		FactionImages:
+			usa: yard-saudi
+			poland: yard-turkey
+
+gadept:
+	RenderSprites:
+		FactionImages:
+			usa: dept-saudi
+			poland: dept-turkey
+
+nadept:
+	RenderSprites:
+		FactionImages:
+			usa: dept-saudi
+			poland: dept-turkey
+
+gatech:
+	RenderSprites:
+		FactionImages:
+			usa: tech-saudi
+			poland: tech-turkey
+
+natech:
+	RenderSprites:
+		FactionImages:
+			usa: tech-saudi
+			poland: tech-turkey
+
+gacsph:
+	RenderSprites:
+		FactionImages:
+			usa: sw1-saudi
+			poland: sw1-turkey
+
+nairon:
+	RenderSprites:
+		FactionImages:
+			usa: sw2-saudi
+			poland: sw2-turkey
+
+gawall:
+	RenderSprites:
+		FactionImages:
+			usa: wall-saudi
+			poland: wall-turkey
+
+nawall:
+	RenderSprites:
+		FactionImages:
+			usa: wall-saudi
+			poland: wall-turkey
+
+nanrct:
+	RenderSprites:
+		FactionImages:
+			usa: hpwr-saudi
+			poland: hpwr-turkey
+
+amcv:
+	RenderSprites:
+		FactionImages:
+			usa: unit-mcv-saudi
+			poland: unit-mcv-turkey
+
+smcv:
+	RenderSprites:
+		FactionImages:
+			usa: unit-mcv-saudi
+			poland: unit-mcv-turkey
+
+cmin:
+	RenderSprites:
+		FactionImages:
+			usa: unit-harv-saudi
+			poland: unit-harv-turkey
+
+harv:
+	RenderSprites:
+		FactionImages:
+			usa: unit-harv-saudi
+			poland: unit-harv-turkey
+
+htk:
+	RenderSprites:
+		FactionImages:
+			usa: unit-htk-saudi
+			poland: unit-htk-turkey
+
+sapc:
+	RenderSprites:
+		FactionImages:
+			usa: unit-sapc-saudi
+			poland: unit-sapc-turkey
+
+lcrf:
+	RenderSprites:
+		FactionImages:
+			usa: unit-lcrf-saudi
+			poland: unit-lcrf-turkey
+
+spy:
+	RenderSprites:
+		FactionImages:
+			usa: unit-spy-saudi
+			poland: unit-spy-turkey
+
+dog:
+	RenderSprites:
+		FactionImages:
+			usa: unit-dog-saudi
+			poland: unit-dog-turkey
+
+engineer:
+	RenderSprites:
+		FactionImages:
+			usa: unit-engineer-saudi
+			poland: unit-engineer-turkey
+
+r2kunlun:
+	RenderSprites:
+		FactionImages:
+			usa: r2kunlun
+			poland: r2kunlun
+
+gapurifier:
+	RenderSprites:
+		FactionImages:
+			usa: purifier-saudi
+			poland: purifier-turkey

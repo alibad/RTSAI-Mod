@@ -1,0 +1,18 @@
+# Ukraine voice sets until the faction has its own voice pack: English crews of its Swarm family (Lebanon's English
+# lines: stubborn, patient, welded-it-myself, drones built at home), with no national words except one "yalla" in the
+# FPV pilot's set. Always English: the sets have no __faction/__en variants (voice-language.yaml), so no other
+# nation's language plays for this army. Lines: docs/voice-scripts/lebanon.json.
+R2UkrinfantryVoice:
+	Inherits: R2LebanoninfantryVoice__en
+
+R2UkrvehicleVoice:
+	Inherits: R2LebanonvehicleVoice__en
+
+R2UkrdroneVoice:
+	Inherits: R2LebanondroneVoice__en
+
+R2UkrfpvVoice:
+	Inherits: R2LebanonfpvVoice__en
+
+R2UkrnavalVoice:
+	Inherits: R2LebanonnavalVoice__en

@@ -1,0 +1,298 @@
+# Orchid Shield signature units and the Hellscape. Everything else is the Coalition tree.
+# Art is reused from approved units until bespoke art is commissioned (each actor names its source below); the
+# generated drafts never enter git (AGENTS.md).
+
+# ---------------------------------------------------------------------------------------------------- Reservist
+# Every islander trains for the shore: cheap, quick to muster (half the build time of a rifleman) and weaker in the
+# open. Reservists hold ground: standing still they take 20% less damage. Art: Türkiye's Mechanized Rifleman
+# (r2trrifle).
+r2orreserve:
+	Inherits: ^Infantry
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Inherits@MC: ^MindControllable
+	Inherits@screen: ^R2Protected
+	Tooltip:
+		Name: ra2-r2orreserve-name
+	Buildable:
+		Queue: Infantry
+		Prerequisites: ~faction.orchid, gapile
+		BuildPaletteOrder: 5
+		BuildDurationModifier: 50
+		Description: ra2-r2orreserve-description
+	Valued:
+		Cost: 120
+	Health:
+		HP: 100
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+	Selectable:
+		Bounds: 600, 1500, 0, -530
+	RevealsShroud:
+		Range: 5c0
+	AttackFrontal:
+		Voice: Attack
+		FacingTolerance: 32
+	Armament:
+		Weapon: R2OrchidReservistRifle
+	FirepowerMultiplier@ELITEARMS:
+		RequiresCondition: rank-elite
+		Modifier: 140
+	ProducibleWithLevel:
+		Prerequisites: barracks.infiltrated
+	GrantConditionOnMovement@holdground:
+		Condition: orchid-moving
+	DamageMultiplier@holdground:
+		Modifier: 80
+		RequiresCondition: !orchid-moving
+	# The rifleman art has no melt, control or arc frames (die4-die6): those deaths play the ordinary falls.
+	-WithDeathAnimation@effect:
+	WithDeathAnimation@normal:
+		DeathTypes:
+			ExplosionDeath: 1
+			BulletDeath: 2
+			RadiationDeath: 1
+			PsychicDeath: 2
+			ElectroDeath: 1
+		DeathSequencePalette: r2trrifle-glb-player
+		DeathPaletteIsPlayerPalette: true
+	RenderSprites:
+		Image: r2trrifle
+		PlayerPalette: r2trrifle-glb-player
+	TakeCover:
+		ProneSequencePrefix: prone-
+
+# ---------------------------------------------------------------------------------------------------- Quill
+# Shoot and scoot: a road-mobile anti-ship launcher that hides while it stands still. Two sea-skimming missiles reach
+# 14 cells against ships; a single land-attack missile reaches 10. Firing, moving or taking damage reveals it for a
+# few seconds. Weak up close (minimum range 3 cells) and lightly armored. Art: Iran's Shore SSM launcher (r2coast).
+r2orquill:
+	Inherits: ^R2ModernVehicle
+	Inherits@doctrine: ^R2Protected
+	-RenderVoxels:
+	Tooltip:
+		Name: ra2-r2orquill-name
+	Buildable:
+		BuildPaletteOrder: 62
+		Prerequisites: ~faction.orchid, gaweap, radar
+		Description: ra2-r2orquill-description
+	Valued:
+		Cost: 1100
+	Health:
+		HP: 200
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 95
+		Locomotor: wheeled
+	Armament:
+		Weapon: R2OrchidQuillSSM
+		LocalOffset: 244,151,1220, 244,-151,1220
+	Armament@land:
+		Name: secondary
+		Weapon: R2OrchidQuillStrike
+		LocalOffset: 244,151,1220, 244,-151,1220
+	Cloak:
+		InitialDelay: 75
+		CloakDelay: 125
+		UncloakOn: Attack, Move, Damage
+		DetectionTypes: Cloak
+		IsPlayerPalette: true
+	WithRangeCircle:
+		Range: 14c0
+	RenderSprites:
+		Image: r2coast
+		PlayerPalette: r2prerender-iranplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+	Turreted:
+		Offset: -322,0,0
+	WithSpriteTurret:
+
+# ---------------------------------------------------------------------------------------------------- Firefly
+# Many cheap things beat one expensive thing: a small one-way drone, built fast and spent in swarms. Fireflies within
+# 3 cells of each other link up: with two others nearby each hits 25% harder, with four or more 50% harder. Fragile;
+# flak and fighters swat them. Art: Iran's loitering drone (r2loiter).
+r2orfirefly:
+	Inherits: ^R2ModernDrone
+	-RenderVoxels:
+	Tooltip:
+		Name: ra2-r2orfirefly-name
+	Buildable:
+		Prerequisites: ~faction.orchid, gaweap, radar
+		BuildPaletteOrder: 86
+		BuildDurationModifier: 60
+		Description: ra2-r2orfirefly-description
+	Valued:
+		Cost: 250
+	Health:
+		HP: 45
+	Aircraft:
+		Speed: 200
+		CruiseAltitude: 1536
+	Armament:
+		Weapon: R2OrchidFireflyCharge
+		LocalOffset: -18,2,67
+	RevealsShroud:
+		Range: 7c0
+	GrantConditionOnAttack:
+		Condition: expended
+	KillsSelf:
+		RequiresCondition: expended
+		RemoveInstead: true
+	ProximityExternalCondition@swarm:
+		Condition: r2-orchid-swarm
+		Range: 3c0
+	ExternalCondition@swarm:
+		Condition: r2-orchid-swarm
+	FirepowerMultiplier@swarm3:
+		Modifier: 125
+		RequiresCondition: r2-orchid-swarm >= 2
+	FirepowerMultiplier@swarm5:
+		Modifier: 120
+		RequiresCondition: r2-orchid-swarm >= 4
+	WithTextDecoration@swarm:
+		Text: SWARM
+		Position: Top
+		Margin: 0, -14
+		Color: A77BD0
+		RequiresSelection: true
+		RequiresCondition: r2-orchid-swarm >= 2
+	RenderSprites:
+		Image: r2loiter
+		PlayerPalette: r2prerender-iranplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+	SpawnActorOnDeath:
+		Actor: r2loiterhusk
+
+# ---------------------------------------------------------------------------------------------------- Sea Thorn
+# A semi-submersible drone boat that lies in wait like a mine: still, it slips under the surface (only sonar and
+# anti-submarine ships see it); an enemy ship within 2 cells sets off its charge, which ends the boat. It holds its
+# position unless ordered. Art: the Cedar Guard's explosive skiff (r2hzskiff).
+r2orthorn:
+	Inherits: ^Ship
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Inherits@MC: ^MindControllable
+	-RenderVoxels:
+	Buildable:
+		Queue: Ship
+		Prerequisites: ~faction.orchid, gayard
+		BuildPaletteOrder: 15
+		BuildDurationModifier: 70
+		Description: ra2-r2orthorn-description
+	Tooltip:
+		Name: ra2-r2orthorn-name
+		GenericName: ra2-modern-ship
+	Valued:
+		Cost: 450
+	Health:
+		HP: 100
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 110
+		TurnSpeed: 40
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+	AutoTarget:
+		InitialStance: Defend
+	AttackFrontal:
+		Voice: Attack
+		FacingTolerance: 24
+	Armament:
+		Weapon: R2OrchidThornCharge
+		LocalOffset: 520,0,434
+	GrantConditionOnAttack@trigger:
+		Condition: thorn-triggered
+	KillsSelf:
+		RequiresCondition: thorn-triggered
+	Cloak:
+		InitialDelay: 100
+		CloakDelay: 125
+		UncloakOn: Attack, Move, Damage
+		DetectionTypes: Underwater
+		IsPlayerPalette: true
+	Selectable:
+		Bounds: 1000, 1500, 0, -200
+	RevealsShroud:
+		Range: 6c0
+	HitShape:
+	RenderSprites:
+		Image: r2hzskiff
+		PlayerPalette: r2prerender-lebanonplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+
+# ---------------------------------------------------------------------------------------------------- Hellscape
+# The strategic power, on the Tech Center: for 40 seconds the target area (6 cells) fills with loitering drones that
+# dive on enemy troops, vehicles and ships, and sea mines that rise under enemy ships. Own and allied units are never
+# harmed, and neither is anyone neutral. Every player sees the marked area, so the enemy can pull back and wait it
+# out. It recharges in 4.5 minutes and pauses on low power. With the orbital layer on, a launch moves the shared
+# escalation meter a little (+8, a defensive power). Icon: the Cedar Guard's loitering drone cameo (r2hzdrone).
+gatech:
+	SupportPowerChargeBar:
+	GrantConditionOnPowerState@orchid-hellscape:
+		Condition: hellscape-lowpower
+		ValidPowerStates: Low, Critical
+	SpawnActorPower@orchid-hellscape:
+		OrderName: R2OrchidHellscape
+		Prerequisites: faction.orchid
+		IconImage: r2orhellscape
+		Icon: icon
+		Cursor: ability
+		ChargeInterval: 6750
+		Name: ra2-r2orhellscape-power-name
+		Description: ra2-r2orhellscape-power-description
+		Actor: r2orhellscape
+		LifeTime: -1
+		DeploySound: ra2|modern-factions/audio/redsea-drone-loiter.wav
+		EffectImage: explosion
+		EffectSequence: small_grey_explosion
+		EffectPalette: effect
+		DisplayRadarPing: true
+		PauseOnCondition: hellscape-lowpower
+		SupportPowerPaletteOrder: 31
+	OrbitalTensionOnSupportPower@orchid-hellscape:
+		Escalation:
+			R2OrchidHellscape: 8
+		Labels:
+			R2OrchidHellscape: Hellscape
+
+# The Hellscape over its area: never targeted, gone after 40 seconds (KillsSelf; a spawned actor's own LifeTime would
+# be cancelled by its first attack). Its drones launch from points spread over the area two to three cells up and
+# dive (LocalOffset); the mines strike only ships. Drone art: the Cedar Guard's FPV micro-drone (r2hzquad).
+r2orhellscape:
+	Interactable:
+	Immobile:
+		OccupiesSpace: false
+	BodyOrientation:
+		QuantizedFacings: 1
+	RevealsShroud:
+		Range: 7c0
+		Type: CenterPosition
+	AttackOmni:
+	Armament@drones:
+		Name: primary
+		Weapon: R2OrchidHellscapeDrone
+		LocalOffset: 1c512,0,2c512, -1c512,1c0,2c0, 0,-1c512,3c0, -1c0,-1c0,2c512, 1c0,1c512,2c0
+	Armament@mines:
+		Name: secondary
+		Weapon: R2OrchidHellscapeMine
+	AutoTarget:
+		InitialStance: AttackAnything
+		ScanRadius: 6
+	AutoTargetPriority@DEFAULT:
+		ValidTargets: Infantry, Vehicle, Water, Underwater
+		InvalidTargets: NoAutoTarget
+	WithRangeCircle@hellscape:
+		Range: 6c0
+		Visible: Always
+		ValidRelationships: Ally, Neutral, Enemy
+		Color: A77BD080
+	KillsSelf:
+		Delay: 1000
+		RemoveInstead: true

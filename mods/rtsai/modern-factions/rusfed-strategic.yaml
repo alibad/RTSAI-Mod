@@ -1,0 +1,296 @@
+# Russian Federation powers: the Winter Hammer (strategic building, the superweapons.yaml model) and the glide-bomb
+# run from the Air Force Command (icon r2rfglide, rusfed-sequences.yaml). Loaded only where superweapons.yaml is
+# (rtsai, rtsai-topdown and the generated classic manifest).
+
+# China keeps its own strategic power: the Russian Federation receives faction.china for the tree (rusfed.yaml).
+r2swchina:
+	Buildable:
+		Prerequisites: ~faction.china, ~!faction.rusfed, gatech, ~techlevel.unrestricted
+
+# Winter Hammer (dossier: conventional heavy ballistic strike; no nuclear weapon). One launch everyone sees, a long
+# twelve-second flight, then one heavy blast and a ring of submunitions. With the orbital layer on it moves the shared
+# escalation meter 40 points (two states), the most of any faction power: the world reads a heavy ballistic launch as
+# a step towards the worst. The building reuses the Steel family's launch platform sprite, Iran's Missile City
+# (sw1-iran), because the China kit's two superweapon sprites are both taken (Strategic Uplink, Sky Lance); replace it
+# with bespoke art.
+r2swrusfed:
+	Inherits: ^R2StrategicSw1
+	Tooltip:
+		Name: ra2-r2swrusfed-name
+	Buildable:
+		Prerequisites: ~faction.rusfed, gatech, ~techlevel.unrestricted
+		Description: ra2-r2swrusfed-description
+	Valued:
+		Cost: 4000
+	RenderSprites:
+		Image: sw1-iran
+	NukePower@winterhammer:
+		OrderName: R2WinterHammer
+		IconImage: sw1-iran
+		Icon: icon
+		Cursor: nuke
+		ChargeInterval: 10500
+		Name: ra2-r2swrusfed-power-name
+		Description: ra2-r2swrusfed-power-description
+		MissileWeapon: R2WinterHammerBus
+		MissileImage: atomic
+		MissilePalette: player
+		IsPlayerPalette: true
+		MissileDelay: 25
+		SpawnOffset: 0,0,-1c0
+		FlightDelay: 300
+		DetonationAltitude: 3c0
+		CameraRange: 6c0
+		CameraRemoveDelay: 125
+		DisplayBeacon: true
+		ArrowSequence: arrow
+		CircleRanges: 4c0, 2c0
+		LaunchSound: snuklaun.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2swrusfed-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2swrusfed-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2swrusfed-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2swrusfed-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2WinterHammer: 40
+		Labels:
+			R2WinterHammer: Winter Hammer
+
+# Glide-bomb run: the stand-off bomber never enters the map; its three glide bombs do. Every three minutes from the
+# Air Force Command, only for the Russian Federation. Conventional: it does not touch the orbital meter.
+gaairc:
+	NukePower@rusfed-glide:
+		OrderName: R2RfGlideRun
+		Prerequisites: faction.rusfed
+		IconImage: r2rfglide
+		Icon: icon
+		Cursor: nuke
+		ChargeInterval: 4500
+		Name: ra2-rusfed-gliderun-name
+		Description: ra2-rusfed-gliderun-description
+		MissileWeapon: R2RfGlideBus
+		MissileImage: atomic
+		MissilePalette: player
+		IsPlayerPalette: true
+		SkipAscent: true
+		FlightDelay: 100
+		DetonationAltitude: 2c0
+		CameraRange: 3c0
+		CameraRemoveDelay: 75
+		DisplayBeacon: true
+		ArrowSequence: arrow
+		CircleRanges: 2c0
+		LaunchSound: ra2|modern-factions/audio/redsea-f15-missile.wav
+		EndChargeTextNotification: notification-rusfed-gliderun-ready
+		SelectTargetSpeechNotification: SelectTarget
+		IncomingTextNotification: notification-rusfed-gliderun-incoming
+		DisplayTimerRelationships: Ally
+		SupportPowerPaletteOrder: 40
+
+# Bots build the Winter Hammer with a tech centre (like every faction's strategic building) and fire both powers.
+# The Winter Hammer decision is scored like the Sky Lance (superweapons.yaml): a stricter one (3000 value in 5c0) left
+# the power unused in harness probes. The ally radius covers the 7x7 submunition footprint.
+Player:
+	DoctrineBaseBuilderBotModule@normal:
+		BuildingFractions:
+			r2swrusfed: 1
+		BuildingLimits:
+			r2swrusfed: 1
+	DoctrineBaseBuilderBotModule@medium:
+		BuildingFractions:
+			r2swrusfed: 1
+		BuildingLimits:
+			r2swrusfed: 1
+	DoctrineBaseBuilderBotModule@rush:
+		BuildingFractions:
+			r2swrusfed: 1
+		BuildingLimits:
+			r2swrusfed: 1
+	DoctrineBaseBuilderBotModule@turtle:
+		BuildingFractions:
+			r2swrusfed: 1
+		BuildingLimits:
+			r2swrusfed: 1
+	DoctrineBaseBuilderBotModule@naval:
+		BuildingFractions:
+			r2swrusfed: 1
+		BuildingLimits:
+			r2swrusfed: 1
+	SupportPowerBotModule@normal:
+		Decisions:
+			r2winterhammer:
+				OrderName: R2WinterHammer
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2rfgliderun:
+				OrderName: R2RfGlideRun
+				MinimumAttractiveness: 1200
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@medium:
+		Decisions:
+			r2winterhammer:
+				OrderName: R2WinterHammer
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2rfgliderun:
+				OrderName: R2RfGlideRun
+				MinimumAttractiveness: 1200
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@rush:
+		Decisions:
+			r2winterhammer:
+				OrderName: R2WinterHammer
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2rfgliderun:
+				OrderName: R2RfGlideRun
+				MinimumAttractiveness: 1200
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@turtle:
+		Decisions:
+			r2winterhammer:
+				OrderName: R2WinterHammer
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2rfgliderun:
+				OrderName: R2RfGlideRun
+				MinimumAttractiveness: 1200
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0
+	SupportPowerBotModule@naval:
+		Decisions:
+			r2winterhammer:
+				OrderName: R2WinterHammer
+				MinimumAttractiveness: 2000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2rfgliderun:
+				OrderName: R2RfGlideRun
+				MinimumAttractiveness: 1200
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 2c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 4c0

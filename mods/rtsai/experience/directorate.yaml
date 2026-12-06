@@ -1,0 +1,5 @@
+# Obsidian Directorate (fictional villain): selectable, but never part of Random or a family's random pool, so no
+# RandomFactionMemberOf here (rules/world.yaml Faction@random keeps it out too).
+World:
+	Faction@directorate:
+		Selectable: true

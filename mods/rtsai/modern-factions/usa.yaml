@@ -1,0 +1,72 @@
+# United States (modern), Sky family: "The Kill Chain from Orbit" (research dossier united-states, 6 Dec 2026).
+# The RA2-country model: the United States builds the whole Coalition (Allied) tree and adds four signature units
+# and one strategic power (usa-roster.yaml): the F-47 fighter that links its CCA drone wingmen, cheap LUCAS one-way
+# drones, the Typhon launcher whose premium missiles come from a slow-refilling magazine, and the Dark Eagle
+# strike that a satellite cues (it moves the shared orbital escalation meter when the orbital layer is on).
+# Engine id usa (the classic RA2 "america" stays separate); catalog id united-states.
+World:
+	Faction@usa:
+		Name: ra2-modern-usa-name
+		InternalName: usa
+		Side: Sky
+		Description: ra2-modern-usa-description
+	StartingUnits@usa-none:
+		Class: none
+		ClassName: options-starting-units.mcv-only
+		Factions: usa
+		BaseActor: amcv
+		BaseActorFacing: 896
+	StartingUnits@usa-light:
+		Class: light
+		ClassName: options-starting-units.light
+		Factions: usa
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: e1, e1, e1, dog
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@usa-medium:
+		Class: medium
+		ClassName: options-starting-units.medium
+		Factions: usa
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: e1, e1, e1, mtnk, fv, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@usa-heavy:
+		Class: heavy
+		ClassName: options-starting-units.heavy
+		Factions: usa
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: e1, e1, e1, e1, mtnk, mtnk, fv, r2ustyphon, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+
+Player:
+	ProvidesPrerequisite@usa:
+		Prerequisite: faction.usa
+		Factions: usa
+
+# The Coalition tree's country gates that name the classic Allied countries: the United States keeps the
+# Airfield's strike aircraft and the tech airport's paratroopers, as the RA2 countries do.
+gaairc:
+	ProvidesPrerequisite@harrier-usa:
+		Prerequisite: aircraft.harrier
+		Factions: usa
+
+caairp:
+	ProvidesPrerequisite@usa:
+		Prerequisite: techparadrops.allies
+		Factions: usa
+		ResetOnOwnerChange: true
+
+# Command of the reload: an allied Service Depot refills a nearby Typhon's magazine four times faster.
+gadept:
+	ProximityExternalCondition@usa-reload:
+		Condition: r2-usa-reload
+		Range: 6c0

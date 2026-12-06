@@ -1,0 +1,87 @@
+# Russian Federation (modern), Steel family: "Old Steel, Endless Winter" (research dossier russia, 6 Dec 2026).
+# Engine id rusfed, catalog id russian-federation. The classic RA2 country `russia` is a separate faction and stays
+# untouched; the lobby shows this one as "Russian Federation".
+#
+# The RA2-country model: the Russian Federation builds the whole Steel tree China seeds (it receives the
+# faction.china prerequisite below, so every China unit, defense and stock-unit gate applies to it too) and adds
+# three signature units, a glide-bomb run from the Air Force Command and one strategic power (rusfed-roster.yaml,
+# rusfed-strategic.yaml): Moth one-way drones in mass, the Avalanche heavy howitzer that fires faster in batteries,
+# Assault Detachments that harden in groups, and the Winter Hammer, a conventional heavy ballistic strike that moves
+# the orbital escalation meter a long way when the orbital layer is on. No nuclear weapon.
+# China's own hero (Red Spear) and strategic power (Sky Lance) stay China's.
+#
+# NEVER PAIRED: the Russian Federation and Ukraine (ukr.yaml) must never meet in authored content: no campaign,
+# mission, skirmish preset, map, trailer, loading tip or rival view sets them against each other or on the same
+# battlefield. Both fight only fictional enemies (the story bible's rule for real nations in a war with real
+# victims). Lobby players may still pick any two factions; nothing here builds that pairing in.
+World:
+	Faction@rusfed:
+		Name: ra2-modern-rusfed-name
+		InternalName: rusfed
+		Side: Steel
+		Description: ra2-modern-rusfed-description
+	StartingUnits@rusfed-none:
+		Class: none
+		ClassName: options-starting-units.mcv-only
+		Factions: rusfed
+		BaseActor: amcv
+		BaseActorFacing: 896
+	StartingUnits@rusfed-light:
+		Class: light
+		ClassName: options-starting-units.light
+		Factions: rusfed
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: dog, r2rfassault, r2rfassault
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@rusfed-medium:
+		Class: medium
+		ClassName: options-starting-units.medium
+		Factions: rusfed
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: dog, r2rfassault, r2rfassault, r2rfassault, r2cnportable, r2qilin, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@rusfed-heavy:
+		Class: heavy
+		ClassName: options-starting-units.heavy
+		Factions: rusfed
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: dog, r2rfassault, r2rfassault, r2rfassault, r2cnportable, r2qilin, r2zbd, r2mantis, r2rfhowitzer, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+
+Player:
+	ProvidesPrerequisite@rusfed:
+		Prerequisite: faction.rusfed
+		Factions: rusfed
+	# The Steel tree: everything gated on faction.china (positively or negatively) treats the Russian Federation as
+	# China. rusfed-roster.yaml keeps China's hero and strategic power for China.
+	ProvidesPrerequisite@rusfed-tree:
+		Prerequisite: faction.china
+		Factions: rusfed
+	# A destroyed building drops the tree's own riflemen, not the original GI.
+	SurvivorReplacements@rusfed:
+		Factions: rusfed
+		Replacements:
+			e1: r2cnrifle
+			e2: r2cnrifle
+
+# The Steel tree's country gate that names the classic Allied countries, as China has it.
+gaairc:
+	ProvidesPrerequisite@harrier-rusfed:
+		Prerequisite: aircraft.harrier
+		Factions: rusfed
+
+gaweap:
+	GrantConditionOnProduction@rusfed-drone:
+		Actors: r2rfmoth
+		Condition: roof-open
+		Duration: 50
+		ShowSelectionBar: false

@@ -1,0 +1,354 @@
+# United States signature units and the Dark Eagle strike. Everything else is the Coalition tree.
+# Art is reused from approved units until bespoke art is commissioned (each actor names its source below).
+
+# ---------------------------------------------------------------------------------------------------- F-47
+# The crewed quarterback. Separate air and ground magazines like the other Sky jets; while it flies, every CCA
+# Wingman within 8 cells is linked into its kill web (r2-killweb). Art: Israel's Falcon Multirole Jet (r2ilfalcon).
+r2usf47:
+	Inherits: orca
+	Inherits@AUTOTARGET: ^AutoTargetAll
+	-RenderVoxels:
+	-WithVoxelBody:
+	Tooltip:
+		Name: ra2-r2usf47-name
+	Buildable:
+		BuildPaletteOrder: 20
+		Prerequisites: ~faction.usa, gaairc, gatech
+		BuildLimit: 2
+		Description: ra2-r2usf47-description
+	Valued:
+		Cost: 2600
+	Health:
+		HP: 320
+	Aircraft:
+		Speed: 300
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	Armament:
+		Name: aam
+		Weapon: R2UsF47AAM
+		PauseOnCondition: !aam-ammo
+		LocalOffset: -55,242,77, -55,-242,77
+	Armament@strike:
+		Name: strike
+		Weapon: R2UsF47Strike
+		PauseOnCondition: !strike-ammo
+		LocalOffset: 110,0,38
+	AttackAircraft:
+		Armaments: aam, strike
+	AmmoPool:
+		Name: aam
+		Armaments: aam
+		Ammo: 4
+		AmmoCondition: aam-ammo
+	AmmoPool@strike:
+		Name: strike
+		Armaments: strike
+		Ammo: 2
+		AmmoCondition: strike-ammo
+	Rearmable:
+		AmmoPools: aam, strike
+	ProximityExternalCondition@killweb:
+		Condition: r2-killweb
+		Range: 8c0
+		RequiresCondition: airborne
+	WithRangeCircle@killweb:
+		Range: 8c0
+		Color: 5574A880
+		RequiresCondition: airborne
+	RenderSprites:
+		Image: r2ilfalcon
+		PlayerPalette: r2prerender-israelplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+	SpawnActorOnDeath:
+		Actor: r2usf47husk
+
+r2usf47husk:
+	Inherits: orcahusk
+	-RenderVoxels:
+	-WithVoxelBody:
+	Tooltip:
+		Name: ra2-r2usf47-name
+		GenericName: ra2-modern-husk
+	RenderSprites:
+		Image: r2ilfalcon
+		PlayerPalette: r2prerender-israelplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+
+# ---------------------------------------------------------------------------------------------------- CCA
+# Loyal wingman: a cheap jet drone with two missiles for air or ground. Alone it is ordinary; inside an F-47's kill
+# web it hits 35% harder, reaches 25% further and reloads faster. Art: Türkiye's Kuzgun jet drone (r2kuzgun).
+r2uscca:
+	Inherits: orca
+	Inherits@AUTOTARGET: ^AutoTargetAll
+	-RenderVoxels:
+	-WithVoxelBody:
+	Tooltip:
+		Name: ra2-r2uscca-name
+	Buildable:
+		BuildPaletteOrder: 21
+		Prerequisites: ~faction.usa, gaairc, radar
+		Description: ra2-r2uscca-description
+	Valued:
+		Cost: 900
+	Health:
+		HP: 150
+	Aircraft:
+		Speed: 290
+	Armament:
+		Weapon: R2UsCCAMissile
+		PauseOnCondition: !ammo
+		LocalOffset: 22,0,216
+	AmmoPool:
+		Ammo: 2
+		AmmoCondition: ammo
+	ExternalCondition@killweb:
+		Condition: r2-killweb
+	FirepowerMultiplier@killweb:
+		Modifier: 135
+		RequiresCondition: r2-killweb
+	RangeMultiplier@killweb:
+		Modifier: 125
+		RequiresCondition: r2-killweb
+	ReloadDelayMultiplier@killweb:
+		Modifier: 75
+		RequiresCondition: r2-killweb
+	WithTextDecoration@killweb:
+		Text: LINKED
+		Position: Top
+		Margin: 0, -14
+		Color: 9DB8E8
+		RequiresSelection: true
+		RequiresCondition: r2-killweb
+	RenderSprites:
+		Image: r2kuzgun
+		PlayerPalette: r2prerender-turkeyplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+	SpawnActorOnDeath:
+		Actor: r2usccahusk
+
+r2usccahusk:
+	Inherits: orcahusk
+	-RenderVoxels:
+	-WithVoxelBody:
+	Tooltip:
+		Name: ra2-r2uscca-name
+		GenericName: ra2-modern-husk
+	RenderSprites:
+		Image: r2kuzgun
+		PlayerPalette: r2prerender-turkeyplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+		Sequence: idle-still
+
+# ---------------------------------------------------------------------------------------------------- LUCAS
+# Affordable mass: a cheap one-way attack drone, built fast and spent in numbers. Weak against infantry; good against
+# vehicles and buildings; flak and fighters swat it. Art: Cedar Guard's loitering drone (r2hzdrone).
+r2uslucas:
+	Inherits: ^R2ModernDrone
+	-RenderVoxels:
+	Tooltip:
+		Name: ra2-r2uslucas-name
+	Buildable:
+		Prerequisites: ~faction.usa, gaweap, radar
+		BuildPaletteOrder: 85
+		BuildDurationModifier: 60
+		Description: ra2-r2uslucas-description
+	Valued:
+		Cost: 300
+	Health:
+		HP: 50
+	Aircraft:
+		Speed: 215
+		CruiseAltitude: 1536
+	Armament:
+		Weapon: R2UsLucasWarhead
+		LocalOffset: 62,-15,76
+	AmbientSound@loiter:
+		SoundFiles: ra2|modern-factions/audio/redsea-drone-loiter.wav
+		RequiresCondition: cruising
+	RevealsShroud:
+		Range: 7c0
+	GrantConditionOnAttack:
+		Condition: expended
+	KillsSelf:
+		RequiresCondition: expended
+		RemoveInstead: true
+	RenderSprites:
+		Image: r2hzdrone
+		PlayerPalette: r2prerender-lebanonplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+	SpawnActorOnDeath:
+		Actor: r2uslucashusk
+
+r2uslucashusk:
+	Inherits: ^R2DroneHusk
+	-RenderVoxels:
+	-WithVoxelBody:
+	RenderSprites:
+		Image: r2hzdrone
+		PlayerPalette: r2prerender-lebanonplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+		Sequence: idle-still
+
+# ---------------------------------------------------------------------------------------------------- Typhon
+# The Magazine: four long-range land-attack missiles and two air-defence missiles, each from its own magazine.
+# A spent missile comes back slowly (one land-attack missile per 40 seconds, one air-defence missile per 30);
+# beside an allied Service Depot the magazine refills four times faster. Overuse it early and it is empty late.
+# The empty erector shows the magazine is out. Art: the Tidebreakers' Mobile Missile Launcher (r2ymlr).
+r2ustyphon:
+	Inherits: ^R2ModernVehicle
+	-RenderVoxels:
+	Tooltip:
+		Name: ra2-r2ustyphon-name
+	Buildable:
+		BuildPaletteOrder: 62
+		Prerequisites: ~faction.usa, gaweap, radar
+		Description: ra2-r2ustyphon-description
+	Valued:
+		Cost: 1500
+	Health:
+		HP: 220
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 85
+		Locomotor: wheeled
+	-Turreted:
+	-AttackTurreted:
+	AttackFrontal:
+		Voice: Attack
+		FacingTolerance: 32
+		Armaments: primary, secondary
+	Armament:
+		Weapon: R2UsTomahawk
+		PauseOnCondition: !tomahawk-ammo
+		LocalOffset: 168,121,1163, 168,-121,1163
+	Armament@sm6:
+		Name: secondary
+		Weapon: R2UsSM6
+		PauseOnCondition: !sm6-ammo
+		LocalOffset: 168,121,1163, 168,-121,1163
+	AmmoPool@tomahawk:
+		Name: tomahawk
+		Armaments: primary
+		Ammo: 4
+		AmmoCondition: tomahawk-ammo
+	AmmoPool@sm6:
+		Name: sm6
+		Armaments: secondary
+		Ammo: 2
+		AmmoCondition: sm6-ammo
+	ReloadAmmoPool@tomahawk:
+		AmmoPool: tomahawk
+		Delay: 1000
+		Count: 1
+		RequiresCondition: !r2-usa-reload
+	ReloadAmmoPool@tomahawk-depot:
+		AmmoPool: tomahawk
+		Delay: 250
+		Count: 1
+		RequiresCondition: r2-usa-reload
+	ReloadAmmoPool@sm6:
+		AmmoPool: sm6
+		Delay: 750
+		Count: 1
+		RequiresCondition: !r2-usa-reload
+	ReloadAmmoPool@sm6-depot:
+		AmmoPool: sm6
+		Delay: 190
+		Count: 1
+		RequiresCondition: r2-usa-reload
+	ExternalCondition@reload:
+		Condition: r2-usa-reload
+	WithAmmoPipsDecoration:
+		Position: BottomLeft
+		RequiresSelection: true
+		AmmoPools: tomahawk
+		FullSequence: pip-ammo
+		EmptySequence: pip-ammoempty
+		Palette: pips
+	WithTextDecoration@reload:
+		Text: RELOADING
+		Position: Top
+		Margin: 0, -14
+		Color: 9DB8E8
+		RequiresSelection: true
+		RequiresCondition: r2-usa-reload && !tomahawk-ammo
+	WithRangeCircle:
+		Range: 20c0
+	AutoTarget:
+		ScanRadius: 12
+	RenderSprites:
+		Image: r2ymlr
+		PlayerPalette: r2prerender-yemenplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+		RequiresCondition: tomahawk-ammo
+	WithFacingSpriteBody@empty:
+		Name: empty
+		Sequence: empty
+		RequiresCondition: !tomahawk-ammo
+
+# ---------------------------------------------------------------------------------------------------- Dark Eagle
+# The strategic power, on the Tech Center: a satellite cues the target and a conventional hypersonic glide missile
+# lands three seconds after launch; ordinary air defence cannot intercept it. With the orbital layer on, it rides
+# the satellites: it waits while debris closes the sky, and every launch moves the shared escalation meter (+12).
+# Without the orbital layer it is a plain long-recharge strike. Never a nuclear weapon (story bible).
+gatech:
+	SupportPowerChargeBar:
+	GrantConditionOnPowerState@usa-killchain:
+		Condition: killchain-lowpower
+		ValidPowerStates: Low, Critical
+	GrantConditionOnOrbitalState@usa-killchain:
+		Condition: killchain-sky-closed
+		WhileSkyClosed: true
+	NukePower@usa-killchain:
+		OrderName: R2UsKillChain
+		Prerequisites: faction.usa
+		IconImage: r2uskillchain
+		Icon: strike
+		Cursor: nuke
+		ChargeInterval: 4500
+		Name: ra2-r2uskillchain-name
+		Description: ra2-r2uskillchain-description
+		MissileWeapon: R2UsDarkEagleStrike
+		MissileImage: atomic
+		MissilePalette: player
+		IsPlayerPalette: true
+		MissileDelay: 0
+		FlightDelay: 75
+		SpawnOffset: 0,0,-1c0
+		LaunchSound: snuklaun.wav
+		DisplayBeacon: true
+		DisplayRadarPing: true
+		CameraRange: 5c0
+		CameraRemoveDelay: 75
+		ArrowSequence: arrow
+		CircleRanges: 2c0, 1c0
+		PauseOnCondition: killchain-lowpower || killchain-sky-closed
+		SupportPowerPaletteOrder: 30
+	OrbitalTensionOnSupportPower@usa-killchain:
+		Escalation:
+			R2UsKillChain: 12
+		Labels:
+			R2UsKillChain: Dark Eagle strike

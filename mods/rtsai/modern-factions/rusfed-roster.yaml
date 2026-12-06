@@ -1,0 +1,166 @@
+# Russian Federation signature units. Everything else is the Steel tree China seeds (rusfed.yaml).
+# Art is reused from approved units until bespoke art is commissioned (each actor names its source); the icons are
+# the source units' icons, whose labels are generic (LOITER UAV, HOWITZER, RIFLE TEAM).
+
+# China keeps its own hero and its own strategic power: the Russian Federation receives faction.china for the tree,
+# so both are closed to it here (prerequisites restated from china-roster.yaml and superweapons.yaml).
+r2redspear:
+	Buildable:
+		Prerequisites: ~faction.china, ~!faction.rusfed, gapile, gatech
+
+# ------------------------------------------------------------------------------------------- Assault Detachment
+# Cheap assault infantry that fights in groups: each Detachment links the others within 2 cells, and one with two or
+# more partners beside it takes 20% less damage (counted, never stacked further). Art: Israel's Rifle Team (r2ilrifle).
+r2rfassault:
+	Inherits: ^R2ChineseInfantry
+	StrategicRole:
+		Domain: infantry
+		Roles: line-infantry
+	Tooltip:
+		Name: ra2-r2rfassault-name
+	Buildable:
+		Prerequisites: ~faction.rusfed, gapile
+		BuildPaletteOrder: 11
+		Description: ra2-r2rfassault-description
+	Valued:
+		Cost: 160
+	Health:
+		HP: 120
+	Mobile:
+		Speed: 55
+	RevealsShroud:
+		Range: 5c0
+	Armament:
+		Weapon: R2RfAssaultRifle
+	ProximityExternalCondition@group:
+		Condition: r2-rf-group
+		Range: 2c0
+		ValidRelationships: Ally
+	ExternalCondition@group:
+		Condition: r2-rf-group
+	DamageMultiplier@group:
+		Modifier: 80
+		RequiresCondition: r2-rf-group >= 2
+	WithTextDecoration@group:
+		Text: GROUP
+		Position: Top
+		Margin: 0, -14
+		Color: B8C4D8
+		RequiresSelection: true
+		RequiresCondition: r2-rf-group >= 2
+	RenderSprites:
+		Image: r2ilrifle
+		PlayerPalette: r2ilrifle-glb-player
+	TakeCover:
+		ProneSequencePrefix: prone-
+	WithDeathAnimation@normal:
+		DeathSequencePalette: r2ilrifle-glb-player
+		DeathPaletteIsPlayerPalette: true
+
+# ------------------------------------------------------------------------------------------- Avalanche Howitzer
+# Heavy, slow, long-range attrition gun. Batteries fire faster: each other Avalanche within 6 cells cuts the reload
+# by 12%, up to two. Inaccurate on purpose: it wears an area down instead of picking off a target.
+# Art: Israel's Howitzer (r2ilhowitzer).
+r2rfhowitzer:
+	Inherits: ^R2ModernVehicle
+	Inherits@doctrine: ^R2Networked
+	StrategicRole:
+		Domain: ground
+		Roles: artillery
+	Tooltip:
+		Name: ra2-r2rfhowitzer-name
+	Buildable:
+		BuildPaletteOrder: 76
+		Prerequisites: ~faction.rusfed, gaweap, radar
+		Description: ra2-r2rfhowitzer-description
+	Valued:
+		Cost: 1400
+	Health:
+		HP: 240
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 80
+		Locomotor: wheeled
+	-Turreted:
+	-AttackTurreted:
+	AttackFrontal:
+		Voice: Attack
+		FacingTolerance: 32
+	Armament:
+		Weapon: R2RfHeavyShell
+		MuzzleSequence: muzzle
+		LocalOffset: 694,-4,1371
+	WithRangeCircle:
+		Range: 15c0
+	ProximityExternalCondition@battery:
+		Condition: r2-rf-battery
+		Range: 6c0
+		ValidRelationships: Ally
+	ExternalCondition@battery:
+		Condition: r2-rf-battery
+	ReloadDelayMultiplier@battery1:
+		Modifier: 88
+		RequiresCondition: r2-rf-battery >= 1
+	ReloadDelayMultiplier@battery2:
+		Modifier: 88
+		RequiresCondition: r2-rf-battery >= 2
+	WithTextDecoration@battery:
+		Text: BATTERY
+		Position: Top
+		Margin: 0, -14
+		Color: B8C4D8
+		RequiresSelection: true
+		RequiresCondition: r2-rf-battery >= 1
+	-RenderVoxels:
+	RenderSprites:
+		Image: r2ilhowitzer
+		PlayerPalette: r2prerender-israelplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+
+# ----------------------------------------------------------------------------------------- Moth One-Way Drone
+# Cheap, slow, loud one-way drone, built in numbers to saturate air defense. It dives on military targets only
+# (vehicles, defenses, buildings, ships) and is gone when it hits. Art: Iran's Loitering Munition (r2loiter).
+r2rfmoth:
+	Inherits: ^R2ModernDrone
+	StrategicRole:
+		Domain: air
+		Roles: strike-aircraft
+	Tooltip:
+		Name: ra2-r2rfmoth-name
+	Buildable:
+		Prerequisites: ~faction.rusfed, gaweap, radar
+		BuildPaletteOrder: 84
+		Description: ra2-r2rfmoth-description
+	Valued:
+		Cost: 300
+	Health:
+		HP: 55
+	Aircraft:
+		Speed: 165
+		CruiseAltitude: 1536
+	RevealsShroud:
+		Range: 7c0
+	Armament:
+		Weapon: R2RfMothCharge
+		LocalOffset: -18,2,67
+	AmbientSound@loiter:
+		SoundFiles: ra2|modern-factions/audio/redsea-drone-loiter.wav
+		RequiresCondition: cruising
+	GrantConditionOnAttack:
+		Condition: expended
+	KillsSelf:
+		RequiresCondition: expended
+		RemoveInstead: true
+	SpawnActorOnDeath:
+		Actor: r2loiterhusk
+	-RenderVoxels:
+	RenderSprites:
+		Image: r2loiter
+		PlayerPalette: r2prerender-iranplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:

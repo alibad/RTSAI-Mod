@@ -1,0 +1,8 @@
+# United States voice sets. First pass: the English lines of an existing Sky voice family (Israel's air and vehicle
+# crews: "Aircrew ready", "Locking on", "Crew ready to roll", "Target in range. Firing"), so the faction speaks
+# English in both voice-language settings. Replace with bespoke United States lines when they are recorded.
+R2UsaairVoice:
+	Inherits: R2IsraelairVoice__en
+
+R2UsavehicleVoice:
+	Inherits: R2IsraelvehicleVoice__en

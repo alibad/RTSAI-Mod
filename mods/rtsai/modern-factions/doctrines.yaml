@@ -135,3 +135,49 @@ Player:
 			support: 100
 			anti-air: 40
 			strike-aircraft: 50
+	# Kill chain (United States): Air Force Command right after the second refinery; strike aircraft, the F-47 kill
+	# web and long-range fires lead, few but expensive units, so squads are smaller.
+	BotDoctrine@usa:
+		Factions: usa
+		Doctrine: kill-chain
+		AirDefenseShare: 24
+		InitialBuildOrder: gapowr, garefn, gapile, gaweap, garefn, gaairc
+		SquadSizeModifier: 80
+		RoleShareModifiers:
+			strike-aircraft: 150
+			interceptor: 130
+			artillery: 120
+			main-battle-tank: 110
+			anti-air: 50
+			line-infantry: 80
+	# Shield line (Poland): heavy armor in numbers behind rocket artillery, an early service depot, a cheap
+	# counter-drone layer; little air power of its own. Squads are larger and slower.
+	BotDoctrine@poland:
+		Factions: poland
+		Doctrine: shield-line
+		AirDefenseShare: 24
+		InitialBuildOrder: gapowr, garefn, gapile, gaweap, garefn, gadept
+		SquadSizeModifier: 115
+		RoleShareModifiers:
+			main-battle-tank: 160
+			artillery: 140
+			anti-air: 60
+			strike-aircraft: 50
+			line-infantry: 90
+			transport: 60
+	# Porcupine defence (Orchid Shield): radar right after the second refinery for the Quill launchers and Fireflies;
+	# cheap reservists in bulk, long-range anti-ship fires, drone swarms and sea screens; few tanks. Cheap units, so
+	# squads gather more of them.
+	BotDoctrine@orchid:
+		Factions: orchid
+		Doctrine: porcupine-defense
+		AirDefenseShare: 24
+		InitialBuildOrder: gapowr, garefn, gapile, gaweap, garefn, gaairc
+		SquadSizeModifier: 125
+		RoleShareModifiers:
+			line-infantry: 140
+			artillery: 130
+			strike-aircraft: 110
+			naval-screen: 130
+			main-battle-tank: 70
+			anti-air: 40

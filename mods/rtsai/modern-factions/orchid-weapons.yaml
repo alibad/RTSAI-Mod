@@ -1,0 +1,167 @@
+# Orchid Shield weapons (orchid-roster.yaml). First-pass numbers, to be tuned with tools/balance-harness.py.
+
+# Reservist: a lighter burst than the Mechanized Rifleman's service rifle (R2ServiceRifle, 7 damage every 30 ticks).
+R2OrchidReservistRifle:
+	Inherits: M60
+	Range: 5c0
+	ReloadDelay: 32
+	Burst: 3
+	BurstDelays: 4
+	Warhead@1Dam: SpreadDamage
+		Damage: 6
+
+# Quill: two sea-skimming anti-ship missiles; ships only.
+R2OrchidQuillSSM:
+	Inherits: Maverick
+	Range: 14c0
+	MinRange: 3c0
+	ReloadDelay: 220
+	Burst: 2
+	BurstDelays: 15
+	ValidTargets: Water
+	Projectile: Missile
+		Speed: 300
+		RangeLimit: 18c0
+		CruiseAltitude: 256
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 32
+	Warhead@1Dam: SpreadDamage
+		Damage: 110
+		ValidTargets: Water
+		Versus:
+			Light: 100
+			Medium: 100
+			Heavy: 110
+	Warhead@2Eff: CreateEffect
+		Explosions: large_grey_explosion
+
+# Quill: one land-attack missile against ground targets that are not ships.
+R2OrchidQuillStrike:
+	Inherits: Maverick
+	Range: 10c0
+	MinRange: 3c0
+	ReloadDelay: 260
+	ValidTargets: Ground
+	InvalidTargets: Water
+	Projectile: Missile
+		Speed: 300
+		RangeLimit: 14c0
+		CruiseAltitude: 512
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 64
+	Warhead@1Dam: SpreadDamage
+		Damage: 80
+		Spread: 384
+		Versus:
+			None: 60
+			Flak: 60
+			Plate: 60
+			Light: 100
+			Medium: 90
+			Heavy: 75
+			Wood: 75
+			Steel: 70
+			Concrete: 50
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+
+# Firefly: a smaller charge than Iran's loitering munition (R2LoiterCharge, 200); the swarm bonus makes up for it.
+R2OrchidFireflyCharge:
+	Inherits: R2LoiterCharge
+	Warhead@1Dam: SpreadDamage
+		Damage: 150
+
+# Sea Thorn: the charge under an enemy hull. Hits enemies only.
+R2OrchidThornCharge:
+	Range: 2c0
+	ReloadDelay: 1000
+	ValidTargets: Water
+	Report: ra2|modern-factions/audio/naval-naval-alarm.wav
+	Projectile: InstantHit
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 300
+		ValidTargets: Water, Ground
+		ValidRelationships: Enemy
+		Versus:
+			None: 60
+			Light: 100
+			Medium: 100
+			Heavy: 110
+		DamageTypes: ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: large_watersplash
+		ImpactSounds: gexpwala.wav
+		ValidTargets: Water, Ground
+
+# Hellscape drones: micro-drones that dive from two to three cells up. Enemies only; never neutrals or allies.
+R2OrchidHellscapeDrone:
+	Inherits: ^Missile
+	Range: 6c0
+	ReloadDelay: 30
+	Burst: 2
+	BurstDelays: 8
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-drone-strike.wav
+	Projectile: Missile
+		Image: r2hzquad
+		Sequences: idle
+		Palette: r2prerender-lebanonplayer
+		IsPlayerPalette: true
+		Speed: 200
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+		CruiseAltitude: 1c0
+		VerticalRateOfTurn: 320
+		HorizontalRateOfTurn: 320
+		RangeLimit: 12c0
+		ContrailLength: 0
+	Warhead@1Dam: SpreadDamage
+		Spread: 384
+		Damage: 70
+		Falloff: 100, 50, 0
+		ValidTargets: Ground, Water
+		ValidRelationships: Enemy
+		Versus:
+			None: 100
+			Flak: 100
+			Plate: 90
+			Light: 110
+			Medium: 90
+			Heavy: 70
+			Wood: 40
+			Steel: 40
+			Concrete: 25
+			Drone: 100
+			Rocket: 100
+		DamageTypes: ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: small_watersplash
+		ImpactSounds: gexpwala.wav
+		ValidTargets: Water
+
+# Hellscape mines: a mine rises under an enemy ship or submarine inside the area.
+R2OrchidHellscapeMine:
+	Range: 6c0
+	ReloadDelay: 60
+	ValidTargets: Water, Underwater
+	Projectile: InstantHit
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 140
+		ValidTargets: Water, Underwater
+		ValidRelationships: Enemy
+		Versus:
+			None: 60
+			Light: 100
+			Medium: 100
+			Heavy: 100
+		DamageTypes: ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: huge_watersplash
+		ImpactSounds: gexpwala.wav
+		ValidTargets: Water, Underwater

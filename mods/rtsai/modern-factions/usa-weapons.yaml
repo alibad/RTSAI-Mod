@@ -1,0 +1,161 @@
+# United States signature weapons (usa-roster.yaml). Sounds reuse the Red Sea and naval sets.
+
+# F-47: four air-to-air missiles, faster and longer-ranged than the F-15SA's.
+R2UsF47AAM:
+	Inherits: R2AirDefense
+	Range: 10c0
+	ReloadDelay: 35
+	Report: ra2|modern-factions/audio/redsea-f15-missile.wav
+	Projectile: Missile
+		Speed: 480
+		RangeLimit: 17c0
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+	Warhead@1Dam: SpreadDamage
+		Damage: 65
+
+# F-47: two guided strike missiles against vehicles and structures.
+R2UsF47Strike:
+	Inherits: Maverick
+	Range: 8c0
+	ReloadDelay: 50
+	Report: ra2|modern-factions/audio/redsea-f15-missile.wav
+	Warhead@1Dam: SpreadDamage
+		Damage: 100
+		Versus:
+			None: 25
+			Flak: 30
+			Plate: 35
+			Light: 100
+			Medium: 110
+			Heavy: 110
+			Wood: 100
+			Steel: 90
+			Concrete: 80
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+	Projectile:
+		RangeLimit: 13c256
+
+# CCA Wingman: one missile type for air and ground targets. The kill web adds range, damage and reload speed.
+R2UsCCAMissile:
+	Inherits: Maverick
+	Range: 7c0
+	ReloadDelay: 45
+	ValidTargets: Ground, Water, Air
+	Report: ra2|modern-factions/audio/redsea-f15-missile.wav
+	Projectile: Missile
+		Speed: 420
+		RangeLimit: 12c0
+	Warhead@1Dam: SpreadDamage
+		Damage: 55
+		ValidTargets: Ground, Water, Air
+		Versus:
+			None: 30
+			Flak: 35
+			Plate: 40
+			Light: 100
+			Medium: 90
+			Heavy: 80
+			Wood: 80
+			Steel: 70
+			Concrete: 60
+	Warhead@2Eff: CreateEffect
+		Explosions: small_explosion
+		ValidTargets: Ground, Water, Air
+
+# LUCAS: the one-way drone's warhead (the drone is spent when it fires).
+R2UsLucasWarhead:
+	Inherits: Maverick
+	Range: 1c512
+	ReloadDelay: 100
+	Report: ra2|modern-factions/audio/redsea-drone-strike.wav
+	Projectile: Bullet
+		Speed: 2048
+	Warhead@1Dam: SpreadDamage
+		Damage: 130
+		Spread: 320
+		Versus:
+			None: 25
+			Flak: 25
+			Plate: 30
+			Light: 100
+			Medium: 90
+			Heavy: 75
+			Wood: 130
+			Steel: 120
+			Concrete: 100
+	Warhead@2Eff: CreateEffect
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+
+# Typhon: the land-attack missile. Very long range and heavy against structures, from a four-round magazine.
+# It can be intercepted (JamsMissiles) like any cruise missile.
+R2UsTomahawk:
+	Inherits: Maverick
+	Range: 20c0
+	MinRange: 5c0
+	ReloadDelay: 60
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/naval-missile-launch.wav
+	Projectile: Missile
+		Speed: 260
+		RangeLimit: 28c0
+		MinimumLaunchAngle: 64
+		MaximumLaunchAngle: 128
+		CruiseAltitude: 1c512
+	Warhead@1Dam: SpreadDamage
+		Damage: 200
+		Spread: 448
+		Falloff: 100, 50, 20, 0
+		Versus:
+			None: 40
+			Flak: 45
+			Plate: 50
+			Light: 90
+			Medium: 85
+			Heavy: 75
+			Wood: 150
+			Steel: 140
+			Concrete: 120
+	Warhead@2Eff: CreateEffect
+		Explosions: large_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+
+# Typhon: the air-defence missile. Two rounds; the magazine decides how long the sky stays shut.
+R2UsSM6:
+	Inherits: R2AirDefense
+	Range: 14c0
+	ReloadDelay: 40
+	Report: ra2|modern-factions/audio/redsea-interceptor.wav
+	Projectile: Missile
+		Speed: 450
+		RangeLimit: 20c0
+	Warhead@1Dam: SpreadDamage
+		Damage: 110
+
+# Dark Eagle: the conventional hypersonic glide strike of the Kill Chain power (gatech, usa-roster.yaml).
+# Precise and hard against structures and armour; the blast is small. No fallout, no radiation.
+R2UsDarkEagleStrike:
+	ValidTargets: Ground, Water, Air
+	Warhead@1Dam_impact: SpreadDamage
+		Spread: 768
+		Damage: 420
+		Falloff: 100, 45, 12, 0
+		ValidTargets: Ground, Water, Air
+		Versus:
+			None: 60
+			Flak: 60
+			Plate: 70
+			Wood: 110
+			Steel: 100
+			Concrete: 80
+		DamageTypes: ExplosionDeath
+	Warhead@3Eff_impact: CreateEffect
+		Explosions: large_explosion
+		Image: explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground, Water, Air
+	Warhead@21Shake: ShakeScreen
+		Duration: 8
+		Intensity: 2
+		Multiplier: 1,1

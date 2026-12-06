@@ -1,0 +1,108 @@
+# Poland signature weapons (poland-roster.yaml). Sounds reuse the stock and Red Sea sets.
+
+# K2: a 120 mm gun with a longer reach and a harder hit than the Bozkir's.
+R2PlK2Gun:
+	Inherits: 120mm
+	Range: 6c0
+	ReloadDelay: 65
+	Report: ra2|modern-factions/audio/redsea-m1-fire.wav
+	Warhead@1Dam: SpreadDamage
+		Damage: 85
+	Warhead@2Eff: CreateEffect
+		Explosions: small_clsn
+
+# Homar: six guided rockets, far and accurate, then a long reload.
+R2PlHomarSalvo:
+	Inherits: Maverick
+	Range: 16c0
+	MinRange: 5c0
+	ReloadDelay: 300
+	Burst: 6
+	BurstDelays: 6
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-mobile-launch.wav
+	Projectile: Missile
+		Speed: 320
+		RangeLimit: 22c0
+		MinimumLaunchAngle: 64
+		MaximumLaunchAngle: 128
+		CruiseAltitude: 2c512
+		Inaccuracy: 0c512
+	Warhead@1Dam: SpreadDamage
+		Damage: 45
+		Spread: 448
+		Falloff: 100, 50, 20, 0
+		Versus:
+			None: 80
+			Flak: 80
+			Plate: 85
+			Light: 100
+			Medium: 90
+			Heavy: 75
+			Wood: 120
+			Steel: 110
+			Concrete: 100
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+
+# SAN: the cheap layer, a 35 mm airburst gun that shreds drones.
+R2PlSanGun:
+	Inherits: FlakTrackAAGun
+	Range: 9c0
+	Burst: 4
+	BurstDelays: 3
+	ReloadDelay: 40
+	Warhead@1Dam: SpreadDamage
+		Damage: 16
+		Versus:
+			Flak: 80
+			Light: 130
+
+# SAN: an interceptor drone for what gets through the guns (four in the rack).
+R2PlSanInterceptor:
+	Inherits: R2AirDefense
+	Range: 11c0
+	ReloadDelay: 60
+	Burst: 1
+	Report: ra2|modern-factions/audio/redsea-interceptor.wav
+	Projectile: Missile
+		Speed: 260
+		RangeLimit: 18c0
+	Warhead@1Dam: SpreadDamage
+		Damage: 90
+
+# Friends on the Radio: a partner jet's precision bomb, strongest against buildings.
+R2PlRadioBomb:
+	ReloadDelay: 10
+	Range: 5c0
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-f15-missile.wav
+	Projectile: GravityBomb
+		Image: zbomb
+		Palette: player
+		IsPlayerPalette: true
+		Velocity: 0, 0, -80
+		Acceleration: 0, 0, -8
+		Shadow: true
+	Warhead@1Dam: SpreadDamage
+		Spread: 448
+		Damage: 230
+		Falloff: 100, 45, 12, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 45
+			Flak: 50
+			Plate: 55
+			Light: 100
+			Medium: 90
+			Heavy: 80
+			Wood: 125
+			Steel: 115
+			Concrete: 105
+		DamageTypes: Prone50Percent, TriggerProne, ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: large_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+	Warhead@3Smu: LeaveSmudge
+		SmudgeType: MediumCrater, MediumScorch

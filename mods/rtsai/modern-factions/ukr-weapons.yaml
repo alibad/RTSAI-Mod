@@ -1,0 +1,72 @@
+# Ukraine weapons (ukr-roster.yaml, ukr-strategic.yaml). First-pass numbers, balanced against the Swarm tree they
+# join; tune with tools/balance-harness.py (docs/balance.md).
+
+# Hornet: a short-range hit-to-kill burst against aircraft and FPV micro-drones; nothing on the ground.
+R2UkInterceptCharge:
+	Inherits: ^AAMissile
+	Range: 3c0
+	ReloadDelay: 45
+	ValidTargets: Air, MicroDrone
+	Report: ra2|modern-factions/audio/naval-ciws-burst.wav
+	Projectile: Missile
+		Speed: 520
+		RangeLimit: 5c0
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+	Warhead@1Dam: SpreadDamage
+		Damage: 50
+		ValidTargets: Air, MicroDrone
+
+# Wave sea drone: one large charge against a ship's hull.
+R2UkSeaDroneCharge:
+	Inherits: R2HZUSVCharge
+	ValidTargets: Water
+	Warhead@1Dam: SpreadDamage
+		Damage: 320
+		ValidTargets: Water
+
+# Spiderweb drones: released by the hidden launcher trucks and over the target zone. They dive on vehicles, ships,
+# defenses and buildings; little against infantry in the open.
+R2UkWebDrone:
+	Inherits: ^Missile
+	Range: 8c0
+	ReloadDelay: 75
+	Burst: 2
+	BurstDelays: 12
+	ValidTargets: Ground, Water
+	Report: ra2|modern-factions/audio/redsea-drone-strike.wav
+	Projectile: Missile
+		Speed: 240
+		MinimumLaunchAngle: 0
+		MaximumLaunchAngle: 0
+		CruiseAltitude: 1c0
+		VerticalRateOfTurn: 320
+		HorizontalRateOfTurn: 320
+		RangeLimit: 14c0
+		ContrailLength: 0
+	Warhead@1Dam: SpreadDamage
+		Spread: 512
+		Damage: 110
+		Falloff: 100, 50, 0
+		ValidTargets: Ground, Water
+		Versus:
+			None: 35
+			Flak: 35
+			Plate: 35
+			Light: 110
+			Medium: 100
+			Heavy: 85
+			Wood: 80
+			Steel: 70
+			Concrete: 55
+			Drone: 100
+			Rocket: 100
+		DamageTypes: ExplosionDeath
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ImpactSounds: ra2|modern-factions/audio/redsea-drone-impact.wav
+		ValidTargets: Ground, Air
+	Warhead@3EffWater: CreateEffect
+		Explosions: small_watersplash
+		ImpactSounds: gexpwasa.wav
+		ValidTargets: Water

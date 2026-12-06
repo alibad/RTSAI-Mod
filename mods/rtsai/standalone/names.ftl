@@ -287,3 +287,14 @@ ra2-r2f15sa-description = Multirole fighter: four air-to-air missiles and two gu
 ra2-r2ah64sa-description = Attack helicopter with a chain gun and anti-armor rockets.
     Rockets hit laser-marked targets harder. Vulnerable to anti-air.
     Requires Tech Center.
+
+## from modern-factions/usa-messages.ftl
+ra2-r2usf47-description = Crewed fighter with four air-to-air missiles and two strike
+    missiles; returns to the Airfield to rearm.
+    In flight it links every CCA Wingman within 8 cells into its kill web.
+    Maximum two. Requires Tech Center.
+
+## from modern-factions/ukr-messages.ftl
+ra2-r2ukmule-description = Uncrewed supply vehicle with a remote machine gun.
+    Coalition within 4 cells reload 15% faster and repair
+    1% of their health a second out of combat.

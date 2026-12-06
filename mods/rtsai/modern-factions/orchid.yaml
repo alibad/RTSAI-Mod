@@ -1,0 +1,81 @@
+# Orchid Shield, Swarm family: "An island that makes itself impossible to swallow" (research dossier on island
+# defence, porcupine and Hellscape doctrine, 6 Dec 2026). A fictional island-defence force on fictional islands: no real
+# place, flag or symbol, and it fights only fictional enemies (docs/story-bible.md).
+# The RA2-country model: Orchid Shield builds the whole Coalition (Allied) tree and adds four signature units and one
+# strategic power (orchid-roster.yaml): cheap fast-training reservists, a concealed anti-ship launcher, Firefly
+# swarm drones, the Sea Thorn lurking drone boat, and the Hellscape, which fills a stretch of coast with drones and
+# mines for 40 seconds. Engine id orchid; catalog id orchid-shield.
+World:
+	Faction@orchid:
+		Name: ra2-modern-orchid-name
+		InternalName: orchid
+		Side: Swarm
+		Description: ra2-modern-orchid-description
+	StartingUnits@orchid-none:
+		Class: none
+		ClassName: options-starting-units.mcv-only
+		Factions: orchid
+		BaseActor: amcv
+		BaseActorFacing: 896
+	StartingUnits@orchid-light:
+		Class: light
+		ClassName: options-starting-units.light
+		Factions: orchid
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: r2orreserve, r2orreserve, r2orreserve, e1
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@orchid-medium:
+		Class: medium
+		ClassName: options-starting-units.medium
+		Factions: orchid
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: r2orreserve, r2orreserve, r2orreserve, e1, fv, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@orchid-heavy:
+		Class: heavy
+		ClassName: options-starting-units.heavy
+		Factions: orchid
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: r2orreserve, r2orreserve, r2orreserve, e1, e1, fv, mtnk, r2orquill, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+
+Player:
+	ProvidesPrerequisite@orchid:
+		Prerequisite: faction.orchid
+		Factions: orchid
+	# A destroyed building drops the owner's own reservists, not the original rifleman.
+	SurvivorReplacements@orchid:
+		Factions: orchid
+		Replacements:
+			e1: r2orreserve
+			e2: r2orreserve
+
+# The Coalition tree's country gates that name the classic Allied countries: Orchid Shield keeps the Airfield's
+# strike aircraft and the tech airport's paratroopers, as the RA2 countries do.
+gaairc:
+	ProvidesPrerequisite@harrier-orchid:
+		Prerequisite: aircraft.harrier
+		Factions: orchid
+
+caairp:
+	ProvidesPrerequisite@orchid:
+		Prerequisite: techparadrops.allies
+		Factions: orchid
+		ResetOnOwnerChange: true
+
+# The Vehicle Factory opens its roof for the Firefly drones, as it does for the other factions' drones.
+gaweap:
+	GrantConditionOnProduction@orchid-drone:
+		Actors: r2orfirefly
+		Condition: roof-open
+		Duration: 50
+		ShowSelectionBar: false

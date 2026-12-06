@@ -1,0 +1,8 @@
+# Obsidian Directorate voice sets. First pass: the English lines of China's units ("Infantry team, network check
+# complete", "Armored platform online"), neutral and network-flavoured, so the stateless broker's contractors speak
+# English in both voice-language settings. Replace with bespoke Directorate lines when they are recorded.
+R2DirectorateinfantryVoice:
+	Inherits: R2ChinainfantryVoice__en
+
+R2DirectoratevehicleVoice:
+	Inherits: R2ChinavehicleVoice__en

@@ -1,0 +1,149 @@
+# Obsidian Directorate (fictional), Directorate family: the campaign's villain as a playable skirmish faction, first
+# pass (owner plan, 6 Dec 2026). A stateless sensor broker with no flag (docs/story-bible.md, "The antagonist"); the
+# research's "Retouchers" and the orbital layer's Denial doctrine (research/faction-dossiers-2026-12,
+# storytelling-framework.md and space-war-layer.md). It wins by editing the other side's picture of the war, not by
+# out-shooting it.
+#
+# The RA2-country model: the Directorate builds the whole Coalition (Allied) tree and adds five signature actors and
+# two strategic powers (directorate-roster.yaml):
+#   Phantom Tank      cheap decoy that enemies see as a Battle Tank; almost no firepower        phantom contacts
+#   Glass Jammer      jams enemy aim and range around it, deflects missiles, hides when still   jammers, black glass
+#   Glass Operative   concealed while still; its rifle taps a target, which then leaks its sight sensor theft
+#   Sensor Mast       wide sight and detection; enemy units near it leak what they see          sensor theft
+#   Picture House     The Retouch: phantom jets paint a false strike, blind radar, jam units     the strategic power
+#                     Sensor Tap: every enemy unit in an area leaks its sight for 45 seconds
+# No nuclear weapon, as for every faction. Engine id directorate; catalog id obsidian-directorate. It is never part of
+# the random pools (rules/world.yaml Faction@random and experience/directorate.yaml).
+#
+# Art and voices are reused from approved in-game work until the forge set (RTSAI-Art tools/forge/forge_directorate.py,
+# concepts only) is commissioned: see directorate-roster.yaml and the faction's catalog entry.
+World:
+	Faction@directorate:
+		Name: ra2-modern-directorate-name
+		InternalName: directorate
+		Side: Directorate
+		Description: ra2-modern-directorate-description
+	StartingUnits@directorate-none:
+		Class: none
+		ClassName: options-starting-units.mcv-only
+		Factions: directorate
+		BaseActor: amcv
+		BaseActorFacing: 896
+	StartingUnits@directorate-light:
+		Class: light
+		ClassName: options-starting-units.light
+		Factions: directorate
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: e1, e1, dog, r2diroperative
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@directorate-medium:
+		Class: medium
+		ClassName: options-starting-units.medium
+		Factions: directorate
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: e1, e1, e1, r2diroperative, mtnk, r2dirphantom, r2dirphantom, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+	StartingUnits@directorate-heavy:
+		Class: heavy
+		ClassName: options-starting-units.heavy
+		Factions: directorate
+		BaseActor: amcv
+		BaseActorFacing: 896
+		SupportActors: e1, e1, e1, e1, r2diroperative, mtnk, mtnk, r2dirphantom, r2dirphantom, r2dirjammer, engineer
+		SupportActorsFacing: 896
+		InnerSupportRadius: 3
+		OuterSupportRadius: 5
+
+Player:
+	ProvidesPrerequisite@directorate:
+		Prerequisite: faction.directorate
+		Factions: directorate
+
+# The Retouch: an edited picture switches an enemy radar off for its duration (the minimap goes dark), as low power
+# does. Inert until a Directorate player fires the power (R2DirRetouchPulse, directorate-weapons.yaml).
+^R2DirectorateRetouchable:
+	ExternalCondition@retouched:
+		Condition: retouched
+	WithColoredOverlay@retouched:
+		Color: 141A2290
+		RequiresCondition: retouched
+	TimedConditionBar@retouched:
+		Condition: retouched
+		Color: 8A6F9E
+
+# Its contractors also fly the Coalition tree's strike aircraft, as the RA2 countries and the United States do.
+gaairc:
+	ProvidesPrerequisite@harrier-directorate:
+		Prerequisite: aircraft.harrier
+		Factions: directorate
+	Inherits@retouched: ^R2DirectorateRetouchable
+	ProvidesRadar:
+		RequiresCondition: !lowpower && !retouched
+
+naradr:
+	Inherits@retouched: ^R2DirectorateRetouchable
+	ProvidesRadar:
+		RequiresCondition: !lowpower && !retouched
+
+gaspysat:
+	Inherits@retouched: ^R2DirectorateRetouchable
+	ProvidesRadar:
+		RequiresCondition: !lowpower && !retouched
+
+# Sensor theft: a tapped unit shares what it sees with its owner's enemies (the Glass Operative's rifle, the Sensor
+# Mast and the Sensor Tap power). The victim sees the bar. Inert until a Directorate player taps something.
+^R2DirectorateTappable:
+	ExternalCondition@tapped:
+		Condition: sensor-tapped
+	RevealsShroud@tapped:
+		Range: 6c0
+		Type: CenterPosition
+		ValidRelationships: Enemy
+		RequiresCondition: sensor-tapped
+	TimedConditionBar@tapped:
+		Condition: sensor-tapped
+		Color: 8A6F9E
+
+# Jamming reuses the orbital layer's GPS-jamming condition (orbital/rules.yaml, ^OrbitalJammable), so a jammed unit
+# is the same thing whoever jammed it. The orbital files load only in the isometric game; this copy (the same trait
+# names and values) gives the Classic profile the same receiver. Where both load they merge, and orbital/rules.yaml,
+# loaded later, wins if its values change.
+^OrbitalJammable:
+	ExternalCondition@orbitaljam:
+		Condition: orbital-jammed
+	RangeMultiplier@orbitaljam:
+		Modifier: 70
+		RequiresCondition: orbital-jammed
+	InaccuracyMultiplier@orbitaljam:
+		Modifier: 300
+		RequiresCondition: orbital-jammed
+	WithColoredOverlay@orbitaljam:
+		Color: 6A3FD080
+		RequiresCondition: orbital-jammed
+	TimedConditionBar@orbitaljam:
+		Condition: orbital-jammed
+		Color: 9C7BFF
+
+^Infantry:
+	Inherits@orbitaljam: ^OrbitalJammable
+	Inherits@dirtapped: ^R2DirectorateTappable
+
+^Vehicle:
+	Inherits@orbitaljam: ^OrbitalJammable
+	Inherits@dirtapped: ^R2DirectorateTappable
+
+^Ship:
+	Inherits@orbitaljam: ^OrbitalJammable
+	Inherits@dirtapped: ^R2DirectorateTappable
+
+^Plane:
+	Inherits@orbitaljam: ^OrbitalJammable
+
+^Aircraft:
+	Inherits@dirtapped: ^R2DirectorateTappable

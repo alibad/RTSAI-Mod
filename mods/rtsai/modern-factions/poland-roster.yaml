@@ -1,0 +1,286 @@
+# Poland signature units and the Friends on the Radio support power. Everything else is the Coalition tree.
+# Art is reused from approved units until bespoke art is commissioned (each actor names its source below).
+
+# ---------------------------------------------------------------------------------------------------- K2
+# The heavy line: a modern main battle tank bought in numbers. Not one metre: standing still, it takes 20% less
+# damage. Art: Türkiye's Bozkir battle tank (r2bozkir).
+r2plk2:
+	Inherits: ^R2ModernVehicle
+	-RenderVoxels:
+	Tooltip:
+		Name: ra2-r2plk2-name
+	Buildable:
+		BuildPaletteOrder: 21
+		Prerequisites: ~faction.poland, gaweap
+		Description: ra2-r2plk2-description
+	Valued:
+		Cost: 1000
+	Health:
+		HP: 420
+	Armor:
+		Type: Heavy
+	Mobile:
+		Speed: 95
+	Turreted:
+		Offset: -117,0,0
+	Armament:
+		Weapon: R2PlK2Gun
+		LocalOffset: 879,-4,718
+		Recoil: 85
+		RecoilRecovery: 25
+		MuzzleSequence: muzzle
+	Armament@coax:
+		Name: secondary
+		Weapon: R2QilinCoax
+		LocalOffset: 600,60,700
+		MuzzleSequence: muzzle
+	GrantConditionOnMovement@holdline:
+		Condition: moving
+	DamageMultiplier@holdline:
+		Modifier: 80
+		RequiresCondition: !moving
+	RenderSprites:
+		Image: r2bozkir
+		PlayerPalette: r2prerender-turkeyplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+	WithSpriteTurret:
+	GrantConditionOnDamageState@R2FXHEAVY:
+		Condition: r2fx-heavy
+		ValidDamageStates: Heavy, Critical
+	WithIdleOverlay@R2FXSMOKE:
+		Image: r2fxsmoke
+		Sequence: idle
+		Palette: effect
+		Offset: -173,0,621
+		RequiresCondition: r2fx-heavy
+	FireWarheadsOnDeath:
+		Weapon: R2FXDeathMedium
+		EmptyWeapon: R2FXDeathMedium
+
+# ---------------------------------------------------------------------------------------------------- Homar
+# The artillery wall: a wheeled launcher that fires six guided rockets far behind the line, then reloads for twelve
+# seconds with an empty rack. Accurate where the militia rocket trucks scatter. Art: Cedar Guard's Mobile Rocket
+# Battery (r2hzrockets).
+r2plhomar:
+	Inherits: ^R2ModernVehicle
+	-RenderVoxels:
+	Tooltip:
+		Name: ra2-r2plhomar-name
+	Buildable:
+		BuildPaletteOrder: 61
+		Prerequisites: ~faction.poland, gaweap, radar
+		Description: ra2-r2plhomar-description
+	Valued:
+		Cost: 1200
+	Health:
+		HP: 200
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 90
+		Locomotor: wheeled
+	-Turreted:
+	-AttackTurreted:
+	AttackFrontal:
+		Voice: Attack
+		FacingTolerance: 32
+	Armament:
+		Weapon: R2PlHomarSalvo
+		ReloadingCondition: reloading
+		LocalOffset: 33,6,1034
+		MuzzleSequence: muzzle-launch
+	WithRangeCircle:
+		Range: 16c0
+	AutoTarget:
+		ScanRadius: 12
+	RenderSprites:
+		Image: r2hzrockets
+		PlayerPalette: r2prerender-lebanonplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+		RequiresCondition: !reloading
+	WithFacingSpriteBody@empty:
+		Name: empty
+		Sequence: empty
+		RequiresCondition: reloading
+	GrantConditionOnDamageState@R2FXHEAVY:
+		Condition: r2fx-heavy
+		ValidDamageStates: Heavy, Critical
+	WithIdleOverlay@R2FXSMOKE:
+		Image: r2fxsmoke
+		Sequence: idle
+		Palette: effect
+		Offset: -196,0,866
+		RequiresCondition: r2fx-heavy
+	FireWarheadsOnDeath:
+		Weapon: R2FXDeathMedium
+		EmptyWeapon: R2FXDeathMedium
+
+# ---------------------------------------------------------------------------------------------------- SAN
+# The drone wall, cheap layer first: a 35 mm airburst gun for the swarm and a rack of four interceptor drones for
+# what gets through (one rebuilt every 10 seconds). Every other SAN battery within 7 cells links it into the wall:
+# +15% range and 20% faster fire. A gap in the chain is a gap in the wall. Art: Cedar Guard's AA gun truck
+# (r2hzescort).
+r2plsan:
+	Inherits: ^R2ModernVehicle
+	Inherits@AUTOTARGET: ^AutoTargetAir
+	-RenderVoxels:
+	Tooltip:
+		Name: ra2-r2plsan-name
+	Buildable:
+		BuildPaletteOrder: 41
+		Prerequisites: ~faction.poland, gaweap
+		Description: ra2-r2plsan-description
+	Valued:
+		Cost: 800
+	Health:
+		HP: 220
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 120
+		Locomotor: wheeled
+		TurnSpeed: 32
+	Turreted:
+		TurnSpeed: 48
+		Offset: -380,0,0
+	Armament:
+		Weapon: R2PlSanGun
+		LocalOffset: 338,91,1266, 338,-91,1266
+		Recoil: 56
+		RecoilRecovery: 11
+		MuzzleSequence: muzzle
+	Armament@interceptor:
+		Name: secondary
+		Weapon: R2PlSanInterceptor
+		PauseOnCondition: !interceptor-ammo
+		LocalOffset: 0,0,900
+	AttackTurreted:
+		Armaments: primary, secondary
+	AmmoPool@interceptor:
+		Name: interceptor
+		Armaments: secondary
+		Ammo: 4
+		AmmoCondition: interceptor-ammo
+	ReloadAmmoPool@interceptor:
+		AmmoPool: interceptor
+		Delay: 250
+		Count: 1
+	WithAmmoPipsDecoration:
+		Position: BottomLeft
+		RequiresSelection: true
+		AmmoPools: interceptor
+		FullSequence: pip-ammo
+		EmptySequence: pip-ammoempty
+		Palette: pips
+	ProximityExternalCondition@dronewall:
+		Condition: r2-poland-dronewall
+		Range: 7c0
+	ExternalCondition@dronewall:
+		Condition: r2-poland-dronewall
+	RangeMultiplier@dronewall:
+		Modifier: 115
+		RequiresCondition: r2-poland-dronewall
+	ReloadDelayMultiplier@dronewall:
+		Modifier: 80
+		RequiresCondition: r2-poland-dronewall
+	WithTextDecoration@dronewall:
+		Text: LINKED
+		Position: Top
+		Margin: 0, -14
+		Color: E6E1D6
+		RequiresSelection: true
+		RequiresCondition: r2-poland-dronewall
+	WithRangeCircle:
+		Range: 9c0
+	AutoTarget:
+		ScanRadius: 10
+	RenderSprites:
+		Image: r2hzescort
+		PlayerPalette: r2prerender-lebanonplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+	WithSpriteTurret:
+	GrantConditionOnDamageState@R2FXHEAVY:
+		Condition: r2fx-heavy
+		ValidDamageStates: Heavy, Critical
+	WithIdleOverlay@R2FXSMOKE:
+		Image: r2fxsmoke-small
+		Sequence: idle
+		Palette: effect
+		Offset: -169,0,784
+		RequiresCondition: r2fx-heavy
+	FireWarheadsOnDeath:
+		Weapon: R2FXDeathSmall
+		EmptyWeapon: R2FXDeathSmall
+
+# ---------------------------------------------------------------------------------------------------- Radio
+# Friends on the Radio, on Airforce Command: Poland fights inside an alliance, and help arrives by radio. Two
+# partner strike jets come in from the map edge, drop four precision bombs on the target (strongest against
+# buildings, the depots and factories behind the front) and leave. No nation is named and the jets never stay.
+gaairc:
+	SupportPowerChargeBar:
+	AirstrikePower@poland-radio:
+		OrderName: R2PolandRadioStrike
+		Prerequisites: faction.poland
+		IconImage: r2plradio
+		Icon: radio
+		ChargeInterval: 5250
+		Name: ra2-r2plradio-name
+		Description: ra2-r2plradio-description
+		UnitType: r2plstrikejet
+		SquadSize: 2
+		QuantizedFacings: 8
+		CameraActor: camera
+		CameraRemoveDelay: 120
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 26
+
+r2plstrikejet:
+	Inherits: pdplane
+	-ParaDrop:
+	-Cargo:
+	-RenderVoxels:
+	-WithVoxelBody:
+	Tooltip:
+		Name: ra2-r2plstrikejet-name
+	Aircraft:
+		CruiseAltitude: 4096
+		Speed: 300
+		TurnSpeed: 20
+	Health:
+		HP: 240
+	AttackBomber:
+		FacingTolerance: 8
+	AmmoPool:
+		Ammo: 2
+	Armament:
+		Weapon: R2PlRadioBomb
+	RenderSprites:
+		Image: r2f15sa
+		PlayerPalette: r2prerender-saudiplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+	SpawnActorOnDeath:
+		Actor: r2plstrikejethusk
+
+r2plstrikejethusk:
+	Inherits: orcahusk
+	-RenderVoxels:
+	-WithVoxelBody:
+	Tooltip:
+		Name: ra2-r2plstrikejet-name
+		GenericName: ra2-modern-husk
+	RenderSprites:
+		Image: r2f15sa
+		PlayerPalette: r2prerender-saudiplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:

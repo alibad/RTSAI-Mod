@@ -1,0 +1,275 @@
+# Obsidian Directorate signature actors (directorate.yaml has the faction, its doctrine and the shared receivers).
+# First pass: every actor reuses approved in-game art, so the owner can commission the forge set later
+# (RTSAI-Art tools/forge/forge_directorate.py: sensor mast, picture house, jammer truck and the rest are concepts only):
+#   r2dirphantom    the Battle Tank (mtnk, web-mtnk sprite), on purpose: enemies must not tell it from the real one
+#   r2dirjammer     Israel's Mobile Air Shield sprite and cameo (r2ilshield)
+#   r2diroperative  Israel's Recon Specialist sprite and cameo (r2ilrecon)
+#   r2dirmast       China's Spectrum EW Station sprite and cameo (r2spectrum)
+#   r2dirhouse      the base kit's array tower (sw2-israel; the EW Array and Israel's Beam Lance Director use it too)
+#   r2dirghost      Israel's Falcon Multirole Jet sprite (r2ilfalcon)
+# The cameos keep their old name bars (AIR SHIELD, RECON, SPECTRUM, EW ARRAY) until relabelled cameos are approved.
+# Voices: China's English unit lines (directorate-voices.yaml); announcer: Israel's (eva-notifications.yaml).
+
+# Phantom contacts. A hollow decoy: enemies see a Battle Tank (Tooltip GenericName), at full health and with the same
+# sprite, gun and sounds, so it draws fire and fills their picture with a column that is not there. Its gun barely
+# scratches (FirepowerMultiplier 5%), it leaves no wreck and it does not count towards defeat.
+r2dirphantom:
+	Inherits: mtnk
+	Tooltip:
+		Name: directorate-r2dirphantom-name
+		GenericName: actor-mtnk-name
+		GenericVisibility: Enemy, Neutral
+		GenericStancePrefix: false
+	Buildable:
+		Prerequisites: ~gaweap, ~faction.directorate
+		BuildPaletteOrder: 21
+		Description: directorate-r2dirphantom-description
+	Valued:
+		Cost: 250
+	Health:
+		HP: 75
+	RevealsShroud:
+		Range: 5c0
+	FirepowerMultiplier@phantom:
+		Modifier: 5
+	-MustBeDestroyed:
+	RTSAIVoiced:
+		VoiceSet: R2DirectoratevehicleVoice
+	StrategicRole:
+		Roles: decoy
+		Domain: ground
+
+# Jammers and black glass. Enemy units within six cells are jammed (the orbital layer's GPS-jamming condition: 30%
+# less range, three times the spread) and a guided missile aimed at anything near it may be deflected. Hidden while it
+# stands still; moving, firing or taking damage reveals it. Detectors find it.
+r2dirjammer:
+	Inherits: ^R2ModernVehicle
+	Tooltip:
+		Name: directorate-r2dirjammer-name
+	Buildable:
+		Prerequisites: ~faction.directorate, gaweap, radar
+		BuildPaletteOrder: 45
+		Description: directorate-r2dirjammer-description
+	Valued:
+		Cost: 900
+	Health:
+		HP: 220
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 105
+	RevealsShroud:
+		Range: 7c0
+	Armament:
+		Weapon: R2DirJammerMG
+		LocalOffset: 111,0,940
+	ProximityExternalCondition@jam:
+		Condition: orbital-jammed
+		Range: 6c0
+		ValidRelationships: Enemy
+	WithRangeCircle@jam:
+		Range: 6c0
+		Color: 8A6F9E90
+	JamsMissiles:
+		Range: 5c0
+		DeflectionRelationships: Enemy
+		Chance: 40
+	RenderJammerCircle:
+		Color: 8A6F9E60
+	Cloak:
+		InitialDelay: 125
+		CloakDelay: 125
+		UncloakOn: Attack, Move, Damage
+		DetectionTypes: Cloak
+		IsPlayerPalette: true
+	-RenderVoxels:
+	RenderSprites:
+		Image: r2ilshield
+		PlayerPalette: r2prerender-israelplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithFacingSpriteBody:
+	Turreted:
+		Offset: -14,0,0
+	WithSpriteTurret:
+	RTSAIVoiced:
+		VoiceSet: R2DirectoratevehicleVoice
+	StrategicRole:
+		Roles: electronic-warfare
+		Domain: ground
+
+# Sensor theft, in person. Concealed while still (black glass); its suppressed rifle taps whatever it hits, which then
+# shows its owner's enemies everything it sees for 20 seconds.
+r2diroperative:
+	Inherits: ^R2IsraelInfantry
+	Tooltip:
+		Name: directorate-r2diroperative-name
+	Buildable:
+		Prerequisites: ~faction.directorate, gapile, radar
+		BuildPaletteOrder: 45
+		Description: directorate-r2diroperative-description
+	Valued:
+		Cost: 600
+	Health:
+		HP: 110
+	Mobile:
+		Speed: 60
+	RevealsShroud:
+		Range: 7c0
+	Armament:
+		Weapon: R2DirTagRifle
+	Cloak:
+		InitialDelay: 75
+		CloakDelay: 75
+		UncloakOn: Attack, Move, Damage
+		DetectionTypes: Cloak
+		IsPlayerPalette: true
+	RenderSprites:
+		Image: r2ilrecon
+		PlayerPalette: r2ilrecon-glb-player
+	TakeCover:
+		ProneSequencePrefix: prone-
+	WithDeathAnimation@normal:
+		DeathSequencePalette: r2ilrecon-glb-player
+		DeathPaletteIsPlayerPalette: true
+	RTSAIVoiced:
+		VoiceSet: R2DirectorateinfantryVoice
+	StrategicRole:
+		Roles: sensor-theft
+		Domain: ground
+
+# A black-glass mast: wide sight and cloak detection like China's Spectrum station, and every enemy unit within nine
+# cells leaks what it sees. Unarmed.
+r2dirmast:
+	Inherits: r2spectrum
+	Tooltip:
+		Name: directorate-r2dirmast-name
+	Buildable:
+		Prerequisites: ~faction.directorate, radar
+		BuildPaletteOrder: 60
+		Description: directorate-r2dirmast-description
+	Valued:
+		Cost: 900
+	Health:
+		HP: 350
+	Power:
+		Amount: -60
+	RenderSprites:
+		Image: r2spectrum
+	-ProximityExternalCondition@network:
+	ProximityExternalCondition@tap:
+		Condition: sensor-tapped
+		Range: 9c0
+		ValidRelationships: Enemy
+		RequiresCondition: !lowpower && !build-incomplete
+	WithRangeCircle:
+		Range: 9c0
+		Color: 8A6F9E90
+		RequiresCondition: !lowpower && !build-incomplete
+
+# The Picture House: where the Directorate edits the war. Two powers:
+#   The Retouch   five phantom strike jets cross the target. Every enemy gets the warning, the countdown and the
+#                 radar ping of a real strike, but the jets carry no bombs: each pass blinds enemy radar within nine
+#                 cells for 30 seconds and jams enemy units within six cells for 20 seconds. The jets are fragile and
+#                 draw anti-air fire. With the orbital layer on, a false attack raises the shared escalation a little.
+#   Sensor Tap    every enemy unit in a 7x7 area leaks what it sees for 45 seconds.
+r2dirhouse:
+	Inherits: ^R2StrategicSw2
+	Tooltip:
+		Name: directorate-r2dirhouse-name
+	Buildable:
+		Prerequisites: ~faction.directorate, gatech, ~techlevel.unrestricted
+		Description: directorate-r2dirhouse-description
+	Valued:
+		Cost: 3000
+	RenderSprites:
+		Image: sw2-israel
+	AirstrikePower@retouch:
+		OrderName: R2DirRetouch
+		IconImage: sw2-israel
+		Icon: icon
+		ChargeInterval: 7500
+		Name: directorate-retouch-name
+		Description: directorate-retouch-description
+		UnitType: r2dirghost
+		SquadSize: 5
+		QuantizedFacings: 8
+		Cordon: 2c0
+		CameraActor: camera
+		CameraRemoveDelay: 100
+		DisplayBeacon: true
+		ArrowSequence: arrow
+		LaunchSound: ra2|modern-factions/audio/naval-radar-sweep.wav
+		EndChargeSound: snukread.wav
+		EndChargeTextNotification: notification-r2dirhouse-retouch-ready
+		SelectTargetSpeechNotification: SelectTarget
+		LaunchTextNotification: notification-r2dirhouse-retouch-launched
+		IncomingSound: snukintr.wav
+		IncomingTextNotification: notification-r2dirhouse-retouch-incoming
+		DetectedSound: ubeacon.wav
+		DetectedTextNotification: notification-r2dirhouse-detected
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 30
+	GrantExternalConditionPower@tap:
+		OrderName: R2DirSensorTap
+		IconImage: r2spectrum
+		Icon: icon
+		ChargeInterval: 3000
+		Name: directorate-tap-name
+		Description: directorate-tap-description
+		Condition: sensor-tapped
+		Duration: 1125
+		Dimensions: 7, 7
+		Footprint: _xxxxx_ xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx _xxxxx_
+		ValidRelationships: Enemy
+		OnFireSound: ra2|modern-factions/audio/naval-radar-sweep.wav
+		BlockedCursor: move-blocked
+		EndChargeTextNotification: notification-r2dirhouse-tap-ready
+		SelectTargetSpeechNotification: SelectTarget
+		DisplayRadarPing: true
+		PauseOnCondition: lowpower
+		SupportPowerPaletteOrder: 31
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			R2DirRetouch: 10
+		Labels:
+			R2DirRetouch: The Retouch
+
+# The Retouch's phantom jet: not buildable, rejects orders, 120 HP, no wreck. Enemies see an unnamed aircraft.
+r2dirghost:
+	Inherits: pdplane
+	-ParaDrop:
+	-Cargo:
+	-SpawnActorOnDeath:
+	-MustBeDestroyed:
+	Tooltip:
+		Name: directorate-r2dirghost-name
+		GenericName: ra2-modern-aircraft
+		GenericVisibility: Enemy, Neutral
+		GenericStancePrefix: false
+	Aircraft:
+		CruiseAltitude: 4096
+		Speed: 300
+		TurnSpeed: 20
+	Health:
+		HP: 120
+	RevealsShroud:
+		Range: 4c0
+		Type: CenterPosition
+	AttackBomber:
+		FacingTolerance: 8
+	AmmoPool:
+		Ammo: 1
+	Armament:
+		Weapon: R2DirRetouchPulse
+	-RenderVoxels:
+	-WithVoxelBody:
+	RenderSprites:
+		Image: r2ilfalcon
+		PlayerPalette: r2prerender-israelplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:

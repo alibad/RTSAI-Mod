@@ -1,0 +1,175 @@
+# Russian Federation voices (sets in rusfed-voices.yaml).
+
+r2rfassault:
+	RTSAIVoiced:
+		VoiceSet: R2RusfedinfantryVoice
+
+r2rfhowitzer:
+	RTSAIVoiced:
+		VoiceSet: R2RusfedvehicleVoice
+
+r2rfmoth:
+	RTSAIVoiced:
+		VoiceSet: R2RusfeddroneVoice
+
+# The Steel tree's units speak this army's English sets while the Russian Federation owns them (an owner with
+# faction.rusfed); for China they keep their own sets and language setting (china-audio.yaml).
+r2cnrifle:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedinfantryVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2cnportable:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedinfantryVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2cnnetwork:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedinfantryVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2qilin:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedvehicleVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2lynx:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedvehicleVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2mantis:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedvehicleVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2zbd:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedvehicleVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2phl:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedvehicleVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2cloud:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedairVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2skyspear:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedairVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2crane:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfedairVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2luyang:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfednavalVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2haiwang:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfednavalVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2haiying:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfednavalVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2kunlun:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfednavalVoice
+		RequiresCondition: r2-rusfed-voice
+
+r2jiaolong:
+	GrantConditionOnPrerequisite@rusfed-voice:
+		Condition: r2-rusfed-voice
+		Prerequisites: faction.rusfed
+	RTSAIVoiced:
+		RequiresCondition: !r2-rusfed-voice
+	RTSAIVoiced@rusfed:
+		VoiceSet: R2RusfednavalVoice
+		RequiresCondition: r2-rusfed-voice

@@ -1,0 +1,61 @@
+# Russian Federation bots: the Steel tree's lists (china-ai.yaml, china.yaml) plus the signature units. A bot builds
+# only what its faction can, so China's units in those lists are the Russian Federation's tree here.
+# Assault Detachments come in numbers (line infantry), Avalanches in batteries of up to four, Moths in waves.
+Player:
+	DoctrineUnitBuilderBotModule@normal:
+		UnitsToBuild:
+			r2rfassault: 45
+			r2rfhowitzer: 12
+			r2rfmoth: 14
+		UnitLimits:
+			r2rfhowitzer: 4
+			r2rfmoth: 8
+	DoctrineUnitBuilderBotModule@medium:
+		UnitsToBuild:
+			r2rfassault: 45
+			r2rfhowitzer: 12
+			r2rfmoth: 14
+		UnitLimits:
+			r2rfhowitzer: 4
+			r2rfmoth: 8
+	DoctrineUnitBuilderBotModule@rush:
+		UnitsToBuild:
+			r2rfassault: 60
+			r2rfhowitzer: 6
+			r2rfmoth: 10
+		UnitLimits:
+			r2rfhowitzer: 4
+			r2rfmoth: 8
+	DoctrineUnitBuilderBotModule@turtle:
+		UnitsToBuild:
+			r2rfassault: 40
+			r2rfhowitzer: 16
+			r2rfmoth: 14
+		UnitLimits:
+			r2rfhowitzer: 4
+			r2rfmoth: 8
+	DoctrineUnitBuilderBotModule@naval:
+		UnitsToBuild:
+			r2rfassault: 40
+			r2rfhowitzer: 10
+			r2rfmoth: 12
+		UnitLimits:
+			r2rfhowitzer: 4
+			r2rfmoth: 8
+	# Massed fires (doctrines.yaml explains the fields): line infantry in numbers and artillery batteries lead, Moth
+	# drones come in waves, armor follows. Anti-air stays low like every modern doctrine; squads run larger because the
+	# units are cheap.
+	BotDoctrine@rusfed:
+		Factions: rusfed
+		Doctrine: massed-fires
+		AirDefenseShare: 24
+		InitialBuildOrder: gapowr, garefn, gapile, gaweap, garefn
+		SquadSizeModifier: 120
+		RoleShareModifiers:
+			line-infantry: 150
+			artillery: 160
+			main-battle-tank: 100
+			strike-aircraft: 110
+			transport: 80
+			anti-air: 25
+			naval-screen: 100

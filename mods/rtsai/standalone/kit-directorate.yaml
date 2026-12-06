@@ -1,0 +1,175 @@
+# The base kit for the Obsidian Directorate (6 Dec 2026). Standalone only, like base-kit.yaml
+# (tools/standalone-kit-rules.py), which paints the kit for the seven original modern factions: the kit has no
+# Directorate painting yet, so it reuses Israel's graphite-and-glass painting, the one the classic France already
+# shares (campaigns/countries.yaml). Its Picture House (modern-factions/directorate-roster.yaml) takes the same
+# painting's array tower. Replace with a bespoke painting when the forge set is commissioned.
+
+gacnst:
+	RenderSprites:
+		FactionImages:
+			directorate: cnst-israel
+
+nacnst:
+	RenderSprites:
+		FactionImages:
+			directorate: cnst-israel
+
+gapowr:
+	RenderSprites:
+		FactionImages:
+			directorate: powr-israel
+
+napowr:
+	RenderSprites:
+		FactionImages:
+			directorate: powr-israel
+
+garefn:
+	RenderSprites:
+		FactionImages:
+			directorate: refn-israel
+
+narefn:
+	RenderSprites:
+		FactionImages:
+			directorate: refn-israel
+
+gapile:
+	RenderSprites:
+		FactionImages:
+			directorate: barr-israel
+
+nahand:
+	RenderSprites:
+		FactionImages:
+			directorate: barr-israel
+
+gaweap:
+	RenderSprites:
+		FactionImages:
+			directorate: weap-israel
+
+naweap:
+	RenderSprites:
+		FactionImages:
+			directorate: weap-israel
+
+naradr:
+	RenderSprites:
+		FactionImages:
+			directorate: radr-israel
+
+gaairc:
+	RenderSprites:
+		FactionImages:
+			directorate: airf-israel
+
+gayard:
+	RenderSprites:
+		FactionImages:
+			directorate: yard-israel
+
+nayard:
+	RenderSprites:
+		FactionImages:
+			directorate: yard-israel
+
+gadept:
+	RenderSprites:
+		FactionImages:
+			directorate: dept-israel
+
+nadept:
+	RenderSprites:
+		FactionImages:
+			directorate: dept-israel
+
+gatech:
+	RenderSprites:
+		FactionImages:
+			directorate: tech-israel
+
+natech:
+	RenderSprites:
+		FactionImages:
+			directorate: tech-israel
+
+gacsph:
+	RenderSprites:
+		FactionImages:
+			directorate: sw1-israel
+
+nairon:
+	RenderSprites:
+		FactionImages:
+			directorate: sw2-israel
+
+gawall:
+	RenderSprites:
+		FactionImages:
+			directorate: wall-israel
+
+nawall:
+	RenderSprites:
+		FactionImages:
+			directorate: wall-israel
+
+nanrct:
+	RenderSprites:
+		FactionImages:
+			directorate: hpwr-israel
+
+amcv:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-mcv-israel
+
+smcv:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-mcv-israel
+
+cmin:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-harv-israel
+
+harv:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-harv-israel
+
+htk:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-htk-israel
+
+sapc:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-sapc-israel
+
+lcrf:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-lcrf-israel
+
+spy:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-spy-israel
+
+dog:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-dog-israel
+
+engineer:
+	RenderSprites:
+		FactionImages:
+			directorate: unit-engineer-israel
+
+gapurifier:
+	RenderSprites:
+		FactionImages:
+			directorate: purifier-israel

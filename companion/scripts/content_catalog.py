@@ -237,7 +237,9 @@ def validate(catalog: dict, engine: Path, product: Path = PRODUCT, mod: Path = M
         if set(faction["variants"]) != set(modes):
             raise ValueError("Missing faction mode")
         for mode, variant in faction["variants"].items():
-            if variant["status"] not in {"implemented", "unavailable"}:
+            # "planned": announced for a mode but not in it yet (new factions, 6 Dec 2026); like "unavailable", it is never
+            # checked or linked as implemented, but it may name the profile it is planned for.
+            if variant["status"] not in {"implemented", "unavailable", "planned"}:
                 raise ValueError("Invalid implementation status")
             profile = profiles.get(variant["profileId"])
             if variant["status"] == "implemented" and (not profile or profile["mode"] != mode or faction["id"] not in profile["factionIds"]):

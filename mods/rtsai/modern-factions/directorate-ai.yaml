@@ -1,0 +1,248 @@
+# Obsidian Directorate bot (directorate-roster.yaml). Denial, not mass: the doctrine scales the profile's role shares
+# (combined-arms-ai.yaml) and opens with a Sensor Mast after the Air Force Command. The decoy, electronic-warfare and
+# sensor-theft roles belong only to the Directorate's Phantom Tank, Glass Jammer and Glass Operative, so their shares
+# are inert for every other faction. The Picture House's two powers are fired like the other strategic powers
+# (superweapons.yaml): the Retouch over enemy structures with a force nearby, Sensor Tap over an enemy army.
+# First pass, not balanced with tools/balance-harness.py yet beyond a smoke match.
+Player:
+	BotDoctrine@directorate:
+		Factions: directorate
+		Doctrine: denial
+		AirDefenseShare: 24
+		InitialBuildOrder: gapowr, garefn, gapile, gaweap, garefn, gaairc, r2dirmast
+		SquadSizeModifier: 110
+		RoleShareModifiers:
+			anti-air: 40
+			artillery: 80
+			strike-aircraft: 70
+			transport: 50
+	DoctrineUnitBuilderBotModule@normal:
+		RoleShares:
+			decoy: 10
+			electronic-warfare: 4
+			sensor-theft: 3
+		UnitsToBuild:
+			r2dirphantom: 10
+			r2dirjammer: 4
+			r2diroperative: 3
+		UnitLimits:
+			r2dirphantom: 6
+			r2dirjammer: 2
+			r2diroperative: 3
+	DoctrineBaseBuilderBotModule@normal:
+		BuildingFractions:
+			r2dirmast: 4
+			r2dirhouse: 1
+		BuildingLimits:
+			r2dirmast: 3
+			r2dirhouse: 1
+	SupportPowerBotModule@normal:
+		Decisions:
+			r2dirretouch:
+				OrderName: R2DirRetouch
+				MinimumAttractiveness: 2000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 8c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2dirsensortap:
+				OrderName: R2DirSensorTap
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@medium:
+		RoleShares:
+			decoy: 10
+			electronic-warfare: 4
+			sensor-theft: 3
+		UnitsToBuild:
+			r2dirphantom: 10
+			r2dirjammer: 4
+			r2diroperative: 3
+		UnitLimits:
+			r2dirphantom: 6
+			r2dirjammer: 2
+			r2diroperative: 3
+	DoctrineBaseBuilderBotModule@medium:
+		BuildingFractions:
+			r2dirmast: 4
+			r2dirhouse: 1
+		BuildingLimits:
+			r2dirmast: 3
+			r2dirhouse: 1
+	SupportPowerBotModule@medium:
+		Decisions:
+			r2dirretouch:
+				OrderName: R2DirRetouch
+				MinimumAttractiveness: 2000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 8c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2dirsensortap:
+				OrderName: R2DirSensorTap
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@rush:
+		RoleShares:
+			decoy: 10
+			electronic-warfare: 4
+			sensor-theft: 3
+		UnitsToBuild:
+			r2dirphantom: 10
+			r2dirjammer: 4
+			r2diroperative: 3
+		UnitLimits:
+			r2dirphantom: 6
+			r2dirjammer: 2
+			r2diroperative: 3
+	DoctrineBaseBuilderBotModule@rush:
+		BuildingFractions:
+			r2dirmast: 4
+			r2dirhouse: 1
+		BuildingLimits:
+			r2dirmast: 3
+			r2dirhouse: 1
+	SupportPowerBotModule@rush:
+		Decisions:
+			r2dirretouch:
+				OrderName: R2DirRetouch
+				MinimumAttractiveness: 2000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 8c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2dirsensortap:
+				OrderName: R2DirSensorTap
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@turtle:
+		RoleShares:
+			decoy: 10
+			electronic-warfare: 4
+			sensor-theft: 3
+		UnitsToBuild:
+			r2dirphantom: 10
+			r2dirjammer: 4
+			r2diroperative: 3
+		UnitLimits:
+			r2dirphantom: 6
+			r2dirjammer: 2
+			r2diroperative: 3
+	DoctrineBaseBuilderBotModule@turtle:
+		BuildingFractions:
+			r2dirmast: 4
+			r2dirhouse: 1
+		BuildingLimits:
+			r2dirmast: 3
+			r2dirhouse: 1
+	SupportPowerBotModule@turtle:
+		Decisions:
+			r2dirretouch:
+				OrderName: R2DirRetouch
+				MinimumAttractiveness: 2000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 8c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2dirsensortap:
+				OrderName: R2DirSensorTap
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@naval:
+		RoleShares:
+			decoy: 10
+			electronic-warfare: 4
+			sensor-theft: 3
+		UnitsToBuild:
+			r2dirphantom: 10
+			r2dirjammer: 4
+			r2diroperative: 3
+		UnitLimits:
+			r2dirphantom: 6
+			r2dirjammer: 2
+			r2diroperative: 3
+	DoctrineBaseBuilderBotModule@naval:
+		BuildingFractions:
+			r2dirmast: 4
+			r2dirhouse: 1
+		BuildingLimits:
+			r2dirmast: 3
+			r2dirhouse: 1
+	SupportPowerBotModule@naval:
+		Decisions:
+			r2dirretouch:
+				OrderName: R2DirRetouch
+				MinimumAttractiveness: 2000
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 8c0
+				Consideration@2:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 5c0
+			r2dirsensortap:
+				OrderName: R2DirSensorTap
+				MinimumAttractiveness: 1500
+				Consideration@1:
+					Against: Enemy
+					Types: Vehicle, Infantry
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0

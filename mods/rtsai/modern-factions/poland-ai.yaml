@@ -1,0 +1,144 @@
+# Poland bot unit lists and the Friends on the Radio decision (the Coalition tree's own units come from
+# rules/ai.yaml and combined-arms-ai.yaml). Bots field K2 tanks in mass behind a few linked SAN batteries, with
+# Homar launchers for the artillery wall.
+Player:
+	DoctrineUnitBuilderBotModule@normal:
+		UnitsToBuild:
+			r2plk2: 55
+			r2plhomar: 14
+			r2plsan: 12
+		UnitLimits:
+			r2plhomar: 4
+			r2plsan: 4
+	SupportPowerBotModule@normal:
+		Decisions:
+			# Friends on the Radio: the most valuable visible enemy buildings within 3 cells, never within 3 cells
+			# of own or allied units (the bot can only aim at what it sees).
+			radio-poland:
+				OrderName: R2PolandRadioStrike
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@medium:
+		UnitsToBuild:
+			r2plk2: 55
+			r2plhomar: 14
+			r2plsan: 12
+		UnitLimits:
+			r2plhomar: 4
+			r2plsan: 4
+	SupportPowerBotModule@medium:
+		Decisions:
+			# Friends on the Radio: the most valuable visible enemy buildings within 3 cells, never within 3 cells
+			# of own or allied units (the bot can only aim at what it sees).
+			radio-poland:
+				OrderName: R2PolandRadioStrike
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@rush:
+		UnitsToBuild:
+			r2plk2: 55
+			r2plhomar: 14
+			r2plsan: 12
+		UnitLimits:
+			r2plhomar: 4
+			r2plsan: 4
+	SupportPowerBotModule@rush:
+		Decisions:
+			# Friends on the Radio: the most valuable visible enemy buildings within 3 cells, never within 3 cells
+			# of own or allied units (the bot can only aim at what it sees).
+			radio-poland:
+				OrderName: R2PolandRadioStrike
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@turtle:
+		UnitsToBuild:
+			r2plk2: 55
+			r2plhomar: 14
+			r2plsan: 12
+		UnitLimits:
+			r2plhomar: 4
+			r2plsan: 4
+	SupportPowerBotModule@turtle:
+		Decisions:
+			# Friends on the Radio: the most valuable visible enemy buildings within 3 cells, never within 3 cells
+			# of own or allied units (the bot can only aim at what it sees).
+			radio-poland:
+				OrderName: R2PolandRadioStrike
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
+	DoctrineUnitBuilderBotModule@naval:
+		UnitsToBuild:
+			r2plk2: 55
+			r2plhomar: 14
+			r2plsan: 12
+		UnitLimits:
+			r2plhomar: 4
+			r2plsan: 4
+	SupportPowerBotModule@naval:
+		Decisions:
+			# Friends on the Radio: the most valuable visible enemy buildings within 3 cells, never within 3 cells
+			# of own or allied units (the bot can only aim at what it sees).
+			radio-poland:
+				OrderName: R2PolandRadioStrike
+				MinimumAttractiveness: 1000
+				FineScanRadius: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure
+					Attractiveness: 1
+					TargetMetric: Value
+					CheckRadius: 3c0
+				Consideration@2:
+					Against: Ally
+					Types: Air, Ground, Water
+					Attractiveness: -10
+					TargetMetric: Value
+					CheckRadius: 3c0
