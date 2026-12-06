@@ -48,7 +48,7 @@ ra2-r2samad-name = Samad Drone
 ra2-r2samad-description = One-way loitering munition. Consumed by its terminal dive;
     strongest vs structures. Vulnerable to anti-air. Requires radar.
 
-ra2-r2hodeidah-name = Hodeidah Missile Craft
+ra2-r2hodeidah-name = Reef Missile Craft
 ra2-r2hodeidah-description = Anti-ship and coastal missiles; turns to fire. Firing reveals
     it for 8 seconds. Surveillance links add 20% range and
     12% damage. Requires radar.
@@ -58,7 +58,7 @@ ra2-r2sahaab-description = Cheap explosive surface drone, destroyed by its attac
     Moves only inside a surveillance link or shipyard relay.
     Vulnerable to fast patrol craft.
 
-ra2-r2mokha-name = Mokha Surveillance Craft
+ra2-r2mokha-name = Shoal Watch Craft
 ra2-r2mokha-description = Links USVs and coordinates missile fire within 6 cells.
     Deploy active radar for a 14-cell link and wider sensors;
     emission reveals it. Detects submarines. Requires radar.

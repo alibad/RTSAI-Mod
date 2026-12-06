@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": "f1c3bbc9d50c761d959fa022bb5655289dd2e9eaa84e6673863fd5a626abd257",
+  "revision": "06b2665b3680bc0308690a6422e6ed2788c1cd0996d38bcc12e81ff3cb22eb88",
   "units": {
     "ra2:engineer": {
       "cost": 700,
@@ -11,27 +11,27 @@
       "cost": 650
     }
   },
-  "bindingsRevision": "d1548fe5ac616f43197b6f9e9ac95031ae9d9b9bd35d40200b0ed40cb99184ae",
+  "bindingsRevision": "0ec9975f387634d5e2b7bf8226b6afac0c9ebfd2a54e3df53cf9330101e3fe1e",
   "targets": {
     "classic-desktop": {
       "mod": "rtsai-classic-core",
       "rules": "ra2|unit-overrides/classic-desktop.yaml",
-      "sha256": "fc5148d723f6855527893479a62ac2f46cc059a7aae23af6be512ab7bb66cba6"
+      "sha256": "6660e23e0102f95204adfcdd7a6a31f86638a49c5bb1b5309ff06311fe2c88bb"
     },
     "classic-web": {
       "mod": "rtsai-classic-core",
       "rules": "ra2|unit-overrides/classic-web.yaml",
-      "sha256": "fc5148d723f6855527893479a62ac2f46cc059a7aae23af6be512ab7bb66cba6"
+      "sha256": "6660e23e0102f95204adfcdd7a6a31f86638a49c5bb1b5309ff06311fe2c88bb"
     },
     "ra2-desktop": {
       "mod": "rtsai-ra2",
       "rules": "ra2|unit-overrides/ra2-desktop.yaml",
-      "sha256": "f758539dff4efa425c6fc20be33ac8675c21e1cefac4df80b65f7e881851f7b2"
+      "sha256": "1e422f0b9427a3e145fce910b76141a6411deea947ef281a4c4f9e0b43481837"
     },
     "ra2-web": {
       "mod": "rtsai",
       "rules": "ra2|unit-overrides/ra2-web.yaml",
-      "sha256": "f758539dff4efa425c6fc20be33ac8675c21e1cefac4df80b65f7e881851f7b2"
+      "sha256": "1e422f0b9427a3e145fce910b76141a6411deea947ef281a4c4f9e0b43481837"
     }
   },
   "details": {}

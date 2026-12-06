@@ -1,0 +1,18 @@
+# The factions added on 6 Dec 2026 (usa, poland, orchid, directorate) in the two product modes.
+# rusfed and ukr build on China's and Türkiye's trees (faction.china, faction.turkey), so the
+# exclusions in modern-scope.yaml and shared-replacements.yaml already cover them.
+# Loaded after those two files, and only in rtsai and rtsai-topdown, which load the new factions.
+
+# The original game's heroes are not won by infiltrating a tech centre (modern-scope.yaml).
+ccomand:
+	Buildable:
+		Prerequisites: ~gapile, ~allies.tech.infiltrated, ~!faction.china, ~!faction.turkey, ~!faction.saudi, ~!faction.israel, ~!faction.iran, ~!faction.yemen, ~!faction.lebanon, ~!faction.usa, ~!faction.poland, ~!faction.orchid, ~!faction.directorate
+
+yuripr:
+	Buildable:
+		Prerequisites: ~nahand, ~soviets.tech.infiltrated, ~!faction.china, ~!faction.turkey, ~!faction.saudi, ~!faction.israel, ~!faction.iran, ~!faction.yemen, ~!faction.lebanon, ~!faction.usa, ~!faction.poland, ~!faction.orchid, ~!faction.directorate
+
+# Tanya may fight beside any commander (story bible), but never for the Directorate.
+tany:
+	Buildable:
+		Prerequisites: gatech, ~gapile, ~!faction.china, ~!faction.turkey, ~!faction.saudi, ~!faction.israel, ~!faction.directorate

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "modern-factions",
-  "revision": "2026-12-06.2",
+  "revision": "2026-12-06.3",
   "scope": "Faction guide with a dossier for every faction-specific unit and defense; not a balance database.",
   "narrative": {
     "framing": "In-world perspectives in a fictional game conflict. Each identity is a faction's own in-game self-image; each rival view is in-game propaganda or a grievance voiced by a named rival faction. None of it describes real people, faiths or events, or the real-world capability of any force."
@@ -478,7 +478,7 @@
     {
       "id": "yemen",
       "name": "Tidebreakers",
-      "title": "Corsairs of the Strait",
+      "title": "Masters of the Narrow Sea",
       "tagline": "Little steel, long reach. The strait belongs to the patient.",
       "story": "The Tidebreakers are mountain corsairs who learned the sea. They have little steel, so they bring speed, nerve and cheap machines: coastal missile batteries hidden in the wadis, unmanned boats that hunt warships and drones that cost less than the missile sent to stop them. They never fight for the open field; they make a narrow sea too dangerous for any enemy fleet.",
       "playstyle": "Scout first, ambush from concealment and relocate. Pair coastal batteries with Sahaab boats to deny the water, and keep the light vehicles alive for the next strike.",
@@ -797,6 +797,16 @@
           "rival": "turkey",
           "kind": "propaganda",
           "text": "Cheap little drones that never come back. Charming. When they want ones that return home, our showroom is open."
+        },
+        {
+          "rival": "ukraine",
+          "kind": "propaganda",
+          "text": "They hide launchers in hills and drones in boatyards, which is exactly what we would do. We only wish our hills were this close to the sea."
+        },
+        {
+          "rival": "russian-federation",
+          "kind": "propaganda",
+          "text": "They have turned every beach into a pincushion and every fishing boat into a mine. Impressive, but a porcupine still has to come out to eat, and we are very good at waiting."
         }
       ],
       "flavour": {
@@ -932,7 +942,7 @@
       },
       "identity": {
         "motto": "Anywhere. Tonight.",
-        "story": "We can reach any place on the map before morning, and we built a whole sky of satellites, sensors and aircraft to do it. We also know what it costs: the best missile in the world is no use once the rack is empty. So we count every shot, we buy the cheap ones by the crate, and we finish the fight before the magazine runs dry.",
+        "story": "We can reach any place on the map before morning, and we built a whole sky of satellites, sensors and aircraft to do it. We also know what it costs: the best missile in the world is no use once the rack is empty. Every wingman, drone and missile is one link in a single chain, and that chain begins in orbit. So we count every shot, we buy the cheap ones by the crate, and we finish the fight before the magazine runs dry.",
         "keywords": [
           "Reach",
           "Precision",
@@ -949,6 +959,11 @@
           "rival": "orchid-shield",
           "kind": "propaganda",
           "text": "Their missiles can reach anywhere by morning. Ours only have to reach the beach. Guess whose magazine runs out first."
+        },
+        {
+          "rival": "poland",
+          "kind": "propaganda",
+          "text": "They will fly a jet across the world to fire one perfect missile, then wait three months for the next box. We keep our rockets in the barn and our friends on speed dial."
         }
       ],
       "flavour": {
@@ -1015,12 +1030,17 @@
         {
           "rival": "turkey",
           "kind": "propaganda",
-          "text": "They bought a thousand tanks and dug a ditch along the border. Very sturdy. Very slow. We will send a postcard by drone."
+          "text": "They bought a thousand tanks and dug a ditch along the border, very sturdy and very slow. We will send them a postcard by drone."
         },
         {
           "rival": "saudi-arabia",
           "kind": "propaganda",
           "text": "They build a fortress and then insist on living in it. Some of us prefer a shield that travels with the money."
+        },
+        {
+          "rival": "united-states",
+          "kind": "propaganda",
+          "text": "They bought every tank on the catalogue page and asked whether there was a bigger page. Fine customers; just never stand between them and their border."
         }
       ],
       "flavour": {
@@ -4375,7 +4395,7 @@
     {
       "id": "hodeidah",
       "factionId": "yemen",
-      "name": "Hodeidah Missile Craft",
+      "name": "Reef Missile Craft",
       "role": "Missile craft",
       "story": "A coastal craft that fires anti-ship and shore missiles.",
       "strengths": "Fire inside a surveillance link for more range and damage.",
@@ -4386,7 +4406,7 @@
           "actorId": "r2hodeidah",
           "repository": "mod",
           "rulesPath": "mods/rtsai/modern-factions/yemen-roster.yaml",
-          "name": "Hodeidah Missile Craft",
+          "name": "Reef Missile Craft",
           "role": "Missile craft"
         }
       }
@@ -4394,7 +4414,7 @@
     {
       "id": "mokha",
       "factionId": "yemen",
-      "name": "Mokha Surveillance Craft",
+      "name": "Shoal Watch Craft",
       "role": "Surveillance craft",
       "story": "A craft that links drone boats and coordinates missile fire.",
       "strengths": "Deploy its radar to link boats across fourteen cells and find submarines.",
@@ -4405,7 +4425,7 @@
           "actorId": "r2mokha",
           "repository": "mod",
           "rulesPath": "mods/rtsai/modern-factions/yemen-roster.yaml",
-          "name": "Mokha Surveillance Craft",
+          "name": "Shoal Watch Craft",
           "role": "Surveillance craft"
         }
       }
