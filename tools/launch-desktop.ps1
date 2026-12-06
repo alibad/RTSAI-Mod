@@ -8,8 +8,21 @@ $projectRoot = Split-Path $PSScriptRoot -Parent
 $configPath = Join-Path $projectRoot 'recovery.local.json'
 if (!(Test-Path -LiteralPath $configPath)) { throw 'Build the local desktop with tools/build-desktop-recovery.ps1 first.' }
 $config = Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
+# A match started straight onto a map (Launch.Map=...) belongs to the game, not the Library hub.
+if (!$PSBoundParameters.ContainsKey('Mod') -and ($GameArguments | Where-Object { $_ -like 'Launch.Map=*' })) { $Mod = 'rtsai' }
 $contentPointer = Join-Path $projectRoot '.recovery/content-current.json'
+# Studio's verified content build is used only while it is newer than the latest local build. A fresh
+# tools/build-desktop-recovery.ps1 (make.cmd all) rewrites recovery.local.json, and then that build wins, so
+# the launcher never falls back to an older Studio build that lacks what main has since gained.
+$useContent = $false
 if (Test-Path -LiteralPath $contentPointer) {
+ $reference = Get-Content -LiteralPath $contentPointer -Raw | ConvertFrom-Json
+ $contentTime = (Get-Item -LiteralPath $reference.receipt -ErrorAction SilentlyContinue).LastWriteTimeUtc
+ $buildTime = (Get-Item -LiteralPath $configPath).LastWriteTimeUtc
+ if ($contentTime -and $contentTime -gt $buildTime) { $useContent = $true }
+ else { Write-Host "Local build $($config.modCommit.Substring(0,7)) is newer than Studio's content build; launching the local build." }
+}
+if ($useContent) {
  $reference = Get-Content -LiteralPath $contentPointer -Raw | ConvertFrom-Json
  if ((Get-FileHash -LiteralPath $reference.receipt -Algorithm SHA256).Hash.ToLowerInvariant() -ne $reference.sha256) { throw 'Shared content receipt changed; build and verify again in Studio.' }
  $content = Get-Content -LiteralPath $reference.receipt -Raw | ConvertFrom-Json
