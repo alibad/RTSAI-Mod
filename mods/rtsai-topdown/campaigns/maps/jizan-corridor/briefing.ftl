@@ -9,5 +9,6 @@ briefing =
     Your forward construction yard and refinery are operational. Expand the base,
     establish a war factory, and replace losses as the corridor battle develops.
     
-    The background is source-dated. Force composition, routes, positions, timing,
-    and outcomes are fictional gameplay abstractions.
+    The background is source-dated and does not depict events after the cutoff.
+    Force composition, routes, positions, timing, and outcomes are fictional
+    gameplay abstractions.

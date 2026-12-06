@@ -1,6 +1,7 @@
 faction-israel =
     .name = Israel
-    .description = Fictional RTS faction: protected armor, guided fire and powered coordination.
+    .description = Israel: The Layered Shield
+     Protected armor, guided fire and powered coordination.
 
 levant-ilrifle-name = Rifle Team
 levant-ilrifle-description = Three-round burst infantry. Deploy to brace: +18% range, 20% faster fire and 28% less incoming damage. Moving ends the brace. Weak against armor and aircraft.

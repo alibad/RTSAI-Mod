@@ -1,4 +1,4 @@
-"""Package the deterministic Haitan Network scenario for OpenRA."""
+"""Package the deterministic Skyroad Network scenario for OpenRA (map folder: haitan-network)."""
 
 from __future__ import annotations
 

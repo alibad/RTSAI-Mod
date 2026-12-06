@@ -1,7 +1,7 @@
 briefing =
     FICTIONAL EXERCISE — 12 AUGUST 2026
 
-    The Obsidian Directorate has disrupted the Haitan Test Range command picture and occupied the eastern control node. Restore the tactical network, open a northern sea lane, and land Sea Dragon amphibious vehicles on the eastern shore. Then coordinate armor, aviation, missiles, drones, and naval fire to disable the spectrum jammers and capture the exercise objective by destroying the control node.
+    The Obsidian Directorate has disrupted the Skyroad Test Range command picture and occupied the eastern control node. Restore the tactical network, open a northern sea lane, and land Sea Dragon amphibious vehicles on the eastern shore. Then coordinate armor, aviation, missiles, drones, and naval fire to disable the spectrum jammers and capture the exercise objective by destroying the control node.
 
     Move the Battlefield Network Specialist to the relay and deploy it. Sea Dragons only count toward the landing after passing the marked sea gate. Portable Missile Teams can deploy to switch from anti-armor to anti-air mode.
 

@@ -22,7 +22,7 @@ record itself are out of scope.
 | Infantry (`infantry/`) | 28 SHP + 28 palettes | 10.0 MB | `tools/infantry_blender.py`, `infantry_sprite_post.py` | `sprite-v3-glb` |
 | Buildings and defenses (`buildings/`) | 25 SHP + 25 palettes | 5.7 MB | `tools/building_sprites.py` | `sprite-v3-glb` |
 | Build-menu cameos (`icons/`) | 122 PNG, 60x48 | 0.6 MB | `tools/cameo_render.py` | `cameo-v3-render` |
-| Lobby flags (`ui/`) | 3 PNG atlases | 0.03 MB | OpenRA-AI `scripts/build-levant-flags.py`; Lebanon: `tools/faction-flag.py` | (drawn from code; Lebanon: its national flag, see below) |
+| Lobby flags (`ui/`) | 3 PNG atlases | 0.03 MB | OpenRA-AI `scripts/build-levant-flags.py`; the 6 Dec 2026 tiles: `tools/identity-flags.py` | (drawn from code, see below) |
 
 The owner approved all of it on 2026-10-06 ("I approve all the changes"). RTSAI-Art `review.json` records a "use"
 decision for each of the 122 units' battlefield model and build icon (RTSAI-Art 88a31bf, authored "owner bulk approval
@@ -106,17 +106,24 @@ and is never baked in.
 
 ### Faction flags
 
-The lobby and tooltip flags (`ui/faction-flags*.png`, chrome collection `flags`) are drawn from code, except
-Lebanon's.
-- **Owner decision, 13 November 2026:** the seventh modern faction is Lebanon and shows Lebanon's national flag.
-  The flag it showed before was withdrawn from the game and the website on the same day.
-- **Source:** `tools/flag-sources/lebanon.svg`, the national flag from lipis/flag-icons v7.3.2
-  (`flags/4x3/lb.svg`, MIT), the set the website's other national flags come from.
-- **How it is built:** `tools/faction-flag.py lebanon` rasterizes it with headless Chrome. It fits the flag
-  undistorted into the 2:1 region, extends the stripes to the sides, and writes the 1x, 2x and 3x atlases.
-  `--classic` does the same for the Classic pack's atlases (`mods/rtsai-classic-core/uibits`); the engine's
-  `mods/ra/uibits` atlases are byte copies of those.
-- **Status:** a national flag under the MIT licence of flag-icons. Nothing non-free is shipped.
+The lobby and tooltip flags (`ui/faction-flags*.png`, chrome collection `flags`) are drawn from code. The
+korea/cuba/libya/iraq regions are flag-icons national flags (MIT) imported by
+`companion/scripts/build-levant-flags.py`, which also seals every region (`tools/flag-sources/native-imports.json`).
+- **Owner decision, 6 December 2026** (`docs/story-bible.md`): non-state and fictional forces fly original
+  emblems, never a national flag. `tools/identity-flags.py` draws them with Pillow primitives, with no lettering:
+  Cedar Guard (`lebanon`, an olive field with a pale ridge line), Tidebreakers (`yemen`, a teal wave against a
+  brown mountain on sand), Orchid Shield (`orchid`, an orchid-like flower over the sea) and the Directorate
+  (`directorate`, black glass with one thin violet line). The same script draws the national flags of `usa`,
+  `poland`, `rusfed` and `ukr` in their official colours, and glyph tiles for the doctrine-family random pools
+  (`random-sky` a white chevron, `random-steel` three ingots, `random-swarm` a flock of darts).
+  `python tools/identity-flags.py classic` repaints the Cedar Guard and Tidebreakers tiles in the Classic pack's
+  atlases (`mods/rtsai-classic-core/uibits`) and copies them to the engine's `mods/ra/uibits`, which are byte
+  copies of those.
+- **Superseded:** from 13 November to 6 December 2026 the `lebanon` region showed Lebanon's national flag
+  (`tools/flag-sources/lebanon.svg`, flag-icons, MIT, rasterized by `tools/faction-flag.py`). It is no longer
+  shipped.
+- **Status:** drawn from project code, plus national flags under the MIT licence of flag-icons. Nothing non-free
+  is shipped.
 
 ## How main's art is laid out
 

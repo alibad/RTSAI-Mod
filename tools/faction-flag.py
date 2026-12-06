@@ -11,12 +11,13 @@ source in tools/flag-sources/:
      horizontal stripes would extend;
   3. downsampled per density (1x, 2x, 3x) and pasted into the three atlases; nothing else in them changes.
 
-    python tools/faction-flag.py lebanon            # source: tools/flag-sources/lebanon.svg
-    python tools/faction-flag.py lebanon --classic  # the Classic pack's atlases (mods/rtsai-classic-core/uibits)
+    python tools/faction-flag.py <faction>            # source: tools/flag-sources/<faction>.svg
+    python tools/faction-flag.py <faction> --classic  # the Classic pack's atlases (mods/rtsai-classic-core/uibits)
 
-Lebanon's flag is the national flag from lipis/flag-icons v7.3.2 (flags/4x3/lb.svg, MIT), the set the website's
-national flags come from (see docs/art-provenance.md). The engine's mods/ra/uibits atlases are byte copies of the
-Classic pack's: copy the three files there after a --classic run.
+Sources come from lipis/flag-icons (MIT), the set the website's national flags come from (see
+docs/art-provenance.md). Do not run it for `lebanon`: since 6 December 2026 that region shows the Cedar Guard
+emblem drawn by tools/identity-flags.py, never a national flag (docs/story-bible.md). The engine's mods/ra/uibits
+atlases are byte copies of the Classic pack's: copy the three files there after a --classic run.
 """
 from __future__ import annotations
 

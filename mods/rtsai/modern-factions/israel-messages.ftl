@@ -1,7 +1,9 @@
 ra2-modern-israel-name = Israel
-ra2-modern-israel-description = Fictional RTS faction: precision armor, protected support and guided fire.
-    Includes economy, production, land, air, naval and support buildings.
-    New local development roster; balance and final art approval pending.
+ra2-modern-israel-description =
+    Israel: The Layered Shield
+    Sky family. Every threat met at its own altitude: protected armor,
+    interceptors, guided fire and support nodes that keep the formation alive.
+    Signature: Mobile Air Shield
 
 levant-r2ilrifle-name = Rifle Team
 levant-r2ilrifle-description = Three-round burst infantry. Deploy to brace: +18% range, 20% faster fire and 28% less incoming damage. Moving ends the brace. Weak against armor and aircraft.
@@ -60,3 +62,19 @@ levant-r2ilrelay-name = Coordination Relay
 levant-r2ilrelay-description = Powered six-cell support and five-cell cloak detection. Eligible infantry and vehicles reload 15% faster; bonuses do not stack.
 levant-r2ilworkshop-name = Field Service Station
 levant-r2ilworkshop-description = Powered four-cell repair zone for eligible vehicles. Repairs two health per second only below 70% health. Bonuses do not stack; protect this unarmed structure.
+
+## Israel's strategic power: the Beam Lance (modern-factions/superweapons.yaml)
+ra2-r2swisrael-name = Beam Lance Director
+ra2-r2swisrael-description = Strategic power: the Beam Lance.
+    A laser line through the target, in your direction.
+    Charges in 6 minutes; everyone sees the timer.
+ra2-r2swisrael-power-name = Beam Lance
+ra2-r2swisrael-power-description =
+    Drag to choose a direction: a high-energy laser
+    burns a 40-cell line through the target. It hits
+    only hostile targets: infantry and light vehicles
+    on the line die; armor and buildings are scorched.
+notification-r2swisrael-ready = Beam Lance ready.
+notification-r2swisrael-launched = Beam Lance firing.
+notification-r2swisrael-incoming = Warning: enemy laser strike incoming.
+notification-r2swisrael-detected = Warning: the enemy has built a Beam Lance Director.

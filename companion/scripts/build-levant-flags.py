@@ -23,8 +23,12 @@ CHROME = ROOT / "mods/rtsai/chrome.yaml"
 SOURCES = ROOT / "tools/flag-sources"
 MANIFEST = SOURCES / "native-imports.json"
 IMPORTS = ("korea", "cuba", "libya", "iraq")
+# Every lobby flag the native game must resolve: the nine countries, the modern factions and the doctrine-family
+# random pools (6 Dec 2026). A selectable faction without a region would crash the lobby (ChromeProvider.GetImage).
 FACTIONS = ("america", "germany", "england", "france", "korea", "cuba", "libya", "iraq", "russia",
-            "china", "iran", "turkey", "saudi", "yemen", "israel", "lebanon")
+            "china", "iran", "turkey", "saudi", "yemen", "israel", "lebanon",
+            "usa", "poland", "rusfed", "ukr", "orchid", "directorate",
+            "random-sky", "random-steel", "random-swarm")
 DENSITIES = ((1, ""), (2, "-2x"), (3, "-3x"))
 
 
@@ -108,7 +112,7 @@ def inspect(atlas=ATLAS, chrome=CHROME, manifest=MANIFEST):
             errors.append("Pixels outside the four imported flags changed: " + name)
         for key, rect in rects.items():
             crop = image.crop(box(rect, density))
-            correct = digest(crop.tobytes()) == recorded["tiles"][key]
+            correct = digest(crop.tobytes()) == recorded["tiles"].get(key)
             opaque = crop.getextrema()[3] == (255, 255)
             if not correct or not opaque:
                 errors.append(f"Flag {key} at {density}x is missing, altered or an abbreviation tile")
@@ -148,9 +152,47 @@ def repair():
     return inspect()
 
 
+def reseal():
+    """Seal reviewed changes to code-drawn flags (a new faction's tile, a repainted emblem) without an SVG renderer.
+
+    Refuses when an imported flag, its source SVG or its region differs from the sealed one: those change only
+    through the importer."""
+    expected = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    rects = regions(CHROME)
+    errors = []
+    for key in IMPORTS:
+        if list(rects[key]) != expected["regions"].get(key):
+            errors.append("Imported flag region changed: " + key)
+        if digest((SOURCES / (key + ".svg")).read_bytes()) != expected["svg_sources"][key]["sha256"]:
+            errors.append("Approved SVG source changed: " + key)
+    atlases = {}
+    for density, suffix in DENSITIES:
+        image = Image.open(ATLAS / ("faction-flags" + suffix + ".png")).convert("RGBA")
+        recorded = expected["atlases"][str(density)]
+        if list(image.size) != recorded["size"]:
+            errors.append(f"Atlas geometry changed at {density}x")
+        tiles = {key: digest(image.crop(box(rect, density)).tobytes()) for key, rect in rects.items()}
+        for key in IMPORTS:
+            if tiles[key] != recorded["tiles"][key]:
+                errors.append(f"Imported flag {key} at {density}x changed")
+        for key, rect in rects.items():
+            if image.crop(box(rect, density)).getextrema()[3] != (255, 255):
+                errors.append(f"Flag {key} at {density}x is not opaque")
+        atlases[str(density)] = {"size": list(image.size), "outside_imports_rgba_sha256": outside_digest(image, rects, density),
+                                 "tiles": tiles}
+    if errors:
+        raise ValueError("Refusing to reseal: " + "; ".join(errors))
+    expected.update({"chrome_images": chrome_images(CHROME), "regions": {key: list(value) for key, value in rects.items()},
+                     "atlases": atlases})
+    MANIFEST.write_text(json.dumps(expected, indent=2) + "\n", encoding="utf-8")
+    return inspect()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--check", action="store_true", help="Read-only check of all sixteen faction flags at every density")
+    parser.add_argument("--check", action="store_true", help="Read-only check of every faction flag at every density")
+    parser.add_argument("--reseal", action="store_true",
+                        help="Seal reviewed changes to code-drawn flags; refuses if an imported flag changed")
     parser.add_argument("--installed-app", type=Path, help="Check an installed macOS app against approved native flag pixels")
     parser.add_argument("--receipt", type=Path, help="Write the complete verification receipt")
     args = parser.parse_args()
@@ -160,7 +202,9 @@ def main():
     if args.installed_app:
         game = args.installed_app / "Contents/Resources/mods/rtsai"
         atlas, chrome = game / "modern-factions/ui", game / "chrome.yaml"
-    result = inspect(atlas, chrome) if args.check else repair()
+    if args.check and args.reseal:
+        parser.error("--check and --reseal are exclusive")
+    result = inspect(atlas, chrome) if args.check else reseal() if args.reseal else repair()
     if args.receipt:
         args.receipt.parent.mkdir(parents=True, exist_ok=True)
         args.receipt.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")

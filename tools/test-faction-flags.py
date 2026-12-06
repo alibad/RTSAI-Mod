@@ -11,11 +11,12 @@ flags = runpy.run_path(str(ROOT / "companion/scripts/build-levant-flags.py"), ru
 
 
 class NativeFlagTest(unittest.TestCase):
-    def test_all_sixteen_flags_resolve_at_all_densities(self):
+    def test_every_faction_flag_resolves_at_all_densities(self):
+        # 9 countries, 13 modern factions and the 3 doctrine-family random pools (6 Dec 2026)
         report = flags["inspect"]()
         self.assertTrue(report["passed"], report["errors"])
-        self.assertEqual(report["faction_count"], 16)
-        self.assertEqual(len(report["coverage"]), 48)
+        self.assertEqual(report["faction_count"], 25)
+        self.assertEqual(len(report["coverage"]), 75)
 
     def test_legacy_atlas_binding_fails_even_when_new_pngs_are_present(self):
         with tempfile.TemporaryDirectory() as temporary:

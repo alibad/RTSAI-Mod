@@ -1,14 +1,39 @@
 # Original project faction names and descriptions.
 ra2-modern-turkey-name = Türkiye
-ra2-modern-turkey-description = Combined arms: 16 Turkish units and three defenses. Mechanized
-    infantry, drones and naval escorts; keep support vehicles
-    close.
+ra2-modern-turkey-description =
+    Türkiye: The Drone Superpower
+    Swarm family. Home-built drones find and mark the target; mechanized
+    infantry, armor and naval escorts finish it. Keep support vehicles close.
+    Signature: Kuzgun Recon Drone
 ra2-modern-iran-name = Iran
-ra2-modern-iran-description = Layered denial. Long-range launchers have a minimum range and
-    need armor and air-defense escorts.
+ra2-modern-iran-description =
+    Iran: Missile Mountain
+    Steel family. Rockets, missiles and one-way drones from hidden
+    positions. Launchers have a minimum range and need armor and
+    air-defense escorts.
+    Signature: Fajr Rocket Artillery
 ra2-modern-china-name = China
-ra2-modern-china-description = Networked combined arms. Support vehicles are fragile;
-    isolated tanks lose the network bonus.
+ra2-modern-china-description =
+    China: Builder of the Long Game
+    Steel family. A networked army that out-builds and out-waits you.
+    Support vehicles are fragile; isolated tanks lose the network bonus.
+    Signature: Haiwang Drone Carrier
+
+## Doctrine families (owner decision, 6 Dec 2026): lobby sides and random pools for the modern factions.
+## Families group factions by how they fight, never by who they side with (docs/story-bible.md).
+faction-random-sky-name = Random Sky
+faction-random-sky-description =
+    Random Sky Faction
+    Precision, networks and premium kit. A random Sky faction will be chosen when the game starts.
+faction-random-steel-name = Random Steel
+faction-random-steel-description =
+    Random Steel Faction
+    Mass, missiles and patience. A random Steel faction will be chosen when the game starts.
+faction-random-swarm-name = Random Swarm
+faction-random-swarm-description =
+    Random Swarm Faction
+    Cheap, dispersed and improvised. A random Swarm faction will be chosen when the game starts.
+
 ra2-modern-vehicle = Modern Vehicle
 ra2-modern-aircraft = Aircraft
 ra2-modern-ship = Naval vessel

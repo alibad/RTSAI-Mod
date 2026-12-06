@@ -17,7 +17,7 @@ ExperienceCatalog:
 			Rules: ra|experiences/components/faction-doctrine-contract.yaml
 		red-sea-roster-content:
 			Title: Red Sea roster foundation
-			Description: Shared Saudi Arabian and Yemeni roster data used by their independently selectable faction packs.
+			Description: Shared Saudi Arabian and Tidebreakers roster data used by their independently selectable faction packs.
 			Effects: Loads the common Red Sea actor, weapon, sequence, and naval definitions required by either country roster.
 			Tradeoffs: Internal dependency only; it is enabled and removed automatically with the faction packs that require it.
 			Scope: Shared faction-pack implementation data.
@@ -32,7 +32,7 @@ ExperienceCatalog:
 			Sequences: ra|sequences/red-sea.yaml, ra|sequences/naval-systems.yaml
 		israel-faction:
 			Title: Israel
-			Description: Fictional RTS faction; precision armor and protected support.
+			Description: The Layered Shield: precision armor and protected support.
 			Effects: Complete faction roster, production trees, support buildings and bot composition.
 			Tradeoffs: High costs and dependency on vulnerable support.
 			Scope: Selectable faction; local development content.
@@ -58,8 +58,8 @@ ExperienceCatalog:
 					Buildings: FACT, WEAP, TENT, HPAD, ILAIRFIELD, SYRD, ILRELAY, ILWORKSHOP
 					Defenses: ILSENTRY, ILBATTERY, ILATPOST
 		lebanon-faction:
-			Title: Lebanon
-			Description: Fictional RTS faction; light forces and concealed defense.
+			Title: Cedar Guard
+			Description: The Ridge Remembers: light forces and concealed defense.
 			Effects: Complete faction roster, production trees, support buildings and bot composition.
 			Tradeoffs: Low durability and dependency on detection gaps.
 			Scope: Selectable faction; local development content.
@@ -111,11 +111,11 @@ ExperienceCatalog:
 					Buildings: FACT, WEAP, TENT, HPAD, SAFLD, SYRD
 					Defenses: PBOX, GUN, AGUN, SAM
 		yemen-faction:
-			Title: Yemen
+			Title: Tidebreakers
 			Description: Terrain-led asymmetric defense using inexpensive infantry, mobile rockets, drones, concealed positions, and agile coastal forces.
-			Effects: Adds Yemen to the Soviet lobby and random pool with a complete country roster, doctrine metadata, AI roles, and presentation preview.
+			Effects: Adds the Tidebreakers to the Soviet lobby and random pool with a complete country roster, doctrine metadata, AI roles, and presentation preview.
 			Tradeoffs: Light units and improvised systems depend on terrain, ambushes, dispersion, and careful preservation against heavy armor.
-			Scope: Entire selectable faction; disabling this pack removes Yemen from faction selection and random assignment.
+			Scope: Entire selectable faction; disabling this pack removes the Tidebreakers from faction selection and random assignment.
 			Category: Faction packs
 			Version: 1
 			Source: Original OpenRA AI faction work

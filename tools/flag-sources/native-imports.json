@@ -98,6 +98,60 @@
       17,
       30,
       15
+    ],
+    "usa": [
+      150,
+      256,
+      30,
+      15
+    ],
+    "poland": [
+      180,
+      256,
+      30,
+      15
+    ],
+    "rusfed": [
+      210,
+      256,
+      30,
+      15
+    ],
+    "ukr": [
+      240,
+      256,
+      30,
+      15
+    ],
+    "orchid": [
+      270,
+      256,
+      30,
+      15
+    ],
+    "directorate": [
+      300,
+      256,
+      30,
+      15
+    ],
+    "random-sky": [
+      330,
+      256,
+      30,
+      15
+    ],
+    "random-steel": [
+      360,
+      256,
+      30,
+      15
+    ],
+    "random-swarm": [
+      390,
+      256,
+      30,
+      15
     ]
   },
   "svg_sources": {
@@ -124,7 +178,7 @@
         512,
         512
       ],
-      "outside_imports_rgba_sha256": "d61afec9ed5d550cd57cb258a68deffd5a2182fb16479174fb0cba7149754e75",
+      "outside_imports_rgba_sha256": "def33c69943e99d4dc91399d5c4676ce4ca3d6d70e28c26d12f6fb9bc2880289",
       "tiles": {
         "america": "5568b1665ff5ec4248422e8b4d70900bf3bb4864b0ecb73ddb709d162a59358a",
         "germany": "5396b8060e26806e3b07e0c19baf6ba3447bb526231e8b54e7507635f7d4693f",
@@ -139,9 +193,18 @@
         "iran": "69df8fcf474c62bc095cb237ed5583111029d674f5a2cd4f5b851c5077a11b55",
         "turkey": "68adb72a0ebd8b664ebcdebc5415ddbc986051528fa123fd7eca32c5dff8c6e6",
         "saudi": "0e13b6c587d9c470318f1c26febece7e87350eecf7f16f6049ada592628d0032",
-        "yemen": "59884b1093710595c3d15ce26e7b864eca89dae30ae7dc32f8a129fe7818236e",
+        "yemen": "62d37d8beeaf35d52ef40e1d03721e262b04d4cc18ec5b238c2d65093bbbccbc",
         "israel": "eae1dfa57f247ca1c45f2cc8332f60d03f407b159536e970dcca203956666223",
-        "lebanon": "0eee03dcd91e1b589318ea7509ea8c49e0984291aaa66b8d625e2cc381c63e6c"
+        "lebanon": "4a532748bcb806ac6f25ffdac60659fba2990e209012908c82706f901175e0d5",
+        "usa": "1505232786450b7547e99554eda8f628c498bd35eb1f0e78e2a1f40d4138de31",
+        "poland": "ce393f6977644f0e74f3a9559cd91bc143ace82cf4ddf52b7e0e38e0c70bec51",
+        "rusfed": "45e22372b7f3a23fedececf3815a6f94f321d0c033beaa12415bc3e0eae96f38",
+        "ukr": "62e9b7dc58faec9e3156e74ef70b12ed4ada0e5975e94d963c4b0d426ae0d294",
+        "orchid": "5df091ea0d0c0df347a63c053cf52346ec71b2bce0fbaa7460562d307689ba1a",
+        "directorate": "425c9e05eb18af6ee7bf901be244bb9fd6f4aa663a9501c161fe26033ce4c7be",
+        "random-sky": "8b0b1f94a18e644aae8b467cdd536e033bffc8b4d09e1dd8cb1a260c41bb76c1",
+        "random-steel": "a9e93dac16f46934cb5782754f2bec2a201b4db918786793ce8ab15ac3b525ee",
+        "random-swarm": "7567c741079764f2851f46a66f8966fb8d3d975c7d6ed1292d0796ac41cbd2c0"
       }
     },
     "2": {
@@ -149,7 +212,7 @@
         1024,
         1024
       ],
-      "outside_imports_rgba_sha256": "faa407b112f339ac7220a91403124a0369b2ecdb4de8b876089c20bbcd4fc5d5",
+      "outside_imports_rgba_sha256": "d5384e32d0d6d3bcedb96becca627955dbd41d759475b93a6cf77d8d07107e1d",
       "tiles": {
         "america": "f4e44ac113c2f7f6abdd0e1521a0933bad37ce08398de46893564ab373ee5d15",
         "germany": "e93b3619791f677d6b02baa0a450c0e8e20542627482147faa9412ec812bab0c",
@@ -164,9 +227,18 @@
         "iran": "17cc5a0c7a1910435cdec89a76d2c8b7474bd9c2183c521f7058f3217a3a4fb3",
         "turkey": "884240d979d4b9f1430f53cb3155da89025aead7fab4317af7586fe2fe931cc9",
         "saudi": "cf15c165f6fd57312c79b0a3bc4561de232c0c0bf779344f72eb29f9ac524a4a",
-        "yemen": "7901492fc05873258b4231b3f3d0da0099164f25800f06bde029d74693c05440",
+        "yemen": "c98ad433ecc779933c46ea3472fb8eeb0515873620c0f5b84fb9d1760c2bedc0",
         "israel": "5b8f8058bb67b2d2425d9ebc12e68a16754cdd75f5a1af91e752e0273ae4b806",
-        "lebanon": "df9b3b4eddde2e7054d5430f4caebd4bbf7b7966e02db1f0c810b94a0004a976"
+        "lebanon": "945aadca1e156b0db6ac205b9990e7a2c7eb73af7c73d3047cb9997873ffc3d8",
+        "usa": "e2b1d69331ad604f8e7b300de4b5c653894181583482812a15967e232213439b",
+        "poland": "376950bb91376f7a290bdceaee221a4ead0ae2fda0fc7a49acc6535bec7b11c7",
+        "rusfed": "8036ee05c50a65c6fd4e49803caac8230f3d0a0227e2b2dee814e4c5e117367c",
+        "ukr": "308199c63ef104a039a14deee692fbc20d0e127d5827377df4517e81a39beaec",
+        "orchid": "79fbdf7193ac1e1d57b86ffd7d09b7a32aa42d11b70ead80087779367fbfde27",
+        "directorate": "5358c96cc1db904c26b76274a508a9b92c6f17468c85b27e411ff4660c3251f0",
+        "random-sky": "4d05afd22365767c70617de3bc61de02a893ae270574864ec0975b40e8a933a1",
+        "random-steel": "253fef10e84e98820af023c23f99a4c826f8f113e920ee96449d88ae27657ac7",
+        "random-swarm": "ade1b904ac71bb747e61a36aeda98aa5f72a684bdb3b00be6cd20c5b40063ef9"
       }
     },
     "3": {
@@ -174,7 +246,7 @@
         2048,
         2048
       ],
-      "outside_imports_rgba_sha256": "46a2dc000e92c70effc7e2caf415d36a3d3c302eef2fc97f2392582f7516a080",
+      "outside_imports_rgba_sha256": "5187298a2209bdbcb5fe499222e942c0264f69215128b3fab8fcbff752f12a0e",
       "tiles": {
         "america": "467b3a3376f88233623e97392a3c34b7ff6e3ecd4b1483814bea94652789a4b4",
         "germany": "1ce1c02326c3d33e1ddee1f1140f36f225d28a46992bb6eae2704f5ac6c51274",
@@ -189,9 +261,18 @@
         "iran": "7b5635e1d4df38e96529011f002c45557d072c89de44e0e24cf1c642c3482eb0",
         "turkey": "7e647090b0e665f3c8ba2ba75e794983875ba2713b1e72956215b73bdfe26f2c",
         "saudi": "497d6dc8943d26f6ee9e8f3efd3d8ae959a8b0e662e4e4cdcc2d872e6b3b63ce",
-        "yemen": "c8189ae389d80898b77556c939338bad510b8985c160aca3d16e6baadf6bb827",
+        "yemen": "636d1cc7a84a24a04456d5b618985c0f801c0a4f098af06fa313a7e238cc77df",
         "israel": "0e255081002505812997101dfa2a7198ae28f98b1dfedca7cda71de8fd406106",
-        "lebanon": "1b2a180bae09c6091949faad39c116589baeabdc33d909cb37c864d8893bd163"
+        "lebanon": "2ab6ab59d6d00ae060e05df81c8ad1c21ddcb62d835568e5cd95229c8cbf08b1",
+        "usa": "6c7c985a6a5fb9436f3158ba00ceb5abbdcc8e931153dca2415018a5b0638a76",
+        "poland": "eef6968ae591adfa5534de9f13220c56119967179fcbd6fff75ec112c91a523a",
+        "rusfed": "19ceeae76a4df79b307384ca4605fe38a13102e94f803d1d4ef01274499208fc",
+        "ukr": "2ae5779b602d92e809fb35129a9faad7115092535eb5b41cbe979c014d7a52db",
+        "orchid": "0d76c29e59479cce3f22f7e1647eca41aa433d7f0fa6a26daac462bd18d4df6f",
+        "directorate": "f57b1d59ee32fedbee9a8d198085cce66d8d2129eb96f671fc26b2fe3a640979",
+        "random-sky": "ca455a224e6c6a03b902fb4950a4e14c5bc1de77a4874ce5f7ef493d001df7e2",
+        "random-steel": "04049ae94c65415e6ff692c5f1eb5848d7a25fc83b83b3e1e4264ce484f08854",
+        "random-swarm": "00a1c2c6d7b9c0ac53e4f2c6a505a14172ba7e77b41d42b8b7d69a0f643697fe"
       }
     }
   },

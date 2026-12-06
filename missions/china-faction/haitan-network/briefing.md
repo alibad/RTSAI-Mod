@@ -1,4 +1,4 @@
-# 03: Haitan Network
+# 03: Skyroad Network
 
 This is a fictional combined-arms exercise set on a native-generated island map.
 The player restores a command network, moves amphibious IFVs through a verified

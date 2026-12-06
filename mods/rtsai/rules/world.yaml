@@ -125,9 +125,27 @@
 	Faction@random:
 		Name: faction-random-name
 		InternalName: Random
-		RandomFactionMembers: china, iran, turkey, saudi, israel, yemen, lebanon
+		RandomFactionMembers: china, iran, turkey, saudi, israel, yemen, lebanon, usa, poland, rusfed, orchid
 		Side: Randoms
 		Description: faction-random-description
+	Faction@randomsky:
+		Name: faction-random-sky-name
+		InternalName: random-sky
+		RandomFactionMembers: saudi, israel, usa, poland
+		Side: Randoms
+		Description: faction-random-sky-description
+	Faction@randomsteel:
+		Name: faction-random-steel-name
+		InternalName: random-steel
+		RandomFactionMembers: china, iran, rusfed
+		Side: Randoms
+		Description: faction-random-steel-description
+	Faction@randomswarm:
+		Name: faction-random-swarm-name
+		InternalName: random-swarm
+		RandomFactionMembers: turkey, yemen, lebanon, orchid
+		Side: Randoms
+		Description: faction-random-swarm-description
 	CliffBackImpassabilityLayer:
 	Selection:
 	ControlGroups:

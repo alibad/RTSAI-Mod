@@ -66,13 +66,13 @@ faction-germany =
 
 faction-saudi =
     .name = Saudi Arabia
-    .description = Saudi Arabia: Networked Defense
+    .description = Saudi Arabia: The Fortress of Wealth
      Special Unit: M1A2S
      Special Unit: Mobile Air Defense System
 
 faction-china =
     .name = China
-    .description = China: Coordinated Systems Warfare
+    .description = China: Builder of the Long Game
      Special Ability: Battlefield Network
      Special Units: Drones, Precision Missiles, Amphibious Forces
 
@@ -92,15 +92,15 @@ faction-ukraine =
      Special Unit: Demolition Truck
 
 faction-yemen =
-    .name = Yemen
-    .description = Yemen: Dispersed Coastal Defense
+    .name = Tidebreakers
+    .description = Tidebreakers: Corsairs of the Strait
      Special Unit: Armed Technical
      Special Unit: Samad Drone
      Special Unit: Mobile Missile Launcher
 
 faction-iran =
     .name = Iran
-    .description = Iran: Distributed Reconnaissance and Layered Denial
+    .description = Iran: Missile Mountain
      Special Infantry: Basij Rifle Section, ATGM Team, Drone Controller
      Hero Commando: Shadow One
      Special Units: Karrar Tank, Simorgh Loitering Munition, Ghadir Submarine
@@ -116,7 +116,7 @@ actor-cnportable =
     .description = Deploy to toggle between anti-armor and anti-air missile roles.
 actor-redspear =
     .name = Red Spear
-    .description = Fictional command-network hero. Double-taps priority targets and improves nearby Chinese firepower and reload speed.
+    .description = Command-network hero. Double-taps priority targets and improves nearby Chinese firepower and reload speed.
 actor-cnqilin =
     .name = Qilin Main Battle Tank
     .description = Durable main battle tank with a precision 125 mm cannon.
@@ -262,7 +262,7 @@ actor-saat =
 actor-falcon1 =
     .name = Falcon One
     .description =
-    Fictional elite commando with a suppressed precision double-tap, demolition charges and a precision-strike designator.
+    Elite commando with a suppressed precision double-tap, demolition charges and a precision-strike designator.
       Build Limit: 1
       Strong vs Infantry and Structures
     .airstrikepower-precision-name = Falcon Precision Strike
@@ -270,21 +270,21 @@ actor-falcon1 =
     .airstrikepower-precision-select-target = Select a target for Falcon One's precision strike.
 
 actor-ymr =
-    .name = Yemeni Mountain Rifleman
+    .name = Mountain Rifleman
     .description =
     Inexpensive ambush infantry with a dusty two-shot volley that camouflages while stationary.
       Strong in Numbers and Ambushes
       Weak vs Vehicles
 
 actor-yrpg =
-    .name = Yemeni RPG Hunter
+    .name = RPG Hunter
     .description =
     Mobile short-range anti-armor infantry. Drone guidance improves range and reload speed.
       Strong vs Light and Medium Armor
       Weak at Long Range
 
 actor-yspot =
-    .name = Yemeni Drone Spotter
+    .name = Drone Spotter
     .description =
     Reconnaissance controller with exceptional sight, a visible two-shot carbine and a guidance field for nearby launchers.
       Support: Improves RPG and Mobile Launcher Range/Reload
@@ -293,7 +293,7 @@ actor-yspot =
 actor-wadighost =
     .name = Wadi Ghost
     .description =
-    Fictional build-limit-one infiltrator with persistent camouflage, a suppressed double-tap and delayed remote demolition.
+    Build-limit-one infiltrator with persistent camouflage, a suppressed double-tap and delayed remote demolition.
       Build Limit: 1
       Strong vs Structures and Isolated Infantry
       Detectable at Close Range
@@ -1166,7 +1166,7 @@ bot-easy-ai =
 
 faction-turkey =
     .name = Turkey
-    .description = Turkey: Mobile Combined Arms
+    .description = Turkey: The Drone Superpower
       Flexible wheeled formations, tactical drones, electronic warfare,
       layered air defense, amphibious mobility, and sea-control warships.
       Mechanized Riflemen fight better near Turkish transports, while drone
@@ -1191,8 +1191,8 @@ actor-trdroneop =
       Unarmed against aircraft and vulnerable if caught alone.
 
 actor-greywolf =
-    .name = Grey Wolf
-    .description = Fictional build-limit-one command commando.
+    .name = Kartal
+    .description = Build-limit-one command commando.
       Fires a tight three-round tracer burst; conceals while stationary and improves nearby Turkish movement and reload speed.
       No demolition ability; detectors, movement, and focus fire counter him.
 

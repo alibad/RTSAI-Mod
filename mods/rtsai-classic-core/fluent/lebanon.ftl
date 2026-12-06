@@ -1,6 +1,7 @@
 faction-lebanon =
-    .name = Lebanon
-    .description = Fictional RTS faction: light forces, concealment and guided support.
+    .name = Cedar Guard
+    .description = Cedar Guard: The Ridge Remembers
+     Light forces, concealment and guided support.
 
 levant-hzrifle-name = Line Fighter
 levant-hzrifle-description = Inexpensive rifle infantry. Conceals while stationary; moving, firing or taking damage reveals it. Detectors and artillery defeat isolated positions.

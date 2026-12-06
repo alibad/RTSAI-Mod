@@ -60,3 +60,18 @@ ra2-r2ircoast-name = Denial Missile Battery
 ra2-r2ircoast-description = Long-range twin missiles vs armor and ships.
     Minimum range: 3 cells. Weak vs infantry and artillery.
     Requires power.
+
+## Iran's strategic power: the Mountain Salvo (modern-factions/superweapons.yaml)
+ra2-r2swiran-name = Missile City
+ra2-r2swiran-description = Strategic power: the Mountain Salvo.
+    A buried launch site that empties in one wave.
+    Charges in 7 minutes; everyone sees the timer.
+ra2-r2swiran-power-name = Mountain Salvo
+ra2-r2swiran-power-description =
+    Twelve conventional missiles saturate a wide area,
+    then eight one-way drones strike what is left.
+    The launch is seen: ten seconds of warning.
+notification-r2swiran-ready = Mountain Salvo ready.
+notification-r2swiran-launched = Mountain Salvo launched.
+notification-r2swiran-incoming = Warning: missile salvo incoming.
+notification-r2swiran-detected = Warning: the enemy has built a Missile City.

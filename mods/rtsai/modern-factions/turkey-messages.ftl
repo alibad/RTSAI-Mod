@@ -15,7 +15,7 @@ ra2-r2trdroneop-description = Recon and cloak detection. Marks enemy ground targ
     No direct damage; protect with a combat escort. Marks do not
     stack.
 
-ra2-r2greywolf-name = Grey Wolf
+ra2-r2greywolf-name = Kartal
 ra2-r2greywolf-description = Elite command commando. Conceals while stationary.
     Nearby Turkish infantry have 10% shorter reloads; bonuses do
     not stack. Maximum one. No demolition.
@@ -72,3 +72,19 @@ ra2-r2boran-name = Boran Anti-Armor Turret
 ra2-r2boran-description = Heavy cannon defense against vehicles and ships. Requires
     power.
     Weak at close range and cannot attack aircraft.
+
+## Türkiye's strategic power: the Hive Storm (modern-factions/superweapons.yaml)
+ra2-r2swturkey-name = Drone Hive
+ra2-r2swturkey-description = Strategic power: the Hive Storm.
+    Jamming and loitering munitions over one area.
+    Charges in 6 minutes; everyone sees the timer.
+ra2-r2swturkey-power-name = Hive Storm
+ra2-r2swturkey-power-description =
+    For 30 seconds, enemy weapons in the area lose
+    40% of their range and most of their accuracy,
+    while about forty loitering munitions dive on
+    enemy units there, then on buildings.
+notification-r2swturkey-ready = Hive Storm ready.
+notification-r2swturkey-launched = The hive is out.
+notification-r2swturkey-incoming = Warning: drone swarm over our forces.
+notification-r2swturkey-detected = Warning: the enemy has built a Drone Hive.

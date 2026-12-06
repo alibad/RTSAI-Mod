@@ -8,6 +8,7 @@ The canonical checkout is `RTSAI-Mod` main. Launch `launch-game.cmd`, open **Gam
 - `rtsai-topdown`: Classic/rectangular grid, original square terrain and two skirmish maps.
 - Both share seven modern army packs, nine restored historical country rule sets, project-owned replacement assets, six campaign maps and native AI companion integration.
 - Campaign objectives use simulation ticks, the normal mission panel, civilian convoy orders, enemy waves and difficulty. Coordinates and terrain are converted for each grid.
+- Faction identity (owner, 6 December 2026): the modern factions form the Sky, Steel and Swarm doctrine families plus the Obsidian Directorate; non-state forces carry fictional names (Cedar Guard, Tidebreakers). See `docs/story-bible.md`, "Faction identity".
 - All 16 choices pass strict standalone checks: no missing audio or placeholder art for fieldable units and no owned-content mounts. Some countries share reviewed art and voice families.
 
 This Classic profile presents shared modern army rules on a rectangular grid. It does not reproduce every mechanic, map or visual from the earlier Classic fork. Those sources are preserved; additional ports remain roadmap work.

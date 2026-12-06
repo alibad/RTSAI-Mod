@@ -129,7 +129,7 @@ class CatalogAnswerTests(unittest.TestCase):
             if faction["id"] in {"yemen", "saudi-arabia"}:
                 faction["variants"]["ra2"]["status"] = "planned"
         yemen = store.answer("Which Yemen unit is anti-air?", "ra2")
-        self.assertIn("Yemen isn't available in Red Alert 2 mode", yemen.text)
+        self.assertIn("Tidebreakers isn't available in Red Alert 2 mode", yemen.text)
         self.assertIn("available in Classic", yemen.text)
         self.assertNotIn("SAM", yemen.text)
         m1a2s = store.answer("What does the M1A2S counter?", "ra2")
@@ -137,10 +137,10 @@ class CatalogAnswerTests(unittest.TestCase):
         self.assertNotIn("HP", m1a2s.text)
         compare = store.answer("Tell me about Iran and Yemen", "ra2")
         self.assertIn("Iran", compare.text)
-        self.assertIn("(Yemen is not available in Red Alert 2.)", compare.text)
+        self.assertIn("(Tidebreakers is not available in Red Alert 2.)", compare.text)
         context = store.context("Compare the Karrar and the Samad", "ra2")
         self.assertEqual([u["name"] for u in context["units"]], ["Karrar Battle Tank"])
-        self.assertIn("Yemen", context["not_in_this_mode"])
+        self.assertIn("Tidebreakers", context["not_in_this_mode"])
 
     def test_explicit_mode_in_the_question_is_respected(self):
         answer = knowledge("ra", "ra2").answer("What is the Qilin in Red Alert 2?", "ra")

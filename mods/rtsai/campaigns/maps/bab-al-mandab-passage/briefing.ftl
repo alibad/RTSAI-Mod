@@ -1,5 +1,5 @@
 briefing =
-    Factual cutoff: **11 August 2026**. Sources were last checked on that date.
+    Factual cutoff: 11 August 2026. Sources were last checked on that date.
     
     Bab al-Mandab is a strait between the Arabian Peninsula and the Horn of Africa
     that connects the Red Sea with the Gulf of Aden and Arabian Sea. The UK
@@ -17,9 +17,9 @@ briefing =
     civilian merchant group enters the strait. Build through the normal economy to
     a Radar Dome and Tech Center, produce an additional M1A2S or SADS, reconnoiter
     three coastal sectors, neutralize mobile launchers, protect four merchant
-    vessels in separate lanes around the stylized Mayyun island, and keep Passage
+    vessels in separate lanes around a stylized island, and keep Passage
     Control open during the final escalation.
     
     All forces, weapons, threats, routes, incidents, positions, timings, dialogue,
     and outcomes are fictional gameplay abstractions. The mission does not depict
-    or claim a real operation.
+    or claim a real operation, or any event after the cutoff.

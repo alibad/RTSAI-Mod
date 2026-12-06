@@ -77,3 +77,19 @@ ra2-r2spectrum-name = Spectrum Relay
 ra2-r2spectrum-description = Powered seven-cell targeting and detection relay.
     Jams 30% of nearby hostile missiles within five cells.
     Unarmed and fragile; shells and infantry bypass its jammer.
+
+## China's strategic power: the Sky Lance (modern-factions/superweapons.yaml)
+ra2-r2swchina-name = Sky Lance Array
+ra2-r2swchina-description = Strategic power: the Sky Lance.
+    Glide vehicles from orbit on one tight area.
+    Charges in 6 minutes; everyone sees the timer.
+ra2-r2swchina-power-name = Sky Lance
+ra2-r2swchina-power-description =
+    Six conventional glide vehicles fall from orbit
+    on the target five seconds after launch, then
+    reveal it for eight seconds. Strongest against
+    buildings and armor in a tight area.
+notification-r2swchina-ready = Sky Lance ready.
+notification-r2swchina-launched = Sky Lance away.
+notification-r2swchina-incoming = Warning: Sky Lance strike incoming.
+notification-r2swchina-detected = Warning: the enemy has built a Sky Lance Array.

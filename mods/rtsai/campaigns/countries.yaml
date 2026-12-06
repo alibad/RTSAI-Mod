@@ -1,16 +1,16 @@
 ^BaseWorld:
 	Faction@random:
-		RandomFactionMembers: america, germany, england, france, korea, cuba, libya, iraq, russia, china, iran, turkey, saudi, israel, yemen, lebanon
+		RandomFactionMembers: america, germany, england, france, korea, cuba, libya, iraq, russia, china, iran, turkey, saudi, israel, yemen, lebanon, usa, poland, rusfed, orchid
 	Faction@allies:
 		Name: faction-random-allies-name
 		InternalName: random-allies
-		RandomFactionMembers: america, germany, england, france, korea, china, turkey, saudi, israel
+		RandomFactionMembers: america, germany, england, france, korea
 		Side: Randoms
 		Description: faction-random-allies-description
 	Faction@soviets:
 		Name: faction-random-soviets-name
 		InternalName: random-soviets
-		RandomFactionMembers: cuba, libya, iraq, russia, iran, yemen, lebanon
+		RandomFactionMembers: cuba, libya, iraq, russia
 		Side: Randoms
 		Description: faction-random-soviets-description
 	Faction@1:

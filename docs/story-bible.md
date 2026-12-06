@@ -25,13 +25,26 @@ In 1953, at the end of the Red Alert war, Einstein goes to switch off the Chrono
 7. **Relay Under Siege stays a labelled fictional training exercise.** Its commander has no name, rank badge or organisation insignia, and it leads to no new operations.
 8. **Generated art carries no flags, insignia, logos or lettering** (the shot-list style string enforces this). Einstein is painted in an archival style and is never photoreal. Orlov's face is never shown: he is always cut out, in shadow or reflected in black glass.
 
+## Faction identity (owner decisions, 6 December 2026)
+
+These hold for the whole game, not only the campaign; the catalog (`catalog/factions.json`) carries them.
+
+- **Doctrine families group factions by how they fight, never by who they side with.** Sky (precision, networks, premium kit): Israel, Saudi Arabia, the United States, Poland. Steel (mass, missiles, out-waiting): China, Iran, the Russian Federation. Swarm (cheap, dispersed, improvised): Türkiye, Cedar Guard, Tidebreakers, Ukraine, Orchid Shield. The Obsidian Directorate is the fictional fourth side and never joins a random pool. The lobby groups factions under these names and offers Random Sky, Random Steel and Random Swarm; the nine classic countries keep Allies and Soviets.
+- **Non-state forces get fictional names and no flag.** The Hezbollah-like force is **Cedar Guard** and the Houthi-like force is **Tidebreakers**; their ids (`lebanon`, `yemen`) stay. They fly original emblems drawn from code (a ridge line; a wave against a mountain), never a national flag.
+- **Modern Russia and Ukraine are never paired.** No mission, trailer, clip or showcase puts them on the same battlefield, as allies or as enemies (rule 3 applied to the newest pair).
+- **Nuclear weapons exist only as the shared escalation meter** of the orbital layer. No faction fires a nuke.
+- **Poland represents Europe.**
+- **Orchid Shield is an island-defence force on fictional islands** (porcupine doctrine). It has no real island's name, map or flag; its emblem is an orchid over the sea.
+- **Renames:** China's title Haitan Network became **Skyroad Network**, and so did the Act II chapter (the map folder `haitan-network` keeps its name); Türkiye's hero Grey Wolf became **Kartal**.
+- **Act I gets a sensitivity re-read** for the 2026 Red Sea war (see Act I below).
+
 ## Shape
 
 | Part | Line | Chapters | State (14 Oct) |
 | --- | --- | --- | --- |
 | Prologue · 1953 | Timeline | A film, not a mission | Film commissioned tonight |
 | Act I · The Lifeline | Roads and sea lanes | Jizan Corridor, Hodeidah Lifeline, Bab al-Mandab Passage | Playable; briefing films finishing tonight |
-| Act II · Broken Signals | Signals | Straits Shield, Haitan Network, Relay Under Siege | Playable; briefing films finishing tonight |
+| Act II · Broken Signals | Signals | Straits Shield, Skyroad Network, Relay Under Siege | Playable; briefing films finishing tonight |
 | Act III · The Missing Man | People | Lights in the Water, Hold the Ferry Line, Glass Island, Black Platform, Every Light On | All five playable: the last three on the Phase 2 mission features (14 Oct) |
 | Act IV · Aftershocks | Lifelines and signals, once more | Sweet Water (Iran), Ghosts on the Glass (Israel) | Both playable (14 Oct, branch `campaign/act4`); portraits and films to make |
 | Epilogue · 1946 | Timeline | A film after Act IV | Shot list written (`tools/briefings/epilogue.json`); film to make |
@@ -62,7 +75,7 @@ The player commands as a different commander in each chapter. Portrait anchors r
 | Name | Who | Chapters | Portrait anchor |
 | --- | --- | --- | --- |
 | Colonel Badr Al-Shammari (Saudi Arabia) | Sees the radar go silent first, and closes the story | I-1, III-5 | Fifties, short grey beard, desert camouflage, radio headset, dim forward command post |
-| Captain Nabil Haidar (Yemen) | Brings everyone home; finds Tanya | I-2, III-1 | Thirties, short black beard, olive field uniform, scarf, radio handset, beside a dusty pickup |
+| Captain Nabil Haidar (Tidebreakers) | Brings everyone home; finds Tanya | I-2, III-1 | Thirties, short black beard, olive field uniform, scarf, radio handset, beside a dusty pickup |
 | Commander Turki Al-Zahrani (Saudi Arabia) | Passage Control; boards the platform | I-3, III-4 | Forties, neat black beard, navy uniform, headset, harbour control room |
 | Colonel Kemal Aydın (Türkiye) | Takes the strait, then holds it | II-1, III-2 | Fifties, short grey hair and moustache, green camouflage, headset, coastal command post |
 | Commander Lin Haoran (China) | Restores the island network; goes to Glass Island | II-2, III-3 | Forties, short black hair, blue digital camouflage, headset, ship deck at night |
@@ -87,7 +100,9 @@ Archival look: film grain, silver and tungsten light, Chronosphere blue arcs. Si
 
 ## Act I · The Lifeline (built)
 
-Three views of one coast in crisis, 2026. The echo surfaces in the picture.
+Three views of one coast in crisis, summer 2026. The echo surfaces in the picture.
+
+**Re-read for the Red Sea war (6 December 2026).** From September 2026 these three places are an active front between the Houthis and a Saudi-backed coalition, which the chapters predate. They stay as built under rule 4. The player-facing text dates them: the act's premise and each briefing say the background ends on 11 August 2026 and that nothing after it is depicted. The Houthi-like force is shown as the **Tidebreakers**, never as "Yemen", and Saudi Arabia keeps its name. No text gives either side's cause, blames anyone or reports what happened after the cutoff. Still open: the maps' player slots are still named "Yemen", which shows in unit tooltips, and the older Classic-core copies of these missions keep their old text.
 
 | Chapter | Commander | Mission | What the player learns (debrief and radio) |
 | --- | --- | --- | --- |
@@ -120,7 +135,7 @@ Five chapters on classic mission patterns, in fictional places. Tanya joins from
 - **Beat:** the Broker speaks for the first time, offering Kemal "a much clearer picture of the strait". Tanya knows the voice: Orlov. A prisoner's orders name Glass Island.
 
 ### III-3 · Glass Island (infiltration)
-- **Commander:** Lin, with Tanya. **Setting:** the uncharted island from Haitan. **Source missions:** Infiltration; Allies 09a "Evacuate Kosygin".
+- **Commander:** Lin, with Tanya. **Setting:** the uncharted island from Skyroad Network. **Source missions:** Infiltration; Allies 09a "Evacuate Kosygin".
 - **Mission:** A three-unit team lands at night, stays out of the sensor masts' sight, copies the routing logs and leaves by boat. Sensor masts show their zones as rings; most sweep on a cycle, so the team crosses while a ring is dark. Every mast that sees the team, or goes dark, sends the garrison; the island tolerates one alarm on normal.
 - **Beat:** beside the logs is a film reel in Einstein's hand. His 1953 message: the Chronosphere was never truly switched off; its echo can only be folded shut by running the machine once, the right way, and only from the place it is now anchored. That place is the Directorate's hub, hidden behind a jammer platform.
 

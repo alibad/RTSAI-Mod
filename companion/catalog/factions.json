@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "modern-factions",
-  "revision": "2026-12-06.1",
+  "revision": "2026-12-06.2",
   "scope": "Faction guide with a dossier for every faction-specific unit and defense; not a balance database.",
   "narrative": {
     "framing": "In-world perspectives in a fictional game conflict. Each identity is a faction's own in-game self-image; each rival view is in-game propaganda or a grievance voiced by a named rival faction. None of it describes real people, faiths or events, or the real-world capability of any force."
@@ -54,7 +54,13 @@
         "saudi-arabia",
         "yemen",
         "israel",
-        "lebanon"
+        "lebanon",
+        "orchid-shield",
+        "obsidian-directorate",
+        "united-states",
+        "poland",
+        "russian-federation",
+        "ukraine"
       ]
     }
   ],
@@ -74,18 +80,45 @@
       ]
     }
   ],
+  "families": [
+    {
+      "id": "sky",
+      "name": "Sky",
+      "fantasy": "See first, strike first, and pay for it.",
+      "description": "Precision, networks and premium kit: expensive armor, layered air defense, aircraft and satellites. Sky factions field fewer, better units and suffer most when the network goes dark."
+    },
+    {
+      "id": "steel",
+      "name": "Steel",
+      "fantasy": "Out-produce, out-range, out-wait.",
+      "description": "Mass and missiles: massed artillery, heavy armor, hardened bases and long-range salvoes. Steel factions trade time for certainty and win the long game."
+    },
+    {
+      "id": "swarm",
+      "name": "Swarm",
+      "fantasy": "Many cheap things beat one expensive thing.",
+      "description": "Cheap, dispersed and improvised: drones, technicals, rockets, concealment and sea drones. Swarm factions hide, strike and move before the bill arrives."
+    },
+    {
+      "id": "directorate",
+      "name": "Directorate",
+      "fantasy": "Edit the picture.",
+      "description": "The Obsidian Directorate, the stateless villain of every campaign: a sensor broker that fights with phantoms, black-glass masts and stolen sight. It is the only side that is nobody's country."
+    }
+  ],
   "factions": [
     {
       "id": "china",
       "name": "China",
-      "title": "Haitan Network",
-      "tagline": "Coordination is your strongest weapon.",
-      "story": "A scattered force can hold ground. A connected force can choose where the battle happens. China’s fictional Haitan Network brings reconnaissance, precision armor and maritime reach into one coordinated offensive.",
-      "playstyle": "Keep specialists and escorts close to your main force. Use reconnaissance to commit your armor where it matters.",
-      "strengths": "Coordinated armor, specialist support and sea-to-land pressure.",
-      "counterplay": "Disrupt the supporting units and attack separated formations.",
+      "title": "Skyroad Network",
+      "tagline": "The Builder of the Long Game. Out-build them, out-wait them, then open the sky.",
+      "story": "China plays the long game. The Skyroad Network links every factory, ship, drone and battery into one machine that out-builds you, out-waits you and then opens the sky in a single synchronised strike. Its drone carriers unload swarms over the sea, its rocket batteries fire on one timestamp, and its engineers lay a road wherever the army needs to go.",
+      "playstyle": "Build wide and early, then keep specialists and escorts with the main force. Scout with drones, link the line with Network Technicians and commit the whole system at once.",
+      "strengths": "Production depth, networked reload bonuses, massed rocket artillery and sea-to-land reach.",
+      "counterplay": "Strike before the machine is finished: hit the support vehicles, cut isolated tanks off from the network and punish a slow expansion.",
       "heroAssetId": "china-cameo-atlas",
       "accent": "#cb4c3b",
+      "family": "steel",
       "unitIds": [
         "cnrifle",
         "cnqilin",
@@ -126,59 +159,60 @@
       },
       "identity": {
         "motto": "Many hands. One network.",
-        "story": "We remember an age when others drew the lines of our coast for us, and we promised it would never happen again. Our strength is not one hero but millions working as one: engineers, sailors, scouts and tank crews linked into a single network. We build ports, roads and ships, and we defend what we have built. Patience and discipline are our oldest virtues, so when the network moves, it moves together. We fight so that the sea brings trade to our shores, never invaders.",
+        "story": "We remember when others drew the lines of our coast, and we swore it would never happen again. So we built, faster than anyone believed possible: ports, rail, ships, satellites and a road through the sky that links every crew to every other. Our strength is not one hero but millions working to one plan, and the plan has more patience than any enemy will ever have. When the Skyroad moves, it moves all at once, and the whole sky opens on a single timestamp.",
         "keywords": [
           "Unity",
           "Discipline",
-          "Renewal"
+          "Industry"
         ]
       },
       "rivalViews": [
         {
           "rival": "turkey",
           "kind": "propaganda",
-          "text": "Haitan engineers lay roads and ports across half the world and call it partnership. Every new pier seems long enough for a carrier, and every loan arrives with a network attached."
+          "text": "Skyroad engineers pave half the world and call it partnership. Every pier they build seems long enough for a carrier, and every loan arrives with a network attached."
         },
         {
-          "rival": "saudi-arabia",
-          "kind": "grievance",
-          "text": "They enter our sea lanes as customers and stay as a navy. Their drone carriers patrol waters they never had to defend, and nobody outside the network ever gets a say."
+          "rival": "israel",
+          "kind": "propaganda",
+          "text": "They build a thousand drones to do the work of one good decision. Quantity is a fine plan until the shield learns the pattern, and then it is a very expensive fireworks show."
         },
         {
-          "rival": "yemen",
+          "rival": "iran",
           "kind": "grievance",
-          "text": "Distant fleets sail into our waters and call it protecting trade. Whose trade, and whose waters? A network that watches everything still does not understand the people on the shore."
+          "text": "They plan in five-year blocks and call our patience slow. A mountain does not need a quota to stand, and our launchers never waited for anyone's schedule."
         }
       ],
       "flavour": {
         "loading": [
           {
             "perspective": "self",
-            "text": "The network is awake. What one unit sees, every unit sees."
+            "text": "The Skyroad is linked. What one crew sees, every crew sees."
           },
           {
             "perspective": "rival",
             "rival": "turkey",
-            "text": "Every Haitan pier is long enough for a carrier. Ask yourself why."
+            "text": "Every Skyroad pier is long enough for a carrier. Ask yourself why."
           }
         ],
         "voiceIdeas": [
-          "Network linked. Choose the ground.",
-          "Many hands, one signal."
+          "Skyroad linked. Choose the ground.",
+          "One plan. One timestamp."
         ]
       }
     },
     {
       "id": "iran",
       "name": "Iran",
-      "title": "Distributed Denial",
-      "tagline": "Make every approach a difficult choice.",
-      "story": "In this fictional theatre, a dispersed defense turns coastlines and narrow approaches into contested ground. Iran’s force combines reconnaissance, mobile armor and overlapping air defense to make the opponent fight on unfavorable terms.",
-      "playstyle": "Build overlapping coverage and keep scouting. Move your armor under protection instead of committing it alone.",
-      "strengths": "Layered denial and mobile combined arms.",
-      "counterplay": "Scout coverage gaps, split the defense and pressure isolated specialists.",
+      "title": "Missile Mountain",
+      "tagline": "The mountain keeps firing.",
+      "story": "Iran turns rock into an arsenal. Rocket artillery and coastal missile launchers hide inside the mountains and fire from the dark, and every dusk fills with slow, cheap drones that cost a fraction of what it takes to stop them. It spends quantity to buy quality: every salvo forces the enemy to choose what to save.",
+      "playstyle": "Dig in behind layered air defense, scout the approach and answer with rockets, missiles and loitering drones. Keep the launchers behind armor; they have a minimum range and die if caught alone.",
+      "strengths": "Long-range rocket and missile volume, cheap one-way drones, layered air defense and stubborn dug-in positions.",
+      "counterplay": "Close inside the launchers' minimum range, hunt the drone coordinators and keep moving so the salvo lands on empty ground.",
       "heroAssetId": "iran-cameo-roster",
       "accent": "#67d6c5",
+      "family": "steel",
       "unitIds": [
         "irkarr",
         "irraad",
@@ -215,60 +249,61 @@
         }
       },
       "identity": {
-        "motto": "Every approach is ours to guard.",
-        "story": "We are heirs of a civilization older than most of the maps that tried to draw us smaller. Our poets taught us to love this land, and our faith taught us patience and the dignity of sacrifice. Long years of pressure did not break us; they taught us to build our own tanks, our own air defense and our own way of fighting. We do not need to reach far, only to make every mountain pass and every mile of coast cost an invader more than he can pay. Sovereignty is not given; it is guarded.",
+        "motto": "We dig, we wait, we answer.",
+        "story": "We are heirs of a civilisation older than most of the maps that tried to draw us smaller. Long years of pressure taught us to make our own tanks, our own drones and our own missiles, and to carve them a home deep inside the mountains. Our engineers dig by starlight, our poets keep the count, and nobody hurries. Let the enemy come through the passes: every ridge is loaded, and the mountain keeps firing long after the enemy has stopped counting.",
         "keywords": [
+          "Endurance",
           "Sovereignty",
-          "Patience",
-          "Heritage"
+          "Ingenuity"
         ]
       },
       "rivalViews": [
         {
-          "rival": "israel",
+          "rival": "china",
           "kind": "propaganda",
-          "text": "Iran's command calls it defense, yet its rockets and drones keep turning up on every front line except its own. A country that guards its own passes so carefully is remarkably generous with other people's wars."
-        },
-        {
-          "rival": "saudi-arabia",
-          "kind": "grievance",
-          "text": "They speak of brotherhood across the Gulf while their missile ranges grow every year. A neighbour that turns every coastline into a firing range cannot be trusted with straits the whole region depends on."
+          "text": "Missile Mountain counts its launchers the way a miser counts coins, and buries both. A strategy that hides in rock is strong until someone builds a longer road around the mountain."
         },
         {
           "rival": "turkey",
+          "kind": "grievance",
+          "text": "Their drones are cheap, loud and everywhere, and they call that an air force. We build wings that come home; theirs only know one direction."
+        },
+        {
+          "rival": "yemen",
           "kind": "propaganda",
-          "text": "An old rival wearing new slogans. They would rather ring a region with fortresses than trade with it openly, and their layered defenses are built to keep out change as much as enemies."
+          "text": "They spend a year carving a tunnel for one launcher. We bolt ours to a truck before lunch and let the wadis do the hiding."
         }
       ],
       "flavour": {
         "loading": [
           {
             "perspective": "self",
-            "text": "Every pass guarded, every coast contested. Let the enemy choose a road."
+            "text": "Every ridge is loaded. Let them pick a pass."
           },
           {
             "perspective": "rival",
-            "rival": "saudi-arabia",
-            "text": "Their talk is of brotherhood. Their missile ranges grow every year."
+            "rival": "china",
+            "text": "A strategy that hides in rock is only as good as the road around it."
           }
         ],
         "voiceIdeas": [
-          "Coverage holding. Let them come.",
-          "Patience. Wait for the gap."
+          "Rails up. Salvo ready.",
+          "Dig in. Wait. Answer."
         ]
       }
     },
     {
       "id": "turkey",
       "name": "Türkiye",
-      "title": "Anatolian Guard",
-      "tagline": "Keep the initiative. Keep moving.",
-      "story": "The Anatolian Guard is a fictional combined-arms force built to cross difficult ground without losing cohesion. Mechanized armor, drones and electronic warfare support a flexible approach to contested straits and inland routes.",
-      "playstyle": "Pair your armored spearhead with reconnaissance and air cover. Change the direction of pressure before the opponent settles.",
-      "strengths": "Mechanized flexibility and drone-supported attacks.",
-      "counterplay": "Force unsupported units into fights and contest drone routes with air defense.",
+      "title": "The Drone Superpower",
+      "tagline": "Find it, mark it, finish it.",
+      "story": "Türkiye is the drone superpower. Refused jets and parts, it built its own wings, and now its drones find, mark and strike for the whole army while its industry rolls out a new model every season. Mechanized infantry and armor ride in behind the drone line and take whatever the wings have marked.",
+      "playstyle": "Put drones over the front first: Forward Drone Operators and Kuzgun drones mark targets for the whole army. Then roll mechanized infantry and armor in behind the marks, and keep Sancak and air defense close.",
+      "strengths": "Drone reconnaissance and target marking, mechanized flexibility, strong naval escorts and a hero who speeds up the infantry around him.",
+      "counterplay": "Kill the drone operators and contest the sky with air defense; without marks, the follow-up force fights at a disadvantage.",
       "heroAssetId": "turkey-roster-concept",
       "accent": "#d27768",
+      "family": "swarm",
       "unitIds": [
         "bozkir",
         "kuzgunm",
@@ -307,8 +342,8 @@
         }
       },
       "identity": {
-        "motto": "The homeland first. The initiative always.",
-        "story": "Anatolia has been a crossroads and a shield for thousands of years, and we are its guardians. We call every soldier Mehmetçik, and the whole nation stands behind that name. We build our own drones, our own armor and our own future, so no distant capital can switch them off. We are a bridge between continents, and a bridge must be guarded from both sides. Independence, honour and hospitality are not slogans to us; they are the oath we keep.",
+        "motto": "Built here. Flown here.",
+        "story": "Anatolia has been a crossroads and a shield for thousands of years, and we are its guardians. When others refused to sell us wings, we built our own in workshops and on test ranges, and now the world queues at our hangar doors to buy them. Every soldier is Mehmetçik, and every Mehmetçik has our own drones overhead. We are a bridge between continents, and our wings guard it from both sides, day and night.",
         "keywords": [
           "Homeland",
           "Independence",
@@ -319,7 +354,7 @@
         {
           "rival": "iran",
           "kind": "propaganda",
-          "text": "They keep one foot in a distant alliance and the other on their neighbours' borders. Their drones are sold to every side of every quarrel, and they call that independence."
+          "text": "They sell drones to every side of every quarrel and call it independence. A showroom is not a strategy, and the customers always learn your tricks."
         },
         {
           "rival": "china",
@@ -327,40 +362,41 @@
           "text": "Ankara dreams of trade corridors that bypass everyone else's and calls its ambition a bridge. A guard who decides who may cross is no longer a bridge; he is a tollgate."
         },
         {
-          "rival": "lebanon",
-          "kind": "grievance",
-          "text": "They speak for the region in every forum, then send armor across their neighbours' borders and call it security. The Anatolian Guard moves fast, and it rarely asks permission."
+          "rival": "saudi-arabia",
+          "kind": "propaganda",
+          "text": "We bought their drones, admired their brochures and sat through the sales pitch twice. They are very good at building wings, and even better at telling you about it."
         }
       ],
       "flavour": {
         "loading": [
           {
             "perspective": "self",
-            "text": "A bridge between continents must be guarded from both sides."
+            "text": "Drones up. What they mark, we take."
           },
           {
             "perspective": "rival",
             "rival": "iran",
-            "text": "One foot in a distant alliance, the other on our border."
+            "text": "A showroom is not a strategy, and the customers always learn your tricks."
           }
         ],
         "voiceIdeas": [
           "Mehmetçik, forward!",
-          "Drone eyes up. Keep moving."
+          "Drone eyes up. Mark and move."
         ]
       }
     },
     {
       "id": "saudi-arabia",
       "name": "Saudi Arabia",
-      "title": "Red Sea Command",
-      "tagline": "Hold the corridor. Protect the lifeline.",
-      "story": "In the fictional Red Sea 2026 campaign, Saudi forces must keep vital routes open under pressure. Heavy armor and professional infantry anchor a force that can hold ground while air power supports the next advance.",
-      "playstyle": "Use armor to anchor the push and infantry to secure the ground it takes.",
-      "strengths": "Durable armored formations supported by infantry and air power.",
-      "counterplay": "Avoid frontal armor trades; scout and pressure exposed support routes.",
+      "title": "The Fortress of Wealth",
+      "tagline": "Whatever money can buy, layered and gold-plated.",
+      "story": "Saudi Arabia fights with the best kit money can buy, and plenty of it. Patriot batteries and air-defense radars layer the sky, F-15SA Eagles and Apaches strike on a JTAC's laser, and a fleet that replenishes itself guards the lifeline. It is expensive, superbly equipped and only as strong as its supply line.",
+      "playstyle": "Build the shield first: air defense over the base and the corridor. Then advance with laser-guided armor and air power, and protect the logistics that keep expensive platforms in the fight.",
+      "strengths": "Premium armor and air power, layered air defense, laser-guided strikes and a self-sustaining fleet.",
+      "counterplay": "Avoid the shield and the frontal armor trade; raid supply, refineries and support ships until the expensive platforms run dry.",
       "heroAssetId": "red-sea-saudi-infantry",
       "accent": "#d7af79",
+      "family": "sky",
       "unitIds": [
         "m1a2s",
         "sang",
@@ -397,59 +433,60 @@
       },
       "identity": {
         "motto": "Guard the lifeline. Keep your word.",
-        "story": "We are children of the desert and the sea, from families who kept their word when the land gave them little else. Our faith teaches generosity to the guest and steadfastness in hardship, and we hold to both. Today we are building cities, industries and a future our grandparents could only imagine. The Red Sea corridor carries that future and the livelihoods of millions on both shores, so we hold it open. Our National Guard stands where the line must not break.",
+        "story": "We are children of the desert and the sea, from families who kept their word when the land gave them little else. Today we are raising cities of glass from the sand, and we have bought the finest shield in the world to stand over them. Our elders taught us generosity to the guest and steadfastness in hardship, and we keep both. Whatever the future costs, we can pay for it, and we will defend every riyal of it.",
         "keywords": [
-          "Faith",
           "Honour",
-          "Ambition"
+          "Ambition",
+          "Prosperity"
         ]
       },
       "rivalViews": [
         {
-          "rival": "yemen",
-          "kind": "grievance",
-          "text": "They answered our quarrels with air power and blockades, and called it stability. Their wealth can buy the heaviest armor in the world, but it cannot buy our consent."
-        },
-        {
-          "rival": "iran",
+          "rival": "turkey",
           "kind": "propaganda",
-          "text": "They own the newest tanks money can buy and still invite distant powers to guard their skies. A fortress rented from strangers is only as loyal as the next payment."
+          "text": "They own the newest kit money can buy and still call a salesman when the radar blinks. A fortress you rent is only as loyal as the next invoice."
         },
         {
-          "rival": "lebanon",
+          "rival": "china",
           "kind": "grievance",
-          "text": "Their money moves faster than their armies, and it always seems to arrive on the far side of our fight. They lecture the region about stability while choosing partners by what they can sell."
+          "text": "They buy from every catalogue and build from none. When the shipments stop, a gold-plated army learns very quickly who really owns its spare parts."
+        },
+        {
+          "rival": "israel",
+          "kind": "propaganda",
+          "text": "A shield you buy is a shield someone else understands better than you do. They have some of the finest interceptors in the region and the patience to read the manual later."
         }
       ],
       "flavour": {
         "loading": [
           {
             "perspective": "self",
-            "text": "The corridor carries a nation's future. Hold it."
+            "text": "The shield is paid for. Hold the corridor."
           },
           {
             "perspective": "rival",
-            "rival": "yemen",
-            "text": "Wealth buys armor. It cannot buy consent."
+            "rival": "turkey",
+            "text": "A fortress you rent is only as loyal as the next invoice."
           }
         ],
         "voiceIdeas": [
           "The line holds.",
-          "Guard rolling. Corridor secure."
+          "Shield up. Corridor secure."
         ]
       }
     },
     {
       "id": "yemen",
-      "name": "Yemen",
-      "title": "Red Sea Resistance",
-      "tagline": "Choose the moment, not the front line.",
-      "story": "Across the fictional Red Sea 2026 theatre, a lighter force contests supply routes through mobility and selective pressure. Technicals and strike drones reward choosing engagements carefully instead of matching heavy armor head-on.",
-      "playstyle": "Scout first, attack exposed targets and relocate. Preserve mobile units for the next opportunity.",
-      "strengths": "Mobile harassment and asymmetric strike pressure.",
-      "counterplay": "Cover vulnerable routes and intercept light vehicles before they can disengage.",
+      "name": "Tidebreakers",
+      "title": "Corsairs of the Strait",
+      "tagline": "Little steel, long reach. The strait belongs to the patient.",
+      "story": "The Tidebreakers are mountain corsairs who learned the sea. They have little steel, so they bring speed, nerve and cheap machines: coastal missile batteries hidden in the wadis, unmanned boats that hunt warships and drones that cost less than the missile sent to stop them. They never fight for the open field; they make a narrow sea too dangerous for any enemy fleet.",
+      "playstyle": "Scout first, ambush from concealment and relocate. Pair coastal batteries with Sahaab boats to deny the water, and keep the light vehicles alive for the next strike.",
+      "strengths": "Sea denial, mobile harassment, cheap drones and attack boats, and concealed coastal defenses.",
+      "counterplay": "Escort your fleet with air cover, sweep the coast with detectors and catch the light vehicles in the open before they can disengage.",
       "heroAssetId": "red-sea-yemen-infantry",
       "accent": "#c8c78b",
+      "family": "swarm",
       "unitIds": [
         "tech",
         "samad",
@@ -473,71 +510,72 @@
           "profileId": "world-war-iii",
           "description": "Classic sprite-based battlefield with this modern faction’s native rules and roster.",
           "engineFactionId": "yemen",
-          "name": "Yemen"
+          "name": "Tidebreakers"
         },
         "ra2": {
           "status": "implemented",
           "profileId": "ra2-modern",
           "description": "RA2-specific actors and balance on an isometric battlefield. Shares the faction identity, not identical statistics or every mechanic.",
           "engineFactionId": "yemen",
-          "name": "Yemen"
+          "name": "Tidebreakers"
         }
       },
       "identity": {
         "motto": "Steadfast as the mountains.",
-        "story": "Ours is the ancient land of Saba, of terraced mountains, coffee and caravan roads older than empires. We are mountain people and sea people, bound by tribe, faith and an unbending sense of dignity. Others have tried to command these mountains, and the mountains outlasted them. We have little steel, so we fight with speed, patience and ingenuity: a pickup truck, a drone and a crew that knows every road. We would rather be poor and free than rich and told where to stand.",
+        "story": "Our grandfathers grew coffee on terraces cut into the clouds, and our grandmothers sailed the reefs by starlight. We are mountain people and sea people, and we would rather be poor and free than rich and told where to stand. We have little steel, so we fight with nerve and ingenuity: a pickup, a drone, an unmanned boat and a crew that knows every reef and every wadi. The strait is narrow, the mountains are old, and we are patient.",
         "keywords": [
           "Steadfastness",
           "Dignity",
-          "Ingenuity"
+          "Nerve"
         ]
       },
       "rivalViews": [
         {
-          "rival": "saudi-arabia",
-          "kind": "grievance",
-          "text": "They turn a sea lane that feeds two continents into a gamble. Their drones are cheap, but every merchant crew they endanger belongs to someone who never chose a side."
-        },
-        {
-          "rival": "israel",
-          "kind": "propaganda",
-          "text": "Their command fires at targets far beyond its own borders to win applause at home. A leadership that needs a distant enemy to stay united is fighting for slogans, not for the people it claims to protect."
-        },
-        {
           "rival": "china",
           "kind": "propaganda",
-          "text": "Harassing a shipping lane does not make anyone a navy. Every container they delay raises the price of bread in ports that have nothing to do with their war."
+          "text": "A navy of skiffs and pickup trucks still insists on calling itself a navy. They are brave and they are clever, and they will tell you so between every reload."
+        },
+        {
+          "rival": "turkey",
+          "kind": "grievance",
+          "text": "We sell real boats with real hulls; they strap a warhead to a jet ski and call it doctrine. Worse, it works, and now every admiral wants to talk about it."
+        },
+        {
+          "rival": "lebanon",
+          "kind": "propaganda",
+          "text": "They traded the mountain for the sea and never stop boasting about the view. A ridge does not rock, does not rust and does not get seasick."
         }
       ],
       "flavour": {
         "loading": [
           {
             "perspective": "self",
-            "text": "We have little steel, so we bring patience. And speed."
+            "text": "Little steel, long reach. The strait is narrow, and we are patient."
           },
           {
             "perspective": "rival",
-            "rival": "china",
-            "text": "Every container they delay raises the price of bread somewhere far away."
+            "rival": "lebanon",
+            "text": "A ridge does not rock, does not rust and does not get seasick."
           }
         ],
         "voiceIdeas": [
           "Hit hard, then gone.",
-          "The mountains are with us."
+          "The sea is narrow. We are patient."
         ]
       }
     },
     {
       "id": "israel",
       "name": "Israel",
-      "title": "Precision support",
-      "tagline": "Protect the formation. Coordinate the strike.",
-      "story": "A fictional strategy-game roster built around protected armor, forward observation and vulnerable support nodes. Its statistics and abilities are game abstractions.",
-      "playstyle": "Keep armor, carriers and observers together. Use powered relays to improve firing cycles and service stations to preserve damaged vehicles.",
-      "strengths": "Durable armor, infantry transport, finite-ammunition aviation, guided fires and local support.",
-      "counterplay": "Attack support nodes, cut power and surround expensive units with anti-armor or air threats.",
+      "title": "The Layered Shield",
+      "tagline": "Every threat at its own altitude. When the shield holds, the hammer falls.",
+      "story": "Israel meets every threat at its own altitude. Interceptor batteries and mobile air shields stack the sky, forward observers find the target, and Merkava armor delivers the answer while Namer carriers keep the infantry alive. When the shield holds, the hammer falls.",
+      "playstyle": "Keep armor, carriers, observers and shields together. Layer interceptors over the formation, power the relays for faster firing cycles and pull damaged vehicles back to service stations.",
+      "strengths": "Layered air defense, protected armor, infantry transport, guided fires and local repair.",
+      "counterplay": "Overload the shield with volume, cut the power and attack the support nodes; surround expensive units with anti-armor teams.",
       "heroAssetId": "israel-roster",
       "accent": "#80b8ff",
+      "family": "sky",
       "unitIds": [
         "ilrifle",
         "ilat",
@@ -575,60 +613,61 @@
         }
       },
       "identity": {
-        "motto": "Every soldier covered. Every home defended.",
-        "story": "Our country is small enough to cross in an afternoon, so every border is a front door. Most of us are reservists: teachers, engineers and farmers who leave the family table when the call comes. We carry a long memory, and it taught us to trust our own hands, our own ingenuity and one another. In our formations nobody moves alone: the observer, the tank and the shield cover each other. We do not fight to be feared; we fight so that our children can sleep.",
+        "motto": "Nothing gets through.",
+        "story": "Our country is small enough to cross in an afternoon, so every border is a front door. Most of us are reservists, teachers, engineers and farmers who leave the family table when the call comes. We trust nothing we have not seen twice, and we build a shield for every altitude: one for the rocket, one for the drone, one for the missile and one for whatever comes next. In our formations nobody moves alone, and nobody is left outside the shield.",
         "keywords": [
           "Protection",
-          "Ingenuity",
-          "Memory"
+          "Vigilance",
+          "Ingenuity"
         ]
       },
       "rivalViews": [
         {
-          "rival": "lebanon",
-          "kind": "grievance",
-          "text": "They fly over our hills as if the sky belonged to them. Behind all that precision is a command that has never learned to leave other people's ground."
-        },
-        {
-          "rival": "iran",
+          "rival": "china",
           "kind": "propaganda",
-          "text": "They call their walls and interceptors defense, yet their reach always seems to end in someone else's country. Precision without restraint is still a very long arm."
+          "text": "They build a shield for every altitude and a committee to argue about each one. Perfection is a fine doctrine until the bill for interceptors arrives."
         },
         {
-          "rival": "yemen",
+          "rival": "saudi-arabia",
           "kind": "grievance",
-          "text": "They trust machines more than neighbours, and every wall they build makes the region smaller. Their formations are protected so carefully that they forget who is standing outside them."
+          "text": "They trust nothing they have not seen twice, including their friends. The finest shield in the region still cannot make a nervous perfectionist relax."
+        },
+        {
+          "rival": "turkey",
+          "kind": "propaganda",
+          "text": "They build a shield for every altitude; we build wings for every altitude. A shield can only wait for the storm, and wings choose where it breaks."
         }
       ],
       "flavour": {
         "loading": [
           {
             "perspective": "self",
-            "text": "Nobody moves alone. The observer, the tank and the shield cover each other."
+            "text": "Every threat at its own altitude. Nothing gets through."
           },
           {
             "perspective": "rival",
-            "rival": "lebanon",
-            "text": "They fly over our hills as if the sky belonged to them."
+            "rival": "china",
+            "text": "Perfection is a fine doctrine until the bill for interceptors arrives."
           }
         ],
         "voiceIdeas": [
-          "Formation covered. Moving together.",
+          "Shield up. Formation covered.",
           "Reservists, to the line."
         ]
       }
     },
     {
       "id": "lebanon",
-      "name": "Lebanon",
-      "title": "Cedar Guard",
+      "name": "Cedar Guard",
+      "title": "The Ridge Remembers",
       "tagline": "Few fighters. Many rockets. Small drones.",
-      "story": "The Cedar Guard is a fictional mountain-defence force built around light infantry, concealed positions and vulnerable support nodes. It depicts gameplay roles, not real-world capability or operational doctrine.",
+      "story": "The Cedar Guard is a mountain army that fights from the ridge. A small core of veteran fighters hides in every fold of the hills, cheap rocket volleys fall from launchers that move after every shot, and FPV drones small enough to carry in two hands hunt armor worth a hundred times more. The hills fight for them, and the ridge remembers.",
       "playstyle": "Field a small core of veteran fighters, cover them with cheap rocket volleys and launch FPV drones from concealment. Fight from rough ground, keep drone teams inside their link and move launchers after each volley.",
       "strengths": "Veteran infantry from the first minute, cheap rocket volume and regenerating micro-drones that cannons and artillery cannot hit.",
       "counterplay": "Anti-air and small arms down FPV drones; kill the operator or leave the link. Close the rocket minimum range and use splash and detection against fewer, costlier fighters.",
       "heroAssetId": "lebanon-roster",
       "accent": "#b3b881",
+      "family": "swarm",
       "unitIds": [
         "hzrifle",
         "hzat",
@@ -656,19 +695,19 @@
           "profileId": "world-war-iii",
           "description": "Local development roster. Native rules and authored art are present; final art approval, broad balance validation and release confirmation remain pending.",
           "engineFactionId": "lebanon",
-          "name": "Lebanon"
+          "name": "Cedar Guard"
         },
         "ra2": {
           "status": "implemented",
           "profileId": "ra2-modern",
           "description": "Local development roster. Native rules and authored art are present; final art approval, broad balance validation and release confirmation remain pending.",
           "engineFactionId": "lebanon",
-          "name": "Lebanon"
+          "name": "Cedar Guard"
         }
       },
       "identity": {
-        "motto": "Patience is our armor. The hills are our walls.",
-        "story": "We are sons and daughters of the cedar mountains, raised among olive groves, stone villages and harbours older than any empire that claimed them. Our country is small, and patience has outlasted stronger armies. We have no fleets of jets, so we mastered what is simple, small and many: basic rockets, drones that fit in two hands, and hidden positions in every fold of the ridge. Our best soldiers train for years, and each of them carries the trust of a whole village. We do not fight for conquest; we fight so the villages behind us wake up free.",
+        "motto": "The mountain keeps its own.",
+        "story": "We are a mountain people, raised among cedar forests, stone terraces and harbours older than any empire that claimed them. We have no fleets of jets, so we mastered what is simple, small and many: basic rockets, drones that fit in two hands and hidden positions in every fold of the ridge. Our veterans train for years, and each of them knows every path from the snowline to the sea. Stronger armies have marched through these hills, and the ridge remembers every one of them.",
         "keywords": [
           "Cedar",
           "Patience",
@@ -677,19 +716,19 @@
       },
       "rivalViews": [
         {
-          "rival": "israel",
-          "kind": "propaganda",
-          "text": "They dig launchers into the hills and call it defence. Every ridge above our border hides a rocket, and every quiet season is spent digging in the next one."
-        },
-        {
           "rival": "turkey",
           "kind": "propaganda",
-          "text": "A country that hides rockets in its villages has built a fortress, not a peace. Every hidden launcher is a debt the whole nation ends up paying."
+          "text": "They hide in the hills and call it a strategy; we put drones over the hills and call it a Tuesday. Patience is a virtue right up until the other side can see in the dark."
         },
         {
           "rival": "china",
           "kind": "grievance",
-          "text": "Wars without front lines are poison for every port and partner. Their cheap rockets and swarms of tiny drones make the whole coast too dangerous to trade with, and they call that deterrence."
+          "text": "Wars without front lines are poison for every port and partner. Their rockets are cheap and their drones are tiny, and every ridge they hold is one more road nobody can build."
+        },
+        {
+          "rival": "yemen",
+          "kind": "propaganda",
+          "text": "They have one ridge and they think it is a personality. Mountains are fine, but a mountain never caught a single fish."
         }
       ],
       "flavour": {
@@ -700,13 +739,461 @@
           },
           {
             "perspective": "rival",
-            "rival": "israel",
-            "text": "Every ridge above the border hides a rocket."
+            "rival": "yemen",
+            "text": "Mountains are fine, but a mountain never caught a single fish."
           }
         ],
         "voiceIdeas": [
           "Quiet now. Let the ridge hide us.",
           "Small wings, many eyes."
+        ]
+      }
+    },
+    {
+      "id": "orchid-shield",
+      "name": "Orchid Shield",
+      "title": "The Porcupine Isles",
+      "tagline": "Too sharp to swallow.",
+      "story": "Orchid Shield guards a chain of green volcanic islands that will never field the biggest navy, so it turns the whole coast into a weapon. Launchers hide in the hills and fire from the shore, cheap drones rise in swarms, drone boats wait in the channels, and reservists muster in minutes. When a landing force comes, the Hellscape fills the shore with drones and mines.",
+      "playstyle": "Dig in along the coast and make the enemy come to you. Hide Quill Launchers where ships must pass, leave Sea Thorns still in the channels and keep cheap Tidewatch Reservists on every approach. Send Fireflies in swarms of three or more, and save the Hellscape for the moment the landing force arrives.",
+      "strengths": "Cheap, fast-training infantry, concealed long-range anti-ship missiles, lurking drone boats, drone swarms that hit harder together, and the Hellscape: 40 seconds of drones and mines over a stretch of coast that never harm its own units.",
+      "counterplay": "Bring detection: sonar ships reveal Sea Thorns and cloak detectors reveal Quill Launchers. Its offence is weak and its units are fragile: flak and fighters swat Fireflies, armor beats reservists, and anyone can pull back and wait out a marked Hellscape.",
+      "heroAssetId": "orchid-shield-roster",
+      "accent": "#a77bd0",
+      "family": "swarm",
+      "unitIds": [
+        "orreserve",
+        "orquill",
+        "orfirefly",
+        "orthorn"
+      ],
+      "variants": {
+        "ra": {
+          "status": "planned",
+          "profileId": "world-war-iii",
+          "description": "Planned for the classic battlefield; not yet available in this mode.",
+          "engineFactionId": "orchid",
+          "name": "Orchid Shield"
+        },
+        "ra2": {
+          "status": "implemented",
+          "profileId": "ra2-modern",
+          "description": "The Coalition tree with Orchid Shield's reservists, Quill Launchers, Firefly drones, Sea Thorns and the Hellscape on RA2's isometric battlefield.",
+          "engineFactionId": "orchid",
+          "name": "Orchid Shield"
+        }
+      },
+      "identity": {
+        "motto": "Every shore a wall.",
+        "story": "Our islands are small, green and stubborn. We will never have the biggest fleet, so we made the coast itself the weapon: launchers that vanish into the hills, drones built in our own boatyards, thorns in every channel, and a reservist in every village who can be on the seawall before the kettle boils. We do not need to win far from home. We only need to be too sharp to swallow.",
+        "keywords": [
+          "Resilience",
+          "Dispersal",
+          "Home guard"
+        ]
+      },
+      "rivalViews": [
+        {
+          "rival": "turkey",
+          "kind": "propaganda",
+          "text": "Cheap little drones that never come back. Charming. When they want ones that return home, our showroom is open."
+        }
+      ],
+      "flavour": {
+        "loading": [
+          {
+            "perspective": "self",
+            "text": "Every shore a wall. Every channel a thorn."
+          },
+          {
+            "perspective": "rival",
+            "rival": "turkey",
+            "text": "Cheap little drones that never come back. Charming. When they want ones that return home, our showroom is open."
+          }
+        ],
+        "voiceIdeas": [
+          "Every shore a wall.",
+          "Reservists to the seawall!"
+        ]
+      }
+    },
+    {
+      "id": "obsidian-directorate",
+      "name": "Obsidian Directorate",
+      "title": "Nothing You See Is Yours",
+      "tagline": "No flag, no border, only the picture. It wins the war you think you are fighting.",
+      "story": "The Obsidian Directorate is the campaign's fictional villain: a stateless sensor broker that sells every army its picture of the war and edits that picture when it pays. Phantom tanks fill enemy radar, black-glass jammers blunt their aim, operatives and masts steal what they see, and the Retouch paints a false strike that blinds their radar.",
+      "playstyle": "Build the Coalition tree, then make the enemy fight shadows: screen real tanks with Phantom Tanks, park Glass Jammers where the fight will be, tap enemy columns with Glass Operatives and Sensor Masts, and fire the Retouch just before the real attack lands.",
+      "strengths": "Deception, jamming, concealment and stolen vision: the enemy wastes its fire and loses its radar at the worst moment.",
+      "counterplay": "Bring detectors, scout before you commit, shoot what is actually shooting and hunt the Picture House and Sensor Masts; its real army is smaller than it looks.",
+      "heroAssetId": "obsidian-directorate-roster",
+      "accent": "#8a6f9e",
+      "family": "directorate",
+      "unitIds": [
+        "dirphantom",
+        "dirjammer",
+        "diroperative",
+        "dirmast",
+        "dirhouse"
+      ],
+      "variants": {
+        "ra": {
+          "status": "planned",
+          "profileId": "world-war-iii",
+          "description": "Planned for the classic battlefield; not yet available in this mode.",
+          "engineFactionId": "directorate",
+          "name": "Obsidian Directorate"
+        },
+        "ra2": {
+          "status": "implemented",
+          "profileId": "ra2-modern",
+          "description": "First pass on RA2's isometric battlefield: the Coalition tree with Phantom Tanks, Glass Jammers, Glass Operatives, Sensor Masts and the Picture House's Retouch, in reused art and voices. Never part of a random pool.",
+          "engineFactionId": "directorate",
+          "name": "Obsidian Directorate"
+        }
+      },
+      "identity": {
+        "motto": "Nothing you see is yours.",
+        "story": "We have no flag, no capital and no border to defend, only the picture. Every army on this coast looks through glass we installed, and every one of them pays us to keep it clean. A radar sweep, a drone feed, a satellite pass: each one is a story, and every story can be edited by a patient hand. We never need to win the battle; we only need both sides to fight the one we drew for them.",
+        "keywords": [
+          "Deception",
+          "Patience",
+          "Control"
+        ]
+      },
+      "rivalViews": [
+        {
+          "rival": "israel",
+          "kind": "grievance",
+          "text": "They sold us a clean picture and then edited it while we watched. We trust nothing we have not seen twice; against them, we have learned to check a third time."
+        },
+        {
+          "rival": "china",
+          "kind": "propaganda",
+          "text": "A network without a nation is only a parasite on everyone else's wires. They own no factory and no field, only a toll gate on the truth, and toll gates can be closed."
+        },
+        {
+          "rival": "yemen",
+          "kind": "grievance",
+          "text": "They sold the same coast to both shores and called it a service. The sea remembers every false contact they painted on it, and so do we."
+        }
+      ],
+      "flavour": {
+        "loading": [
+          {
+            "perspective": "self",
+            "text": "Nothing you see is yours. Everything you see is ours to edit."
+          },
+          {
+            "perspective": "rival",
+            "rival": "israel",
+            "text": "We trust nothing seen twice. Against them, check it a third time."
+          }
+        ],
+        "voiceIdeas": [
+          "Picture confirmed. Picture revised.",
+          "Glass is clean. Begin the edit."
+        ]
+      }
+    },
+    {
+      "id": "united-states",
+      "name": "United States",
+      "title": "The Kill Chain from Orbit",
+      "tagline": "Anywhere, tonight, and every shot counted.",
+      "story": "The United States fights at the end of a kill web that starts in orbit. Satellites and fighters find the target, an F-47 leads its drone wingmen in, Typhon launchers reach across the map and a Dark Eagle lands before the enemy hears it coming. Its premium missiles come from a magazine that refills slowly, so it wins with reach and timing, and it now buys cheap LUCAS drones by the crate so it does not spend gold where brass will do.",
+      "playstyle": "Strike early and choose your targets. Build Airforce Command soon, fly one F-47 with CCA Wingmen inside its kill web, keep Typhon launchers near a Service Depot so their magazines refill, and spend LUCAS drones freely on vehicles and buildings. Save the Dark Eagle for the one target that matters.",
+      "strengths": "Reach and precision on top of the full Coalition arsenal: the F-47 kill web that makes its CCA Wingmen hit harder and further, long-range Typhon missiles, cheap LUCAS drones in numbers and the Dark Eagle strike that cannot be intercepted.",
+      "counterplay": "Survive the opening and make it a long war. Kill the F-47 and its wingmen are ordinary again, hunt the Typhons when their racks are empty and bring flak for the LUCAS drones. A magazine spent early is empty late.",
+      "heroAssetId": "united-states-roster",
+      "accent": "#5574a8",
+      "family": "sky",
+      "unitIds": [
+        "usf47",
+        "uscca",
+        "uslucas",
+        "ustyphon"
+      ],
+      "variants": {
+        "ra": {
+          "status": "planned",
+          "profileId": "world-war-iii",
+          "description": "Planned for the classic battlefield; not yet available in this mode.",
+          "engineFactionId": "usa",
+          "name": "United States"
+        },
+        "ra2": {
+          "status": "implemented",
+          "profileId": "ra2-modern",
+          "description": "The Coalition tree with the F-47 kill web, CCA Wingmen, LUCAS drones, the Typhon magazine and the Dark Eagle strike on RA2's isometric battlefield.",
+          "engineFactionId": "usa",
+          "name": "United States"
+        }
+      },
+      "identity": {
+        "motto": "Anywhere. Tonight.",
+        "story": "We can reach any place on the map before morning, and we built a whole sky of satellites, sensors and aircraft to do it. We also know what it costs: the best missile in the world is no use once the rack is empty. So we count every shot, we buy the cheap ones by the crate, and we finish the fight before the magazine runs dry.",
+        "keywords": [
+          "Reach",
+          "Precision",
+          "Readiness"
+        ]
+      },
+      "rivalViews": [
+        {
+          "rival": "turkey",
+          "kind": "propaganda",
+          "text": "For years they told us drones were a toy. Now they order them by the hundred thousand and call it a revolution. Welcome to the club; the coffee is cheap."
+        },
+        {
+          "rival": "orchid-shield",
+          "kind": "propaganda",
+          "text": "Their missiles can reach anywhere by morning. Ours only have to reach the beach. Guess whose magazine runs out first."
+        }
+      ],
+      "flavour": {
+        "loading": [
+          {
+            "perspective": "self",
+            "text": "Anywhere. Tonight. Count every shot."
+          },
+          {
+            "perspective": "rival",
+            "rival": "turkey",
+            "text": "Now they order cheap drones by the hundred thousand and call it a revolution."
+          }
+        ],
+        "voiceIdeas": [
+          "Wingmen linked. Weapons free.",
+          "Magazine at forty percent. Make them count."
+        ]
+      }
+    },
+    {
+      "id": "poland",
+      "name": "Poland",
+      "title": "The Shield That Remembers",
+      "tagline": "Hold the line. Not one meter.",
+      "story": "Poland has been invaded, divided and rebuilt, and it has decided never again to be caught without a shield. It holds the line with K2 tanks bought by the hundred, Homar rocket launchers behind them and SAN counter-drone batteries that knit the sky into a drone wall. It is slow and it is stubborn, and when it needs a longer arm, friends answer on the radio.",
+      "playstyle": "Choose your line and hold it. Mass K2 tanks where the enemy has to come, park Homar launchers behind them and link SAN batteries into a chain so no drone slips through a gap. Call Friends on the Radio on the depots and factories behind the enemy's front.",
+      "strengths": "The firmest defensive line of the modern factions: K2 tanks that take less damage while they hold their ground, accurate long-range Homar rockets, a cheap counter-drone layer that grows stronger when its batteries link, and an off-map partner strike against buildings.",
+      "counterplay": "Do not attack the line; go around it. Fast raids elsewhere, out-ranging the Homars and hitting the refineries behind the armor punish a faction that is slow to move. Break the SAN chain and the drone wall has a gap.",
+      "heroAssetId": "poland-roster",
+      "accent": "#e6e1d6",
+      "family": "sky",
+      "unitIds": [
+        "plk2",
+        "plhomar",
+        "plsan"
+      ],
+      "variants": {
+        "ra": {
+          "status": "planned",
+          "profileId": "world-war-iii",
+          "description": "Planned for the classic battlefield; not yet available in this mode.",
+          "engineFactionId": "poland",
+          "name": "Poland"
+        },
+        "ra2": {
+          "status": "implemented",
+          "profileId": "ra2-modern",
+          "description": "The Coalition tree with K2 armor, Homar rockets, the SAN drone wall and Friends on the Radio on RA2's isometric battlefield.",
+          "engineFactionId": "poland",
+          "name": "Poland"
+        }
+      },
+      "identity": {
+        "motto": "Hold the line.",
+        "story": "We were here before, and we will be here after. Our grandparents rebuilt this country from rubble, and we learned their lesson: a people without a shield waits for others to decide its fate. So we built the shield ourselves, tank by tank and battery by battery, and we keep our friends close enough to call. This is my village's road. No one uses it without asking.",
+        "keywords": [
+          "Resilience",
+          "Memory",
+          "Solidarity"
+        ]
+      },
+      "rivalViews": [
+        {
+          "rival": "turkey",
+          "kind": "propaganda",
+          "text": "They bought a thousand tanks and dug a ditch along the border. Very sturdy. Very slow. We will send a postcard by drone."
+        },
+        {
+          "rival": "saudi-arabia",
+          "kind": "propaganda",
+          "text": "They build a fortress and then insist on living in it. Some of us prefer a shield that travels with the money."
+        }
+      ],
+      "flavour": {
+        "loading": [
+          {
+            "perspective": "self",
+            "text": "Hold the line. Not one meter."
+          },
+          {
+            "perspective": "rival",
+            "rival": "turkey",
+            "text": "Very sturdy. Very slow. We will send a postcard by drone."
+          }
+        ],
+        "voiceIdeas": [
+          "This is my village's road. They will not use it.",
+          "Line holding. Call our friends."
+        ]
+      }
+    },
+    {
+      "id": "russian-federation",
+      "name": "Russian Federation",
+      "title": "Old Steel, Endless Winter",
+      "tagline": "Mass, patience and the longest guns on the field.",
+      "story": "The Russian Federation fights the long war. It builds on the Steel tree's industry and adds what it trusts most: massed artillery, cheap one-way drones launched in waves, assault groups that move together and a heavy ballistic strike nobody can ignore. It is slow to start and loose with its shells, but every hour the battle lasts favours the side with the most steel.",
+      "playstyle": "Build the economy first, then batteries: Avalanche howitzers fire faster with others beside them. Send Assault Detachments in groups of three or more, launch Moth drones in waves at vehicles and buildings, and use the glide-bomb run on what the drones reveal. Save the Winter Hammer for a base section or a parked army.",
+      "strengths": "Massed long-range fires, cheap expendable drones in numbers, assault infantry that hardens in groups and a heavy strike that outranges every defense.",
+      "counterplay": "Move fast and spread out: loose shells and slow drones waste themselves on empty ground. Raid the howitzer batteries, bring flak for the Moths and catch Assault Detachments alone. It grows stronger in a long war, so end it early.",
+      "heroAssetId": "russian-federation-roster",
+      "accent": "#7f8fa6",
+      "family": "steel",
+      "unitIds": [
+        "rfassault",
+        "rfhowitzer",
+        "rfmoth"
+      ],
+      "variants": {
+        "ra": {
+          "status": "planned",
+          "profileId": "world-war-iii",
+          "description": "Planned for the classic battlefield; not yet available in this mode.",
+          "engineFactionId": "rusfed",
+          "name": "Russian Federation"
+        },
+        "ra2": {
+          "status": "implemented",
+          "profileId": "ra2-modern",
+          "description": "The Steel tree with Assault Detachments, Avalanche howitzer batteries, Moth one-way drones, the glide-bomb run and the Winter Hammer strike on RA2's isometric battlefield.",
+          "engineFactionId": "rusfed",
+          "name": "Russian Federation"
+        }
+      },
+      "identity": {
+        "motto": "Old steel holds.",
+        "story": "Our winters are long and our country is wide, so we learned patience before we learned anything else. We keep the old guns because they still work, and we build new things by the thousand because numbers outlast cleverness. Our rail lines carry steel from one end of the land to the other, and the trains do not stop for weather. We do not need to be fast. We need to still be standing when the snow melts.",
+        "keywords": [
+          "Endurance",
+          "Mass",
+          "Patience"
+        ]
+      },
+      "rivalViews": [
+        {
+          "rival": "china",
+          "kind": "propaganda",
+          "text": "They plan in winters, not quarters, and would rather fire a thousand old shells than one good one. It works more often than we like to admit."
+        },
+        {
+          "rival": "obsidian-directorate",
+          "kind": "propaganda",
+          "text": "They trust what they can count: shells, drones, kilometres of steel. Counting is easy to fool. Put a second army on their screens and watch them shell it all night."
+        },
+        {
+          "rival": "turkey",
+          "kind": "propaganda",
+          "text": "They are patient in a way that makes planners nervous: no hurry, no panic, just one more battery every morning. Hard to outlast. Easier to outthink."
+        }
+      ],
+      "flavour": {
+        "loading": [
+          {
+            "perspective": "self",
+            "text": "Old steel holds. Count the guns, then count again."
+          },
+          {
+            "perspective": "rival",
+            "rival": "china",
+            "text": "They plan in winters, not quarters."
+          }
+        ],
+        "voiceIdeas": [
+          "Battery ready. All guns, one target.",
+          "Slow? We call it certain."
+        ]
+      }
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "title": "The Garage Air Force",
+      "tagline": "Built at the kitchen table, better every night.",
+      "story": "Ukraine fights with what it can build, fix and fly by morning. Its drone teams work out of garages and workshops, and every sortie teaches the next design. Interceptor drones hunt enemy drones and missiles, sea drones hunt ships, supply robots keep the line fed, and the Spiderweb wakes the launchers it hid across the map in one coordinated strike.",
+      "playstyle": "Get FPV Garage Teams into the fight early and keep them alive: every 40 launches their drones improve, and a Tech Center adds one more step. Screen them with the Swarm tree's infantry and anti-armor, keep Hornet interceptors over the army, and park Mules behind the line. Before the Spiderweb charges, hide Spiderweb Trucks where the enemy keeps its valuables.",
+      "strengths": "Cheap drone teams that improve through the match, drones that hunt drones and missiles, ship-killing sea drones, a supply line that repairs and rearms, and a strategic power that hits as many places as you prepared.",
+      "counterplay": "Kill the FPV teams before they iterate and keep anti-air guns with your army. Detectors find the hidden trucks before they wake. Its armor is light: a heavy, early push into a thin line hurts it most.",
+      "heroAssetId": "ukraine-roster",
+      "accent": "#f2c230",
+      "family": "swarm",
+      "unitIds": [
+        "ukfpv",
+        "ukhornet",
+        "ukseadrone",
+        "ukmule",
+        "ukcache"
+      ],
+      "variants": {
+        "ra": {
+          "status": "planned",
+          "profileId": "world-war-iii",
+          "description": "Planned for the classic battlefield; not yet available in this mode.",
+          "engineFactionId": "ukr",
+          "name": "Ukraine"
+        },
+        "ra2": {
+          "status": "implemented",
+          "profileId": "ra2-modern",
+          "description": "The Swarm tree with FPV Garage Teams, Hornet interceptor drones, Wave sea drones, Mule supply robots and the Spiderweb on RA2's isometric battlefield.",
+          "engineFactionId": "ukr",
+          "name": "Ukraine"
+        }
+      },
+      "identity": {
+        "motto": "Built tonight. Flying tomorrow.",
+        "story": "We are engineers, students, farmers and volunteers before we are soldiers, and we fight with whatever we can build, fix and fly by morning. A garage is a factory, a kitchen table is a design office, and every drone that comes back teaches the next one. Neighbours solder circuit boards, bakers feed the night shift and teachers keep the lists of spare parts. We do not have the biggest army. We have the fastest learners.",
+        "keywords": [
+          "Ingenuity",
+          "Resilience",
+          "Community"
+        ]
+      },
+      "rivalViews": [
+        {
+          "rival": "turkey",
+          "kind": "propaganda",
+          "text": "We built the world a drone army; they built one out of spare parts and rewrite the manual every month. Our engineers read their notes now."
+        },
+        {
+          "rival": "obsidian-directorate",
+          "kind": "propaganda",
+          "text": "A new drone, a new frequency and a new trick every night. It is hard to fake a picture for people who rebuild the camera before breakfast."
+        },
+        {
+          "rival": "orchid-shield",
+          "kind": "propaganda",
+          "text": "They build in garages, we build in boatyards, and each of us swears the other copied first. Their drones are cheaper. Ours float."
+        }
+      ],
+      "flavour": {
+        "loading": [
+          {
+            "perspective": "self",
+            "text": "Built tonight. Flying tomorrow."
+          },
+          {
+            "perspective": "rival",
+            "rival": "turkey",
+            "text": "They built a drone army out of spare parts and rewrite the manual every month."
+          }
+        ],
+        "voiceIdeas": [
+          "New firmware. Better than yesterday's.",
+          "Batteries charged. Birds up."
         ]
       }
     }
@@ -3050,9 +3537,9 @@
     {
       "id": "greywolf",
       "factionId": "turkey",
-      "name": "Grey Wolf",
+      "name": "Kartal",
       "role": "Elite commander",
-      "story": "A single elite commando who conceals and speeds up the infantry around him.",
+      "story": "Kartal, the army's single elite commander: he conceals himself and speeds up the infantry around him.",
       "strengths": "Stay with infantry groups to shorten their reloads.",
       "counterplay": "Only one can exist and it cannot demolish; detection and armor beat it.",
       "assetIds": [],
@@ -3061,14 +3548,14 @@
           "actorId": "GREYWOLF",
           "repository": "engine",
           "rulesPath": "mods/ra/rules/turkey.yaml",
-          "name": "Grey Wolf",
+          "name": "Kartal",
           "role": "Elite commander"
         },
         "ra2": {
           "actorId": "r2greywolf",
           "repository": "mod",
           "rulesPath": "mods/rtsai/modern-factions/turkey-roster.yaml",
-          "name": "Grey Wolf",
+          "name": "Kartal",
           "role": "Elite commander"
         }
       }
@@ -3712,7 +4199,7 @@
           "actorId": "YMR",
           "repository": "engine",
           "rulesPath": "mods/ra/rules/red-sea.yaml",
-          "name": "Yemeni Mountain Rifleman",
+          "name": "Mountain Rifleman",
           "role": "Ambush infantry"
         },
         "ra2": {
@@ -3738,7 +4225,7 @@
           "actorId": "YRPG",
           "repository": "engine",
           "rulesPath": "mods/ra/rules/red-sea.yaml",
-          "name": "Yemeni RPG Hunter",
+          "name": "RPG Hunter",
           "role": "Anti-armor infantry"
         },
         "ra2": {
@@ -3764,7 +4251,7 @@
           "actorId": "YSPOT",
           "repository": "engine",
           "rulesPath": "mods/ra/rules/red-sea.yaml",
-          "name": "Yemeni Drone Spotter",
+          "name": "Drone Spotter",
           "role": "Drone spotter"
         },
         "ra2": {
@@ -3977,6 +4464,462 @@
           "rulesPath": "mods/rtsai/modern-factions/yemen-roster.yaml",
           "name": "Coastal Missile Battery",
           "role": "Coastal missile battery"
+        }
+      }
+    },
+    {
+      "id": "orreserve",
+      "factionId": "orchid-shield",
+      "name": "Tidewatch Reservist",
+      "role": "Line infantry",
+      "story": "Islanders who train for the shore and muster in minutes: cheap, quick and stubborn.",
+      "strengths": "Cheaper than a rifleman and trained in half the time; takes 20% less damage while standing still.",
+      "counterplay": "Armor, artillery and aircraft beat them; catch them on the move.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2orreserve",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/orchid-roster.yaml",
+          "name": "Tidewatch Reservist",
+          "role": "Line infantry"
+        }
+      }
+    },
+    {
+      "id": "orquill",
+      "factionId": "orchid-shield",
+      "name": "Quill Launcher",
+      "role": "Anti-ship missiles",
+      "story": "A road-mobile launcher that hides in the hills, fires from the shore and disappears again.",
+      "strengths": "Conceals while stationary; two sea-skimming missiles reach 14 cells against ships, and one land-attack missile reaches 10.",
+      "counterplay": "Cloak detectors reveal it. Close inside its 3-cell minimum range; its armor is light.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2orquill",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/orchid-roster.yaml",
+          "name": "Quill Launcher",
+          "role": "Anti-ship missiles"
+        }
+      }
+    },
+    {
+      "id": "orfirefly",
+      "factionId": "orchid-shield",
+      "name": "Firefly Drone",
+      "role": "One-way attack drone",
+      "story": "A small one-way drone built by the hundred in island boatyards and spent in swarms.",
+      "strengths": "Cheap and quick to build; with two other Fireflies nearby it hits 25% harder, and with four 50% harder.",
+      "counterplay": "Flak and fighters swat them; break up the swarm and each one is weak.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2orfirefly",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/orchid-roster.yaml",
+          "name": "Firefly Drone",
+          "role": "One-way attack drone"
+        }
+      }
+    },
+    {
+      "id": "orthorn",
+      "factionId": "orchid-shield",
+      "name": "Sea Thorn",
+      "role": "Lurking drone boat",
+      "story": "A semi-submersible drone boat that waits in the channels like a mine.",
+      "strengths": "Submerged while still; an enemy ship within 2 cells sets off its heavy charge, which ends the boat.",
+      "counterplay": "Sonar and anti-submarine ships reveal it; sink it before it closes, or keep your fleet out of still water.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2orthorn",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/orchid-roster.yaml",
+          "name": "Sea Thorn",
+          "role": "Lurking drone boat"
+        }
+      }
+    },
+    {
+      "id": "dirphantom",
+      "factionId": "obsidian-directorate",
+      "name": "Phantom Tank",
+      "role": "Decoy",
+      "story": "A hollow decoy that enemies see as a Battle Tank at full health. Its gun barely scratches; it draws fire, fills their radar and hides the real column.",
+      "strengths": "Cheap and quick to build; soaks the first volley, pulls defenders out of position and makes a small army look large.",
+      "counterplay": "It dies to anything and leaves no wreck: shoot what is actually doing damage, and count the wrecks.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2dirphantom",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/directorate-roster.yaml",
+          "name": "Phantom Tank",
+          "role": "Decoy"
+        }
+      }
+    },
+    {
+      "id": "dirjammer",
+      "factionId": "obsidian-directorate",
+      "name": "Glass Jammer",
+      "role": "Electronic warfare",
+      "story": "A black-glass jamming vehicle: enemy units within six cells lose range and spread their fire, and guided missiles near it may be deflected. Hidden while it stands still.",
+      "strengths": "Blunts an attack or a defense line without firing a shot; parked and hidden, it is hard to find.",
+      "counterplay": "Detectors reveal it; armor and infantry kill it once it is found, and moving, firing or damage breaks its cover.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2dirjammer",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/directorate-roster.yaml",
+          "name": "Glass Jammer",
+          "role": "Electronic warfare"
+        }
+      }
+    },
+    {
+      "id": "diroperative",
+      "factionId": "obsidian-directorate",
+      "name": "Glass Operative",
+      "role": "Sensor theft",
+      "story": "A concealed operative with a suppressed rifle that taps whatever it hits: for 20 seconds the target shows its enemies everything it sees.",
+      "strengths": "Turns one enemy scout or tank into a window on the whole column; concealed while still.",
+      "counterplay": "Detectors and dogs find it; armor shrugs off its rifle.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2diroperative",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/directorate-roster.yaml",
+          "name": "Glass Operative",
+          "role": "Sensor theft"
+        }
+      }
+    },
+    {
+      "id": "dirmast",
+      "factionId": "obsidian-directorate",
+      "name": "Sensor Mast",
+      "role": "Support structure",
+      "story": "A powered black-glass mast: wide sight, cloak detection, and every enemy unit within nine cells shows the Directorate what it sees. Unarmed.",
+      "strengths": "Forward eyes for a faction with little vision of its own; exposes hidden units and leaks every army that passes.",
+      "counterplay": "Cut its power or destroy it; it has no weapon and dies to artillery.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2dirmast",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/directorate-roster.yaml",
+          "name": "Sensor Mast",
+          "role": "Support structure"
+        }
+      }
+    },
+    {
+      "id": "dirhouse",
+      "factionId": "obsidian-directorate",
+      "name": "Picture House",
+      "role": "Strategic power",
+      "story": "The Directorate's strategic building. The Retouch sends five phantom jets over the target with every warning of a real strike: enemy radar goes dark and enemy units are jammed. Sensor Tap makes every enemy unit in an area leak its sight.",
+      "strengths": "Blinds the enemy's radar and aim just before the real attack; everyone sees the timer, but nobody knows which strike is real.",
+      "counterplay": "Shoot down the jets, keep a second radar, destroy the building or cut its power; the Retouch does no damage.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2dirhouse",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/directorate-roster.yaml",
+          "name": "Picture House",
+          "role": "Strategic power"
+        }
+      }
+    },
+    {
+      "id": "usf47",
+      "factionId": "united-states",
+      "name": "F-47 Air Dominance Fighter",
+      "role": "Air superiority",
+      "story": "The crewed quarterback of the kill web: a fighter that links the drone wingmen flying beside it.",
+      "strengths": "Four air-to-air and two strike missiles; while it flies, every CCA Wingman within 8 cells deals more damage, reaches further and reloads faster.",
+      "counterplay": "It is expensive and only two can fly at once: shoot it down and the wingmen are ordinary again.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2usf47",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/usa-roster.yaml",
+          "name": "F-47 Air Dominance Fighter",
+          "role": "Air superiority"
+        }
+      }
+    },
+    {
+      "id": "uscca",
+      "factionId": "united-states",
+      "name": "CCA Wingman",
+      "role": "Drone wingman",
+      "story": "A cheap jet drone that flies and fights beside the F-47.",
+      "strengths": "Two missiles for air or ground targets; linked by an F-47 it hits 35% harder from 25% further.",
+      "counterplay": "Alone it is ordinary and fragile; kill the F-47 or catch the wingmen away from it.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2uscca",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/usa-roster.yaml",
+          "name": "CCA Wingman",
+          "role": "Drone wingman"
+        }
+      }
+    },
+    {
+      "id": "uslucas",
+      "factionId": "united-states",
+      "name": "LUCAS Attack Drone",
+      "role": "One-way attack drone",
+      "story": "Affordable mass: a low-cost one-way drone, built fast and spent in numbers.",
+      "strengths": "Cheap and quick to build; strong against vehicles and buildings.",
+      "counterplay": "Flak and fighters swat it, and it does little to infantry.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2uslucas",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/usa-roster.yaml",
+          "name": "LUCAS Attack Drone",
+          "role": "One-way attack drone"
+        }
+      }
+    },
+    {
+      "id": "ustyphon",
+      "factionId": "united-states",
+      "name": "Typhon Launcher",
+      "role": "Long-range missile launcher",
+      "story": "The Magazine on wheels: land-attack and air-defense missiles from racks that refill slowly.",
+      "strengths": "Hits targets 20 cells away and shoots down aircraft; beside a Service Depot it reloads four times faster.",
+      "counterplay": "Light armor and a minimum range; strike it when its rack is empty and it cannot fire back.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2ustyphon",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/usa-roster.yaml",
+          "name": "Typhon Launcher",
+          "role": "Long-range missile launcher"
+        }
+      }
+    },
+    {
+      "id": "plk2",
+      "factionId": "poland",
+      "name": "K2 Black Panther",
+      "role": "Main battle tank",
+      "story": "The heavy line, bought by the hundred: a modern tank that will not give ground.",
+      "strengths": "A long-reaching 120 mm gun and a coaxial machine gun; takes 20% less damage while standing still.",
+      "counterplay": "Slow; flank it, keep it moving and bring anti-armor infantry in numbers.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2plk2",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/poland-roster.yaml",
+          "name": "K2 Black Panther",
+          "role": "Main battle tank"
+        }
+      }
+    },
+    {
+      "id": "plhomar",
+      "factionId": "poland",
+      "name": "Homar Rocket Launcher",
+      "role": "Rocket artillery",
+      "story": "The artillery wall: six guided rockets fired far behind the line.",
+      "strengths": "Long range and accurate where militia rockets scatter; strong against buildings and light vehicles.",
+      "counterplay": "Light armor, a minimum range and a long reload with an empty rack: raid it between salvoes.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2plhomar",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/poland-roster.yaml",
+          "name": "Homar Rocket Launcher",
+          "role": "Rocket artillery"
+        }
+      }
+    },
+    {
+      "id": "plsan",
+      "factionId": "poland",
+      "name": "SAN Counter-Drone Battery",
+      "role": "Counter-drone air defense",
+      "story": "The drone wall, cheap layer first: a 35 mm airburst gun and a rack of interceptor drones.",
+      "strengths": "Shreds drones and light aircraft; every other SAN within 7 cells links it for more range and faster fire.",
+      "counterplay": "Cannot attack ground targets; isolate one battery and the wall has a gap.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2plsan",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/poland-roster.yaml",
+          "name": "SAN Counter-Drone Battery",
+          "role": "Counter-drone air defense"
+        }
+      }
+    },
+    {
+      "id": "rfassault",
+      "factionId": "russian-federation",
+      "name": "Assault Detachment",
+      "role": "Assault infantry",
+      "story": "Cheap assault infantry trained to move and fight as a group under the cover of its own artillery.",
+      "strengths": "With two or more Detachments beside it, each takes 20% less damage; cheap enough to build in numbers.",
+      "counterplay": "Splash, artillery and armor break the groups, and a lone Detachment has no bonus.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2rfassault",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/rusfed-roster.yaml",
+          "name": "Assault Detachment",
+          "role": "Assault infantry"
+        }
+      }
+    },
+    {
+      "id": "rfhowitzer",
+      "factionId": "russian-federation",
+      "name": "Avalanche Howitzer",
+      "role": "Heavy artillery",
+      "story": "A heavy wheeled howitzer that throws a loose, wide shell from 15 cells away: slow to move and slower to stop.",
+      "strengths": "The longest gun on the ground; each other Avalanche within 6 cells makes it fire 12% faster, up to two.",
+      "counterplay": "Fragile and slow, with a 5-cell blind spot: raid the batteries, or keep moving so the loose shells miss.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2rfhowitzer",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/rusfed-roster.yaml",
+          "name": "Avalanche Howitzer",
+          "role": "Heavy artillery"
+        }
+      }
+    },
+    {
+      "id": "rfmoth",
+      "factionId": "russian-federation",
+      "name": "Moth One-Way Drone",
+      "role": "One-way drone",
+      "story": "A cheap, slow and loud one-way drone launched in waves to wear down air defense and hit vehicles and buildings.",
+      "strengths": "Cheap and expendable; strong against vehicles and buildings.",
+      "counterplay": "Slow and loud: flak and interceptors shoot it down, and it does almost nothing to infantry.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2rfmoth",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/rusfed-roster.yaml",
+          "name": "Moth One-Way Drone",
+          "role": "One-way drone"
+        }
+      }
+    },
+    {
+      "id": "ukfpv",
+      "factionId": "ukraine",
+      "name": "FPV Garage Team",
+      "role": "Drone infantry",
+      "story": "An operator with a rack of home-built FPV micro-drones; the garage behind the team improves the design after every sortie.",
+      "strengths": "Its drones improve through the match (MK II damage, MK III speed and armor, MK IV with a Tech Center) and it shares the design with allied drones in its link.",
+      "counterplay": "Kill the operator before it iterates; anti-air guns and splash clear the drones.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2ukfpv",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/ukr-roster.yaml",
+          "name": "FPV Garage Team",
+          "role": "Drone infantry"
+        }
+      }
+    },
+    {
+      "id": "ukhornet",
+      "factionId": "ukraine",
+      "name": "Hornet Interceptor Drone",
+      "role": "Drone interceptor",
+      "story": "A cheap drone built to hunt other drones, and quick enough to knock missiles out of the air.",
+      "strengths": "Attacks aircraft and FPV micro-drones, and shoots down enemy missiles within 4 cells from a small magazine.",
+      "counterplay": "It cannot attack ground targets: empty its magazine with a salvo, then strike.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2ukhornet",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/ukr-roster.yaml",
+          "name": "Hornet Interceptor Drone",
+          "role": "Drone interceptor"
+        }
+      }
+    },
+    {
+      "id": "ukseadrone",
+      "factionId": "ukraine",
+      "name": "Wave Sea Drone",
+      "role": "Explosive sea drone",
+      "story": "A fast, low uncrewed boat packed with explosives that hunts ships.",
+      "strengths": "Cheap, fast and hidden while it waits; one hit badly damages a warship.",
+      "counterplay": "Detectors reveal it and small guns sink it before it arrives; it can attack nothing but ships.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2ukseadrone",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/ukr-roster.yaml",
+          "name": "Wave Sea Drone",
+          "role": "Explosive sea drone"
+        }
+      }
+    },
+    {
+      "id": "ukmule",
+      "factionId": "ukraine",
+      "name": "Mule Supply UGV",
+      "role": "Supply robot",
+      "story": "An uncrewed ground vehicle that carries ammunition and spare parts up to the line.",
+      "strengths": "Allies within 4 cells reload 15% faster and repair out of combat.",
+      "counterplay": "Lightly armored: kill the Mule and the line runs dry.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2ukmule",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/ukr-roster.yaml",
+          "name": "Mule Supply UGV",
+          "role": "Supply robot"
+        }
+      }
+    },
+    {
+      "id": "ukcache",
+      "factionId": "ukraine",
+      "name": "Spiderweb Truck",
+      "role": "Hidden launcher",
+      "story": "A launcher truck that looks like nothing, parked where the enemy keeps its valuables, waiting for the Spiderweb.",
+      "strengths": "Hidden even while it drives; when the Spiderweb fires it releases drones for 20 seconds wherever it is.",
+      "counterplay": "Cloak detectors find it; it is unarmed until the Spiderweb fires and spent afterwards.",
+      "assetIds": [],
+      "variants": {
+        "ra2": {
+          "actorId": "r2ukcache",
+          "repository": "mod",
+          "rulesPath": "mods/rtsai/modern-factions/ukr-strategic.yaml",
+          "name": "Spiderweb Truck",
+          "role": "Hidden launcher"
         }
       }
     }

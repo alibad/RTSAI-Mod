@@ -1,7 +1,9 @@
-ra2-modern-lebanon-name = Lebanon
-ra2-modern-lebanon-description = Fictional RTS faction: few veteran fighters, cheap rocket volleys and FPV micro-drone teams.
-    Includes economy, production, land, air, naval and support buildings.
-    New local development roster; balance and final art approval pending.
+ra2-modern-lebanon-name = Cedar Guard
+ra2-modern-lebanon-description =
+    Cedar Guard: The Ridge Remembers
+    Swarm family. Few veteran fighters, cheap rocket volleys and FPV
+    micro-drone teams that fight from every fold of the hills.
+    Signature: FPV Team
 
 levant-r2hzrifle-name = Line Fighter
 levant-r2hzrifle-description = Veteran rifle infantry, fewer and stronger: leaves the barracks Veteran and takes less damage on rough ground. Conceals while stationary; moving, firing or taking damage reveals it. Detectors and splash defeat it.
@@ -57,3 +59,19 @@ levant-r2hzrelay-name = Signal Post
 levant-r2hzrelay-description = Powered six-cell support, FPV drone link and five-cell cloak detection. Eligible guided units gain range and reload bonuses; bonuses do not stack.
 levant-r2hzworkshop-name = Field Workshop
 levant-r2hzworkshop-description = Powered four-cell repair zone for eligible vehicles. Repairs two health per second only below 70% health. Bonuses do not stack; protect this unarmed structure.
+
+## The Cedar Guard's strategic power: the Ridge Barrage (modern-factions/superweapons.yaml)
+ra2-r2swlebanon-name = Ridge Battery
+ra2-r2swlebanon-description = Strategic power: the Ridge Barrage.
+    Concealed racks carpet a wide area with rockets.
+    Charges in 5 minutes; everyone sees the timer.
+ra2-r2swlebanon-power-name = Ridge Barrage
+ra2-r2swlebanon-power-description =
+    About 125 light rockets fall across a wide area
+    over ten seconds, the first three seconds after
+    launch. Deadly to infantry and light vehicles,
+    little harm to armor and buildings.
+notification-r2swlebanon-ready = Ridge Barrage ready.
+notification-r2swlebanon-launched = Ridge Barrage away.
+notification-r2swlebanon-incoming = Warning: rocket barrage incoming.
+notification-r2swlebanon-detected = Warning: the enemy has built a Ridge Battery.

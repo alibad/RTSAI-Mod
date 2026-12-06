@@ -52,7 +52,7 @@ python3 packaging/macos/prepare-original-art.py --resources /path/to/Resources -
 The build also runs native `--check-original-art` against both isometric profiles.
 That loads all nine original-country image bindings, all seven preserved modern
 image bindings, voxel images and support-power icon sequences. The installed-DMG
-smoke repeats these checks and validates all sixteen faction flags at three
+smoke repeats these checks and validates every sealed faction flag at three
 densities before exercising Library buttons and matches.
 
 The native support-power widget inherits all engine controls and changes only

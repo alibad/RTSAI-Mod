@@ -1,8 +1,11 @@
 # Original project faction names and descriptions.
 ra2-modern-saudi-name = Saudi Arabia
-ra2-modern-saudi-description = Expeditionary arms: 13 Saudi units and three defenses. JTAC
-    lasers guide armor, artillery and air strikes; the fleet screens
-    and replenishes itself. Expensive platforms punish poor positioning.
+ra2-modern-saudi-description =
+    Saudi Arabia: The Fortress of Wealth
+    Sky family. The best kit money can buy: JTAC lasers guide armor,
+    artillery and air strikes, and the fleet screens and replenishes
+    itself. Expensive platforms punish poor positioning.
+    Signature: Patriot Battery
 
 ra2-r2sang-name = Saudi National Guard
 ra2-r2sang-description = Durable three-round burst infantry. Deploy to brace: +18% range,
@@ -80,3 +83,19 @@ ra2-r2sapatriot-description = Longest-range air defense. Minimum range: 2 cells.
 ra2-r2satow-name = TOW Emplacement
 ra2-r2satow-description = Guided anti-armor missiles against vehicles and ships.
     Minimum range: 2 cells. Requires radar and power.
+
+## Saudi Arabia's strategic power: Shield Night (modern-factions/superweapons.yaml)
+ra2-r2swsaudi-name = Shield Night Command
+ra2-r2swsaudi-description = Strategic power: Shield Night.
+    A defensive umbrella over a wide area.
+    Charges in 5 minutes; everyone sees the timer.
+ra2-r2swsaudi-power-name = Shield Night
+ra2-r2swsaudi-power-description =
+    For 60 seconds, friendly units and buildings in a
+    wide circle take half damage from incoming fire.
+    Patriot Batteries inside reload twice as fast and
+    reach half as far again.
+notification-r2swsaudi-ready = Shield Night ready.
+notification-r2swsaudi-launched = Shield Night is up.
+notification-r2swsaudi-incoming = Warning: the enemy has raised Shield Night.
+notification-r2swsaudi-detected = Warning: the enemy has built a Shield Night Command.

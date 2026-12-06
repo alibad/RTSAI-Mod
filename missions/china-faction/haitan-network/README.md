@@ -1,4 +1,4 @@
-# Haitan Network mission source
+# Skyroad Network mission source
 
 - Native OpenRA Classic Generator terrain: DESERT, Large Islands, requested seed
   8122026, accepted seed 8122027.

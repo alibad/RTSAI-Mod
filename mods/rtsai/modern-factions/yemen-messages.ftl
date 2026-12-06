@@ -1,8 +1,11 @@
 # Original project faction names and descriptions.
-ra2-modern-yemen-name = Yemen
-ra2-modern-yemen-description = Dispersed coastal defense: 12 Yemeni units and three concealed
-    defenses. Cheap ambushers, guided rockets, one-way drones and linked
-    boats; avoid long exposed trades with heavy armor.
+ra2-modern-yemen-name = Tidebreakers
+ra2-modern-yemen-description =
+    Tidebreakers: Corsairs of the Strait
+    Swarm family. Sea denial from the mountains: cheap ambushers, coastal
+    rockets, one-way drones and linked boats. Avoid long exposed trades
+    with heavy armor.
+    Signature: Sahaab USV
 
 ra2-r2ymr-name = Mountain Rifleman
 ra2-r2ymr-description = Inexpensive two-shot ambush infantry. Camouflages while
@@ -72,3 +75,19 @@ ra2-r2ycoastal-name = Coastal Missile Battery
 ra2-r2ycoastal-description = Camouflaged anti-ship and anti-vehicle missiles; firing, damage
     or low power reveals it. Minimum range: 3 cells. Surveillance links add range.
     Requires radar and power.
+
+## The Tidebreakers' strategic power: Strait Fire (modern-factions/superweapons.yaml)
+ra2-r2swyemen-name = Strait Fire Battery
+ra2-r2swyemen-description = Strategic power: Strait Fire.
+    Closes a stretch of water for 40 seconds.
+    Charges in 5 minutes; everyone sees the timer.
+ra2-r2swyemen-power-name = Strait Fire
+ra2-r2swyemen-power-description =
+    For 40 seconds, anti-ship missiles strike every
+    enemy ship in the area and slow it to half speed.
+    Light rockets fall on enemies on land.
+    Strongest on water.
+notification-r2swyemen-ready = Strait Fire ready.
+notification-r2swyemen-launched = The strait is closed.
+notification-r2swyemen-incoming = Warning: anti-ship fire on our ships.
+notification-r2swyemen-detected = Warning: the enemy has built a Strait Fire Battery.

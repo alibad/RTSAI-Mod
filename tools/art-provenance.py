@@ -16,8 +16,8 @@ Sources (since the owner-approved art preview was promoted on 2026-10-06):
   * infantry/  GLB-rigged infantry sprites and palettes          RTSAI-Art units/<actor>/candidates/sprite-v3-glb
   * buildings/ building and defense sprites and palettes         RTSAI-Art units/<actor>/candidates/sprite-v3-glb
   * icons/     build-menu cameos with a name bar                 RTSAI-Art units/<actor>/candidates/cameo-v3-render
-  * ui/        lobby flag atlases drawn by OpenRA-AI scripts/build-levant-flags.py (PIL primitives); the Lebanon
-               region is the national flag, rendered by tools/faction-flag.py from tools/flag-sources/lebanon.svg
+  * ui/        lobby flag atlases drawn by OpenRA-AI scripts/build-levant-flags.py (PIL primitives); the tiles decided
+               on 6 Dec 2026 (emblems, usa/poland/rusfed/ukr, family random pools) by tools/identity-flags.py
 Each candidate's file must match the installed file byte for byte, and its bytes must be committed in RTSAI-Art.
 
 --check exits non-zero when a file is uncovered, of unknown origin, unreferenced by the game, or differs from
@@ -72,12 +72,13 @@ GENERATORS = {
     },
     "procedural-flag": {
         "kind": "flag atlases drawn with PIL primitives (rectangles, lines, ellipses, polygons)",
-        "license": "GPL-3.0-or-later (project code); national flags are public symbols; the Lebanon region is "
-                   "the flag-icons national flag (MIT; docs/art-provenance.md)",
-        "inputs": "Drawn by OpenRA-AI scripts/build-levant-flags.py, except the Lebanon region: the national flag "
-                  "(tools/flag-sources/lebanon.svg, lipis/flag-icons v7.3.2, MIT), rasterized by "
-                  "tools/faction-flag.py. The korea/cuba/libya/iraq regions also import approved flag-icons SVGs "
-                  "from tools/flag-sources with companion/scripts/build-levant-flags.py. The EA chrome is never copied.",
+        "license": "GPL-3.0-or-later (project code); national flags are public symbols; the korea/cuba/libya/iraq "
+                   "regions are flag-icons national flags (MIT; docs/art-provenance.md)",
+        "inputs": "Drawn by OpenRA-AI scripts/build-levant-flags.py. The korea/cuba/libya/iraq regions import approved "
+                  "flag-icons SVGs from tools/flag-sources with companion/scripts/build-levant-flags.py. The tiles "
+                  "decided on 6 Dec 2026 are drawn by tools/identity-flags.py: original emblems for Cedar Guard "
+                  "(lebanon), Tidebreakers (yemen), Orchid Shield and the Directorate, the usa/poland/rusfed/ukr "
+                  "national flags and the doctrine-family random tiles. The EA chrome is never copied.",
     },
 }
 FLAG_DEFINITIONS = {
@@ -211,10 +212,11 @@ FLAG_SCRIPT_COMMIT = "18eb1082b4c761a19edfa1a8f7419406e3dbb562"
 
 def flag_entry(rel: str, digest: str, product: Path) -> dict:
     return {"sha256": digest, "type": "lobby flag atlas (PNG; 2x and 3x copies for high-DPI)", "origin": "procedural",
-            "generator": "procedural-flag", "script": "RTSAI-Mod companion/scripts/build-levant-flags.py; tools/faction-flag.py (Lebanon)",
+            "generator": "procedural-flag", "script": "RTSAI-Mod companion/scripts/build-levant-flags.py; tools/identity-flags.py",
             "chain": "base atlas drawn by the former OpenRA-AI script and padded to power-of-two sheets; "
-                     "Lebanon's national flag imported by tools/faction-flag.py; the korea/cuba/libya/iraq abbreviation tiles "
-                     "replaced from approved flag-icons SVGs by companion/scripts/build-levant-flags.py; "
+                     "the korea/cuba/libya/iraq abbreviation tiles replaced from approved flag-icons SVGs by "
+                     "companion/scripts/build-levant-flags.py; the 6 Dec 2026 emblems, national flags and family "
+                     "random tiles drawn by tools/identity-flags.py; "
                      "source and native pixel hashes sealed in tools/flag-sources/native-imports.json"}
 
 

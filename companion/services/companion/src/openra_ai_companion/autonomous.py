@@ -578,7 +578,7 @@ def _native_autoplay_step(
             runtime.log_decision(
                 "Unlock long-range siege production",
                 "An enemy base is known, no siege is ready, and the radar dome is available.",
-                "Build the faction tech prerequisite for Artillery, V2, or the Yemen launcher.",
+                "Build the faction tech prerequisite for Artillery, V2, or the Tidebreakers launcher.",
             )
             result = runtime.issue((ActionCommand("build", item_type=available["dome"], queued=True),), ticks=8)
             return {"phase": "siege-tech", "item": "dome", "tick": result["tick"]}
