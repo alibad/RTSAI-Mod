@@ -299,7 +299,6 @@ orbuplink:
 		CameraActor: camera
 		CameraRemoveDelay: 100
 		DisplayBeacon: false
-		DisplayTimerRelationships: Ally, Neutral, Enemy
 		PauseOnCondition: lowpower || orbital-sky-closed
 		SupportPowerPaletteOrder: 40
 	GrantExternalConditionPower@jam:
@@ -331,7 +330,6 @@ orbuplink:
 		FiredText: ASAT away. Their satellites are down, and the debris is everyone's problem now.
 		EnemyText: An enemy ASAT strike knocked out our satellites. All orbital charges lost.
 		LaunchSound: snuklaun.wav
-		DisplayTimerRelationships: Ally, Neutral, Enemy
 		PauseOnCondition: lowpower
 		SupportPowerPaletteOrder: 42
 	NukePower@glide:
@@ -350,7 +348,6 @@ orbuplink:
 		FlightDelay: 100
 		SpawnOffset: 0,0,-1c0
 		LaunchSound: snuklaun.wav
-		DisplayTimerRelationships: Ally, Neutral, Enemy
 		DisplayBeacon: true
 		DisplayRadarPing: true
 		CameraRange: 6
