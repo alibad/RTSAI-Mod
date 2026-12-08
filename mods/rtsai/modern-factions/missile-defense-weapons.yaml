@@ -68,6 +68,40 @@ R2InterceptCloseIn:
 		ContrailLength: 4
 		ContrailStartWidth: 12
 
+# A laser: the beam is the interceptor. One rocket or drone per shot, a little over a second between shots.
+# The sound is the Prism Tank's, borrowed until the laser has its own.
+R2InterceptBeam:
+	ValidTargets: Air, Ground, Water
+	Range: 5c0
+	ReloadDelay: 30
+	Report: vpriatta.wav
+	Projectile: LaserZap
+		Width: 26
+		Duration: 8
+		ZOffset: 2047
+		Color: FFD98AE0
+		SecondaryBeam: true
+		SecondaryBeamWidth: 72
+		SecondaryBeamZOffset: 2047
+		SecondaryBeamColor: FFD98A40
+	Warhead@1Eff: CreateEffect
+		Explosions: small_bang
+		ImpactSounds: gexp10a.wav
+		ValidTargets: Air, Ground, Water
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ValidTargets: Air, Ground, Water
+
+# A tank's active protection: a small charge thrown at the missile in its last instant. Two, then a 14-second reload.
+R2InterceptActiveProtection:
+	Inherits: ^R2Intercept
+	Range: 1c512
+	Burst: 2
+	BurstDelays: 15
+	ReloadDelay: 350
+	Projectile: Bullet
+		Speed: 1c0
+
 # ------------------------------------------------------------------------------------------------ Rockets
 # Unguided artillery rockets: many, cheap, each one small.
 R2RocketSalvo:
@@ -175,3 +209,49 @@ R2HiveMunition:
 R2UkWebDrone:
 	Projectile: Missile
 		PointDefenseType: Drone
+
+# ------------------------------------------------------------------------------------------------ Anti-tank
+# Anti-tank missiles and RPGs fired from the ground. Only active protection stops them: the area defences ignore them.
+R2BradleyTOW:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2ILBradleyTOW:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2TOWMissile:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2ILTOWMissile:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2SaudiATGM:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2ILSaudiATGM:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2PortableAT:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2ChinaPortableAT:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2ToophanMissile:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2YemenRPG:
+	Projectile: Missile
+		PointDefenseType: AntiTank
+
+R2HZYemenRPG:
+	Projectile: Missile
+		PointDefenseType: AntiTank

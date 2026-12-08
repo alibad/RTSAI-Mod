@@ -3,7 +3,8 @@ Missile-defence measurements, installed into a disposable copy of the blank map 
 
 Each trial puts a huge-health target for player DefB, one to three launchers for player AtkA just inside their
 range with a spotter that shows them the target, and (unless it is the undefended baseline) one defender two
-cells behind the target. The launchers are ordered onto the target and the trial records how much damage arrived
+cells behind the target. A trial may name its own target instead: the stand-in that carries active protection
+itself. Defenders hold fire, so only interception and jamming are measured, never a defender shooting a launcher. The launchers are ordered onto the target and the trial records how much damage arrived
 in a fixed window. Twelve trials run at once, far enough apart that no defender reaches a neighbour's rockets;
 then the field is cleared for the next twelve.
 
@@ -57,7 +58,10 @@ RunRound = function(first)
 		local trial = Trials[first + slot]
 		if trial ~= nil then
 			local u, v = Us[slot % 4 + 1], Vs[math.floor(slot / 4) + 1]
-			local target = Create(B, "pdtarget", u, v, Angle.East)
+			local target = Create(B, trial.target, u, v, Angle.East)
+			if target ~= nil and target.HasProperty("Stance") then
+				target.Stance = "HoldFire"
+			end
 			-- Launchers out-range their own sight: a spotter shows them the target, as a scout would.
 			local spotter = Create(A, "camera", u + 1, v + 3, Angle.East)
 			if spotter ~= nil then
@@ -66,6 +70,9 @@ RunRound = function(first)
 			local defender = nil
 			if trial.defender ~= "" then
 				defender = Create(B, trial.defender, u - 2, v, Angle.East)
+				if defender ~= nil and defender.HasProperty("Stance") then
+					defender.Stance = "HoldFire"
+				end
 			end
 			-- Pure +u is a diagonal in cells: du map columns are du * 1.414 cells.
 			local du = math.max(3, math.floor(trial.dist / 1.4142 + 0.5))

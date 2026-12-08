@@ -92,6 +92,34 @@ Player:
 		Bounds: 1544, 2509, 0, -289
 	HitShape:
 
+# An armed medium drone (catalog/arsenal behaviour "armed-drone": Bayraktar TB2, Mohajer-6, Wing Loong, MQ-9).
+# It flies like the game's jets (the Harrier pattern: fixed wing, an airfield to rearm at) but slower, carries four
+# small missiles, and sees as far as the recon drones. The three "recon drones" in the game today (Kuzgun, Mohajer,
+# Cloud) are the other kind: they hover over the target and never run out.
+# A mix-in on top of the Harrier, because a template may only inherit other templates (the engine's quick loader
+# for a map's own rules keeps only Player, World and ^ templates: a template that inherits a unit breaks the lobby
+# settings of every map that has its own rules). A unit writes both lines:
+#     Inherits: orca
+#     Inherits@ARMEDDRONE: ^R2ArmedDrone
+# Template only: no unit has it yet. Measured with tools/armed-drone.py (docs/armed-drone.md).
+^R2ArmedDrone:
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Tooltip:
+		GenericName: ra2-modern-aircraft
+	Health:
+		HP: 130
+	Aircraft:
+		Speed: 150
+		TurnSpeed: 16
+	RevealsShroud:
+		Range: 11c0
+	Armament:
+		Weapon: R2ArmedDroneMissile
+	AmmoPool:
+		Ammo: 4
+	RTSAIVoiced:
+		VoiceSet: NighthawkVoice
+
 ^R2Networked:
 	ExternalCondition@network:
 		Condition: r2-network

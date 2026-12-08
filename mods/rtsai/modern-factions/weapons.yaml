@@ -119,3 +119,12 @@ R2DroneMissile:
 	Projectile:
 		RangeLimit: 11c256
 
+# The armed medium drone's missile (^R2ArmedDrone in common.yaml): the same small missile as the recon drones',
+# fired faster and hitting harder, because this drone carries only four and then flies home: one trip out is about
+# one tank. No unit fires it yet.
+R2ArmedDroneMissile:
+	Inherits: R2DroneMissile
+	ReloadDelay: 50
+	Warhead@1Dam: SpreadDamage
+		Damage: 110
+

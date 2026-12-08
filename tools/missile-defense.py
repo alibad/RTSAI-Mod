@@ -33,9 +33,22 @@ MANIFESTS = ("rtsai", "rtsai-topdown", "rtsai-classic")
 LAYER = ("ra2|modern-factions/missile-defense.yaml", "ra2|modern-factions/missile-defense-weapons.yaml",
          "ra2|modern-factions/missile-defense.ftl")
 CLASSES = {"^R2MissileDefenseArea": "Area", "^R2MissileDefensePoint": "Point", "^R2MissileDefenseLayered": "Layered",
-           "^R2MissileDefenseCloseIn": "Close-in"}
+           "^R2MissileDefenseCloseIn": "Close-in", "^R2MissileDefenseBeam": "Beam", "^R2ActiveProtection": "Active protection"}
 # One unit stands for its class in the measurements.
 REPRESENTATIVE = {"Area": "r2sapatriot", "Point": "r2ilshield", "Layered": "r2ilbattery", "Close-in": "r2ilfrigate"}
+# Classes that no unit has yet. They are measured through stand-ins that exist only in the disposable test map:
+# a Grizzly tank with the laser beside the target, and a tank as the target that carries the active protection itself
+# (it only reaches a cell and a half, so it protects its own vehicle, not a neighbour two cells away). The engine
+# lets only an armed unit carry an interceptor, so the stand-ins are tanks; the tank target has its own undefended
+# baseline, because a missile does different damage to a tank than to the usual target.
+TEMPLATE_ONLY = {"Beam": "^R2MissileDefenseBeam", "Active protection": "^R2ActiveProtection"}
+# The layer's jammer template (no unit has it yet), measured through a stand-in like the two classes above.
+JAMMER_TEMPLATE = "^R2MissileJammer"
+# The game's own jammers (JamsMissiles in the rosters; not part of this layer and not behind its switch), measured
+# beside the classes so the two kinds of protection can be compared.
+JAMMERS = {"Glass Jammer": "r2dirjammer", "Spectrum Relay": "r2spectrum"}
+# One launcher per threat class for the every-defender proof.
+SAMPLE = {"Rocket": "r2fajr", "Cruise": "r2coast", "Ballistic": "r2ymlr"}
 TICKS_PER_SECOND = 25
 
 
@@ -145,7 +158,13 @@ def layer() -> dict:
             interceptors[key] = {"reach": cells(field(resolved, "Range")), "volley": int(field(resolved, "Burst", "1")),
                                  "reload": int(field(resolved, "ReloadDelay", "0"))}
     switch = child(next((c for k, _, c in rules if k == "Player"), []), "LobbyPrerequisiteCheckbox@MISSILEDEFENSE")
-    return {"templates": templates, "defenders": defenders, "interceptors": interceptors, "tags": tags,
+    jam = next((n[2] for k, _, c in rules if k == JAMMER_TEMPLATE for n in c if n[0].split("@")[0] == "JamsMissiles"), None)
+    jammer = {"reach": cells(field(jam, "Range")), "chance": int(field(jam, "Chance", "100")),
+              "requires": field(jam, "RequiresCondition")} if jam else None
+    for key in defenders:
+        defenders[key]["jammer"] = any(k.split("@")[0] == "Inherits" and v == JAMMER_TEMPLATE
+                                       for name, _, c in rules if name == key for k, v, _ in c)
+    return {"templates": templates, "defenders": defenders, "interceptors": interceptors, "tags": tags, "jammer": jammer,
             "switch": {"enabled": field(switch, "Enabled") == "True", "visible": field(switch, "Visible", "True") == "True"}}
 
 
@@ -168,6 +187,19 @@ def carriers(actors: dict[str, list], tags: dict) -> dict[str, list[dict]]:
         if hits:
             out[name] = hits
     return out
+
+
+def columns() -> list[dict]:
+    """What stands beside the target in each measured column: {name, defender, target}."""
+    cols = [{"name": cls, "defender": unit, "target": "pdtarget", "baseline": "none"} for cls, unit in REPRESENTATIVE.items()]
+    cols.append({"name": "Beam", "defender": "pdtest-beam", "target": "pdtarget", "baseline": "none"})
+    cols.append({"name": "Active protection", "defender": "", "target": "pdtest-aps", "baseline": "none (tank)"})
+    cols.append({"name": "Jammer", "defender": "pdtest-jammer", "target": "pdtarget", "baseline": "none"})
+    cols += [{"name": name, "defender": unit, "target": "pdtarget", "baseline": "none"} for name, unit in JAMMERS.items()]
+    return cols
+
+
+BASELINES = [{"name": "none", "defender": "", "target": "pdtarget"}, {"name": "none (tank)", "defender": "", "target": "pdtest-tank"}]
 
 
 def check() -> int:
@@ -201,9 +233,9 @@ def check() -> int:
             errors.append(f"{name}: given missile defence, but the game has no such unit")
             continue
         resolved = resolve(actors, name)
-        if defender["class"] is None:
+        if defender["class"] is None and not defender["jammer"]:
             errors.append(f"{name}: inherits no missile-defence class")
-        if not any(n[0].split("@")[0] == "Armament" for n in resolved):
+        if defender["class"] and not any(n[0].split("@")[0] == "Armament" for n in resolved):
             errors.append(f"{name}: has no weapon of its own (PointDefense needs an armed unit)")
         is_site = bool(child(resolved, "Building"))
         if is_site != defender["site"]:
@@ -211,6 +243,27 @@ def check() -> int:
     for cls, actor in REPRESENTATIVE.items():
         if data["defenders"].get(actor, {}).get("class") != cls:
             errors.append(f"measurements use {actor} for {cls}, but it is not in that class")
+    for cls in CLASSES.values():
+        if cls not in REPRESENTATIVE and cls not in TEMPLATE_ONLY:
+            errors.append(f"class {cls}: measurements have neither a unit nor a stand-in for it")
+    for name, actor in JAMMERS.items():
+        if actor not in actors or not any(n[0].split("@")[0] == "JamsMissiles" for n in resolve(actors, actor)):
+            errors.append(f"measurements use {actor} as the {name}, but it does not jam missiles")
+    jammer = data["jammer"]
+    if not jammer:
+        errors.append(f"{JAMMER_TEMPLATE}: missing, or it has no JamsMissiles")
+    elif "missile-defense" not in jammer["requires"]:
+        errors.append(f"{JAMMER_TEMPLATE}: its JamsMissiles must require the missile-defense condition (the switch)")
+    # A template may only inherit templates. The engine reads a map's own Player and World rules with a quick loader
+    # that keeps only Player, World and ^ nodes; a template that inherits a unit makes it fail on every map that has
+    # its own rules, and their lobby settings silently fall back to the defaults. On 8 December 2026 that switched
+    # this whole layer off in the test map (a new ^ template inherited the Harrier), and --check-yaml did not see it.
+    for name, nodes in sorted(actors.items()):
+        if name.startswith("^"):
+            for key, value, _ in nodes:
+                if key.split("@")[0] == "Inherits" and not value.startswith("^"):
+                    errors.append(f"{name}: a template may only inherit templates, not the unit {value} (it breaks the "
+                                  "lobby settings of every map with its own rules); make it a mix-in beside the unit")
     for manifest in MANIFESTS:
         text = (ROOT / "mods" / manifest / "mod.yaml").read_text(encoding="utf-8-sig")
         for entry in LAYER:
@@ -223,7 +276,9 @@ def check() -> int:
     fired_by = carriers(actors, data["tags"])
     unfired = sorted(set(data["tags"]) - {h["weapon"] for hits in fired_by.values() for h in hits})
     switch = data["switch"]
-    print(f"{len(data['defenders'])} defenders in {len(data['templates'])} classes; {len(data['tags'])} interceptable weapons, "
+    idle = sorted(cls for cls in data["templates"] if not any(d["class"] == cls for d in data["defenders"].values()))
+    print(f"{len(data['defenders'])} defenders in {len(data['templates'])} classes ({len(idle)} with no unit yet: {', '.join(idle) or 'none'}); "
+          f"{len(data['tags'])} interceptable weapons, "
           f"{len(fired_by)} units fire one ({len(unfired)} belong to strategic powers or are unused: {', '.join(unfired)}); "
           f"switch {'ON' if switch['enabled'] else 'off'} by default, {'shown' if switch['visible'] else 'hidden'} in the lobby; "
           f"{len(errors)} error(s)")
@@ -249,7 +304,7 @@ def table(as_json: bool) -> int:
     print("| Class | Stops | Reach | Per volley | Reload | Units |\n|---|---|---:|---:|---:|---|")
     for cls, template in data["templates"].items():
         shot = data["interceptors"][template["weapon"]]
-        units = ", ".join(sorted(n for n, d in data["defenders"].items() if d["class"] == cls))
+        units = ", ".join(sorted(n for n, d in data["defenders"].items() if d["class"] == cls)) or "(none yet: template only)"
         print(f"| {cls} | {', '.join(template['stops'])} | {shot['reach']:g} cells | {shot['volley']} | {shot['reload'] / TICKS_PER_SECOND:g} s | {units} |")
     print("\n| Threat | Weapon | Fired by |\n|---|---|---|")
     for weapon, tag in sorted(data["tags"].items(), key=lambda item: (item[1]["class"], item[0])):
@@ -271,18 +326,19 @@ def plan(counts: list[int], only: set[str] | None) -> list[dict]:
         dist = max(4.0, min(12.0, reach - 1))
         threat = hits[0]["class"]
         for count in counts:
-            for cls, defender in [("none", "")] + list(REPRESENTATIVE.items()):
-                trials.append({"id": f"{attacker}.{count}.{cls}", "attacker": attacker, "threat": threat, "count": count,
-                               "class": cls, "defender": defender, "dist": dist})
+            for col in BASELINES + columns():
+                trials.append({"id": f"{attacker}.{count}.{col['name']}", "attacker": attacker, "threat": threat, "count": count,
+                               "class": col["name"], "defender": col["defender"], "target": col["target"], "dist": dist})
     if not only:
         # Every defender, once, against three launchers of a threat its class stops: proves each unit is wired.
-        sample = {"Rocket": "r2fajr", "Cruise": "r2coast", "Ballistic": "r2ymlr"}
         for name, defender in sorted(data["defenders"].items()):
-            if name in REPRESENTATIVE.values():
+            if name in REPRESENTATIVE.values() or not defender["class"]:
                 continue
-            threat = next(t for t in ("Rocket", "Cruise", "Ballistic") if t in data["templates"][defender["class"]]["stops"])
-            trials.append({"id": f"{sample[threat]}.3.unit-{name}", "attacker": sample[threat], "threat": threat, "count": 3,
-                           "class": f"unit-{name}", "defender": name, "dist": 10.0})
+            threat = next((t for t in SAMPLE if t in data["templates"][defender["class"]]["stops"]), None)
+            if threat is None:
+                continue  # active protection covers its own vehicle: a defender beside the target proves nothing
+            trials.append({"id": f"{SAMPLE[threat]}.3.unit-{name}", "attacker": SAMPLE[threat], "threat": threat, "count": 3,
+                           "class": f"unit-{name}", "defender": name, "target": "pdtarget", "dist": 10.0})
     return trials
 
 
@@ -309,13 +365,30 @@ def fixture(target: Path, trials: list[dict], window: int, switch_on: bool) -> N
              f"Player:\n\tLobbyPrerequisiteCheckbox@MISSILEDEFENSE:\n\t\tEnabled: {'True' if switch_on else 'False'}\n\n"
              # The target: a power plant nothing can kill in the window, that every interceptable weapon may aim at.
              "pdtarget:\n\tInherits: gapowr\n\tHealth:\n\t\tHP: 3000000\n\tTargetable:\n\t\tTargetTypes: Ground, Water, Structure\n"
-             "\tPower:\n\t\tAmount: 0\n\t-Buildable:\n")
+             "\tPower:\n\t\tAmount: 0\n\t-Buildable:\n\n"
+             # Stand-ins for the classes no unit has yet (TEMPLATE_ONLY).
+             f"pdtest-beam:\n\tInherits: mtnk\n\tInherits@TEST: {TEMPLATE_ONLY['Beam']}\n\t-Buildable:\n\n"
+             f"pdtest-jammer:\n\tInherits: mtnk\n\tInherits@TEST: {JAMMER_TEMPLATE}\n\t-Buildable:\n\n"
+             "pdtest-tank:\n\tInherits: mtnk\n\tHealth:\n\t\tHP: 3000000\n\t-Buildable:\n\n"
+             f"pdtest-aps:\n\tInherits: pdtest-tank\n\tInherits@TEST: {TEMPLATE_ONLY['Active protection']}\n")
     (target / "test-rules.yaml").write_text(rules, encoding="utf-8", newline="\n")
     rows = ", ".join(f'{{ id = "{t["id"]}", attacker = "{t["attacker"]}", count = {t["count"]}, defender = "{t["defender"]}", '
-                     f'dist = {t["dist"]:g} }}' for t in trials)
+                     f'target = "{t["target"]}", dist = {t["dist"]:g} }}' for t in trials)
     script = (LUA.read_text(encoding="utf-8").replace("__TRIALS__", rows).replace("__WINDOW__", str(window))
               .replace("__DEBUG__", "true" if os.environ.get("MISSILE_DEFENSE_DEBUG") else "false"))
     (target / "missile-defense.lua").write_text(script, encoding="utf-8", newline="\n")
+
+
+def rules_failed(support: Path) -> str | None:
+    """The engine's own message when the test map's rules did not load in the lobby's quick loader. The game then
+    still runs, but with the default lobby settings: the switch is off whatever the map says, so every number would
+    be a false "stops nothing"."""
+    log = support / "Logs" / "debug.log"
+    lines = log.read_text(encoding="utf-8", errors="replace").splitlines() if log.is_file() else []
+    for i, line in enumerate(lines):
+        if "Failed to load rules for `missile-defense-test`" in line:
+            return lines[i + 1].strip() if i + 1 < len(lines) else line
+    return None
 
 
 def user_map_dir() -> str:
@@ -351,6 +424,10 @@ def measure(engine: Path, output: Path, counts: list[int], window: int, switch_o
         except subprocess.TimeoutExpired:
             process.kill()
             process.wait(timeout=30)
+    failed = rules_failed(support)
+    if failed:
+        print(f"The test map's rules did not load, so its switch setting was ignored and nothing here was measured: {failed}")
+        return 2
     lua = support / "Logs" / "lua.log"
     text = lua.read_text(encoding="utf-8", errors="replace") if lua.is_file() else ""
     by_id = {t["id"]: t for t in trials}
@@ -378,19 +455,25 @@ def measure(engine: Path, output: Path, counts: list[int], window: int, switch_o
 
 
 def report(rows: list[dict], window: int, switch_on: bool) -> str:
-    base = {(r["attacker"], r["count"]): r["damage"] for r in rows if r["class"] == "none"}
+    base = {(r["attacker"], r["count"], r["class"]): r["damage"] for r in rows if r["class"].startswith("none")}
+    baseline_of = {col["name"]: col["baseline"] for col in columns()}
 
     def stopped(row: dict) -> str:
-        undefended = base.get((row["attacker"], row["count"]), 0)
+        if row["damage"] < 0:
+            return "error (no target)"
+        undefended = base.get((row["attacker"], row["count"], baseline_of.get(row["class"], "none")), 0)
         if undefended <= 0:
             return "n/a"
         return f"{round(100 * (1 - row['damage'] / undefended))}%"
 
     data = layer()
-    classes = list(REPRESENTATIVE)
+    classes = [col["name"] for col in columns()]
     counts = sorted({r["count"] for r in rows if r["class"] in classes})
     lines = [f"Missile defence, switch {'on' if switch_on else 'OFF'}: share of the damage stopped in {window / TICKS_PER_SECOND:g} s "
-             "(one defender beside the target; 0% = everything arrived).", "",
+             "(one defender beside the target; 0% = everything arrived).",
+             "Beam, Active protection and Jammer have no unit yet and are measured through stand-ins (Active protection on a tank "
+             "that is itself the target, against the damage the same tank takes without it). The Glass Jammer and the Spectrum "
+             "Relay are the game's own units and do not depend on the switch.", "",
              "| Launcher | Threat | Launchers | Damage, no defender | " + " | ".join(classes) + " |",
              "|---|---|---:|---:|" + "---:|" * len(classes)]
     for attacker in sorted({r["attacker"] for r in rows if r["class"] in classes}, key=lambda a: (next(r["threat"] for r in rows if r["attacker"] == a), a)):
@@ -401,7 +484,7 @@ def report(rows: list[dict], window: int, switch_on: bool) -> str:
             threat = mine["none"]["threat"]
             cols = []
             for cls in classes:
-                covered = threat in data["templates"][cls]["stops"]
+                covered = cls not in data["templates"] or threat in data["templates"][cls]["stops"]
                 cols.append((stopped(mine[cls]) if cls in mine else "") + ("" if covered else " (not its class)"))
             lines.append(f"| {attacker} | {threat} | {count} | {mine['none']['damage']} | " + " | ".join(cols) + " |")
     units = [r for r in rows if r["class"].startswith("unit-")]

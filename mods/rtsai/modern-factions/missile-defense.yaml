@@ -15,7 +15,7 @@
 # run), and the Ridge Barrage (drawn as instant strikes).
 # Only the modern factions take part: the original RA2 units (the Aegis Cruiser, the Patriot site) are left as they are.
 #
-# The three classes and who has them: tools/missile-defense.py (check, table, measure) reads this file.
+# The classes and who has them: tools/missile-defense.py (check, table, measure) reads this file.
 #   Area     Ballistic, Cruise          reach 9 cells, 2 per volley   Patriot Battery, Typhon Launcher, Siper,
 #                                                                     Skyshield Battery, Raad AA Site
 #   Point    Rocket, Cruise, Drone      reach 6 cells, 4 per volley   Mobile Air Shield, Mobile Air Defense System,
@@ -23,6 +23,15 @@
 #   Layered  all four                   reach 8 cells, 4 per volley   Interceptor Battery (Israel's layered shield)
 #   Close-in Cruise, Rocket, Drone      reach 4 cells, 3 per volley   Shield Frigate, Al Riyadh Frigate, Marmara Frigate,
 #                                                                     Haiying Missile Corvette, Luyang Destroyer
+# Two more classes are templates only: measured and ready, but no unit has them yet (catalog/arsenal behaviours
+# "laser-defense" and "aps"). Giving one to a unit is one Inherits line at the bottom of this file.
+#   Beam     Rocket, Drone              reach 5 cells, 1 per shot     (none yet: a laser such as Iron Beam)
+#   Active protection   AntiTank        reach 1.5 cells, 2 then reload (none yet: a tank's Trophy-type system)
+# Jamming: the game already has jammers (JamsMissiles on China's Spectrum Relay, the Directorate's Glass Jammer and
+# the Shield Frigate), outside this layer and its switch. Measured on 8 December 2026 the first two stop nothing
+# that can be told from the game's own scatter (0-2% of the damage): a jammed missile only wobbles for a few ticks
+# and still hits. ^R2MissileJammer below is a jammer that does matter; tools/missile-defense.py measures it and the
+# two existing units side by side. No unit has the template yet.
 
 Player:
 	LobbyPrerequisiteCheckbox@MISSILEDEFENSE:
@@ -99,6 +108,54 @@ Player:
 	PointDefense:
 		Armament: intercept
 		PointDefenseTypes: Cruise, Rocket, Drone
+		RequiresCondition: missile-defense
+
+# A laser (Iron Beam, and the lasers other countries are fielding): no volley and no magazine, one rocket or drone
+# per shot and a short pause between shots, at the shortest reach of the area defences. Nothing heavy: a cruise or
+# ballistic missile goes straight through. Template only: no unit has it yet.
+^R2MissileDefenseBeam:
+	Inherits@MISSILEDEFENSE-SWITCH: ^R2MissileDefense
+	Armament@INTERCEPT:
+		Name: intercept
+		Weapon: R2InterceptBeam
+		Turret: none
+		FireDelay: 1
+		LocalOffset: 0,0,900
+		RequiresCondition: missile-defense
+	PointDefense:
+		Armament: intercept
+		PointDefenseTypes: Rocket, Drone
+		RequiresCondition: missile-defense
+
+# A tank's active protection (Trophy and its kind): it stops anti-tank missiles and RPGs aimed at the vehicle that
+# carries it, or at whatever stands right beside it. Two charges, then a long reload, so a second team firing at the
+# same tank gets through. Template only: no unit has it yet.
+^R2ActiveProtection:
+	Inherits@MISSILEDEFENSE-SWITCH: ^R2MissileDefense
+	Armament@INTERCEPT:
+		Name: intercept
+		Weapon: R2InterceptActiveProtection
+		Turret: none
+		FireDelay: 1
+		LocalOffset: 0,0,500
+		RequiresCondition: missile-defense
+	PointDefense:
+		Armament: intercept
+		PointDefenseTypes: AntiTank
+		RequiresCondition: missile-defense
+
+# A jammer that matters (catalog/arsenal behaviour "ew-jammer": Krasukha, Koral and their kind). A missile an enemy
+# flies within its reach is thrown off course for as long as it stays there. Measured: about half of the anti-tank
+# and cruise missiles miss, and about a fifth of the artillery rockets (the game flies those as missiles too); it
+# varies a lot from one launcher to the next, and shells are not affected. It has no magazine and no reload, so
+# numbers do not saturate it, but it stops nothing outright. The effect is very steep in Chance: at 60 it does
+# almost nothing, at 100 almost nothing gets through. Template only: no unit has it yet.
+^R2MissileJammer:
+	Inherits@MISSILEDEFENSE-SWITCH: ^R2MissileDefense
+	JamsMissiles@MISSILEDEFENSE:
+		Range: 7c0
+		Chance: 75
+		DeflectionRelationships: Enemy
 		RequiresCondition: missile-defense
 
 # A site intercepts only once it is built and has power, like its guns.

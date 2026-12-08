@@ -44,7 +44,7 @@ STATUSES = {"in-service", "combat-used", "testing", "unveiled", "announced", "ca
 CONFIDENCE = {"high", "medium", "low"}
 FIDELITY = {"real", "inspired", "generic", "fictional"}
 STAGES = {"approved", "modelled", "drafted", "in-game", "skipped", "parked"}
-BEHAVIOUR_STATES = {"ready", "wire", "build"}
+BEHAVIOUR_STATES = {"ready", "template", "wire", "build"}
 SYSTEM_FIELDS = ("id", "name", "also", "maker", "class", "domain", "status", "milestones", "what", "size", "look",
                  "game", "images", "sources", "confidence", "newSince2024")
 ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -179,6 +179,20 @@ def validate():
         template = a.get("template")
         if template and not (MOD / template).exists():
             errors.append(f"{at}: template {template} does not exist")
+        inherit = a.get("inherit")
+        if inherit:
+            lines = (MOD / template).read_text(encoding="utf-8").splitlines() if template and (MOD / template).exists() else []
+            start = next((i for i, line in enumerate(lines) if line.startswith(inherit + ":")), None)
+            if start is None:
+                errors.append(f"{at}: {template} does not define {inherit}")
+            else:
+                for line in lines[start + 1:]:
+                    if line and not line.startswith(("\t", "#")):
+                        break
+                    key, _, value = line.strip().partition(":")
+                    if line.startswith("\tInherits") and not line.startswith("\t\t") and not value.strip().startswith("^"):
+                        errors.append(f"{at}: {inherit} inherits the unit {value.strip()}; a template may only inherit "
+                                      "templates (it breaks the lobby settings of every map with its own rules)")
         if a.get("state") == "ready" and not (template or a.get("actors")):
             warnings.append(f"{at}: ready, but names no template and no unit that shows it")
 
@@ -217,7 +231,7 @@ def stats():
         "researchGaps": sorted(u["id"] for u in units if linked.get(u["id"], {}).get("fidelity") in ("real", "inspired") and not linked[u["id"]].get("refs")),
         "systemsInTheGame": len(in_game),
         "systemsNotInTheGame": len(not_in_game),
-        "notInTheGameByBehaviourState": {k: sum(1 for s in not_in_game if state.get(s["game"]["archetype"]) == k) for k in ("ready", "wire", "build")},
+        "notInTheGameByBehaviourState": {k: sum(1 for s in not_in_game if state.get(s["game"]["archetype"]) == k) for k in ("ready", "template", "wire", "build")},
         "pipeline": {stage: sum(1 for i in pipeline["items"].values() if i.get("stage") == stage) for stage in sorted(STAGES)},
     }
 

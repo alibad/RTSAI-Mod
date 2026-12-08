@@ -14,7 +14,7 @@ lettering), and unit stories never retell real strikes.
 |---|---|
 | `systems/<country>.json` | One record per real system: what it is, its status with dated milestones, public size, how it looks small, free reference pictures, sources. `factions` names the game factions that draw on that country. |
 | `links.json` | For every unit in `catalog/factions.json`: the real systems it stands for (`refs`), look-alikes to model from when there is no exact record (`near`), and how literal the unit is (`fidelity`). |
-| `behaviours.json` | The reusable behaviours a system maps to (`game.archetype` in a record), whether the game has each one, and the rule template to inherit. |
+| `behaviours.json` | The reusable behaviours a system maps to (`game.archetype` in a record), whether the game has each one (`state`: ready, template, wire or build), the file its rules are in (`template`) and the template a unit inherits (`inherit`). The Forge installer gives a draft of a real system that template (RTSAI-Art `tools/forge/forge_arsenal_install.py`). |
 | `pipeline.json` | Real systems on their way into the game, and the owner's yes or skip. A system with no entry is undecided. |
 
 ## The tool
