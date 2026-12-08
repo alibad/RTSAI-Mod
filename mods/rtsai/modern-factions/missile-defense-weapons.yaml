@@ -1,0 +1,177 @@
+# Missile defence (pilot): the interceptors, and which rockets and missiles can be intercepted.
+# Rules and the whole picture: missile-defense.yaml. Loaded after every faction's weapons, so each entry below only
+# adds the class to a projectile that already exists. tools/missile-defense.py check fails if a name here is unknown
+# or its projectile kind (Missile or Bullet) does not match the weapon's own.
+
+# ------------------------------------------------------------------------------------------------ Interceptors
+# An interceptor does no damage: the engine removes the incoming projectile the moment the defender fires, and this
+# is what the player sees and hears: a fast streak from the launcher to a burst in the air where the missile was
+# (a flash, and the grey puff the game's flak leaves, so the spot stays readable for a moment).
+^R2Intercept:
+	ValidTargets: Air, Ground, Water
+	Projectile: Bullet
+		Blockable: false
+	Warhead@1Eff: CreateEffect
+		Explosions: small_bang
+		ImpactSounds: gexp10a.wav
+		ValidTargets: Air, Ground, Water
+	Warhead@2Eff: CreateEffect
+		Explosions: medium_grey_explosion
+		ValidTargets: Air, Ground, Water
+
+# A missile interceptor: the same rocket picture and white trail as the unit's own anti-air missile, much faster.
+^R2InterceptMissile:
+	Inherits: ^R2Intercept
+	Report: ra2|modern-factions/audio/redsea-interceptor.wav
+	Projectile: Bullet
+		Speed: 1c512
+		Shadow: true
+		Image: DRAGON
+		Palette: ra
+		ContrailLength: 10
+		ContrailStartWidth: 24
+
+# Patriot-type: long reach, two interceptors, a long reload.
+R2InterceptArea:
+	Inherits: ^R2InterceptMissile
+	Range: 9c0
+	Burst: 2
+	BurstDelays: 6
+	ReloadDelay: 150
+
+# Iron Dome / counter-rocket type: shorter reach, a volley of four.
+R2InterceptPoint:
+	Inherits: ^R2InterceptMissile
+	Range: 6c0
+	Burst: 4
+	BurstDelays: 4
+	ReloadDelay: 120
+
+# Israel's layered shield: every class, a volley of four.
+R2InterceptLayered:
+	Inherits: ^R2InterceptMissile
+	Range: 8c0
+	Burst: 4
+	BurstDelays: 5
+	ReloadDelay: 130
+
+# A warship's close-in gun: only what comes within four cells, three bursts, a quick reload.
+R2InterceptCloseIn:
+	Inherits: ^R2Intercept
+	Range: 4c0
+	Burst: 3
+	BurstDelays: 3
+	ReloadDelay: 70
+	Report: ra2|modern-factions/audio/naval-ciws-burst.wav
+	Projectile: Bullet
+		Speed: 2c0
+		ContrailLength: 4
+		ContrailStartWidth: 12
+
+# ------------------------------------------------------------------------------------------------ Rockets
+# Unguided artillery rockets: many, cheap, each one small.
+R2RocketSalvo:
+	Projectile: Missile
+		PointDefenseType: Rocket
+
+R2HZRocketVolley:
+	Projectile: Missile
+		PointDefenseType: Rocket
+
+R2HZRailRockets:
+	Projectile: Missile
+		PointDefenseType: Rocket
+
+R2ChinaLongbowRockets:
+	Projectile: Missile
+		PointDefenseType: Rocket
+
+R2PlHomarSalvo:
+	Projectile: Missile
+		PointDefenseType: Rocket
+
+R2StraitRocket:
+	Projectile: Missile
+		PointDefenseType: Rocket
+
+# ------------------------------------------------------------------------------------------------ Cruise
+# Cruise and anti-ship missiles: few, guided, each one heavy.
+R2UsTomahawk:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2IranCoastalMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2IranFixedMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2YemenCoastalMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2HodeidahMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2HZYemenCoastalMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2HZHodeidahMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2OrchidQuillSSM:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2OrchidQuillStrike:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2ChinaCoastalMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2CoastalMissile:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+R2StraitAntiShip:
+	Projectile: Missile
+		PointDefenseType: Cruise
+
+# ------------------------------------------------------------------------------------------------ Ballistic
+# Ballistic missiles: only the Area and Layered classes can stop them.
+R2YemenStrikeMissile:
+	Projectile: Missile
+		PointDefenseType: Ballistic
+
+R2HZYemenStrikeMissile:
+	Projectile: Missile
+		PointDefenseType: Ballistic
+
+R2MountainSalvoMissile:
+	Projectile: Bullet
+		PointDefenseType: Ballistic
+
+R2WinterHammerSubmunition:
+	Projectile: Missile
+		PointDefenseType: Ballistic
+
+# ------------------------------------------------------------------------------------------------ Drones
+# One-way drones that the game draws as projectiles (the ones that fly as units are shot at as aircraft already).
+R2MountainSalvoDrone:
+	Projectile: Bullet
+		PointDefenseType: Drone
+
+R2HiveMunition:
+	Projectile: Missile
+		PointDefenseType: Drone
+
+R2UkWebDrone:
+	Projectile: Missile
+		PointDefenseType: Drone

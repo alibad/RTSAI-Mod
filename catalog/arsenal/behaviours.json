@@ -85,10 +85,12 @@
     {
       "id": "ballistic-missile",
       "title": "Ballistic and hypersonic strike",
-      "state": "wire",
-      "template": null,
-      "actors": [],
-      "how": "long-range strike as a launcher vehicle with a slow, interceptable missile, or a NukePower-style support power; pairs with interceptors"
+      "state": "ready",
+      "template": "mods/rtsai/modern-factions/missile-defense-weapons.yaml",
+      "actors": [
+        "r2ymlr"
+      ],
+      "how": "a launcher vehicle with a slow missile (r2ymlr) or a strike power (Mountain Salvo, Winter Hammer); tag the weapon PointDefenseType: Ballistic so only Area and Layered shields can stop it (docs/missile-defense.md)"
     },
     {
       "id": "cruise-missile",
@@ -181,10 +183,28 @@
     {
       "id": "interceptor",
       "title": "Missile and rocket interceptor",
-      "state": "wire",
-      "template": null,
-      "actors": [],
-      "how": "PointDefense (OpenRA fork, WorldWarIII) already intercepts Missile-class projectiles in classic-core; give modern rockets/missiles/drones a PointDefenseType and put PointDefense on Iron Dome / Patriot / THAAD / HQ-29 / Coyote"
+      "state": "ready",
+      "template": "mods/rtsai/modern-factions/missile-defense.yaml",
+      "actors": [
+        "r2gokkalkan",
+        "r2haiying",
+        "r2ilbattery",
+        "r2ilfrigate",
+        "r2ilshield",
+        "r2iraasite",
+        "r2luyang",
+        "r2mantis",
+        "r2marmara",
+        "r2plsan",
+        "r2raad",
+        "r2riyadh",
+        "r2sads",
+        "r2sapatriot",
+        "r2siper",
+        "r2skyshield",
+        "r2ustyphon"
+      ],
+      "how": "inherit ^R2MissileDefenseArea (stops ballistic and cruise), Point (rockets, cruise, drones), Layered (all four) or CloseIn (a warship's gun); tag the threat's weapon with a PointDefenseType in missile-defense-weapons.yaml. In the game's files but switched off until the owner turns it on: docs/missile-defense.md, tools/missile-defense.py"
     },
     {
       "id": "laser-defense",

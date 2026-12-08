@@ -1,0 +1,167 @@
+# Missile defence (pilot, 8 December 2026; catalog/arsenal behaviour "interceptor").
+# Air-defence batteries and warships shoot down incoming rockets and missiles near them, the way their real
+# counterparts do (Iron Dome, Patriot, Siper, HQ-9, a frigate's close-in gun). Until now they only shot at aircraft.
+#
+# OFF by default and hidden from the lobby: with the switch off nothing in this file does anything, so the tested
+# game is unchanged. A map's rules can turn it on (the test map orbital/maps/missile-shield-twin-fords does). Once
+# the owner approves, turn it on here: Enabled: True makes it part of every game, Visible: True a lobby option.
+#
+# How it works (engine: OpenRA.Mods.Common PointDefense, Projectiles/ProjectileInterception):
+#   - a rocket or missile carries a class (missile-defense-weapons.yaml tags them: Rocket, Cruise, Ballistic, Drone);
+#   - a defender stops the classes its template lists, inside its interceptor's range, one interceptor per shot;
+#   - interceptors come in a short volley and then reload, so a salvo larger than the volley gets through.
+#     Saturation beats a shield; a second battery, or killing the launchers, beats saturation.
+# Not interceptable on purpose: shells, anti-tank missiles, glide vehicles and glide bombs (Sky Lance, the glide-bomb
+# run), and the Ridge Barrage (drawn as instant strikes).
+# Only the modern factions take part: the original RA2 units (the Aegis Cruiser, the Patriot site) are left as they are.
+#
+# The three classes and who has them: tools/missile-defense.py (check, table, measure) reads this file.
+#   Area     Ballistic, Cruise          reach 9 cells, 2 per volley   Patriot Battery, Typhon Launcher, Siper,
+#                                                                     Skyshield Battery, Raad AA Site
+#   Point    Rocket, Cruise, Drone      reach 6 cells, 4 per volley   Mobile Air Shield, Mobile Air Defense System,
+#                                                                     Gokkalkan, Mantis, Raad, SAN Counter-Drone Battery
+#   Layered  all four                   reach 8 cells, 4 per volley   Interceptor Battery (Israel's layered shield)
+#   Close-in Cruise, Rocket, Drone      reach 4 cells, 3 per volley   Shield Frigate, Al Riyadh Frigate, Marmara Frigate,
+#                                                                     Haiying Missile Corvette, Luyang Destroyer
+
+Player:
+	LobbyPrerequisiteCheckbox@MISSILEDEFENSE:
+		ID: missiledefense
+		Label: checkbox-missile-defense.label
+		Description: checkbox-missile-defense.description
+		Enabled: False
+		Visible: False
+		DisplayOrder: 21
+		Prerequisites: global-missile-defense
+
+# The switch, as a condition on the defender. The interceptor is its own armament ("intercept"), outside the unit's
+# Attack trait and off its turret, so the unit aims and fires at aircraft exactly as before.
+# FireDelay: 1 is required, not taste: the engine asks for an interception from inside the incoming missile's own
+# tick, and an interceptor launched in that same instant is added to the list of projectiles the engine is walking
+# through, which stops the game ("Collection was modified"). One tick later it is launched from the unit's own tick.
+# tools/missile-defense.py check fails if an interceptor armament loses it.
+^R2MissileDefense:
+	GrantConditionOnPrerequisite@MISSILEDEFENSE:
+		Condition: missile-defense
+		Prerequisites: global-missile-defense
+
+^R2MissileDefenseArea:
+	Inherits@MISSILEDEFENSE-SWITCH: ^R2MissileDefense
+	Armament@INTERCEPT:
+		Name: intercept
+		Weapon: R2InterceptArea
+		Turret: none
+		FireDelay: 1
+		LocalOffset: 0,0,900
+		RequiresCondition: missile-defense
+	PointDefense:
+		Armament: intercept
+		PointDefenseTypes: Ballistic, Cruise
+		RequiresCondition: missile-defense
+
+^R2MissileDefensePoint:
+	Inherits@MISSILEDEFENSE-SWITCH: ^R2MissileDefense
+	Armament@INTERCEPT:
+		Name: intercept
+		Weapon: R2InterceptPoint
+		Turret: none
+		FireDelay: 1
+		LocalOffset: 0,0,900
+		RequiresCondition: missile-defense
+	PointDefense:
+		Armament: intercept
+		PointDefenseTypes: Rocket, Cruise, Drone
+		RequiresCondition: missile-defense
+
+^R2MissileDefenseLayered:
+	Inherits@MISSILEDEFENSE-SWITCH: ^R2MissileDefense
+	Armament@INTERCEPT:
+		Name: intercept
+		Weapon: R2InterceptLayered
+		Turret: none
+		FireDelay: 1
+		LocalOffset: 0,0,900
+		RequiresCondition: missile-defense
+	PointDefense:
+		Armament: intercept
+		PointDefenseTypes: Rocket, Cruise, Ballistic, Drone
+		RequiresCondition: missile-defense
+
+^R2MissileDefenseCloseIn:
+	Inherits@MISSILEDEFENSE-SWITCH: ^R2MissileDefense
+	Armament@INTERCEPT:
+		Name: intercept
+		Weapon: R2InterceptCloseIn
+		Turret: none
+		FireDelay: 1
+		LocalOffset: 0,0,700
+		RequiresCondition: missile-defense
+	PointDefense:
+		Armament: intercept
+		PointDefenseTypes: Cruise, Rocket, Drone
+		RequiresCondition: missile-defense
+
+# A site intercepts only once it is built and has power, like its guns.
+^R2MissileDefenseSite:
+	PointDefense:
+		RequiresCondition: missile-defense && !build-incomplete && !lowpower
+
+# ------------------------------------------------------------------------------------------------ Area
+r2sapatriot:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseArea
+	Inherits@MISSILEDEFENSE-SITE: ^R2MissileDefenseSite
+
+r2siper:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseArea
+	Inherits@MISSILEDEFENSE-SITE: ^R2MissileDefenseSite
+
+r2skyshield:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseArea
+	Inherits@MISSILEDEFENSE-SITE: ^R2MissileDefenseSite
+
+r2iraasite:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseArea
+	Inherits@MISSILEDEFENSE-SITE: ^R2MissileDefenseSite
+
+r2ustyphon:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseArea
+
+# ------------------------------------------------------------------------------------------------ Point
+r2ilshield:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefensePoint
+
+r2sads:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefensePoint
+
+r2gokkalkan:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefensePoint
+
+r2mantis:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefensePoint
+
+r2raad:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefensePoint
+
+r2plsan:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefensePoint
+
+# ------------------------------------------------------------------------------------------------ Layered
+r2ilbattery:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseLayered
+	Inherits@MISSILEDEFENSE-SITE: ^R2MissileDefenseSite
+
+# ------------------------------------------------------------------------------------------------ Close-in
+r2ilfrigate:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseCloseIn
+
+r2riyadh:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseCloseIn
+
+r2marmara:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseCloseIn
+
+r2haiying:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseCloseIn
+
+r2luyang:
+	Inherits@MISSILEDEFENSE: ^R2MissileDefenseCloseIn
