@@ -1703,6 +1703,463 @@
       ],
       "confidence": "high",
       "newSince2024": true
+    },
+    {
+      "id": "turkey-hisar",
+      "name": "HİSAR-A+ / HİSAR-O+ air defence",
+      "also": [
+        "Hisar-A",
+        "Hisar-O",
+        "Hisar-O+ RF",
+        "Trisula-O (Indonesian order)"
+      ],
+      "maker": "Aselsan (prime contractor, radars) and Roketsan (missiles)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021-05-03",
+          "what": "HİSAR-A+ accepted into the inventory after tests"
+        },
+        {
+          "date": "2022-02-19",
+          "what": "HİSAR-O+ deliveries to the Land Forces begin"
+        },
+        {
+          "date": "2023-12-15",
+          "what": "Serial production contract worth over $1.5bn (with SİPER); deliveries 2025-2029"
+        },
+        {
+          "date": "2025-08-27",
+          "what": "Three Hisar-O systems (21 vehicles) handed over at the first Steel Dome delivery ceremony"
+        },
+        {
+          "date": "2026-06",
+          "what": "Sudanese forces reported using Hisar-A against a drone over Khartoum (Sudan is listed as the only export user so far)"
+        },
+        {
+          "date": "2026-07-10",
+          "what": "Additional serial-production contracts for Hisar-A and Hisar-O announced"
+        }
+      ],
+      "what": "Turkey's home-built short- and medium-range air-defence missiles, the middle layers of the Steel Dome network. HİSAR-A+ is a tracked vehicle with its own radar and four vertically launched missiles (about 15 km); HİSAR-O+ is a six-wheeled truck launcher with six missiles (25 km, or 40 km radar-guided) that works with a separate radar vehicle.",
+      "size": {
+        "length_m": 3.95,
+        "width_or_span_m": 0.185,
+        "height_m": null,
+        "note": "HİSAR-A+ missile; the HİSAR-O+ missile is about 4.2-4.6 m. Launchers: FNSS ACV-30 tracked vehicle (A+) and Mercedes-Benz 6x6 truck (O+); vehicle dimensions not published"
+      },
+      "look": "HİSAR-A+: boxy tracked armoured hull with a tall flat-sided rear body; four square missile cells that fire straight up; a small rotating radar and camera head on a mast. HİSAR-O+: three-axle truck with an armoured cab and a rear box of six square canisters that tilts upright to fire, plus a second truck with a flat rotating radar on a mast. Olive green.",
+      "game": {
+        "role": "mobile short-to-medium-range air defence for armoured columns and bases",
+        "archetype": "short-range-ad",
+        "counter": "artillery, anti-radiation strikes, drone saturation"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Rocketlauncer.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "launcher truck on the Aselsan stand at IDEF 2019, filed on Commons under Hisar-O (the photo description does not name the system)",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Rocketlauncer.jpg/960px-Rocketlauncer.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Hisar_(missile_family)",
+          "title": "Wikipedia: Hisar (missile family) (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://uz.kursiv.media/en/2026-07-10/turkey-signs-new-hisar-air-defence-production-agreements/",
+          "title": "Kursiv: Turkey signs new Hisar air defence production agreements",
+          "date": "2026-07-10"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-zaha",
+      "name": "FNSS ZAHA Marine Assault Vehicle",
+      "also": [
+        "ZAHA",
+        "MAV (Marine Assault Vehicle)",
+        "Zırhlı Amfibi Hücum Aracı",
+        "İ-ZAHA (uncrewed version)"
+      ],
+      "maker": "FNSS Defence Systems",
+      "class": "apc",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017",
+          "what": "Development agreement between Turkey's defence procurement agency (SSB) and FNSS"
+        },
+        {
+          "date": "2019-05",
+          "what": "Shown at IDEF 2019"
+        },
+        {
+          "date": "2023-03",
+          "what": "First deliveries to the Naval Forces' Amphibious Marine Brigade; first batch is 27 vehicles (23 troop carriers, 2 command, 2 recovery)"
+        },
+        {
+          "date": "2026-05",
+          "what": "Second batch of 27 ordered at SAHA Expo 2026"
+        },
+        {
+          "date": "2026-08",
+          "what": "Uncrewed İ-ZAHA variant unveiled (Janes)"
+        }
+      ],
+      "what": "Tracked amphibious assault carrier for Turkish marines: launched from the well deck of the assault ship TCG Anadolu, it swims ashore on two water jets at about 7 knots with three crew and 21 marines, then drives inland at up to 70 km/h. A remote turret carries a 12.7 mm machine gun and a 40 mm grenade launcher.",
+      "size": {
+        "length_m": 8.3,
+        "width_or_span_m": 3.3,
+        "height_m": null,
+        "note": "about 30 t; height with turret not clearly published"
+      },
+      "look": "Tall, bulky tracked box with an upswept boat-shaped bow and a hinged wave plate on the nose; high smooth slab sides; road wheels half hidden under deep skirts; a small remote gun turret on the roof near the front; large roof hatches; two water-jet outlets and a ramp door at the rear. It resembles a modernised US AAV7. Dark green or grey-green.",
+      "game": {
+        "role": "amphibious troop carrier that swims marines from ship to shore",
+        "archetype": "apc",
+        "counter": "ATGMs, tanks, attack helicopters; slow in the water"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:FNSS_ZAHA.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "ZAHA at IDEF 2019, front quarter view",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/FNSS_ZAHA.jpg/960px-FNSS_ZAHA.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZAHA_Marine_Assault_Vehicle",
+          "title": "Wikipedia: ZAHA Marine Assault Vehicle (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.dailysabah.com/business/defense/turkiye-delivers-1st-batch-of-marine-assault-vehicles-to-security-forces",
+          "title": "Daily Sabah: Türkiye delivers 1st batch of marine assault vehicles",
+          "date": "2023-03-26"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/fnss-to-deliver-additional-zaha-vehicles-to-turkish-navy",
+          "title": "Janes: FNSS to deliver additional Zaha vehicles to Turkish Navy",
+          "date": "2026-05-15"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-ada-class",
+      "name": "Ada-class corvette (MİLGEM)",
+      "also": [
+        "MİLGEM",
+        "TCG Heybeliada (F-511), lead ship",
+        "Babur class (Pakistan)",
+        "Hetman Ivan Mazepa class (Ukraine)"
+      ],
+      "maker": "Istanbul Naval Shipyard; STM and ASFAT for export ships",
+      "class": "warship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2011-09-27",
+          "what": "Lead ship TCG Heybeliada commissioned"
+        },
+        {
+          "date": "2019-09-29",
+          "what": "Fourth and last Turkish ship, TCG Kınalıada, commissioned"
+        },
+        {
+          "date": "2023-09-23",
+          "what": "Pakistan commissions PNS Babur, first of four larger export ships"
+        },
+        {
+          "date": "2024-08-01",
+          "what": "Second corvette for Ukraine launched"
+        },
+        {
+          "date": "2026-05-24",
+          "what": "First of three ships for Malaysia launched"
+        }
+      ],
+      "what": "Turkey's first home-designed warship class: four 2,400-ton anti-submarine and patrol corvettes with a 76 mm gun, eight anti-ship missiles, a short-range air-defence launcher, torpedoes and a helicopter. The design led to the larger İstif frigates and has been sold to Pakistan, Ukraine and Malaysia.",
+      "size": {
+        "length_m": 99.56,
+        "width_or_span_m": 14.4,
+        "height_m": null,
+        "note": "draught 3.9 m; about 2,400 t; 30 knots"
+      },
+      "look": "Compact grey corvette with clean, slightly inward-sloping sides: a 76 mm gun on the bow; an angular bridge topped by a tall enclosed pyramid mast with a rotating radar on top; a second, lower mast-and-funnel block further aft; anti-ship missile tubes amidships between the two; a box missile launcher on the hangar roof; hangar and helicopter deck at the stern. Hull numbers F-511 to F-514.",
+      "game": {
+        "role": "anti-submarine and patrol corvette with anti-ship missiles",
+        "archetype": "warship",
+        "counter": "anti-ship missiles, submarines, strike aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TCG_Burgazada_(F-513).jpg",
+          "license": "Public domain",
+          "what": "TCG Burgazada under way, US Navy photo, Aug 2020",
+          "author": "Mass Communication Specialist 3rd Class Louis Staats",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/TCG_Burgazada_%28F-513%29.jpg/960px-TCG_Burgazada_%28F-513%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TCG_Heybeliada_(F-511).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "TCG Heybeliada on the Bosphorus, Oct 2023",
+          "author": "Adem",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/TCG_Heybeliada_%28F-511%29.jpg/960px-TCG_Heybeliada_%28F-511%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Ada-class_corvette",
+          "title": "Wikipedia: Ada-class corvette (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-tuzla-class",
+      "name": "Tuzla-class patrol boat",
+      "also": [
+        "New Type Patrol Boat",
+        "Dearsan PV 57",
+        "TCG Tuzla (P-1200), lead boat"
+      ],
+      "maker": "Dearsan Shipyard",
+      "class": "fast-attack-craft",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2007-08-23",
+          "what": "Contract for 16 boats signed"
+        },
+        {
+          "date": "2015-02",
+          "what": "All 16 delivered to the Turkish Navy (P-1200 to P-1215)"
+        },
+        {
+          "date": "2015",
+          "what": "Ten boats of the same type in service with Turkmenistan"
+        }
+      ],
+      "what": "57 m coastal patrol and anti-submarine boat (about 400-430 t, 25 knots or more) armed with a twin 40 mm gun, two remote 12.7 mm machine guns, an anti-submarine rocket launcher and depth charges. Sixteen guard Turkish harbours and coastal waters; Turkmenistan operates ten more.",
+      "size": {
+        "length_m": 56.9,
+        "width_or_span_m": 8.9,
+        "height_m": null,
+        "note": "Dearsan figures; draught 2.6 m; crew 32"
+      },
+      "look": "Slim grey steel patrol boat with a sharp raked bow: a rounded twin 40 mm gun turret on the foredeck; a blocky two-level wheelhouse just forward of midships with a short lattice mast and radars; the deck also carries a small multi-tube anti-submarine rocket launcher, depth-charge racks and a rigid inflatable boat with its crane. Hull numbers P-1200 to P-1215.",
+      "game": {
+        "role": "coastal patrol boat that hunts submarines and small craft",
+        "archetype": "fast-attack-craft",
+        "counter": "anti-ship missiles, aircraft, larger warships"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Tuzla_Class_Patrol_Boat.png",
+          "license": "CC BY-SA 4.0",
+          "what": "Tuzla-class boat, side view",
+          "author": "Ggordi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tuzla_Class_Patrol_Boat.png/960px-Tuzla_Class_Patrol_Boat.png",
+          "w": 640,
+          "h": 520,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Tuzla_S%C4%B1n%C4%B1f%C4%B1_Karakol_Gemisi.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Tuzla-class boat at sea",
+          "author": "Beterbocu",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Tuzla_S%C4%B1n%C4%B1f%C4%B1_Karakol_Gemisi.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tuzla-class_patrol_boat",
+          "title": "Wikipedia: Tuzla-class patrol boat (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://dearsan.com/en/products/naval-vessels/tuzla-class-patrol-boat",
+          "title": "Dearsan: Tuzla class patrol boat, product page (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-omtas",
+      "name": "OMTAS anti-tank missile",
+      "also": [
+        "Mızrak-O",
+        "Orta Menzilli Tanksavar Silah Sistemi",
+        "L-OMTAS (laser-guided version)"
+      ],
+      "maker": "Roketsan (seeker by Aselsan)",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017",
+          "what": "Enters service with the Turkish Land Forces"
+        },
+        {
+          "date": "2023",
+          "what": "Export to Kosovo reported"
+        },
+        {
+          "date": "2024",
+          "what": "Further deliveries to the Turkish armed forces reported"
+        },
+        {
+          "date": "2026",
+          "what": "Laser-guided L-OMTAS (about 5.5 km) enters serial production"
+        }
+      ],
+      "what": "Turkish medium-range anti-tank missile (200 m to 4 km) with an infrared camera seeker: the crew can fire and forget, or re-aim it in flight over a radio link. At 35 kg in its tube plus a 36 kg tripod it is a crew-served tripod or vehicle weapon, not a shoulder launcher; Roketsan's lighter Karaok is the shoulder-fired counterpart.",
+      "size": {
+        "length_m": 1.8,
+        "width_or_span_m": 0.16,
+        "height_m": null,
+        "note": "missile; 35 kg in its launch tube; tripod with sight 36 kg"
+      },
+      "look": "Two-man team kneeling behind a low tripod that carries a long (1.8 m), thick dark-green tube with bulky end caps and, beside it, a boxy sight with an eyepiece and thermal camera. Always on the tripod or a vehicle mount, never on the shoulder.",
+      "game": {
+        "role": "anti-tank missile team with fire-and-forget top attack; needs a moment to set up",
+        "archetype": "at-infantry",
+        "counter": "infantry, snipers, artillery, active protection"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:MSI_6063_OMTAS.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "OMTAS launcher on its tripod, June 2025",
+          "author": "Yazccaner",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/MSI_6063_OMTAS.jpg/960px-MSI_6063_OMTAS.jpg",
+          "w": 640,
+          "h": 528,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:RoketsanIDEF2015_(9).JPG",
+          "license": "CC BY-SA 4.0",
+          "what": "OMTAS on the Roketsan stand, IDEF 2015",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/RoketsanIDEF2015_%289%29.JPG/960px-RoketsanIDEF2015_%289%29.JPG",
+          "w": 640,
+          "h": 368,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/OMTAS",
+          "title": "Wikipedia: OMTAS (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-sarp",
+      "name": "Aselsan SARP remote weapon station",
+      "also": [
+        "SARP (Stabilised Advanced Remote Weapon Platform)",
+        "SARP-Dual",
+        "SARP-L",
+        "SARP Next Gen"
+      ],
+      "maker": "Aselsan",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2018-04",
+          "what": "Turkish press: about 1,350 built, roughly 1,000 for Turkey and the rest exported; lighter SARP-L announced"
+        },
+        {
+          "date": "2020-04",
+          "what": "Two-weapon SARP-Dual sold to Kazakhstan"
+        },
+        {
+          "date": "2023-09",
+          "what": "SARP Next Gen shown at the DSEI exhibition"
+        }
+      ],
+      "what": "Remote-controlled, stabilised gun mount (12.7 mm or 7.62 mm machine gun, or 40 mm grenade launcher) worked from a screen, with day and thermal cameras and a laser rangefinder. It is widely fitted to Turkish armoured vehicles, and the maker also offers it for fixed surveillance posts, towers and critical sites, which makes it the closest real match for a sentry turret.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "one-gun mount roughly a metre across; exact size and weight vary by version (SARP-L is under 80 kg)"
+      },
+      "look": "Small unmanned turret: a U-shaped cradle on a round pedestal holding one heavy machine gun, with an ammunition box on one side and a boxy two-lens sight (day camera and thermal) on the other. As a sentry turret the same mount sits on a short mast, a tower top or a concrete post. Olive green or sand.",
+      "game": {
+        "role": "static remote-controlled sentry gun for base defence (in reality mostly a roof gun on armoured vehicles)",
+        "archetype": "other",
+        "counter": "tanks, artillery, ATGMs; weak against armour"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Interpolitex2015part4-33.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "SARP remote weapon turret on display, Oct 2015",
+          "author": "Vitaly V. Kuzmin",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Interpolitex2015part4-33.jpg/960px-Interpolitex2015part4-33.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.yenisafak.com/technology/turkish-defense-giant-to-unveil-new-remote-controlled-weapons-system-3208123",
+          "title": "Yeni Şafak: Turkish defense giant to unveil new remote-controlled weapons system",
+          "date": "2018-04-02"
+        },
+        {
+          "url": "https://www.armyrecognition.com/archives/archives-land-defense/land-defense-2020/aselsan-sells-sarp-dual-rwcs-to-kazakhstan",
+          "title": "Army Recognition: Aselsan sells SARP-Dual RCWS to Kazakhstan",
+          "date": "2020-04-20"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
     }
   ]
 }

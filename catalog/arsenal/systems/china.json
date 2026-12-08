@@ -1776,6 +1776,791 @@
       ],
       "confidence": "low",
       "newSince2024": true
+    },
+    {
+      "id": "china-zbd-05",
+      "name": "ZBD-05 amphibious infantry fighting vehicle",
+      "also": [
+        "Type 05 amphibious fighting vehicle",
+        "ZTD-05 (105 mm gun version)",
+        "VN18 (export)"
+      ],
+      "maker": "Norinco",
+      "class": "ifv",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2005",
+          "what": "First production vehicle completed; enters service with the PLA Navy Marine Corps and Army amphibious units"
+        },
+        {
+          "date": "2009-10",
+          "what": "Shown publicly in Beijing for the 60th anniversary parade"
+        },
+        {
+          "date": "2015-08",
+          "what": "Used in the landing phase of the Russian-Chinese Joint Sea 2015 exercise"
+        },
+        {
+          "date": "2021-05",
+          "what": "Thailand receives three export VN16 (gun version) vehicles; Venezuela also uses the export family"
+        },
+        {
+          "date": "2025-03-14",
+          "what": "Army Recognition, citing unofficial imagery, reports a new amphibious vehicle family in testing as the Type 05's successor (not officially confirmed)"
+        },
+        {
+          "date": "2025-11",
+          "what": "New variants on the same hull reported during 2025: an HJ-10 missile carrier and an HQ-13 air-defence vehicle"
+        }
+      ],
+      "what": "Tracked amphibious infantry fighting vehicle of the PLA Navy Marine Corps and the Army's amphibious brigades: it swims at about 28-30 km/h on two water jets and carries a squad under a turret with a 30 mm cannon and anti-tank missiles. The ZTD-05 is the same hull with a 105 mm gun; about 1,100 ZBD-05 are listed across both services.",
+      "size": {
+        "length_m": 9.5,
+        "width_or_span_m": 3.36,
+        "height_m": 3.04,
+        "note": "hull length; about 13.2 m with the bow and stern plates extended in the water; about 26.5 t"
+      },
+      "look": "Long, low, boat-shaped hull with a pointed raked bow and a large hinged bow plate folded back on the nose (it swings forward in the water); small turret set forward of centre with a thin 30 mm cannon and a missile rail on each side; six road wheels per side half hidden by deep side skirts; flat stern with a hinged flap and two water-jet outlets. Marine Corps vehicles wear blue-and-white ocean pixel camouflage, Army ones green-and-sand pixel.",
+      "game": {
+        "role": "amphibious infantry fighting vehicle that swims ashore fast and carries a squad",
+        "archetype": "ifv",
+        "counter": "ATGM infantry, tanks, attack helicopters; exposed while swimming"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Chinese_ZBD-05.jpg",
+          "license": "CC BY 4.0",
+          "what": "ZBD-05 coming ashore, Joint Sea 2015 exercise",
+          "author": "Ministry of Defence of the Russian Federation",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/42/Chinese_ZBD-05.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:ZBD-05_amphibious_IFV_in_Beijing.jpg",
+          "license": "CC BY 2.0",
+          "what": "Marine Corps ZBD-05 in Beijing, Sept 2009",
+          "author": "Dan",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/ZBD-05_amphibious_IFV_in_Beijing.jpg/960px-ZBD-05_amphibious_IFV_in_Beijing.jpg",
+          "w": 640,
+          "h": 428,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:ZBD05_at_sea.png",
+          "license": "CC BY 4.0",
+          "what": "ZBD-05 swimming at sea",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/ZBD05_at_sea.png/960px-ZBD05_at_sea.png",
+          "w": 640,
+          "h": 358,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZBD-05",
+          "title": "Wikipedia: Type 05 amphibious fighting vehicle (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.armyrecognition.com/archives/archives-land-defense/defense-news-army-2025/china-tests-new-family-of-amphibious-infantry-fighting-vehicles-to-replace-the-type-05",
+          "title": "Army Recognition: China tests new family of amphibious infantry fighting vehicles to replace the Type 05",
+          "date": "2025-03-14"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-type-071",
+      "name": "Type 071 amphibious transport dock (Yuzhao class)",
+      "also": [
+        "Yuzhao class",
+        "Kunlun Shan (998), lead ship",
+        "Type 071E (export: HTMS Chang, Thailand)"
+      ],
+      "maker": "Hudong-Zhonghua Shipbuilding, Shanghai; new batch also at COMEC, Guangzhou",
+      "class": "landing-ship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2007-11-13",
+          "what": "Lead ship Kunlun Shan (998) commissioned"
+        },
+        {
+          "date": "2020-11",
+          "what": "Eighth PLA Navy ship, Qilian Shan (985), commissioned"
+        },
+        {
+          "date": "2023-04-18",
+          "what": "Thailand commissions the export Type 071E HTMS Chang"
+        },
+        {
+          "date": "2024",
+          "what": "Siming Shan (986) seen fitted with a laser weapon"
+        },
+        {
+          "date": "2026-10",
+          "what": "Satellite imagery reported by Naval News shows a new batch: hulls at Hudong (Shanghai) and, for the first time, at COMEC (Guangzhou); at least five more ships building or fitting out"
+        }
+      ],
+      "what": "25,000-ton landing ship with a floodable well deck for up to four air-cushion landing craft, room for dozens of amphibious vehicles and 600-800 marines, and a hangar for four helicopters. Eight serve in the PLA Navy and a further batch was reported under construction in 2026.",
+      "size": {
+        "length_m": 210.0,
+        "width_or_span_m": 28.0,
+        "height_m": null,
+        "note": "draught about 7 m; about 25,000 t full load; 25 knots"
+      },
+      "look": "Big, slab-sided grey hull with a tall blocky superstructure filling the forward half, one enclosed mast and the funnels behind it; a small 76 mm gun on the bow; the rear third is a wide flat helicopter deck above a stern gate that opens onto the well deck; landing craft hang on davits amidships. Hull number painted large on the bow (998 for Kunlun Shan).",
+      "game": {
+        "role": "landing ship that carries troops, amphibious vehicles and hovercraft to the shore",
+        "archetype": "landing-ship",
+        "counter": "anti-ship missiles, submarines, strike aircraft; lightly armed"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLANS_Kunlunshan_(LPD-998)_20120506.jpg",
+          "license": "CC BY 4.0",
+          "what": "Kunlun Shan (998) at sea, Japan MoD photo, May 2012",
+          "author": "日本防衛省·統合幕僚監部",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/PLANS_Kunlunshan_%28LPD-998%29_20120506.jpg/960px-PLANS_Kunlunshan_%28LPD-998%29_20120506.jpg",
+          "w": 640,
+          "h": 177,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLANS_Changbai_Mountain_(LPD-989)_20150826_2.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Changbai Shan (989) during a landing exercise, Aug 2015",
+          "author": "Виталий Аньков",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ca/PLANS_Changbai_Mountain_%28LPD-989%29_20150826_2.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Yuzhao_(Type_071)_Class_Amphibious_Ship.JPG",
+          "license": "Public domain",
+          "what": "side view from a US Congressional Research Service report",
+          "author": "CSR Report RL33153 China Naval Modernization: Implications for U.S. Navy Capabilities—Background and Issues for Congress",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/43/Yuzhao_%28Type_071%29_Class_Amphibious_Ship.JPG",
+          "w": 640,
+          "h": 366,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Type_071_amphibious_transport_dock",
+          "title": "Wikipedia: Type 071 amphibious transport dock (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2026/10/china-expands-construction-of-type-071-amphibious-warfare-ships-to-guangzhou/",
+          "title": "Naval News: China expands construction of Type 071 amphibious warfare ships to Guangzhou",
+          "date": "2026-10"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "china-type-052d",
+      "name": "Type 052D destroyer (Luyang III class)",
+      "also": [
+        "Luyang III class",
+        "Kunming class",
+        "Type 052DL (stretched version)"
+      ],
+      "maker": "Jiangnan Shipyard (Shanghai) and Dalian Shipbuilding",
+      "class": "warship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2014-03-21",
+          "what": "Lead ship Kunming (172) commissioned"
+        },
+        {
+          "date": "2020",
+          "what": "First stretched Type 052DL, Zibo (156), commissioned with a longer flight deck for the Z-20 helicopter"
+        },
+        {
+          "date": "2026-02-09",
+          "what": "Ganzi reported commissioned; fleet put at 35 ships"
+        },
+        {
+          "date": "2026-07",
+          "what": "YJ-20 anti-ship ballistic missile reported fielded on more destroyers (Aviation Week / USNI, via Wikipedia)"
+        }
+      ],
+      "what": "The PLA Navy's standard air-defence destroyer and its most numerous: 64 vertical launch cells for air-defence, anti-ship, land-attack and anti-submarine missiles, a 130 mm gun and a four-panel phased-array radar. About 35 were in commission in early 2026 and construction continues.",
+      "size": {
+        "length_m": 157.0,
+        "width_or_span_m": 17.2,
+        "height_m": null,
+        "note": "Type 052DL 162 m; draught about 6 m; about 7,500 t full load"
+      },
+      "look": "Sleek grey destroyer with a sharply raked bow: one 130 mm gun turret, then a flush grid of launch cells; a tall faceted bridge block with four large flat radar panels angled on its corners and a close-in gun in front; one main mast; a long bar-shaped air-search antenna on a second mast aft; a second cell grid ahead of the hangar, a box missile launcher on the hangar roof and a helicopter deck at the stern.",
+      "game": {
+        "role": "air-defence and missile destroyer, the fleet's main escort",
+        "archetype": "warship",
+        "counter": "submarines, massed anti-ship missiles, strike aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:CNS_Kunming_(DDG-172).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "lead ship Kunming at Jiangnan Shipyard, 2014",
+          "author": "海防先锋",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3f/CNS_Kunming_%28DDG-172%29.jpg",
+          "w": 640,
+          "h": 345,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLANS_Hefei_(DDG-174)_20180210(1).jpg",
+          "license": "Public domain",
+          "what": "Hefei (174) under way, US Navy photo, Feb 2018",
+          "author": "Mass Communication Specialist 3rd Class Matthew Granito",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/PLANS_Hefei_%28DDG-174%29_20180210%281%29.jpg/960px-PLANS_Hefei_%28DDG-174%29_20180210%281%29.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLANS_Xining_(DDG-117)_20190801.jpg",
+          "license": "CC BY 4.0",
+          "what": "Xining (117) at sea, Japan MoD photo, Aug 2019",
+          "author": "日本防衛省・統合幕僚監部",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/PLANS_Xining_%28DDG-117%29_20190801.jpg/960px-PLANS_Xining_%28DDG-117%29_20190801.jpg",
+          "w": 640,
+          "h": 235,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Type_052D_destroyer",
+          "title": "Wikipedia: Type 052D destroyer (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "china-type-056a",
+      "name": "Type 056A corvette (Jiangdao class)",
+      "also": [
+        "Jiangdao class",
+        "Type 056A light frigate",
+        "Type 056 (basic version, now Coast Guard)"
+      ],
+      "maker": "Hudong-Zhonghua, Huangpu Wenchong, Wuchang and Liaonan shipyards",
+      "class": "warship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2013-03-12",
+          "what": "First Type 056, Bengbu, commissioned"
+        },
+        {
+          "date": "2014-11-13",
+          "what": "First anti-submarine Type 056A, Sanmenxia, enters service"
+        },
+        {
+          "date": "2021-02",
+          "what": "Last of 72 ships (22 Type 056, 50 Type 056A) commissioned"
+        },
+        {
+          "date": "2023-01",
+          "what": "Transfer of all 22 basic Type 056 ships to the China Coast Guard completed; the navy keeps the 50 Type 056A"
+        }
+      ],
+      "what": "1,500-ton coastal corvette built in large numbers; the 056A is the anti-submarine version with towed and variable-depth sonar, four YJ-83 anti-ship missiles, a 76 mm gun, torpedoes and a short-range air-defence launcher. The navy keeps 50 of them; it has a helicopter deck but no hangar.",
+      "size": {
+        "length_m": 90.0,
+        "width_or_span_m": 11.14,
+        "height_m": null,
+        "note": "draught 4 m; about 1,500 t"
+      },
+      "look": "Small, clean-lined grey warship with a high flared bow: one 76 mm gun forward; a compact sloped bridge with a single pyramid mast; two pairs of angled anti-ship missile tubes amidships near the funnel; an 8-cell box missile launcher on the aft superstructure; open helicopter deck at the stern (no hangar), with a stern door for the towed sonar on the 056A.",
+      "game": {
+        "role": "small coastal corvette with anti-ship missiles and submarine-hunting sonar",
+        "archetype": "warship",
+        "counter": "anti-ship missiles, aircraft, larger warships"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLANS_Huangshi_(FSG-502)_20170815.jpg",
+          "license": "CC BY 4.0",
+          "what": "Type 056A Huangshi (502) at sea, Japan MoD photo, Aug 2017",
+          "author": "日本防衛省·統合幕僚監部",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/PLANS_Huangshi_%28FSG-502%29_20170815.jpg/960px-PLANS_Huangshi_%28FSG-502%29_20170815.jpg",
+          "w": 640,
+          "h": 197,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Type_056A_light_frigate_Jingmen(667).jpg",
+          "license": "CC0",
+          "what": "Type 056A Jingmen (667, ex-506) alongside in Hong Kong, Nov 2025",
+          "author": "Thehistorianisaac",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Type_056A_light_frigate_Jingmen%28667%29.jpg/960px-Type_056A_light_frigate_Jingmen%28667%29.jpg",
+          "w": 640,
+          "h": 1422,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLANS_Suqian.jpg",
+          "license": "CC BY 4.0",
+          "what": "Type 056A Suqian (666, ex-504) of the Hong Kong garrison, June 2026",
+          "author": "Key-Needleworker-702 on reddit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/PLANS_Suqian.jpg/960px-PLANS_Suqian.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Type_056_corvette",
+          "title": "Wikipedia: Type 056 corvette (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-type-039a",
+      "name": "Type 039A/B submarine (Yuan class)",
+      "also": [
+        "Yuan class",
+        "Type 041 (older Western name)",
+        "Type 039C (angled sail)",
+        "Hangor class (Pakistan export)"
+      ],
+      "maker": "Wuchang Shipbuilding (Wuhan); Jiangnan Shipyard",
+      "class": "submarine",
+      "domain": "undersea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2006",
+          "what": "First boat commissioned"
+        },
+        {
+          "date": "2021-05",
+          "what": "Type 039C with a faceted, angled sail first seen at Wuhan"
+        },
+        {
+          "date": "2024-04",
+          "what": "A further variant with an X-shaped tail seen at Wuchang shipyard"
+        },
+        {
+          "date": "2026-02",
+          "what": "YJ-19 hypersonic anti-ship missile reported as a new weapon for the class"
+        },
+        {
+          "date": "2026-05-04",
+          "what": "Pakistan inducts its first Hangor-class boat (export Type 039B)"
+        }
+      ],
+      "what": "Diesel-electric attack submarine with air-independent (Stirling) propulsion, so it can stay submerged and quiet for long patrols; six tubes fire torpedoes, anti-ship missiles and mines. Roughly 20 or more serve in the PLA Navy across the A, B and C versions.",
+      "size": {
+        "length_m": 77.6,
+        "width_or_span_m": 8.4,
+        "height_m": null,
+        "note": "draught 6.7 m; about 3,600 t submerged"
+      },
+      "look": "Fat, rounded teardrop hull with a humped upper casing; a tall sail set well forward with diving planes on its sides and a curved fillet at its base; cross-shaped tail fins and a single propeller. The 039C has a faceted sail that flares into the hull; the newest boats have an X-shaped tail. Matt black. At game scale only the sail and the top of the casing show above water.",
+      "game": {
+        "role": "quiet attack submarine that ambushes ships with torpedoes and missiles",
+        "archetype": "submarine",
+        "counter": "anti-submarine corvettes and helicopters, other submarines, mines"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Yuan_class_039B_mod_SS.svg",
+          "license": "CC BY-SA 4.0",
+          "what": "side-view silhouette drawing of the Type 039B",
+          "author": "Mike1979 Russia",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Yuan_class_039B_mod_SS.svg/960px-Yuan_class_039B_mod_SS.svg.png",
+          "w": 640,
+          "h": 191,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Chinese_Type_039A_submarine.jpg",
+          "license": "Public domain",
+          "what": "Type 039A on the surface, 2007",
+          "author": "Darkranch23 at English Wikipedia",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Chinese_Type_039A_submarine.jpg",
+          "w": 640,
+          "h": 242,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Yuan_(Type_039A)_Class_Attack_Submarine.JPG",
+          "license": "Public domain",
+          "what": "Yuan-class boat, from a US Congressional Research Service report",
+          "author": "CSR Report RL33153 China Naval Modernization: Implications for U.S. Navy Capabilities—Background and Issues for Congress",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/96/Yuan_%28Type_039A%29_Class_Attack_Submarine.JPG",
+          "w": 640,
+          "h": 371,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Type_039A_submarine",
+          "title": "Wikipedia: Type 039A submarine (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "china-hq-17a",
+      "name": "HQ-17A mobile short-range air defence",
+      "also": [
+        "HQ-17 (tracked version)",
+        "HQ-17AE / FM-2000 (export)",
+        "CH-SA-15"
+      ],
+      "maker": "China Aerospace Science and Industry Corporation (CASIC)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2015",
+          "what": "Tracked HQ-17 confirmed in PLA service (reported in use from about 2013)"
+        },
+        {
+          "date": "2019-10-01",
+          "what": "Wheeled HQ-17A shown in the National Day parade in Beijing"
+        },
+        {
+          "date": "2021-05",
+          "what": "HQ-17A batteries reported with the Xinjiang Military Command at high altitude"
+        },
+        {
+          "date": "2021-08",
+          "what": "Export HQ-17AE reported at a parade in Saudi Arabia"
+        },
+        {
+          "date": "2024-09",
+          "what": "Serbia shows newly delivered HQ-17AE vehicles"
+        },
+        {
+          "date": "2026-09",
+          "what": "Pakistan Air Force use of the HQ-17AE reported; Tajikistan reported in March 2025"
+        }
+      ],
+      "what": "Self-contained short-range air-defence vehicle derived from the Russian Tor-M1: one six-wheeled truck carries a search radar, a tracking radar and eight vertically launched missiles (about 15-20 km), so it can escort a column and engage aircraft, drones and cruise missiles by itself. The older HQ-17 has the same turret on a tracked hull.",
+      "size": {
+        "length_m": 9.7,
+        "width_or_span_m": 3.7,
+        "height_m": 3.1,
+        "note": "wheeled HQ-17A, about 30 t; tracked HQ-17 about 8 m x 4 m x 3.2 m, 32 t"
+      },
+      "look": "Six-wheeled armoured truck with a flat-fronted cab and one large boxy turret amidships: a rectangular search radar antenna folds up from the turret's rear roof, a flat tracking-radar panel fills the turret front, and the missiles sit unseen in two blocks of four vertical cells inside the turret top. PLA vehicles wear green-and-brown pixel camouflage; export vehicles are sand or olive.",
+      "game": {
+        "role": "mobile short-range air defence that escorts a column against drones, helicopters and cruise missiles",
+        "archetype": "short-range-ad",
+        "counter": "artillery, anti-radiation missiles, saturation by many drones, ground attack"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Zastava_2024_-_HQ-17AE_-_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Serbian HQ-17AE (export HQ-17A), Sept 2024",
+          "author": "Srđan Popović",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Zastava_2024_-_HQ-17AE_-_01.jpg/960px-Zastava_2024_-_HQ-17AE_-_01.jpg",
+          "w": 640,
+          "h": 474,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Zastava_2024_-_HQ-17AE_-_02.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Serbian HQ-17AE, second view",
+          "author": "Srđan Popović",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Zastava_2024_-_HQ-17AE_-_02.jpg/960px-Zastava_2024_-_HQ-17AE_-_02.jpg",
+          "w": 640,
+          "h": 468,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HQ-17",
+          "title": "Wikipedia: HQ-17 (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "china-lynx-atv",
+      "name": "CS/VP4 'Lynx' all-terrain vehicle",
+      "also": [
+        "Lynx (Shan Mao)",
+        "CS/VP11 (4x4 version)",
+        "CS/VP16 (6x6 version)"
+      ],
+      "maker": "Norinco (as named in defence press)",
+      "class": "light-vehicle",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2008",
+          "what": "First-generation vehicle seen with the PLA Ground Force"
+        },
+        {
+          "date": "2016-11",
+          "what": "Second generation unveiled at Airshow China, Zhuhai"
+        },
+        {
+          "date": "2019-10-01",
+          "what": "Shown with the special-operations formation in the National Day parade"
+        },
+        {
+          "date": "2023-03",
+          "what": "Mali receives CS/VP11 vehicles; Venezuela and Cambodia are also listed as users"
+        },
+        {
+          "date": "2025-02",
+          "what": "Uncrewed 6x6 CS/VP16B shown at IDEX 2025"
+        }
+      ],
+      "what": "Very small amphibious 8x8 all-terrain buggy used by PLA airborne, special-operations, marine and mountain units, light enough to be slung under a helicopter. It carries a driver and a few soldiers or about a tonne of cargo, and also serves as a weapon carrier (machine gun, grenade launcher, mortar or missiles); 4x4 and 6x6 versions exist.",
+      "size": {
+        "length_m": 3.9,
+        "width_or_span_m": 1.8,
+        "height_m": null,
+        "note": "payload about 1.1 t; height not published"
+      },
+      "look": "Tiny open-topped tub about the size of a small car riding on eight fat low-pressure tyres set close together, four each side; a roll bar or rails instead of a roof, a low flat windscreen, two front seats and a rear cargo bed or weapon mount; no doors. Plain green or pixel camouflage. At game scale: a small bathtub on eight balloon wheels with a pintle weapon.",
+      "game": {
+        "role": "fast light scout and weapon carrier that goes almost anywhere and can be flown in by helicopter",
+        "archetype": "light-vehicle",
+        "counter": "any armoured vehicle, machine guns, artillery; almost no armour"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Z-18_China_Navy.jpg",
+          "license": "CC0",
+          "what": "Navy Z-18 helicopter carrying a slung CS/VP4, Zhuhai, Nov 2024",
+          "author": "Z3144228",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Z-18_China_Navy.jpg/960px-Z-18_China_Navy.jpg",
+          "w": 640,
+          "h": 853,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Wildcat_6x6_All-Terrain_Vehicle.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "6x6 version (CS/VP16) in PLA Air Force service, Sept 2025",
+          "author": "颐园居",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Wildcat_6x6_All-Terrain_Vehicle.jpg/960px-Wildcat_6x6_All-Terrain_Vehicle.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Z-20KA_helihoisting_vehicle_at_CCAS2023_(20230724130019).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Z-20KA helicopter lifting a Lynx-family 4x4 vehicle, Changchun air show, July 2023",
+          "author": "N509FZ",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Z-20KA_helihoisting_vehicle_at_CCAS2023_%2820230724130019%29.jpg/960px-Z-20KA_helihoisting_vehicle_at_CCAS2023_%2820230724130019%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lynx_(ATV)",
+          "title": "Wikipedia: Lynx (ATV) (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "china-hj-12",
+      "name": "HJ-12 'Red Arrow 12' portable anti-tank missile",
+      "also": [
+        "Hongjian-12",
+        "Red Arrow 12",
+        "HJ-12E (export)"
+      ],
+      "maker": "Norinco",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2014-06",
+          "what": "Unveiled at the Eurosatory exhibition"
+        },
+        {
+          "date": "2020-03-25",
+          "what": "Norinco announces the first export order (Algeria)"
+        },
+        {
+          "date": "2021-07",
+          "what": "Reported in PLA Ground Force service (units in Tibet)"
+        }
+      ],
+      "what": "Shoulder-fired, fire-and-forget anti-tank missile in the class of the US Javelin: the gunner locks its infrared seeker onto a tank, fires and can move at once, and the missile dives onto the thinner roof armour. Range about 4 km by day and 2 km at night.",
+      "size": {
+        "length_m": 1.2,
+        "width_or_span_m": 0.17,
+        "height_m": null,
+        "note": "launch tube; missile 0.98 m x 0.135 m; about 22 kg ready to fire with sight"
+      },
+      "look": "One soldier kneeling with a short, thick dark-green tube on the shoulder: bulky black shock-absorbing caps on both ends and a boxy sight unit clipped to the side near the front; usually a second soldier carries a spare tube. At game scale it reads as a short, fat launcher with a box on the side.",
+      "game": {
+        "role": "infantry team with a fire-and-forget top-attack anti-tank missile",
+        "archetype": "at-infantry",
+        "counter": "infantry, snipers, artillery, vehicles with active protection"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Red_Arrow_12_launcher_at_IDEX_2017.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "launcher with sight on display, IDEX 2017",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Red_Arrow_12_launcher_at_IDEX_2017.jpg/960px-Red_Arrow_12_launcher_at_IDEX_2017.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HJ-12_20250921.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "HJ-12 on display, Sept 2025",
+          "author": "颐园居",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HJ-12_20250921.jpg/960px-HJ-12_20250921.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Red_Arrow_12_missile_at_IDEX_2017.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "the missile itself, IDEX 2017",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Red_Arrow_12_missile_at_IDEX_2017.jpg/960px-Red_Arrow_12_missile_at_IDEX_2017.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HJ-12",
+          "title": "Wikipedia: HJ-12 (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-cloud-shadow",
+      "name": "AVIC Cloud Shadow (Wing Loong-10 / WZ-10)",
+      "also": [
+        "Cloud Shadow (Yun Ying)",
+        "Wing Loong-10",
+        "WZ-10",
+        "Wind Shadow (twin-engine PLA version)"
+      ],
+      "maker": "Chengdu Aircraft Industry Group (AVIC)",
+      "class": "uav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2016-11",
+          "what": "Cloud Shadow export drone unveiled at Airshow China, Zhuhai"
+        },
+        {
+          "date": "2020-08",
+          "what": "Production version shown as the Wing Loong-10"
+        },
+        {
+          "date": "2022-11",
+          "what": "PLA Air Force version shown under the designation WZ-10 (reconnaissance and electronic warfare)"
+        },
+        {
+          "date": "2024",
+          "what": "Wing Loong-10B listed as believed to be in Royal Saudi Air Force service (not officially confirmed)"
+        },
+        {
+          "date": "2024-05",
+          "what": "A PLA Wing Loong-10 tracked over the East China Sea near Okinawa"
+        }
+      ],
+      "what": "Jet-powered high-altitude drone, much faster than propeller drones (about 620 km/h, up to 15 km altitude, around 20 hours as published). The PLA Air Force flies it as the WZ-10 for reconnaissance and electronic warfare; the export Cloud Shadow was also offered armed, with six wing pylons.",
+      "size": {
+        "length_m": 9.0,
+        "width_or_span_m": 20.0,
+        "height_m": 3.66,
+        "note": "Wikipedia figures; early reports gave a span of about 17.8 m; maximum take-off weight about 3.2 t"
+      },
+      "look": "Slim light-grey jet drone with a bulged nose (satellite antenna dome), very long thin wings, a V-shaped tail and a single jet engine fed by an air intake on top of the fuselage behind the hump; no propeller. A small sensor ball sits under the nose; the armed version has three pylons under each wing.",
+      "game": {
+        "role": "fast high-altitude scout drone; the armed version drops small guided bombs",
+        "archetype": "recon-drone",
+        "counter": "fighters, area SAMs"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:AVIC_Cloud_Shadow_side_view.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "side view, Dubai Air Show 2017",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/AVIC_Cloud_Shadow_side_view.jpg/960px-AVIC_Cloud_Shadow_side_view.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:AVIC_Cloud_Shadow.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "front quarter view, Dubai Air Show 2017",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/AVIC_Cloud_Shadow.jpg/960px-AVIC_Cloud_Shadow.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/AVIC_Cloud_Shadow",
+          "title": "Wikipedia: AVIC Cloud Shadow / Chengdu WZ-10 (accessed)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
     }
   ]
 }

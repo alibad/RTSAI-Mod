@@ -25,7 +25,7 @@ lettering), and unit stories never retell real strikes.
 |---|---|
 | `check` | Validates every file against `catalog/factions.json`; exits 1 on an error. Warnings list research gaps. |
 | `stats [--json]` | Coverage: units tied to a real system, systems in the game, gaps. |
-| `images [--write]` | Checks every Wikimedia Commons picture against Commons; `--write` records its licence, author and thumbnail. |
+| `images [--write] [--new]` | Checks every Wikimedia Commons picture against Commons; `--write` records its licence, author and thumbnail; `--new` asks only about pictures never checked (after a merge). Waits when Commons says it is asked too fast. |
 | `merge FILE [--factions a,b] [--dry-run]` | Takes in a research file: new records are added, known ids replaced. Nothing is written if a record fails the check. |
 | `link UNIT --fidelity F [--refs a,b] [--near a,b] [--note TEXT]` | Sets which real systems a unit stands for. |
 | `decide SYSTEM STAGE [--faction ID] [--by NAME]` | Records the owner's answer for a system (`none` clears it). |

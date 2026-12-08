@@ -225,15 +225,18 @@ def commons(titles):
                                         "iiprop": "extmetadata|url|size", "iiurlwidth": 640,
                                         "iiextmetadatafilter": "LicenseShortName|Artist|AttributionRequired", "titles": "|".join(batch)})
         request = urllib.request.Request("https://commons.wikimedia.org/w/api.php?" + query, headers={"User-Agent": "arsenal-catalog-check/1.0"})
-        for attempt in range(3):
+        for attempt in range(6):
             try:
                 with urllib.request.urlopen(request, timeout=60) as response:
                     body = json.loads(response.read().decode("utf-8"))
                 break
-            except Exception:  # noqa: BLE001 - network: wait and try again
-                if attempt == 2:
+            except Exception as error:  # noqa: BLE001 - network: wait and try again
+                if attempt == 5:
                     raise
-                time.sleep(5 * (attempt + 1))
+                # Commons answers 429 when asked too fast: wait as long as it says, or a minute and then longer.
+                asked_to_wait = getattr(error, "headers", None) and error.headers.get("Retry-After")
+                busy = getattr(error, "code", None) == 429
+                time.sleep(min(600, int(asked_to_wait)) if asked_to_wait and asked_to_wait.isdigit() else (60 if busy else 5) * (attempt + 1))
         result = body.get("query", {})
         # The API answers under the normalised, redirect-followed title: map each back to the title we asked for.
         asked = {t: t for t in batch}
@@ -248,18 +251,19 @@ def commons(titles):
             out[title] = {"exists": "imageinfo" in page, "license": (meta.get("LicenseShortName") or {}).get("value", ""),
                           "author": re.sub(r"\s+", " ", artist)[:120], "thumb": info.get("thumburl", "").split("?")[0],
                           "w": info.get("thumbwidth") or info.get("width") or 0, "h": info.get("thumbheight") or info.get("height") or 0}
-        time.sleep(1)
+        time.sleep(2)
     return out
 
 
-def images(write_back: bool) -> int:
+def images(write_back: bool, only_new: bool = False) -> int:
+    """Check each Commons picture's licence. only_new: just the pictures never checked (after a merge)."""
     countries = {p: read(p) for p in sorted(SYSTEMS.glob("*.json"))}
     wanted = {}
     for doc in countries.values():
         for s in doc["systems"]:
             for image in s.get("images", []):
                 m = COMMONS_FILE.match(image.get("url", ""))
-                if m:
+                if m and not (only_new and image.get("licenseChecked") and image.get("thumb")):
                     wanted.setdefault(urllib.parse.unquote(m.group(1)).replace("_", " "), []).append((s["id"], image))
     found = commons(sorted(wanted))
     problems = 0
@@ -403,6 +407,7 @@ def main() -> int:
     stats_parser.add_argument("--json", action="store_true")
     images_parser = sub.add_parser("images")
     images_parser.add_argument("--write", action="store_true")
+    images_parser.add_argument("--new", action="store_true", help="only pictures never checked")
     merge_parser = sub.add_parser("merge")
     merge_parser.add_argument("file", type=Path)
     merge_parser.add_argument("--factions", default="")
@@ -439,7 +444,7 @@ def main() -> int:
             for key, value in result.items():
                 print(f"{key}: {value}")
         return 0
-    return images(args.write)
+    return images(args.write, args.new)
 
 
 if __name__ == "__main__":

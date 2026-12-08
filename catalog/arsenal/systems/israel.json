@@ -1843,6 +1843,390 @@
       ],
       "confidence": "high",
       "newSince2024": true
+    },
+    {
+      "id": "israel-f16i",
+      "name": "F-16I Sufa",
+      "also": [
+        "Sufa (Storm)",
+        "F-16D Block 52+ (base model)"
+      ],
+      "maker": "Lockheed Martin, with Israeli avionics and weapons (Elbit, IAI, Rafael)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2003-12-23",
+          "what": "First flight"
+        },
+        {
+          "date": "2004-02-19",
+          "what": "Deliveries begin; 102 aircraft procured"
+        },
+        {
+          "date": "2018-02-10",
+          "what": "One shot down by Syrian air defences over northern Israel; both crew ejected"
+        },
+        {
+          "date": "2025-01-30",
+          "what": "Defence ministry order for Elbit self-protection suites for the F-16I reported (about $80m)"
+        },
+        {
+          "date": "2025-06",
+          "what": "Takes part in the strikes on Iran during the Twelve-Day War"
+        },
+        {
+          "date": "2026-03-06",
+          "what": "Air force releases a photo of an F-16I carrying four Rampage stand-off missiles during the 2026 strikes on Iran"
+        }
+      ],
+      "what": "Israel's two-seat long-range strike version of the F-16, with conformal fuel tanks, a thick equipment spine and largely Israeli electronics and weapons. Of 102 delivered, roughly 96-100 still fly, making it the most numerous Israeli combat jet; it took part in the strikes on Iran in 2024, 2025 and 2026.",
+      "size": {
+        "length_m": 15.03,
+        "width_or_span_m": 9.45,
+        "height_m": 5.09,
+        "note": "span about 10 m with wingtip missiles"
+      },
+      "look": "Single-engine jet with one tail fin, a big oval air intake under the nose and a long two-seat bubble canopy. Its signature is the humped back: a thick spine from canopy to tail plus bulging fuel tanks blended along both sides of the upper fuselage, which gives it a heavy-shouldered look; cropped triangular wings with wingtip missile rails and large drop tanks. Desert camouflage of sand, brown and pale green over light grey.",
+      "game": {
+        "role": "multirole jet: long-range strike that can also fight in the air",
+        "archetype": "strike-aircraft",
+        "counter": "area SAMs, modern fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:F-16I_sufa.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "F-16I in flight, showing the conformal tanks and spine",
+          "author": "he:משתמש:נחמיה ג The original uploader was נחמיה ג at Hebrew Wikipedia.",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0a/F-16I_sufa.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IAF-F-16I-2016-12-13.jpg",
+          "license": "CC BY 4.0",
+          "what": "F-16I of 253 Squadron, Dec 2016",
+          "author": "Major Ofer, Israeli Air Force רס\"ן עופר, חיל האוויר הישראלי",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/IAF-F-16I-2016-12-13.jpg/960px-IAF-F-16I-2016-12-13.jpg",
+          "w": 640,
+          "h": 488,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:F-16I_at_Blue_Flag_2015_-_pic01.jpg",
+          "license": "CC BY 4.0",
+          "what": "F-16I of 119 Squadron at exercise Blue Flag, Oct 2015",
+          "author": "U.S. Embassy Tel Aviv",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/49/F-16I_at_Blue_Flag_2015_-_pic01.jpg",
+          "w": 640,
+          "h": 341,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_variants",
+          "title": "Wikipedia: F-16 Fighting Falcon variants (F-16I Sufa) (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://armyrecognition.com/news/aerospace-news/2026/israel-reveals-f-16i-jet-carrying-four-rampage-missiles-in-new-long-range-deep-strike-configuration",
+          "title": "Army Recognition: Israel reveals F-16I carrying four Rampage missiles",
+          "date": "2026-03-09"
+        },
+        {
+          "url": "https://breakingdefense.com/2025/01/elbit-to-supply-israel-with-80-million-in-ew-and-protection-suites-for-f-16s/",
+          "title": "Breaking Defense: Elbit to supply Israel with $80 million in EW and protection suites for F-16s",
+          "date": "2025-01-30"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-super-dvora-mk3",
+      "name": "Super Dvora Mk III patrol boat",
+      "also": [
+        "Dvora (Bee)",
+        "Super Dvora Mark III",
+        "Shaldag Mk V (larger class on order)"
+      ],
+      "maker": "IAI Ramta (Super Dvora); Israel Shipyards (Shaldag)",
+      "class": "fast-attack-craft",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2004",
+          "what": "Super Dvora Mk III enters Israeli Navy service"
+        },
+        {
+          "date": "2021-07-07",
+          "what": "Israel Shipyards announces an order for four larger Shaldag Mk V boats for the navy"
+        },
+        {
+          "date": "2023-10-07",
+          "what": "Dvora-class patrol boats of the 916th Patrol Squadron intercept Hamas boats off Zikim"
+        },
+        {
+          "date": "2023-12-05",
+          "what": "First Shaldag Mk V for the Israeli Navy launched"
+        }
+      ],
+      "what": "27 m fast patrol boat (about 45-50 knots) that guards Israel's coast and the waters off Gaza and Lebanon with a stabilised remote cannon on the bow, a 20 mm gun and machine guns; thirteen serve. Four larger Shaldag Mk V boats (about 33 m) were ordered in 2021 and the first was launched in December 2023, but their entry into service could not be confirmed.",
+      "size": {
+        "length_m": 27.4,
+        "width_or_span_m": 5.67,
+        "height_m": null,
+        "note": "about 72 t; draught about 1.1 m; Shaldag Mk V about 32.7 m"
+      },
+      "look": "Low, narrow grey speedboat with a deep-V hull and a sharp bow: a remote gun mount on the foredeck; a small angular wheelhouse amidships with a stubby mast carrying a radar and a camera ball; machine-gun posts aft; a tall rooster-tail wake from its surface-piercing propellers. Three-digit hull number on the bow.",
+      "game": {
+        "role": "fast coastal patrol boat with a stabilised cannon",
+        "archetype": "fast-attack-craft",
+        "counter": "anti-ship missiles, attack helicopters, larger warships"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:SuperDvoraMk3-pic001.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Israeli Navy Super Dvora Mk III, April 2009",
+          "author": "MathKnight",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/SuperDvoraMk3-pic001.jpg/960px-SuperDvoraMk3-pic001.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2022-04-29_Shaldag_Mk_V_001.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "scale model of the Shaldag Mk V, April 2022",
+          "author": "rhk111",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2022-04-29_Shaldag_Mk_V_001.jpg/960px-2022-04-29_Shaldag_Mk_V_001.jpg",
+          "w": 640,
+          "h": 307,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Super_Dvora_Mk_III-class_patrol_boat",
+          "title": "Wikipedia: Super Dvora Mk III-class patrol boat (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Zikim_attack",
+          "title": "Wikipedia: Zikim attack (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.shephardmedia.com/news/naval-warfare/israeli-navy-orders-four-shaldag-mk-v-boats/",
+          "title": "Shephard: Israeli Navy orders four Shaldag MK V boats",
+          "date": "2021-07-12"
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2023/12/israel-shipyards-launches-first-shaldag-mk-v-vessel-for-israeli-navy/",
+          "title": "Naval News: Israel Shipyards launches first Shaldag Mk V vessel for Israeli Navy",
+          "date": "2023-12"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-m109-doher",
+      "name": "M109 Doher self-propelled howitzer",
+      "also": [
+        "Doher (Galloper)",
+        "M109A5 (base standard)"
+      ],
+      "maker": "United Defense / BAE Systems (US original); upgraded in Israel",
+      "class": "spg",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "1973-10",
+          "what": "Israeli M109s used in the Yom Kippur War"
+        },
+        {
+          "date": "2006-07",
+          "what": "Heavy use in the Second Lebanon War"
+        },
+        {
+          "date": "2023-10",
+          "what": "Fires throughout the Gaza war and on the Lebanon front from October 2023"
+        },
+        {
+          "date": "2025-12-29",
+          "what": "First Roem (SIGMA) automated wheeled howitzer fielded as its replacement"
+        },
+        {
+          "date": "2026-04",
+          "what": "Roem first used in combat in Lebanon; the Doher stays in service while the change-over runs to about the end of the decade"
+        }
+      ],
+      "what": "Israel's upgraded version of the US 155 mm M109 tracked howitzer, the army's standard artillery piece for decades (about 250 listed in 2024), with a crew of about six. It has fired in Israel's wars since 1973 and is being replaced over several years by the automated wheeled Roem (see israel-roem).",
+      "size": {
+        "length_m": 9.1,
+        "width_or_span_m": 3.15,
+        "height_m": 3.25,
+        "note": "length with gun forward (M109A5-standard figure; 9.7 m is quoted for later US models); hull 6.2 m; about 25 t"
+      },
+      "look": "Boxy aluminium tracked hull with seven small road wheels per side; a large slab-sided turret set at the rear with a long 155 mm barrel ending in a big double-baffle muzzle brake, with a fume extractor partway along. Israeli Dohers look cluttered: large stowage baskets and racks around the turret sides and rear, spare track links and a roof machine gun. Sand-grey.",
+      "game": {
+        "role": "long-range tracked siege artillery; slow to reload and must stop to fire",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, loitering munitions, strike aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Israeli_Doher_M109.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Doher during training, 2005",
+          "author": "Oroo",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Israeli_Doher_M109.jpg/960px-Israeli_Doher_M109.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M109_howitzer_(doher)_in_Israeli_service.jpg",
+          "license": "CC0",
+          "what": "Doher firing in training, 2013",
+          "author": "Sir kiss",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/M109_howitzer_%28doher%29_in_Israeli_service.jpg/960px-M109_howitzer_%28doher%29_in_Israeli_service.jpg",
+          "w": 640,
+          "h": 413,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Israeli_Doher_M109_Firing.jpg",
+          "license": "CC BY 2.5",
+          "what": "Doher firing during training, 2005",
+          "author": "Oroo",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Israeli_Doher_M109_Firing.jpg/960px-Israeli_Doher_M109_Firing.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M109_howitzer",
+          "title": "Wikipedia: M109 howitzer (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.defensenews.com/global/mideast-africa/2025/12/29/israel-fields-new-sigma-artillery-cannon-iron-beam-laser-system/",
+          "title": "Defense News: Israel fields new SIGMA artillery cannon, Iron Beam laser system",
+          "date": "2025-12-29"
+        },
+        {
+          "url": "https://www.washingtontimes.com/news/2026/apr/20/israeli-armys-new-automatic-artillery-howitzer-used-first-time-combat/",
+          "title": "Washington Times: Israeli army's new automatic artillery howitzer used for first time in combat",
+          "date": "2026-04-20"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-spike-lr2",
+      "name": "Spike LR2 anti-tank missile",
+      "also": [
+        "Spike LR II",
+        "Gil 2 (Israeli name)",
+        "Spike LR / Gil (earlier version)"
+      ],
+      "maker": "Rafael Advanced Defense Systems",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017-10-24",
+          "what": "Rafael announces an Israeli army order for more than 1,000 Spike LR II missiles"
+        },
+        {
+          "date": "2018",
+          "what": "Planned entry into Israeli service (Wikipedia notes this was the schedule; no later confirmation found)"
+        },
+        {
+          "date": "2023",
+          "what": "Switzerland selects it to replace TOW; Slovakia receives its first missiles"
+        },
+        {
+          "date": "2024-09",
+          "what": "Germany orders LR2 missiles (about 700m euros); the Netherlands approves a purchase"
+        },
+        {
+          "date": "2024-12",
+          "what": "Canada reports that most of its first batch did not work properly in testing"
+        }
+      ],
+      "what": "Fifth-generation version of Israel's Spike (Gil) infantry missile: a two-soldier team fires it from a tripod and can let its camera seeker home by itself or steer and re-aim it in flight, out to 5.5 km. The Spike family has long combat use with the Israeli army; use of the LR2 version itself is not separately reported.",
+      "size": {
+        "length_m": 1.2,
+        "width_or_span_m": 0.13,
+        "height_m": null,
+        "note": "Spike MR/LR family figures; missile about 13 kg, launcher with tripod and sight about as much again"
+      },
+      "look": "Two-soldier team: the gunner sits or kneels behind a low tripod with a slim olive or sand tube about 1.2 m long with round black end caps and, beside it at eye level, a compact sight unit with a thermal camera and a small screen; the second soldier carries a spare tube on a backpack frame. Noticeably slimmer than a TOW.",
+      "game": {
+        "role": "anti-armour team whose top-attack missile can be steered in flight",
+        "archetype": "at-infantry",
+        "counter": "infantry, snipers, artillery, active protection systems"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Spike_LR_2.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Spike LR2 launcher and missile on display, Brno, May 2019",
+          "author": "Reise Reise",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Spike_LR_2.jpg/960px-Spike_LR_2.jpg",
+          "w": 640,
+          "h": 429,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Spike-LR_launcher.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Italian Army Spike LR2 launcher on its tripod, April 2023",
+          "author": "Admiralis-generalis-Aladeen",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Spike-LR_launcher.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Sherpa_Light_with_Spike_LR2.jpg",
+          "license": "CC BY 4.0",
+          "what": "vehicle-mounted Spike LR2 on a Sherpa Light",
+          "author": "Georgie1235",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Sherpa_Light_with_Spike_LR2.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Spike_(missile)",
+          "title": "Wikipedia: Spike (missile) (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://www.shephardmedia.com/news/landwarfareintl/idf-orders-spike-lr-2-missiles/",
+          "title": "Shephard: IDF orders Spike LR II missiles",
+          "date": "2017-10-26"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
     }
   ]
 }
