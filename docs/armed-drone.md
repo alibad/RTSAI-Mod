@@ -37,6 +37,10 @@ against 270), and with about half its health (130 against 240). Farther from its
 
 The numbers are a starting point for the first unit that uses the template, not a balance decision.
 
+A film of the rhythm (out, four missiles, home, rearm, out again) is in the Review inbox, front "arsenal": the
+template's numbers on the Harrier's body. The first unit made for it, a Bayraktar TB2 draft from the Forge, plays
+exactly these numbers in the engine (`D:\Generated\RTSAI\arsenal-drafts-20261208\engine-check.md`).
+
 ## Giving it to a unit
 
 ```yaml

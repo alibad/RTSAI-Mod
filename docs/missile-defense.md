@@ -120,9 +120,14 @@ count as before.
 - **Test map:** "Missile Shield Test: Twin Fords" (`mods/rtsai/orbital/maps/missile-shield-twin-fords`). The switch
   is on and locked there. Each player starts with an Interceptor Battery and a Patriot at home, a tank squad with a
   Mobile Air Shield and a Typhon at the fords, and rocket, ballistic and coastal launchers behind them.
-- **Clips:** three short films are in the Review inbox (front "arsenal"): a shield that holds, the same shield
-  saturated, and a Patriot against ballistic missiles. They were filmed on the live page with the live data plus this
-  layer, without releasing anything (RTSAI-WebGame `tools/battle-clips.mjs --pack`).
+- **Clips:** seven short films are in the Review inbox (front "arsenal"). Three of the layer itself: a shield that
+  holds, the same shield saturated, and a battery against ballistic missiles. Four proposals on stand-in units: a
+  laser on the Gokkalkan, active protection on the Bozkir, the jammer on the Spectrum Relay, and the armed drone on
+  the Harrier's body. They were filmed on the live page with the live data plus these rules, without releasing
+  anything (RTSAI-WebGame `tools/battle-clips.mjs --pack`; the recipes are kept in
+  `D:\Generated\RTSAI\missile-defense-20261208`).
+- **Filming a new unit's own art** is not possible that way: the public page draws from sprite sheets baked for the
+  live data. A draft with its own model needs a data build first.
 
 ## Turning it on (owner's call)
 
