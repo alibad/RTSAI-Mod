@@ -9,6 +9,10 @@
                                           # take in a research file: new records are added, known ids replaced
   py -3 tools/arsenal.py link UNIT --fidelity F [--refs a,b] [--near a,b] [--note TEXT]
   py -3 tools/arsenal.py decide SYSTEM STAGE [--faction ID] [--unit ID] [--by NAME] [--note TEXT]   # STAGE none clears
+  py -3 tools/arsenal.py watch [--country ID] [--json] [--days N]
+                                          # the monthly watch: which countries are due a re-check, and which
+                                          # records to read first (see "The monthly watch" in the README)
+  py -3 tools/arsenal.py watch --mark ID[,ID]   # a re-check found nothing to change: set checked to today
 
 A research file is {"country", "countryId", "checked", "trends", "systems": [...]}; one that spans countries gives each
 record its own "countryId" instead. The website writes links.json and pipeline.json in the same format (RTSAI-Web
@@ -47,6 +51,8 @@ ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 DATE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 COMMONS_FILE = re.compile(r"^https://commons\.wikimedia\.org/wiki/(File:.+)$")
 STALE_DAYS = 120
+WATCH_DAYS = 27  # under the shortest month, so a run on the same day every month always finds every country due
+MOVING = ("announced", "unveiled", "testing")  # a status that is likely to have changed since the last look
 
 
 def read(path: Path):
@@ -388,6 +394,84 @@ def decide(system, stage, faction, unit, by, note) -> int:
     return report()
 
 
+def watch(days: int, only=None) -> dict:
+    """The monthly watch: which countries are due a re-check, and their records in the order worth reading."""
+    countries, systems, links, behaviours, pipeline, catalog = load()
+    today = datetime.date.today()
+    stands_for = {}
+    for unit, link in links["units"].items():
+        for ref in link.get("refs", []):
+            stands_for.setdefault(ref, []).append(unit)
+    out = {"today": today.isoformat(), "every": days, "countries": []}
+    for cid, doc in countries.items():
+        if only and cid != only:
+            continue
+        checked = doc.get("checked", "")
+        age = (today - datetime.date.fromisoformat(checked)).days if re.fullmatch(r"\d{4}-\d{2}-\d{2}", checked) else None
+        rows = []
+        for s in doc.get("systems", []):
+            why, rank = [], 3
+            if s.get("status") in MOVING:
+                why.append(f"still {s['status']}")
+                rank = 0
+            if s["id"] in stands_for:
+                why.append("in the game as " + ", ".join(stands_for[s["id"]]))
+                rank = min(rank, 1)
+            elif s["id"] in pipeline["items"]:
+                why.append(f"in the pipeline ({pipeline['items'][s['id']].get('stage')})")
+                rank = min(rank, 1)
+            if s.get("confidence") == "low":
+                why.append("low confidence")
+                rank = min(rank, 2)
+            if not s.get("images"):
+                why.append("no picture")
+                rank = min(rank, 2)
+            dates = [m.get("date", "") for m in s.get("milestones", [])]
+            rows.append({"id": s["id"], "name": s["name"], "status": s.get("status"), "rank": rank, "why": why,
+                         "lastMilestone": max(dates, default=""),
+                         "sources": [x.get("url") for x in s.get("sources", []) if x.get("url")]})
+        rows.sort(key=lambda r: (r["rank"], r["id"]))
+        out["countries"].append({
+            "id": cid, "country": doc.get("country", cid), "checked": checked, "days": age,
+            "due": age is None or age >= days,
+            "nextDue": (datetime.date.fromisoformat(checked) + datetime.timedelta(days=days)).isoformat() if age is not None else None,
+            "moving": sum(1 for r in rows if r["rank"] == 0), "inTheGame": sum(1 for r in rows if any(w.startswith("in the") for w in r["why"])),
+            "systems": rows})
+    return out
+
+
+def print_watch(result: dict, detail: bool) -> None:
+    print(f"Monthly watch on {result['today']}: a country is due once its last check is {result['every']} days old.\n")
+    print("| Country | Last checked | Days | Due | Records | Still moving | In the game |\n|---|---|---:|---|---:|---:|---:|")
+    for c in result["countries"]:
+        print(f"| {c['country']} ({c['id']}) | {c['checked'] or 'never'} | {c['days'] if c['days'] is not None else ''} | "
+              f"{'DUE' if c['due'] else 'on ' + c['nextDue']} | {len(c['systems'])} | {c['moving']} | {c['inTheGame']} |")
+    due = [c for c in result["countries"] if c["due"]]
+    print(f"\n{len(due)} of {len(result['countries'])} due now" + (": " + ", ".join(c["id"] for c in due) if due else "") + ".")
+    if not detail:
+        print("Add --country ID for that country's records in reading order.")
+        return
+    for c in result["countries"]:
+        print(f"\n{c['country']}: read in this order (records that are still moving first, then the ones the game uses).\n")
+        print("| Record | Status | Last dated event | Why look |\n|---|---|---|---|")
+        for r in c["systems"]:
+            print(f"| {r['name']} ({r['id']}) | {r['status']} | {r['lastMilestone']} | {'; '.join(r['why'])} |")
+
+
+def mark_checked(ids) -> int:
+    today = datetime.date.today().isoformat()
+    for cid in ids:
+        path = SYSTEMS / f"{cid}.json"
+        if not path.is_file():
+            print(f"ERROR: no country file {path.name}")
+            return 1
+        doc = read(path)
+        doc["checked"] = today
+        write(path, doc)
+        print(f"{cid}: checked {today}")
+    return report()
+
+
 def report(show_warnings: bool = False) -> int:
     errors, warnings = validate()
     if show_warnings:
@@ -425,8 +509,26 @@ def main() -> int:
     decide_parser.add_argument("--unit")
     decide_parser.add_argument("--by", default="owner")
     decide_parser.add_argument("--note")
+    watch_parser = sub.add_parser("watch")
+    watch_parser.add_argument("--country")
+    watch_parser.add_argument("--days", type=int, default=WATCH_DAYS)
+    watch_parser.add_argument("--json", action="store_true")
+    watch_parser.add_argument("--mark", default="", help="countries re-checked with nothing to change: set checked to today")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
+
+    if args.command == "watch":
+        if args.mark:
+            return mark_checked(split(args.mark))
+        result = watch(args.days, args.country)
+        if args.country and not result["countries"]:
+            print(f"ERROR: no country {args.country}")
+            return 1
+        if args.json:
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+        else:
+            print_watch(result, bool(args.country))
+        return 0
 
     if args.command == "check":
         return report(show_warnings=True)

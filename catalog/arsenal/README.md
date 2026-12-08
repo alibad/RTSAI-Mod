@@ -29,6 +29,8 @@ lettering), and unit stories never retell real strikes.
 | `merge FILE [--factions a,b] [--dry-run]` | Takes in a research file: new records are added, known ids replaced. Nothing is written if a record fails the check. |
 | `link UNIT --fidelity F [--refs a,b] [--near a,b] [--note TEXT]` | Sets which real systems a unit stands for. |
 | `decide SYSTEM STAGE [--faction ID] [--by NAME]` | Records the owner's answer for a system (`none` clears it). |
+| `watch [--country ID] [--json] [--days N]` | The monthly watch: which countries are due a re-check, and each country's records in the order worth reading. |
+| `watch --mark ID[,ID]` | A re-check found nothing to change: sets the country's `checked` date to today. |
 
 The website shows all of it on the Arsenal wall in the admin's Story & Research workspace (`RTSAI-Web`,
 `docs/arsenal.md`). Its bundled copy is refreshed with `npm run sync:arsenal` there; in the local app the wall reads
@@ -90,7 +92,8 @@ A `real` or `inspired` unit with no `refs` is a research gap: the check lists it
 
 1. Add its record to `systems/<country>.json` (the monthly watch does this, or anyone by hand).
 2. It shows on the Arsenal wall as "not in the game", with a suggested faction, behaviour and art route.
-3. The owner answers its card in the Review inbox. Yes adds a `pipeline.json` entry with `stage: approved`.
+3. The owner answers it on the Arsenal wall (yes, skip or park). Yes adds a `pipeline.json` entry with
+   `stage: approved`.
 4. The model is fitted to the record (`size`, `look`) and passes the likeness check: `modelled`.
 5. It gets its behaviour template and plays in the Studio and the Battle simulator's Experimental list: `drafted`.
    Drafts never enter a faction's build menu on their own (owner, 22 November 2026).
@@ -99,3 +102,26 @@ A `real` or `inspired` unit with no `refs` is a research gap: the check lists it
 
 A pipeline entry: `"turkey-tb3": {"stage": "approved", "faction": "turkey", "unit": null, "date": "2026-12-08", "by": "owner", "note": ""}`.
 Stages: `approved`, `modelled`, `drafted`, `in-game`, `skipped`, `parked`.
+
+## The monthly watch
+
+Real arsenals change every month: a prototype enters service, a new drone is unveiled, a system is used for the first
+time. The watch keeps the records true without anyone having to remember. A scheduled task in the owner's Claude app
+("Arsenal monthly watch", the 8th of every month) runs these steps; anyone can run them by hand.
+
+1. `py -3 tools/arsenal.py watch` lists the countries that are due: a country is due once its `checked` date is 27
+   days old.
+2. For each due country, `watch --country ID` gives its records in reading order: the ones whose status is still
+   moving (announced, unveiled, testing) first, then the ones a game unit stands for, then the rest. Re-read each
+   record's sources and look for news since `checked`: a status that moved, a new dated milestone, a new system.
+3. What changed goes into a research file that holds only the changed and the new records, outside the repository
+   (`D:\Generated\RTSAI\arsenal-watch-<date>\<country>.json`). `merge FILE --dry-run` shows what it would do.
+4. The run reports the changes, one line each: what changed, the dated source, and the game unit it touches, if any.
+   **It commits nothing.** The owner says yes or no to each change.
+5. On a yes: `merge` the approved records, `images --write --new`, `check`, commit and push here; then
+   `npm run sync:arsenal` in `RTSAI-Web` (committed there; pushing that repository deploys the site, so it waits for
+   the owner).
+6. Countries where nothing changed: `watch --mark id,id` sets their `checked` date, in the same commit.
+
+The watch only ever touches the records. A change to a unit, a behaviour or a model is a separate decision, made on
+the Arsenal wall.
