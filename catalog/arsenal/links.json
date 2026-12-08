@@ -145,10 +145,10 @@
     "rfassault": {"fidelity": "generic", "refs": ["russia-assault-infantry"]},
     "rfhowitzer": {"fidelity": "inspired", "refs": ["russia-2s43-malva"], "near": ["russia-2s19-msta-s"], "note": "Avalanche stands for the wheeled 2S43 Malva."},
     "rfmoth": {"fidelity": "inspired", "refs": ["russia-geran-2"], "near": ["russia-geran-3"], "note": "Geran means geranium; the game's Moth is our own name for the same one-way drone."},
-    "ukfpv": {"fidelity": "generic", "refs": []},
-    "ukhornet": {"fidelity": "inspired", "refs": []},
-    "ukseadrone": {"fidelity": "inspired", "refs": []},
-    "ukmule": {"fidelity": "generic", "refs": []},
-    "ukcache": {"fidelity": "inspired", "refs": []}
+    "ukfpv": {"fidelity": "generic", "refs": [], "near": ["ukraine-fpv-strike-drone"], "note": "A garage team that builds and flies first-person-view strike drones."},
+    "ukhornet": {"fidelity": "inspired", "refs": ["ukraine-sting-interceptor"], "near": ["ukraine-alexa-spatium"], "note": "Hornet is our name for the cheap interceptor drones that hunt one-way drones."},
+    "ukseadrone": {"fidelity": "inspired", "refs": ["ukraine-sea-baby"], "near": ["ukraine-magura"]},
+    "ukmule": {"fidelity": "generic", "refs": [], "near": ["ukraine-ugv"]},
+    "ukcache": {"fidelity": "inspired", "refs": ["ukraine-spiderweb-truck"]}
   }
 }
