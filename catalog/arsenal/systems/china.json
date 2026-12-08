@@ -1,0 +1,1781 @@
+{
+  "country": "China",
+  "countryId": "china",
+  "factions": [
+    "china"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "The 3 Sept 2025 Beijing parade showed a new generation of kit: the Type 100 tank and ZTZ-99B, armed robot 'wolves', loyal-wingman combat drones, extra-large underwater drones, the LY-1 laser and Hurricane 3000 microwave weapon, new air and missile defences (HQ-29) and a full nuclear triad (DF-61, JL-1, JL-3).",
+    "Naval aviation leap: the catapult carrier Fujian was commissioned in Nov 2025 with J-35 stealth fighters and KJ-600 radar planes; the Type 076 Sichuan, a catapult-equipped assault ship and drone carrier, is in trials and launched and recovered a GJ-21 stealth drone in Oct 2026 (state media).",
+    "Two sixth-generation tailless prototypes (Chengdu J-36 and a Shenyang design often called J-XDS or J-50) have flown since Dec 2024, with four or five J-36 prototypes reported by mid-2026; the J-35A stealth fighter is entering service.",
+    "Unmanned systems at scale: the Jiu Tian drone mothership first flew in Dec 2025, combat drones (GJ-11, FH-97 family) and large USVs/XLUUVs are being fielded or trialled, and robot wolves appear in assault drills.",
+    "Counter-drone and missile defence: lasers and high-power microwave weapons are being fielded alongside new upper-tier interceptors (HQ-19, HQ-29); in Nov 2026 the PLA said an HQ-9B unit intercepted two 'new-type' manoeuvring missiles in a test.",
+    "Rocket Force growth: hypersonic weapons (DF-17, scramjet CJ-1000, YJ-series anti-ship missiles) and the DF-61 ICBM, which state media said entered routine training in Nov 2026."
+  ],
+  "systems": [
+    {
+      "id": "china-pla-rifleman",
+      "name": "PLA rifleman with QBZ-191",
+      "also": [
+        "QBZ-191",
+        "Type 21 'star sky' camouflage"
+      ],
+      "maker": "state (Norinco weapons)",
+      "class": "soldier",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-10-01",
+          "what": "QBZ-191 rifle first shown at the National Day parade"
+        },
+        {
+          "date": "2025-07",
+          "what": "soldiers with QBZ-191 drill alongside robot wolves (76th Group Army)"
+        }
+      ],
+      "what": "Standard PLA infantry carrying the 5.8 mm QBZ-191 rifle, increasingly working with small drones and robots.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "human scale"
+      },
+      "look": "Soldier in pixelated green 'star sky' camouflage and helmet; conventional-layout rifle with a rail optic.",
+      "game": {
+        "role": "general infantry",
+        "archetype": "line-infantry",
+        "counter": "artillery, drones, armour"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:QBZ-191_laser_dry_fire.jpg",
+          "license": "CC BY 4.0",
+          "what": "soldier with QBZ-191",
+          "author": "u/Key-Needleworker-702 on reddit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/QBZ-191_laser_dry_fire.jpg/960px-QBZ-191_laser_dry_fire.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/QBZ-191",
+          "title": "QBZ-191 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.people.cn/n3/2025/0716/c90000-20340789.html",
+          "title": "China's robot wolves join PLA exercise (People's Daily)",
+          "date": "2025-07-16"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-robot-wolf",
+      "name": "Robot wolf (armed quadruped robot)",
+      "also": [
+        "machine wolf",
+        "robot dog"
+      ],
+      "maker": "China North Industries Group (Norinco) (reported)",
+      "class": "robot-ground",
+      "domain": "land",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2025-07",
+          "what": "first appearance in a publicly shown PLA drill, carrying QBZ-191 rifles or recon payloads"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "shown at the Victory Day parade"
+        },
+        {
+          "date": "2025-11",
+          "what": "state TV shows robot wolves in an amphibious landing exercise"
+        }
+      ],
+      "what": "A four-legged robot that walks ahead of infantry carrying a rifle or sensors, meant to scout and fight in buildings and on beaches alongside soldiers.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "dog-sized quadruped; no official figures"
+      },
+      "look": "Dark four-legged robot with a box body, a rifle or sensor head on top and lidar units; moves in small packs.",
+      "game": {
+        "role": "armed robot scout that leads assaults",
+        "archetype": "ground-robot",
+        "counter": "machine guns, grenades, FPV drones, jammers"
+      },
+      "images": [
+        {
+          "url": "https://en.people.cn/n3/2025/0716/c90000-20340789.html",
+          "license": "unverified (not a free licence; reference only)",
+          "what": "state media photos of robot wolves in a drill"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.people.cn/n3/2025/0716/c90000-20340789.html",
+          "title": "China's robot wolves join PLA exercise, official media reveals (People's Daily)",
+          "date": "2025-07-16"
+        },
+        {
+          "url": "https://www.fdd.org/analysis/state-television-shows-chinese-military-using-lidar-equipped-robotic-wolves-during-amphibious-assault-exercises/",
+          "title": "State TV shows Chinese military using lidar-equipped robotic wolves in amphibious assault exercises (FDD)",
+          "date": "2025-11-19"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-type-100",
+      "name": "Type 100 main battle tank",
+      "also": [
+        "ZTZ-100",
+        "fourth-generation MBT"
+      ],
+      "maker": "Norinco (state)",
+      "class": "mbt",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2025-08",
+          "what": "seen in parade rehearsals (first reported as 'ZTZ-201')"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "unveiled at the Victory Day parade as China's first fourth-generation tank"
+        }
+      ],
+      "what": "A new lighter tank with an uncrewed turret and a three-person crew in an armoured capsule in the hull, an active protection system with radar panels, and links to drones.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures; lighter than Type 99"
+      },
+      "look": "Low, flat unmanned turret set back on the hull with a 105 mm gun, small radar panels at the turret corners, APS launchers and a remote machine gun; green camouflage.",
+      "game": {
+        "role": "networked tank that fights with drones",
+        "archetype": "mbt",
+        "counter": "anti-tank missiles, top-attack drones, attack helicopters"
+      },
+      "images": [
+        {
+          "url": "https://www.chinadaily.com.cn/a/202509/03/WS68b7a20aa3108622abc9e9b0.html",
+          "license": "unverified (not a free licence; reference only)",
+          "what": "state media photo of the Type 100 at the parade"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/a/202509/03/WS68b7a20aa3108622abc9e9b0.html",
+          "title": "First model of fourth-generation main battle tank debuts at V-Day parade (China Daily)",
+          "date": "2025-09-03"
+        },
+        {
+          "url": "https://www.wikiwand.com/en/articles/Type_100_tank",
+          "title": "Type 100 tank (Wikipedia via Wikiwand, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-ztz-99b",
+      "name": "ZTZ-99B main battle tank",
+      "also": [
+        "Type 99B"
+      ],
+      "maker": "Norinco (state)",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-09-03",
+          "what": "debut leading the parade's ground column"
+        },
+        {
+          "date": "2025-12-11",
+          "what": "first live-fire footage aired by CCTV"
+        },
+        {
+          "date": "2026-02",
+          "what": "reported optimised for high-altitude use"
+        }
+      ],
+      "what": "An upgraded Type 99A heavy tank with better networking, fire control and protection, able to work with the newer Type 100.",
+      "size": {
+        "length_m": 11.0,
+        "width_or_span_m": 3.5,
+        "height_m": 2.4,
+        "note": "approx, from Type 99A (length with gun)"
+      },
+      "look": "Big tracked tank with a wide turret wearing arrow-shaped add-on armour on the front, long 125 mm gun, remote roof gun; green camouflage.",
+      "game": {
+        "role": "heavy front-line tank",
+        "archetype": "mbt",
+        "counter": "anti-tank missiles, top-attack drones, attack helicopters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:ZTZ99B_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "ZTZ-99B at the 2025 parade",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/ZTZ99B_2025_V-J_Parade_CNS.png/960px-ZTZ99B_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.armyrecognition.com/archives/archives-land-defense/defense-news-army-2025/breaking-news-china-unveils-type-99b-main-battle-tank-during-first-live-fire-test",
+          "title": "China unveils Type 99B tank during first live-fire test (Army Recognition)",
+          "date": "2025-12"
+        },
+        {
+          "url": "https://www.19fortyfive.com/2026/02/himalayan-heavyweight-inside-chinas-new-type-99bs-high-altitude-super-tank/",
+          "title": "Inside China's new Type 99B high-altitude tank (19FortyFive)",
+          "date": "2026-02"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-zbd-04a",
+      "name": "ZBD-04A infantry fighting vehicle",
+      "also": [
+        "Type 04A"
+      ],
+      "maker": "Norinco (state)",
+      "class": "ifv",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2011",
+          "what": "ZBD-04A improved version enters service (approx)"
+        }
+      ],
+      "what": "The PLA's main tracked infantry fighting vehicle, with a turret combining a 100 mm gun-launcher and a 30 mm cannon, carrying a squad in the rear.",
+      "size": {
+        "length_m": 7.2,
+        "width_or_span_m": 3.2,
+        "height_m": 2.6,
+        "note": "approx"
+      },
+      "look": "Low tracked hull with sloped front, mid-mounted turret with a short wide 100 mm barrel and a thin 30 mm cannon beside it, rear door; green camouflage.",
+      "game": {
+        "role": "infantry carrier that fights alongside tanks",
+        "archetype": "ifv",
+        "counter": "tanks, anti-tank missiles, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:ZBD-04A_IFV_20170716.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "ZBD-04A side view",
+          "author": "Tyg728",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/ZBD-04A_IFV_20170716.jpg/960px-ZBD-04A_IFV_20170716.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ZBD-04",
+          "title": "ZBD-04 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-pcl-181",
+      "name": "PCL-181 155 mm truck howitzer",
+      "also": [
+        "SH-15 (export)"
+      ],
+      "maker": "Norinco (state)",
+      "class": "spg",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-10-01",
+          "what": "shown at the National Day parade"
+        },
+        {
+          "date": "2020",
+          "what": "reported deployed to high-altitude border regions"
+        }
+      ],
+      "what": "A 155 mm howitzer on a six-wheel truck that drives in, fires quickly and drives away before counter-fire.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "6x6 truck; no confirmed figures"
+      },
+      "look": "Six-wheel truck with an armoured cab and a long gun barrel lying along the top, pointing forward over the cab when travelling; spades at the rear.",
+      "game": {
+        "role": "mobile tube artillery",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, drones, aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:PCL-181",
+          "license": "unverified",
+          "what": "Commons category for PCL-181"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PCL-181",
+          "title": "PCL-181 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "china-pch-191",
+      "name": "PCH-191 long-range rocket launcher",
+      "also": [
+        "PHL-16",
+        "AR-3 (export)"
+      ],
+      "maker": "Norinco (state)",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-10-01",
+          "what": "shown at the National Day parade"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "shown again at the Victory Day parade, incl. a version carrying large missiles"
+        }
+      ],
+      "what": "An eight-wheel truck carrying two interchangeable launch pods for 370 mm guided rockets or larger 750 mm missiles, reaching targets hundreds of kilometres away.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "8x8 truck; no confirmed figures"
+      },
+      "look": "Long eight-wheel truck with a flat cab and two large box pods side by side on the back that tilt up; green camouflage.",
+      "game": {
+        "role": "long-range guided rocket artillery",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, strike drones, aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PHL16_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "launcher at the 2025 parade",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/PHL16_2025_V-J_Parade_CNS.png/960px-PHL16_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 354,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PHL16TBM_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "missile-pod version at the 2025 parade",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/PHL16TBM_2025_V-J_Parade_CNS.png/960px-PHL16TBM_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 438,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/PHL-16",
+          "title": "PHL-16 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.chinadaily.com.cn/a/202509/03/WS68b7f549a3108622abc9eaaf.html",
+          "title": "China unveils new military weapon systems during V-Day parade (China Daily)",
+          "date": "2025-09-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "china-df-17",
+      "name": "DF-17 hypersonic missile",
+      "also": [
+        "Dongfeng-17"
+      ],
+      "maker": "state (CASC)",
+      "class": "hypersonic",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-10-01",
+          "what": "first shown at the National Day parade"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "shown again at the Victory Day parade"
+        }
+      ],
+      "what": "A road-mobile medium-range missile carrying a hypersonic glide vehicle that manoeuvres at high speed to defeat missile defences.",
+      "size": {
+        "length_m": 11.0,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "missile length approx; carried on a 5-axle truck"
+      },
+      "look": "Large five-axle truck carrying one missile with a distinctive flat, wedge-shaped glide-vehicle nose.",
+      "game": {
+        "role": "fast hypersonic strike missile",
+        "archetype": "ballistic-missile",
+        "counter": "special forces, strike aircraft hunting launchers, advanced interceptors"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:DF-17_Missile_20221020.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "DF-17 on its launcher",
+          "author": "颐园居",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/DF-17_Missile_20221020.jpg/960px-DF-17_Missile_20221020.jpg",
+          "w": 640,
+          "h": 379,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DF-17",
+          "title": "DF-17 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.defenseone.com/ideas/2025/09/chinas-new-missiles-parade-showpieces-or-showstoppers/408304/",
+          "title": "China's new missiles: parade showpieces or showstoppers? (Defense One)",
+          "date": "2025-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-df-26",
+      "name": "DF-26 intermediate-range ballistic missile",
+      "also": [
+        "Dongfeng-26",
+        "DF-26D (2025)"
+      ],
+      "maker": "state (CASC)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2015-09-03",
+          "what": "first shown at a parade"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "new DF-26D variant shown at the Victory Day parade"
+        }
+      ],
+      "what": "A road-mobile missile with a range of about 4,000 km that can switch between conventional and nuclear warheads and attack land targets or ships.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "missile ~14 m (approx); six-axle launcher truck"
+      },
+      "look": "Very long six-axle truck carrying one large missile in a cradle; dark green.",
+      "game": {
+        "role": "long-range ballistic missile, slow reload",
+        "archetype": "ballistic-missile",
+        "counter": "special forces, strike aircraft, missile defence"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Dong-Feng_26.JPG",
+          "license": "CC BY-SA 4.0",
+          "what": "DF-26 launcher",
+          "author": "IceUnshattered",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dong-Feng_26.JPG/960px-Dong-Feng_26.JPG",
+          "w": 640,
+          "h": 478,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/DF-26",
+          "title": "DF-26 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://fas.org/publication/nuclear-weapons-at-chinas-2025-victory-day-parade/",
+          "title": "Nuclear weapons at China's 2025 Victory Day parade (FAS)",
+          "date": "2025-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-cj-1000",
+      "name": "CJ-1000 hypersonic cruise missile",
+      "also": [
+        "Changjian-1000",
+        "Long Sword-1000"
+      ],
+      "maker": "state",
+      "class": "hypersonic",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2025-09-03",
+          "what": "unveiled on trucks at the Victory Day parade"
+        }
+      ],
+      "what": "A truck-launched long-range cruise missile reported to use a scramjet, for hitting key targets on land or at sea. China has not published specifications.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures"
+      },
+      "look": "Large multi-axle truck carrying a long covered missile canister (shown under camouflage covers at the parade).",
+      "game": {
+        "role": "long-range fast cruise missile launcher",
+        "archetype": "cruise-missile",
+        "counter": "special forces, strike aircraft hunting launchers, air defence"
+      },
+      "images": [
+        {
+          "url": "https://www.chinadaily.com.cn/a/202509/03/WS68b7f549a3108622abc9eaaf.html",
+          "license": "unverified (not a free licence; reference only)",
+          "what": "state media parade photos"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/china/science/article/3326010/how-deadly-cj-1000-worlds-first-hypersonic-plane-killer-pla-war-game-gives-hint",
+          "title": "How deadly is CJ-1000? (SCMP)",
+          "date": "2025-09-21"
+        },
+        {
+          "url": "https://www.chinadaily.com.cn/a/202509/03/WS68b7f549a3108622abc9eaaf.html",
+          "title": "China unveils new military weapon systems during V-Day parade (China Daily)",
+          "date": "2025-09-03"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "china-hq-9",
+      "name": "HQ-9B / HQ-9C long-range SAM",
+      "also": [
+        "Hongqi-9",
+        "HHQ-9 (naval)"
+      ],
+      "maker": "state (CASIC)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-09-03",
+          "what": "HQ-9C and naval HHQ-9C shown at the parade"
+        },
+        {
+          "date": "2026-11-02",
+          "what": "PLA says an HQ-9B unit intercepted two 'new-type' manoeuvring missiles in a test"
+        }
+      ],
+      "what": "China's main long-range air defence missile, on eight-wheel launchers with four canisters, guarding against aircraft and missiles.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "8x8 launcher truck; no confirmed figures"
+      },
+      "look": "Eight-wheel truck with four large square-section canisters raised vertically, separate phased-array radar truck; green camouflage.",
+      "game": {
+        "role": "long-range air defence battery",
+        "archetype": "area-sam",
+        "counter": "missile saturation, stealth aircraft, anti-radiation missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HQ-9_Surface-to-air_missiles_20170919.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "HQ-9 launchers",
+          "author": "Tyg728",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/HQ-9_Surface-to-air_missiles_20170919.jpg/960px-HQ-9_Surface-to-air_missiles_20170919.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HHQ9C_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "HHQ-9C at the 2025 parade",
+          "author": "China News Service",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/HHQ9C_2025_V-J_Parade_CNS.png/960px-HHQ9C_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 372,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/a/202509/03/WS68b7a397a3108622abc9e9b5.html",
+          "title": "Ground-based air-defense and anti-ballistic missile systems shine at V-Day parade (China Daily)",
+          "date": "2025-09-03"
+        },
+        {
+          "url": "https://asiatimes.com/2026/11/chinas-new-missile-shield-rewrites-indo-pacific-escalation-math/",
+          "title": "China's new missile shield rewrites Indo-Pacific escalation math (Asia Times)",
+          "date": "2026-11"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "china-hq-29",
+      "name": "HQ-29 anti-ballistic missile system",
+      "also": [
+        "Hongqi-29"
+      ],
+      "maker": "state",
+      "class": "sam",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "related HQ-19 upper-tier interceptor first shown at Airshow China"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "HQ-29 debuts at the Victory Day parade, the largest Chinese SAM shown"
+        }
+      ],
+      "what": "A very large interceptor believed to hit ballistic missiles in space during mid-course, and possibly satellites; works above the HQ-19 and HQ-9 layers.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "very large canisters on heavy multi-axle trucks; no figures"
+      },
+      "look": "Heavy multi-axle truck carrying huge twin canisters, much bigger than HQ-9; green camouflage.",
+      "game": {
+        "role": "top-tier missile shield",
+        "archetype": "area-sam",
+        "counter": "saturation, low-flying cruise missiles and drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HQ29_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "HQ-29 at the 2025 parade",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/HQ29_2025_V-J_Parade_CNS.png/960px-HQ29_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 319,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HQ-19_launcher_in_Zhuhai_airshow_2024.jpg",
+          "license": "CC0",
+          "what": "related HQ-19 launcher",
+          "author": "Z3144228",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/HQ-19_launcher_in_Zhuhai_airshow_2024.jpg/960px-HQ-19_launcher_in_Zhuhai_airshow_2024.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.chinadaily.com.cn/a/202509/03/WS68b7a397a3108622abc9e9b5.html",
+          "title": "Ground-based air-defense and anti-ballistic missile systems shine at V-Day parade (China Daily)",
+          "date": "2025-09-03"
+        },
+        {
+          "url": "https://breakingdefense.com/2025/09/china-parade-nuclear-weapons-xi-putin-kim-military/",
+          "title": "China parade: nuclear weapons, Xi, Putin, Kim (Breaking Defense)",
+          "date": "2025-09"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-ly-1",
+      "name": "LY-1 high-energy laser",
+      "also": [
+        "Light Arrow-1"
+      ],
+      "maker": "state",
+      "class": "laser",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2025-09-03",
+          "what": "unveiled on eight-wheel trucks at the Victory Day parade"
+        }
+      ],
+      "what": "A large laser weapon state media describe mainly as ship defence against drones and missiles, shown on road-mobile trucks; power and service status unknown.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "8x8 truck; no figures"
+      },
+      "look": "Eight-wheel truck with a box turret carrying one very large round lens aperture and smaller camera windows.",
+      "game": {
+        "role": "laser point defence against drones and missiles",
+        "archetype": "laser-defense",
+        "counter": "artillery, saturation, bad weather"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:LY-1_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "LY-1 at the 2025 parade",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/LY-1_2025_V-J_Parade_CNS.png/960px-LY-1_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 364,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.twz.com/news-features/chinas-imposing-ly-1-high-power-laser-weapon-unveiled-at-huge-military-parade",
+          "title": "China's imposing LY-1 high-power laser weapon unveiled at huge military parade (TWZ)",
+          "date": "2025-09-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-hurricane-3000",
+      "name": "Hurricane 3000 high-power microwave weapon",
+      "also": [
+        "Hurricane-3000"
+      ],
+      "maker": "Norinco",
+      "class": "ew",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2025-09-03",
+          "what": "shown in the parade's anti-drone group with a laser and a missile-gun system"
+        },
+        {
+          "date": "2026-01",
+          "what": "maker claims it downs drone swarms beyond 3 km"
+        }
+      ],
+      "what": "A truck-mounted microwave weapon that fries the electronics of small drones in a wide cone, aimed at swarms.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "truck-mounted; no figures"
+      },
+      "look": "Military truck carrying a large flat antenna panel on a rotating mount at the rear.",
+      "game": {
+        "role": "area drone-swarm killer",
+        "archetype": "ew-jammer",
+        "counter": "artillery, missiles, larger hardened drones"
+      },
+      "images": [
+        {
+          "url": "https://enapp.chinadaily.com.cn/a/202509/05/AP68baa7a3a3102214d4feb43e.html",
+          "license": "unverified (not a free licence; reference only)",
+          "what": "state media photos of the parade anti-UAV systems"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/09/chinas-powerful-new-microwave-weapon-system-can-destroy-drone-swarms-within-3km",
+          "title": "China's new microwave weapon can destroy drone swarms within 3 km (SCMP via The Star)",
+          "date": "2026-01-09"
+        },
+        {
+          "url": "https://enapp.chinadaily.com.cn/a/202509/05/AP68baa7a3a3102214d4feb43e.html",
+          "title": "China's anti-UAV systems in V-Day parade (China Daily)",
+          "date": "2025-09-05"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-j-20",
+      "name": "J-20 stealth fighter",
+      "also": [
+        "Chengdu J-20",
+        "J-20A",
+        "J-20S (two-seat)"
+      ],
+      "maker": "Chengdu Aircraft Corporation (AVIC)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017",
+          "what": "enters service"
+        },
+        {
+          "date": "2024-11",
+          "what": "J-20S two-seater shown at Airshow China"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "flies over the Victory Day parade"
+        }
+      ],
+      "what": "China's main twin-engine stealth fighter, long-ranged and built for air superiority and long-range missile attacks on support aircraft.",
+      "size": {
+        "length_m": 20.4,
+        "width_or_span_m": 13.0,
+        "height_m": 4.45,
+        "note": "approx"
+      },
+      "look": "Long, slender twin-engine stealth jet with canard foreplanes, a delta wing, twin canted tails and small ventral fins; grey.",
+      "game": {
+        "role": "stealth air-superiority fighter",
+        "archetype": "fighter",
+        "counter": "long-range SAMs, other stealth fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Chengdu_J-20_flying_at_the_2025_China_Victory_Day_Parade.jpg",
+          "license": "CC BY 4.0",
+          "what": "J-20 at the 2025 parade",
+          "author": "President of Russia",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chengdu_J-20_flying_at_the_2025_China_Victory_Day_Parade.jpg/960px-Chengdu_J-20_flying_at_the_2025_China_Victory_Day_Parade.jpg",
+          "w": 640,
+          "h": 395,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:J-20_at_Airshow_China_2016.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "J-20 in flight",
+          "author": "Alert5",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/J-20_at_Airshow_China_2016.jpg/960px-J-20_at_Airshow_China_2016.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+          "title": "Chengdu J-20 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-j-35",
+      "name": "J-35 / J-35A stealth fighter",
+      "also": [
+        "Shenyang J-35",
+        "FC-31 (development)"
+      ],
+      "maker": "Shenyang Aircraft Corporation (AVIC)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "land-based J-35A officially unveiled at Airshow China"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "J-35A and naval J-35 in service colours at the parade"
+        },
+        {
+          "date": "2025-11",
+          "what": "J-35s on deck as Fujian is commissioned"
+        }
+      ],
+      "what": "A medium twin-engine stealth fighter: the J-35 flies from catapult carriers and the J-35A from land bases. Reported to be entering service.",
+      "size": {
+        "length_m": 17.3,
+        "width_or_span_m": 11.5,
+        "height_m": null,
+        "note": "estimates based on the FC-31 demonstrator"
+      },
+      "look": "Twin-engine stealth jet looking similar to an F-35/F-22 mix: trapezoid wing, twin canted tails, side intakes; carrier version has folding wings; grey.",
+      "game": {
+        "role": "carrier and land stealth fighter",
+        "archetype": "fighter",
+        "counter": "long-range SAMs, enemy stealth fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:J-35A.jpg",
+          "license": "CC BY 4.0",
+          "what": "J-35A",
+          "author": "中国新闻社",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/J-35A.jpg",
+          "w": 640,
+          "h": 387,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:J-16_J-20_J-35A.jpg",
+          "license": "CC BY 4.0",
+          "what": "J-35A with J-20 and J-16",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/J-16_J-20_J-35A.jpg/960px-J-16_J-20_J-35A.jpg",
+          "w": 640,
+          "h": 213,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.twz.com/air/chinas-j-35a-stealth-fighter-officially-breaks-cover",
+          "title": "China's J-35A stealth fighter officially breaks cover (TWZ)",
+          "date": "2024-11"
+        },
+        {
+          "url": "https://news.usni.org/2025/11/07/china-comissions-3rd-aircraft-carrier-fujian",
+          "title": "China commissions 3rd aircraft carrier Fujian (USNI News)",
+          "date": "2025-11-07"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-j-36",
+      "name": "J-36 sixth-generation prototype",
+      "also": [
+        "Chengdu J-36",
+        "related Shenyang J-XDS / 'J-50' (names unofficial)"
+      ],
+      "maker": "Chengdu Aircraft Corporation (AVIC)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2024-12-26",
+          "what": "first seen flying, the same day as a second tailless Shenyang design"
+        },
+        {
+          "date": "2025",
+          "what": "second and third prototypes appear with design changes"
+        },
+        {
+          "date": "2026-07-23",
+          "what": "footage suggests a fifth flying prototype"
+        }
+      ],
+      "what": "A large tailless stealth combat jet with three engines, thought to be a long-range strike and air-dominance aircraft; its designation and role are not officially confirmed.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures; analysts estimate ~22-23 m long"
+      },
+      "look": "Big tailless flying wing in a cranked-kite (diamond-like) shape, no vertical tails, three engines with a top intake and two side intakes; twin-wheel nose gear; dark grey.",
+      "game": {
+        "role": "long-range stealth strike fighter (prototype)",
+        "archetype": "fighter",
+        "counter": "long-range SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Chengdu_J-36",
+          "license": "unverified",
+          "what": "Commons category for the J-36"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/06/30/china-sixth-gen-fighter/",
+          "title": "China's sixth-generation fighters (The Defense Post)",
+          "date": "2026-06-30"
+        },
+        {
+          "url": "https://www.armyrecognition.com/news/aerospace-news/2026/chinas-possible-fifth-j-36-prototype-shows-a-more-refined-sixth-generation-fighter-design",
+          "title": "China's possible fifth J-36 prototype (Army Recognition)",
+          "date": "2026-07"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-z-20",
+      "name": "Z-20 utility helicopter",
+      "also": [
+        "Harbin Z-20",
+        "Z-20J (naval)",
+        "Z-20F (anti-submarine)"
+      ],
+      "maker": "Harbin Aircraft Industry Group (AVIC)",
+      "class": "transport",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-10-01",
+          "what": "shown at the National Day parade"
+        },
+        {
+          "date": "2024-11",
+          "what": "naval Z-20J flown at Airshow China"
+        }
+      ],
+      "what": "A medium transport helicopter in the Black Hawk class, moving troops and supplies; naval versions hunt submarines from ships.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": 16.4,
+        "height_m": null,
+        "note": "Black Hawk class; rotor diameter approx"
+      },
+      "look": "Black Hawk-like body with a five-blade main rotor, a tail rotor on a high tail, wheels; green or naval grey.",
+      "game": {
+        "role": "troop transport helicopter",
+        "archetype": "transport-air",
+        "counter": "short-range air defence, MANPADS"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Z-20_Airshow_China_2022_fly.jpg",
+          "license": "CC BY 4.0",
+          "what": "Z-20 in flight",
+          "author": "China News Service",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Z-20_Airshow_China_2022_fly.jpg/960px-Z-20_Airshow_China_2022_fly.jpg",
+          "w": 640,
+          "h": 309,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Z-20J_Helicopter_flying_demonstration_20241115.jpg",
+          "license": "CC0",
+          "what": "naval Z-20J",
+          "author": "Z3144228",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Z-20J_Helicopter_flying_demonstration_20241115.jpg/960px-Z-20J_Helicopter_flying_demonstration_20241115.jpg",
+          "w": 640,
+          "h": 960,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Harbin_Z-20",
+          "title": "Harbin Z-20 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-gj-11",
+      "name": "GJ-11 / GJ-21 Sharp Sword stealth combat drone",
+      "also": [
+        "Gongji-11",
+        "Sharp Sword",
+        "GJ-21 (naval, folding wings)"
+      ],
+      "maker": "Hongdu / AVIC",
+      "class": "ucav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-10-01",
+          "what": "GJ-11 first shown at the National Day parade"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "GJ-11 and the naval GJ-21 shown at the Victory Day parade"
+        },
+        {
+          "date": "2026-10-30",
+          "what": "PLA Navy says the GJ-21 made its first catapult launch and arrested landing on the Type 076 Sichuan (no imagery released)"
+        }
+      ],
+      "what": "A tailless stealth flying-wing drone with internal weapon bays for scouting and strike, working with crewed jets; the GJ-21 version folds its wings for ships.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": 14.0,
+        "height_m": null,
+        "note": "analyst estimate of span ~14 m"
+      },
+      "look": "Pure flying wing like a small B-2, single engine with a top intake, no tail, W-shaped trailing edge; grey.",
+      "game": {
+        "role": "stealth strike drone",
+        "archetype": "armed-drone",
+        "counter": "fighters, SAMs with good radars, jamming of its links"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:GJ-11_at_Airshow_China_Zhuhai_2021.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "GJ-11 at Zhuhai",
+          "author": "Infinty 0",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/GJ-11_at_Airshow_China_Zhuhai_2021.jpg/960px-GJ-11_at_Airshow_China_Zhuhai_2021.jpg",
+          "w": 640,
+          "h": 326,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:GJ-21_UCAV.jpg",
+          "license": "CC BY 4.0",
+          "what": "naval GJ-21",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/GJ-21_UCAV.jpg/960px-GJ-21_UCAV.jpg",
+          "w": 640,
+          "h": 263,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://news.usni.org/2026/11/02/chinas-new-drone-carrier-launches-recovers-first-autonomous-combat-aircraft",
+          "title": "China's new drone carrier launches, recovers first autonomous combat aircraft (USNI News)",
+          "date": "2026-11-02"
+        },
+        {
+          "url": "https://theaviationist.com/2025/09/03/china-new-ucavs-parade/",
+          "title": "China's new UCAVs come into full view at parade (The Aviationist)",
+          "date": "2025-09-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-loyal-wingman-drones",
+      "name": "PLA loyal-wingman combat drones (FH-97 family and 2025 parade types)",
+      "also": [
+        "FH-97",
+        "FH-97A",
+        "unmanned air dominance aircraft"
+      ],
+      "maker": "AVIC and others",
+      "class": "ucav",
+      "domain": "air",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2021",
+          "what": "FH-97 loyal wingman shown at Airshow China"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "several new large jet combat drones shown on trucks at the parade, called 'unmanned air dominance' aircraft by state media"
+        }
+      ],
+      "what": "Jet-powered drone wingmen meant to fly alongside J-20s and J-35s, carrying missiles or sensors; several designs, details and names mostly unconfirmed.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "fighter-sized jets; no figures"
+      },
+      "look": "Fighter-like jet drones without cockpits; some tailless, some with canted tails, with top or side intakes; grey.",
+      "game": {
+        "role": "drone wingman that escorts fighters",
+        "archetype": "armed-drone",
+        "counter": "fighters, long-range SAMs, jamming"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:UCAV_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "new combat drone at the 2025 parade",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/UCAV_2025_V-J_Parade_CNS.png/960px-UCAV_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:UCAV-53431_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "another parade combat drone",
+          "author": "China News Service",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/UCAV-53431_2025_V-J_Parade_CNS.png/960px-UCAV-53431_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 312,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2025/09/03/china-new-ucavs-parade/",
+          "title": "China's new UCAVs come into full view at parade (The Aviationist)",
+          "date": "2025-09-03"
+        },
+        {
+          "url": "https://www.twz.com/air/new-autonomous-air-combat-drones-look-set-to-be-unveiled-at-upcoming-china-military-parade",
+          "title": "New autonomous air combat drones look set to be unveiled at China parade (TWZ)",
+          "date": "2025-08"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "china-wz-8",
+      "name": "WZ-8 high-speed reconnaissance drone",
+      "also": [
+        "Wuzhen-8"
+      ],
+      "maker": "AVIC",
+      "class": "uav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-10-01",
+          "what": "first shown at the National Day parade"
+        },
+        {
+          "date": "2022-11",
+          "what": "shown at Airshow China"
+        }
+      ],
+      "what": "A rocket-powered, very high and fast spy drone carried aloft under an H-6 bomber and released to photograph targets before returning to land.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures"
+      },
+      "look": "Sleek black delta-shaped body with twin tail fins and a rocket nozzle; carried under a bomber.",
+      "game": {
+        "role": "fast high-altitude scout (no weapons)",
+        "archetype": "recon-drone",
+        "counter": "long-range SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:WZ-8_at_Airshow_China_Zhuhai_2022.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "WZ-8 at Zhuhai",
+          "author": "Infinty 0",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/WZ-8_at_Airshow_China_Zhuhai_2022.jpg/960px-WZ-8_at_Airshow_China_Zhuhai_2022.jpg",
+          "w": 640,
+          "h": 342,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/AVIC_WZ-8",
+          "title": "AVIC WZ-8 (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "china-wing-loong-2",
+      "name": "Wing Loong II armed drone",
+      "also": [
+        "GJ-2 (PLA)",
+        "Pterodactyl II"
+      ],
+      "maker": "Chengdu Aircraft Industry (AVIC)",
+      "class": "ucav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017",
+          "what": "first flight and first export deals"
+        }
+      ],
+      "what": "A medium-altitude, long-endurance armed drone carrying missiles and bombs; widely exported and used in combat by foreign operators; the PLA flies it as GJ-2.",
+      "size": {
+        "length_m": 11.0,
+        "width_or_span_m": 20.5,
+        "height_m": 4.1,
+        "note": "approx"
+      },
+      "look": "Reaper-like layout: long thin wings with winglets, bulbous nose, rear pusher propeller, V-tail; light grey.",
+      "game": {
+        "role": "long-endurance armed drone",
+        "archetype": "armed-drone",
+        "counter": "SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Wing_Loong_II_side_view.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "side view",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Wing_Loong_II_side_view.jpg/960px-Wing_Loong_II_side_view.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CAIG_Wing_Loong_II",
+          "title": "Wing Loong II (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "china-jiu-tian",
+      "name": "Jiu Tian drone mothership",
+      "also": [
+        "SS-UAV",
+        "Jiutian",
+        "'Nine Heavens'"
+      ],
+      "maker": "AVIC",
+      "class": "uav",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "shown at Airshow China"
+        },
+        {
+          "date": "2025-12-11",
+          "what": "first flight in Shaanxi (state media)"
+        }
+      ],
+      "what": "A very large jet drone (~16 t) with a modular belly bay that can release swarms of small drones or loitering munitions far from base; still in testing.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": 25.0,
+        "height_m": null,
+        "note": "reported span ~25 m; max takeoff weight ~16 t"
+      },
+      "look": "Big straight-wing jet drone with a single engine on top of the rear fuselage, twin tail fins and a wide belly bay that opens to drop small drones.",
+      "game": {
+        "role": "flying carrier that releases drone swarms",
+        "archetype": "drone-carrier",
+        "counter": "fighters, long-range SAMs"
+      },
+      "images": [
+        {
+          "url": "https://news.cgtn.com/news/2025-12-13/China-s-16-tonne-drone-mothership-makes-first-flight-1J4MiBTpg52/share_amp.html",
+          "license": "unverified (not a free licence; reference only)",
+          "what": "state media first-flight report with photos"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://news.cgtn.com/news/2025-12-13/China-s-16-tonne-drone-mothership-makes-first-flight-1J4MiBTpg52/share_amp.html",
+          "title": "China's 16-tonne drone mothership makes first flight (CGTN)",
+          "date": "2025-12-13"
+        },
+        {
+          "url": "https://www.twz.com/air/chinas-high-flying-swarm-mothership-drone-has-flown",
+          "title": "China's high-flying swarm mothership drone has flown (TWZ)",
+          "date": "2025-12"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-fujian",
+      "name": "Fujian (Type 003) aircraft carrier",
+      "also": [
+        "CV-18"
+      ],
+      "maker": "Jiangnan Shipyard",
+      "class": "carrier",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-06",
+          "what": "launched"
+        },
+        {
+          "date": "2025-09",
+          "what": "J-15T, J-35 and KJ-600 catapult launches announced"
+        },
+        {
+          "date": "2025-11-05",
+          "what": "commissioned at Sanya; announced 7 Nov"
+        }
+      ],
+      "what": "China's first carrier with electromagnetic catapults (three), able to launch heavier fighters and radar planes; conventionally powered, 80,000+ tonnes.",
+      "size": {
+        "length_m": 316,
+        "width_or_span_m": 76,
+        "height_m": null,
+        "note": "approx; flight-deck width"
+      },
+      "look": "Large flat deck with an angled landing area, small single island on the right, three catapult tracks; grey.",
+      "game": {
+        "role": "mobile airbase that launches fighters and drones",
+        "archetype": "other",
+        "counter": "submarines, anti-ship missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLAN_CV-18_Fujian_20250911.jpg",
+          "license": "CC BY 4.0",
+          "what": "Fujian at sea",
+          "author": "日本防衛省・統合幕僚監部",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/PLAN_CV-18_Fujian_20250911.jpg/960px-PLAN_CV-18_Fujian_20250911.jpg",
+          "w": 640,
+          "h": 178,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Chinese_aircraft_carrier_Fujian_flight_deck.jpg",
+          "license": "CC BY 4.0",
+          "what": "flight deck",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Chinese_aircraft_carrier_Fujian_flight_deck.jpg/960px-Chinese_aircraft_carrier_Fujian_flight_deck.jpg",
+          "w": 640,
+          "h": 357,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://news.usni.org/2025/11/07/china-comissions-3rd-aircraft-carrier-fujian",
+          "title": "China commissions 3rd aircraft carrier Fujian (USNI News)",
+          "date": "2025-11-07"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "china-type-076",
+      "name": "Type 076 Sichuan amphibious assault ship / drone carrier",
+      "also": [
+        "Sichuan (51)",
+        "Yulan class (NATO)"
+      ],
+      "maker": "Hudong-Zhonghua Shipbuilding",
+      "class": "landing-ship",
+      "domain": "sea",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2024-12-27",
+          "what": "launched in Shanghai"
+        },
+        {
+          "date": "2025-11-14",
+          "what": "first sea trial"
+        },
+        {
+          "date": "2026-07",
+          "what": "catapult, arresting gear and deck markings reported complete"
+        },
+        {
+          "date": "2026-10-30",
+          "what": "first GJ-21 drone launch and recovery (state media); commissioning expected by end of 2026 but not confirmed"
+        }
+      ],
+      "what": "The world's largest amphibious assault ship (40,000+ t), with an electromagnetic catapult so it can launch fixed-wing drones as well as helicopters and landing craft.",
+      "size": {
+        "length_m": 263,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "approx length; >40,000 t full load"
+      },
+      "look": "Long flat flight deck with two separate small islands on the right side and a catapult track; stern well-deck door; grey.",
+      "game": {
+        "role": "assault ship that lands troops and launches combat drones",
+        "archetype": "drone-carrier",
+        "counter": "submarines, anti-ship missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:LHD_Sichuan.jpg",
+          "license": "CC BY 4.0",
+          "what": "Sichuan",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/LHD_Sichuan.jpg/960px-LHD_Sichuan.jpg",
+          "w": 640,
+          "h": 316,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:LHD_Sichuan_twin_island.jpg",
+          "license": "CC BY 4.0",
+          "what": "twin islands",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/LHD_Sichuan_twin_island.jpg/960px-LHD_Sichuan_twin_island.jpg",
+          "w": 640,
+          "h": 458,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://news.usni.org/2025/11/14/next-generation-chinese-amphibious-assault-ship-holds-first-sea-trial",
+          "title": "Next-generation Chinese amphibious assault ship holds first sea trial (USNI News)",
+          "date": "2025-11-14"
+        },
+        {
+          "url": "https://news.usni.org/2026/11/02/chinas-new-drone-carrier-launches-recovers-first-autonomous-combat-aircraft",
+          "title": "China's new drone carrier launches, recovers first autonomous combat aircraft (USNI News)",
+          "date": "2026-11-02"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-type-055",
+      "name": "Type 055 destroyer",
+      "also": [
+        "Renhai class (NATO)",
+        "YJ-21 hypersonic anti-ship missile carrier"
+      ],
+      "maker": "Jiangnan and Dalian shipyards",
+      "class": "warship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2020-01",
+          "what": "first ship (Nanchang) commissioned"
+        },
+        {
+          "date": "2022-04",
+          "what": "YJ-21 hypersonic anti-ship missile launch from a Type 055 shown"
+        }
+      ],
+      "what": "A very large (~13,000 t) missile destroyer with 112 launch cells for air defence, land attack and hypersonic YJ-21 anti-ship missiles.",
+      "size": {
+        "length_m": 180,
+        "width_or_span_m": 20,
+        "height_m": null,
+        "note": "approx"
+      },
+      "look": "Long sleek hull with a smooth, enclosed superstructure and one big integrated mast carrying flat radar panels, gun forward, hangar aft; grey.",
+      "game": {
+        "role": "heavy missile destroyer",
+        "archetype": "warship",
+        "counter": "submarines, missile saturation"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PLANS_Lhasa_(DDG-102)_20240701.jpg",
+          "license": "CC BY 4.0",
+          "what": "Type 055 Lhasa at sea",
+          "author": "日本防衛省・統合幕僚監部",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1d/PLANS_Lhasa_%28DDG-102%29_20240701.jpg",
+          "w": 640,
+          "h": 181,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:YJ_missiles_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "YJ-series anti-ship missiles at the 2025 parade",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/YJ_missiles_2025_V-J_Parade_CNS.png/960px-YJ_missiles_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 338,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Type_055_destroyer",
+          "title": "Type 055 destroyer (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.navalnews.com/?p=77308",
+          "title": "Chinese military parade details new naval missiles, drones (Naval News)",
+          "date": "2025-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "china-ajx002",
+      "name": "AJX002 extra-large underwater drone",
+      "also": [
+        "XLUUV",
+        "HSU100 (related larger type)"
+      ],
+      "maker": "state",
+      "class": "uuv",
+      "domain": "undersea",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2025-08",
+          "what": "seen during parade rehearsals"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "shown on transporters at the Victory Day parade; commentary said it is optimised for minelaying"
+        }
+      ],
+      "what": "A bus-sized robot submarine (about 18-20 m) shown at the parade, assessed as a mine-layer and possibly scout; a slightly larger HSU100 was shown alongside.",
+      "size": {
+        "length_m": 19,
+        "width_or_span_m": 1.3,
+        "height_m": null,
+        "note": "length ~18-20 m, diameter ~1-1.5 m (estimates)"
+      },
+      "look": "Long smooth cylinder with a rounded nose, small fin/mast near the front and cruciform tail fins; dark grey or black.",
+      "game": {
+        "role": "robot submarine that lays mines",
+        "archetype": "uuv",
+        "counter": "anti-submarine ships, helicopters and sonar"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:AJX002_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "AJX002 on a transporter",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/AJX002_2025_V-J_Parade_CNS.png/960px-AJX002_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 349,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HSU100_2025_V-J_Parade_CNS.png",
+          "license": "CC BY 4.0",
+          "what": "HSU100 on a transporter",
+          "author": "中国新闻社",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HSU100_2025_V-J_Parade_CNS.png/960px-HSU100_2025_V-J_Parade_CNS.png",
+          "w": 640,
+          "h": 301,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.navalnews.com/naval-news/2025/09/chinas-new-giant-underwater-drone-increases-naval-mine-threat-around-taiwan/",
+          "title": "China's new giant underwater drone increases naval mine threat around Taiwan (Naval News)",
+          "date": "2025-09"
+        },
+        {
+          "url": "https://www.hisutton.com/Chinese-XLUUV-AJX002-202508.html",
+          "title": "Chinese AJX-002 XLUUV (H I Sutton)",
+          "date": "2025-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "china-jari-usv",
+      "name": "JARI-USV-A 'Orca' large drone warship",
+      "also": [
+        "Orca USV"
+      ],
+      "maker": "Jiangsu Automation Research Institute (CSSC)",
+      "class": "usv",
+      "domain": "sea",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "unveiled at Airshow China as a ~500-tonne armed drone ship"
+        },
+        {
+          "date": "2025-09-03",
+          "what": "other new navy drone boats, incl. mine-warfare USVs, shown at the parade"
+        }
+      ],
+      "what": "A large uncrewed surface warship (about 58 m) shown with a gun and missile cells for air defence, anti-ship and anti-submarine work; status beyond display unclear.",
+      "size": {
+        "length_m": 58,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "reported length; ~500 t"
+      },
+      "look": "Angular stealth-shaped small warship with no bridge windows, a small gun forward and missile hatches; grey.",
+      "game": {
+        "role": "armed drone warship",
+        "archetype": "usv-armed",
+        "counter": "warships, anti-ship missiles, aircraft"
+      },
+      "images": [
+        {
+          "url": "https://globaltimes.cn/page/202411/1323074.shtml",
+          "license": "unverified (not a free licence; reference only)",
+          "what": "state media report from Airshow China 2024"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/security/airshow-china-2024-china-debuts-500-tonne-unmanned-surface-vessel",
+          "title": "Airshow China 2024: China debuts 500-tonne unmanned surface vessel (Janes)",
+          "date": "2024-11"
+        },
+        {
+          "url": "https://globaltimes.cn/page/202411/1323074.shtml",
+          "title": "Global Times report on the Orca USV",
+          "date": "2024-11"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    }
+  ]
+}

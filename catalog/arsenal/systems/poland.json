@@ -1,0 +1,2667 @@
+{
+  "country": "Poland",
+  "countryId": "poland",
+  "factions": [
+    "poland"
+  ],
+  "checked": "2026-12-08",
+  "trends": [
+    "Europe's largest land build-up: defence spending of about 4.5 to 4.8 percent of GDP (PLN 198 bn planned for 2027) and more than 220,000 active personnel by mid-2026, with a stated goal of 500,000 including reserves.",
+    "Buy fast abroad, then build at home: Korean K2, K9, Chunmoo and FA-50 and US Abrams, HIMARS, Apache, F-35 and Patriot were ordered in bulk from 2022. By late 2026 the first waves are complete (180 K2, 218 K9A1, all 250 M1A2 SEPv3) and production is moving to Poland (K2PL from 2028, Chunmoo rockets, CAMM-ER missiles, Borsuk, Krab).",
+    "EU SAFE loans (up to EUR 43.7 bn, agreement signed 8 May 2026) paid for about PLN 120 bn of contracts in late May 2026, mostly with Polish industry: Borsuk, Krab, Rak, Warmate, FlyEye, Gladius and Piorun.",
+    "Drones and counter-drone defence moved to the top after about 21 Russian drones entered Polish airspace on 10 September 2025: the SAN counter-drone batteries (January 2026), interceptor drones, a framework for nearly 10,000 Warmate loitering munitions and Gladius strike batteries.",
+    "Hold the border: East Shield fortifications along Kaliningrad and Belarus (about 100 km secured by August 2026) and withdrawal from the Ottawa anti-personnel mine treaty (effective 20 February 2026).",
+    "Layered air defence and a rebuilt navy: Patriot with IBCS (first squadron fully operational December 2025), Narew and Pilica+ with CAMM missiles, F-35A at Łask from May 2026; the first Miecznik frigate was launched in August 2026 and three Saab A26 submarines were ordered in June 2026."
+  ],
+  "systems": [
+    {
+      "id": "poland-k2-black-panther",
+      "name": "K2 Black Panther (K2GF / K2PL)",
+      "also": [
+        "K2GF",
+        "K2PL",
+        "Czarna Pantera"
+      ],
+      "maker": "Hyundai Rotem (South Korea); K2PL to be built with Bumar-Łabędy / PGZ in Gliwice (Poland)",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-07",
+          "what": "Framework agreement for up to 1,000 K2 and K2PL tanks"
+        },
+        {
+          "date": "2022-08",
+          "what": "First executive contract: 180 K2GF"
+        },
+        {
+          "date": "2022-12",
+          "what": "First ten tanks arrive in Poland"
+        },
+        {
+          "date": "2025-08-01",
+          "what": "Second executive contract (about USD 6.5 bn): 116 K2GF, 64 Polonised K2PL and 81 support vehicles"
+        },
+        {
+          "date": "2025-11",
+          "what": "Delivery of the first 180 tanks completed"
+        },
+        {
+          "date": "2026-08-24",
+          "what": "First 28 K2GF of the second contract arrive; they go to the 16th Mechanised Division"
+        },
+        {
+          "date": "2026-09",
+          "what": "K2PL shown at the MSPO 2026 exhibition in Kielce"
+        }
+      ],
+      "what": "South Korean main battle tank with a 120 mm gun and an autoloader (three crew), bought in bulk since 2022. About 238 K2GF were in Poland by November 2026 (a press estimate, not an official count); the Polonised K2PL is due from a Polish production line from 2028.",
+      "size": {
+        "length_m": 10.8,
+        "width_or_span_m": 3.6,
+        "height_m": 2.4,
+        "note": "approx, with gun forward; hull about 7.5 m"
+      },
+      "look": "Low, compact tank with a wedge-shaped angular turret, long 120 mm L/55 gun, six road wheels per side under side skirts and a boxy panoramic sight on the turret roof; Polish tanks are dark green or three-tone woodland camouflage.",
+      "game": {
+        "role": "main battle tank: fast, fires quickly thanks to its autoloader",
+        "archetype": "mbt",
+        "counter": "ATGM infantry, attack helicopters, top-attack loitering munitions"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_1.jpg",
+          "license": "Public domain",
+          "what": "Polish K2 moving on a range, side-front view, Bemowo Piskie, March 2023",
+          "author": "Staff Sgt. Matthew Foster",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_1.jpg/960px-K2_Tank_Joins_the_Fight_with_eFP_Battle_Group_Poland_-_1.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:K2PL_main_battle_tank_-_MSPO_2026,_Poland,_Kielce.jpg",
+          "license": "CC BY 4.0",
+          "what": "K2PL at MSPO 2026, Kielce",
+          "author": "Krzysztof Popławski",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/K2PL_main_battle_tank_-_MSPO_2026%2C_Poland%2C_Kielce.jpg/960px-K2PL_main_battle_tank_-_MSPO_2026%2C_Poland%2C_Kielce.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:K2_Poland_141343923.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Polish Army K2",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/K2_Poland_141343923.jpg/960px-K2_Poland_141343923.jpg",
+          "w": 640,
+          "h": 482,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/poland-receives-first-k2-mbts-under-second-executive-contract",
+          "title": "Janes: Poland receives first K2 MBTs under second executive contract",
+          "date": "2026-08"
+        },
+        {
+          "url": "https://www.defensenews.com/global/europe/2025/08/01/poland-doubles-down-on-south-korean-tanks-with-65-billion-deal/",
+          "title": "Defense News: Poland doubles down on South Korean tanks with $6.5 billion deal",
+          "date": "2025-08-01"
+        },
+        {
+          "url": "https://defence24.pl/przemysl/ostatnia-dostawa-sprzetu-z-korei-do-polski-w-roku-2026-nowa-wersja-k9",
+          "title": "Defence24 (PL): last delivery of Korean equipment to Poland in 2026",
+          "date": "2026-11-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-m1-abrams",
+      "name": "M1A2 SEPv3 / M1A1 FEP Abrams",
+      "also": [
+        "M1A2 SEPv3",
+        "M1A1 FEP",
+        "Abrams"
+      ],
+      "maker": "General Dynamics Land Systems (USA)",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-04",
+          "what": "Contract for 250 new M1A2 SEPv3 (about USD 4.75 bn)"
+        },
+        {
+          "date": "2023-01",
+          "what": "Contract for 116 refurbished ex-US Marine Corps M1A1 FEP"
+        },
+        {
+          "date": "2023-06",
+          "what": "First M1A1 FEP arrive in Poland"
+        },
+        {
+          "date": "2024-06",
+          "what": "Last M1A1 FEP delivered"
+        },
+        {
+          "date": "2025-01",
+          "what": "First M1A2 SEPv3 arrive in Poland"
+        },
+        {
+          "date": "2026-11-30",
+          "what": "Final 33 M1A2 SEPv3 arrive; all 250 delivered"
+        },
+        {
+          "date": "2026-11-30",
+          "what": "Ten-year servicing agreement for the Abrams fleet signed with the military works in Poznań"
+        }
+      ],
+      "what": "US heavy main battle tank with a 120 mm gun and four crew. Poland fields 250 new M1A2 SEPv3 (deliveries completed on 30 November 2026) and 116 refurbished M1A1 FEP, mainly in the 18th Mechanised Division east of Warsaw.",
+      "size": {
+        "length_m": 9.83,
+        "width_or_span_m": 3.66,
+        "height_m": 2.44,
+        "note": "approx, with gun forward; hull about 7.9 m"
+      },
+      "look": "Large, low and wide tank with a flat slab-sided turret, big rear bustle rack, long 120 mm gun and seven road wheels under side skirts; the SEPv3 adds a remote machine-gun station and extra boxes on the turret; tan or green paint with Polish markings.",
+      "game": {
+        "role": "heavy main battle tank: slow to build, very tough",
+        "archetype": "mbt",
+        "counter": "ATGM infantry, attack helicopters, top-attack drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Recently_purchased_Polish_M1A2_Abrams.jpg",
+          "license": "Public domain",
+          "what": "Polish Abrams prepared for firing at Biedrusko, September 2023",
+          "author": "Spc. Devin Klecan",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Recently_purchased_Polish_M1A2_Abrams.jpg/960px-Recently_purchased_Polish_M1A2_Abrams.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_Land_Forces_train_on_newly_equipped_U_S_M1A2_Abrams_Main_Battle_Tanks_(8009548).jpg",
+          "license": "Public domain",
+          "what": "Polish crews training on Abrams at Biedrusko, September 2023",
+          "author": "U.S. Army photo by Spc. Devin Klecan",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Polish_Land_Forces_train_on_newly_equipped_U_S_M1A2_Abrams_Main_Battle_Tanks_%288009548%29.jpg/960px-Polish_Land_Forces_train_on_newly_equipped_U_S_M1A2_Abrams_Main_Battle_Tanks_%288009548%29.jpg",
+          "w": 640,
+          "h": 457,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_Abrams_tank_holds_position_as_Dutch_F-35_provides_air_support_at_Iron_Defender_25_(9323491).jpg",
+          "license": "Public domain",
+          "what": "Polish Abrams in the field, exercise Iron Defender 25",
+          "author": "U.S. Army National Guard photo by Sgt. Eric Allen",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Polish_Abrams_tank_holds_position_as_Dutch_F-35_provides_air_support_at_Iron_Defender_25_%289323491%29.jpg/960px-Polish_Abrams_tank_holds_position_as_Dutch_F-35_provides_air_support_at_Iron_Defender_25_%289323491%29.jpg",
+          "w": 640,
+          "h": 448,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/01/poland-completes-abrams-delivery/",
+          "title": "The Defense Post: Poland completes Abrams delivery",
+          "date": "2026-12-01"
+        },
+        {
+          "url": "https://defence-industry.eu/u-s-completes-delivery-of-250-m1a2-sepv3-abrams-main-battle-tanks-to-poland/",
+          "title": "Defence Industry Europe: U.S. completes delivery of 250 M1A2 SEPv3 Abrams to Poland",
+          "date": "2026-12"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/poland-receives-final-batch-of-m1a1-mbts-declares-m1a2-sepv3-ready-for-shipping",
+          "title": "Janes: Poland receives final batch of M1A1 MBTs",
+          "date": "2024-06"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-leopard-2pl",
+      "name": "Leopard 2PL",
+      "also": [
+        "Leopard 2PLM1",
+        "Leopard 2A4 (upgraded)"
+      ],
+      "maker": "Krauss-Maffei Wegmann (original tank); upgrade by Bumar-Łabędy / PGZ with Rheinmetall",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2015-12",
+          "what": "Contract to upgrade Polish Leopard 2A4 to the 2PL standard; later extended to all 142"
+        },
+        {
+          "date": "2020-06",
+          "what": "First upgraded tanks handed over after delays"
+        },
+        {
+          "date": "2024-12",
+          "what": "76 upgraded tanks reported delivered (Wikipedia text)"
+        },
+        {
+          "date": "2026-10",
+          "what": "Open sources list between about 115 and 124 of 142 upgraded; completion not confirmed"
+        }
+      ],
+      "what": "Ex-German Leopard 2A4 tanks rebuilt in Poland with extra turret armour, new sights and electronics. 142 are being upgraded; public counts of finished tanks differ (roughly 115 to 124 by late 2026), so whether the programme is complete is unclear. Poland also keeps the newer Leopard 2A5.",
+      "size": {
+        "length_m": 9.67,
+        "width_or_span_m": 3.75,
+        "height_m": 3.05,
+        "note": "Wikipedia figures; length with gun forward"
+      },
+      "look": "Boxy Leopard 2A4 hull with a flat-sided turret carrying bolt-on angular armour blocks on the turret front and sides, 120 mm gun, seven road wheels; Polish green, brown and black camouflage.",
+      "game": {
+        "role": "upgraded older main battle tank",
+        "archetype": "mbt",
+        "counter": "modern tanks, ATGM infantry, attack helicopters, drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Leopard_2PL_Defender_Europe_22.jpg",
+          "license": "CC BY 3.0 pl",
+          "what": "Leopard 2PL on exercise Defender Europe 22",
+          "author": "Ministerstwo Obrony Narodowej",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Leopard_2PL_Defender_Europe_22.jpg/960px-Leopard_2PL_Defender_Europe_22.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:02022_0582_Leopard_2PL_tank.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Leopard 2PL on display, 2022",
+          "author": "Silar",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/02022_0582_Leopard_2PL_tank.jpg/960px-02022_0582_Leopard_2PL_tank.jpg",
+          "w": 640,
+          "h": 433,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Leopard2_MSPO22_DSC05386.JPG",
+          "license": "CC BY-SA 4.0",
+          "what": "Leopard 2PL at MSPO 2022, Kielce",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Leopard2_MSPO22_DSC05386.JPG/960px-Leopard2_MSPO22_DSC05386.JPG",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Leopard_2PL",
+          "title": "Wikipedia: Leopard 2PL (accessed; page last edited 2026-10-20)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://armyrecognition.com/news/army-news/army-news-2024/poland-reinforces-tank-arsenal-with-new-leopard-2pl-m1-upgrades",
+          "title": "Army Recognition: Poland reinforces tank arsenal with new Leopard 2PL M1 upgrades",
+          "date": "2024"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Polish_Land_Forces",
+          "title": "Wikipedia: List of equipment of the Polish Land Forces (accessed; source of the running delivery counts)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "poland-k9-thunder",
+      "name": "K9A1 / K9PL Thunder",
+      "also": [
+        "K9A1",
+        "K9PL",
+        "K9 Thunder"
+      ],
+      "maker": "Hanwha Aerospace (South Korea)",
+      "class": "spg",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-08",
+          "what": "First executive contract: 212 K9A1"
+        },
+        {
+          "date": "2022-12",
+          "what": "First 24 howitzers arrive in Poland"
+        },
+        {
+          "date": "2023-12-01",
+          "what": "Second executive contract: 6 K9A1 and 146 K9PL"
+        },
+        {
+          "date": "2025-12",
+          "what": "First-contract deliveries completed; 218 K9A1 in Poland"
+        },
+        {
+          "date": "2026-07-03",
+          "what": "First K9PL leave the Changwon plant for Poland"
+        },
+        {
+          "date": "2026-11",
+          "what": "Further K9 shipment unloaded; about 24 K9PL listed as delivered (unofficial count)"
+        }
+      ],
+      "what": "South Korean 155 mm tracked self-propelled howitzer, now the most numerous gun in the Polish artillery. 218 K9A1 were delivered by December 2025; the K9PL, with Polish radios and fire-control fit, has been arriving since mid-2026 against an order for 146.",
+      "size": {
+        "length_m": 12.0,
+        "width_or_span_m": 3.4,
+        "height_m": 2.73,
+        "note": "approx, with gun forward"
+      },
+      "look": "Tracked hull with a large boxy turret set to the rear, a very long 155 mm barrel with a muzzle brake resting on a travel lock at the hull front, six road wheels; dark green or Polish woodland camouflage.",
+      "game": {
+        "role": "long-range self-propelled artillery",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, loitering munitions, fast armour raids"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_Polish_K9_howitzer_maneuvers_on_the_firing_range_for_a_live_fire_demonstration.jpg",
+          "license": "Public domain",
+          "what": "Polish K9 moving on a range, Bemowo Piskie, March 2023",
+          "author": "Staff Sgt. Matthew Foster",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/A_Polish_K9_howitzer_maneuvers_on_the_firing_range_for_a_live_fire_demonstration.jpg/960px-A_Polish_K9_howitzer_maneuvers_on_the_firing_range_for_a_live_fire_demonstration.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Dynamic_Front_2026_Artillery_photos_(9512448).jpg",
+          "license": "Public domain",
+          "what": "Polish K9s firing, exercise Dynamic Front 2026, Toruń, February 2026",
+          "author": "U.S. Army photo by Spc. Benjamin Hale",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dynamic_Front_2026_Artillery_photos_%289512448%29.jpg/960px-Dynamic_Front_2026_Artillery_photos_%289512448%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_and_NATO_Soldiers_participate_in_the_in_the_Battle_of_Tanks_in_Poland_(9832613).jpg",
+          "license": "Public domain",
+          "what": "Polish K9PL howitzers, Orzysz, July 2026",
+          "author": "U.S. Army Reserve photo by Sgt. Ronald Bell",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/U_S_Army_and_NATO_Soldiers_participate_in_the_in_the_Battle_of_Tanks_in_Poland_%289832613%29.jpg/960px-U_S_Army_and_NATO_Soldiers_participate_in_the_in_the_Battle_of_Tanks_in_Poland_%289832613%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.armyrecognition.com/news/army-news/2026/k9pl-155mm-tracked-self-propelled-howitzer-poland",
+          "title": "Army Recognition: first K9PL howitzers shipped to Poland",
+          "date": "2026-07"
+        },
+        {
+          "url": "https://armyrecognition.com/news/army-news/2025/south-korea-completes-delivery-of-212-k9-howitzers-to-poland-under-first-contract",
+          "title": "Army Recognition: South Korea completes delivery of 212 K9 howitzers to Poland under first contract",
+          "date": "2025-12"
+        },
+        {
+          "url": "https://defence24.pl/przemysl/ostatnia-dostawa-sprzetu-z-korei-do-polski-w-roku-2026-nowa-wersja-k9",
+          "title": "Defence24 (PL): last delivery of Korean equipment to Poland in 2026, new K9 version",
+          "date": "2026-11-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-krab",
+      "name": "AHS Krab",
+      "also": [
+        "Krab",
+        "155 mm AHS Krab"
+      ],
+      "maker": "Huta Stalowa Wola (PGZ, Poland); chassis derived from the Korean K9, turret from the British AS-90",
+      "class": "spg",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2016-12",
+          "what": "Serial production contract for 96 howitzers (Regina battalion sets)"
+        },
+        {
+          "date": "2022-05",
+          "what": "Poland begins transferring Krabs to Ukraine (54 donated in total); used in combat there since 2022"
+        },
+        {
+          "date": "2024-12",
+          "what": "Contract for 96 more Krabs to rebuild the Polish fleet"
+        },
+        {
+          "date": "2026-05-30",
+          "what": "A further 96 Krabs reported in the EU SAFE-funded contract package"
+        },
+        {
+          "date": "2026-10",
+          "what": "New battalion set of Krabs delivered to the Polish Army"
+        }
+      ],
+      "what": "Polish 155 mm tracked self-propelled howitzer: a British-pattern turret on a Korean K9-derived chassis with Polish Topaz fire control. 54 were given to Ukraine in 2022 and have been used in combat there; Poland is rebuilding its own fleet with 96 ordered in December 2024 and another 96 reported in May 2026 (press reports may be mixing the two orders).",
+      "size": {
+        "length_m": 12.05,
+        "width_or_span_m": 3.58,
+        "height_m": 3.0,
+        "note": "approx, with gun forward"
+      },
+      "look": "K9-style tracked hull with a taller, squarer turret at the rear, long 155 mm barrel with a slotted muzzle brake, six road wheels; Polish green, brown and black camouflage.",
+      "game": {
+        "role": "long-range self-propelled artillery (Polish-built)",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, loitering munitions, fast armour raids"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:AHS_Krab_SPH_Exercise_Dynamic_Front_22.jpg",
+          "license": "Public domain",
+          "what": "Polish Krab on a fire mission, Grafenwoehr, July 2022",
+          "author": "U.S. Army photo by Kevin Sterling Payne",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/AHS_Krab_SPH_Exercise_Dynamic_Front_22.jpg/960px-AHS_Krab_SPH_Exercise_Dynamic_Front_22.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_Army_AHS_Krab_at_Radom-2023.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Krab on static display, Radom Air Show 2023",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Polish_Army_AHS_Krab_at_Radom-2023.jpg/960px-Polish_Army_AHS_Krab_at_Radom-2023.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:AHS_Krab_Down_Range_during_Dynamic_Front_23_(1).jpg",
+          "license": "Public domain",
+          "what": "Polish Krab firing, exercise Dynamic Front 23",
+          "author": "Gavin Ching",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/AHS_Krab_Down_Range_during_Dynamic_Front_23_%281%29.jpg/960px-AHS_Krab_Down_Range_during_Dynamic_Front_23_%281%29.jpg",
+          "w": 640,
+          "h": 416,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://militarnyi.com/en/news/polish-army-new-krab-self-propelled-artillery-systems/",
+          "title": "Militarnyi: Polish Army received new division-sized set of Krab self-propelled artillery systems",
+          "date": "2026-10-30"
+        },
+        {
+          "url": "https://fw-mag.com/shownews/1115/poland-begins-its-safe-spending-spree-with-borsuk-ifvs-krab-howitzers-more-rosomak-8x8s",
+          "title": "FW MAG: Poland begins its SAFE spending spree with Borsuk IFVs, Krab howitzers, more Rosomak 8x8s",
+          "date": "2026-06-10"
+        },
+        {
+          "url": "https://defence-industry.eu/poland-enhances-artillery-forces-with-new-contract-for-nearly-100-krab-howitzers-and-hundreds-of-thousands-of-large-calibre-rounds/",
+          "title": "Defence Industry Europe: new contract for nearly 100 Krab howitzers and large-calibre rounds",
+          "date": "2024-12"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-homar-k",
+      "name": "Homar-K (K239 Chunmoo)",
+      "also": [
+        "K239PL",
+        "K239 Chunmoo",
+        "Chunmoo"
+      ],
+      "maker": "Hanwha Aerospace (South Korea) launcher on a Polish Jelcz 8x8 truck with Topaz fire control (HSW / PGZ, WB Group)",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-11",
+          "what": "First executive contract: 218 launchers"
+        },
+        {
+          "date": "2023-08",
+          "what": "First launcher delivered to Poland"
+        },
+        {
+          "date": "2024-04-25",
+          "what": "Second contract: 72 more launchers (about USD 1.6 bn), most to be built in Poland, 2026-2029"
+        },
+        {
+          "date": "2025-12-29",
+          "what": "Contract (about USD 4 bn) to produce CGR-080 guided rockets in Poland, deliveries from 2030"
+        },
+        {
+          "date": "2026",
+          "what": "Batch of CTM-290 tactical missiles (290 km) delivered; about 156 of 290 launchers listed as delivered (unofficial count)"
+        }
+      ],
+      "what": "Korean Chunmoo launcher module on a Polish Jelcz 8x8 truck: two pods holding twelve 239 mm guided rockets (about 80 km) or two CTM-290 tactical missiles (290 km). 290 launchers are on order; about 156 were listed as delivered in late 2026 (a Wikipedia count, not officially confirmed).",
+      "size": {
+        "length_m": 9.0,
+        "width_or_span_m": 2.9,
+        "height_m": 3.3,
+        "note": "figures for the Korean K239 truck; the Polish Jelcz 8x8 version is not published and is somewhat longer"
+      },
+      "look": "Four-axle Jelcz truck with an angular armoured cab and a wide box launcher at the rear holding two side-by-side rocket pods of six tubes each; the launcher lifts and swings to fire; dark green or Polish camouflage.",
+      "game": {
+        "role": "long-range guided rocket artillery; can load two heavy tactical missiles instead",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, loitering munitions, air strikes"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:K239PL_MSPO24_1.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Homar-K launcher on Jelcz 8x8 at MSPO 2024",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/K239PL_MSPO24_1.jpg/960px-K239PL_MSPO24_1.jpg",
+          "w": 640,
+          "h": 482,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:K239PL_MSPO23_140056323.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Homar-K prototype on Jelcz chassis at MSPO 2023",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/K239PL_MSPO23_140056323.jpg/960px-K239PL_MSPO23_140056323.jpg",
+          "w": 640,
+          "h": 448,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://notesfrompoland.com/2024/04/26/poland-signs-1-6-billion-deal-with-south-korea-for-rocket-artillery-launchers/",
+          "title": "Notes from Poland: Poland signs $1.6 billion deal with South Korea for rocket artillery launchers",
+          "date": "2024-04-26"
+        },
+        {
+          "url": "https://armyrecognition.com/news/army-news/2025/south-korea-signs-4b-chunmoo-rocket-production-deal-with-poland-for-homar-k-multiple-launch-rocket-system",
+          "title": "Army Recognition: South Korea signs $4B Chunmoo rocket production deal with Poland",
+          "date": "2025-12"
+        },
+        {
+          "url": "https://militarnyi.com/en/news/range-of-up-to-290-km-poland-receives-batch-of-ctm-290-ballistic-missiles-for-the-homar-k/",
+          "title": "Militarnyi: Poland receives batch of CTM-290 ballistic missiles for the Homar-K",
+          "date": "2026"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Polish_Land_Forces",
+          "title": "Wikipedia: List of equipment of the Polish Land Forces (accessed; source of the running delivery counts)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-homar-a-himars",
+      "name": "Homar-A (M142 HIMARS)",
+      "also": [
+        "M142 HIMARS",
+        "HIMARS",
+        "Homar-A"
+      ],
+      "maker": "Lockheed Martin (USA); Homar-A version on a Jelcz 6x6 truck planned with PGZ",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-02-13",
+          "what": "Contract for 20 M142 HIMARS launchers"
+        },
+        {
+          "date": "2023-05",
+          "what": "First launchers delivered to Poland"
+        },
+        {
+          "date": "2023-09-11",
+          "what": "Framework agreement for 486 Homar-A launcher modules to be mounted on Jelcz 6x6 trucks in Poland"
+        },
+        {
+          "date": "2026-05-29",
+          "what": "Polish HIMARS fire at an exercise near Toruń (US Army photo caption)"
+        }
+      ],
+      "what": "US wheeled rocket launcher with one pod of six GMLRS guided rockets or one ATACMS missile. Poland operates 20 M142 launchers. The 2023 framework for 486 'Homar-A' launchers on Polish Jelcz trucks had no executive contract confirmed in public sources as of December 2026, so its status is unclear.",
+      "size": {
+        "length_m": 7.0,
+        "width_or_span_m": 2.4,
+        "height_m": 3.2,
+        "note": "approx, standard M142"
+      },
+      "look": "Three-axle truck with a slab-sided armoured cab and a single box pod of six rocket tubes on a turntable at the rear; the pod lifts and swings to the side to fire; green paint. The planned Homar-A puts the same pod on a Jelcz 6x6 with a Polish cab.",
+      "game": {
+        "role": "six guided rockets fired from far behind the line (closest real match for the game's Homar launcher)",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, loitering munitions, air strikes"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:V_Corps_host_4th_Polish_Apache_Initiative_and_8th_European_HIMARS_Initiative_(9714333).jpg",
+          "license": "Public domain",
+          "what": "Polish M142 HIMARS near Toruń, May 2026",
+          "author": "U.S. Army Reserve photo by Pfc. Luis Torres",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/V_Corps_host_4th_Polish_Apache_Initiative_and_8th_European_HIMARS_Initiative_%289714333%29.jpg/960px-V_Corps_host_4th_Polish_Apache_Initiative_and_8th_European_HIMARS_Initiative_%289714333%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:V_Corps_host_4th_Polish_Apache_Initiative_and_8th_European_HIMARS_Initiative_(9714771).jpg",
+          "license": "Public domain",
+          "what": "Polish HIMARS firing near Toruń, May 2026",
+          "author": "U.S. Army Reserve photo by Pfc. Luis Torres",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/V_Corps_host_4th_Polish_Apache_Initiative_and_8th_European_HIMARS_Initiative_%289714771%29.jpg/960px-V_Corps_host_4th_Polish_Apache_Initiative_and_8th_European_HIMARS_Initiative_%289714771%29.jpg",
+          "w": 640,
+          "h": 327,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensenews.com/land/2023/09/11/poland-to-buy-486-himars-launchers-from-lockheed-martin/",
+          "title": "Defense News: Poland to buy 486 HIMARS launchers from Lockheed Martin",
+          "date": "2023-09-11"
+        },
+        {
+          "url": "https://news.lockheedmartin.com/2023-09-11-polands-ministry-of-national-defense-signs-framework-agreement-with-lockheed-martin-for-homar-a-rocket-artillery-system-program",
+          "title": "Lockheed Martin: framework agreement for Homar-A rocket artillery programme",
+          "date": "2023-09-11"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Polish_Land_Forces",
+          "title": "Wikipedia: List of equipment of the Polish Land Forces (accessed; source of the running delivery counts)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "poland-rak-mortar",
+      "name": "M120 Rak self-propelled mortar",
+      "also": [
+        "Rak",
+        "M120K Rak",
+        "RAK-120"
+      ],
+      "maker": "Huta Stalowa Wola (PGZ, Poland)",
+      "class": "spg",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2016-04",
+          "what": "First contract: 64 mortars for eight company fire modules"
+        },
+        {
+          "date": "2017-06",
+          "what": "First company module delivered"
+        },
+        {
+          "date": "2026-01",
+          "what": "Further 120 mm ammunition contracts for deliveries in 2026-2027"
+        },
+        {
+          "date": "2026-05-30",
+          "what": "64 more Raks (eight fire modules) ordered with EU SAFE funds"
+        }
+      ],
+      "what": "Automatic 120 mm breech-loading turret mortar on the Rosomak 8x8 chassis, giving infantry battalions fast indirect fire to about 10 km. About 124 were listed in service in late 2026 (unofficial count), with 64 more ordered in May 2026.",
+      "size": {
+        "length_m": 7.7,
+        "width_or_span_m": 2.8,
+        "height_m": 3.1,
+        "note": "approx; Rosomak 8x8 hull, height with turret estimated"
+      },
+      "look": "Rosomak 8x8 hull with a large boxy angular turret and a short, thick 120 mm barrel; Polish woodland camouflage.",
+      "game": {
+        "role": "fast short-range indirect fire support",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, drones, direct assault by armour"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_M120_Rak_Anakonda23_exercise.jpg",
+          "license": "Public domain",
+          "what": "Polish Rak firing, exercise Anakonda 23, Nowa Dęba, May 2023",
+          "author": "Pfc. Jason Klaer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Polish_M120_Rak_Anakonda23_exercise.jpg/960px-Polish_M120_Rak_Anakonda23_exercise.jpg",
+          "w": 640,
+          "h": 765,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M120_Rak",
+          "title": "Wikipedia: M120 Rak (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://fw-mag.com/shownews/1115/poland-begins-its-safe-spending-spree-with-borsuk-ifvs-krab-howitzers-more-rosomak-8x8s",
+          "title": "FW MAG: Poland begins its SAFE spending spree with Borsuk IFVs, Krab howitzers, more Rosomak 8x8s",
+          "date": "2026-06-10"
+        },
+        {
+          "url": "https://spidersweb.pl/2026/01/kolejne-kontrakty-na-amunicje-dla-rakow.html",
+          "title": "Spider's Web (PL): further ammunition contracts for the Rak",
+          "date": "2026-01"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-borsuk-ifv",
+      "name": "Borsuk infantry fighting vehicle",
+      "also": [
+        "BWP Borsuk",
+        "NBPWP Borsuk",
+        "Badger"
+      ],
+      "maker": "Huta Stalowa Wola (PGZ, Poland)",
+      "class": "ifv",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-11-14",
+          "what": "Prototype shown to the 15th Mechanised Brigade at Bemowo Piskie during trials"
+        },
+        {
+          "date": "2023-02",
+          "what": "Framework agreement for about 1,400 vehicles"
+        },
+        {
+          "date": "2025-03-27",
+          "what": "First executive contract: 111 vehicles"
+        },
+        {
+          "date": "2025-12-04",
+          "what": "First 15 serial vehicles delivered to the 15th Mechanised Brigade, Giżycko"
+        },
+        {
+          "date": "2026-05-30",
+          "what": "146 more ordered with EU SAFE funds, deliveries to 2030"
+        },
+        {
+          "date": "2026",
+          "what": "Only three deliveries planned for the year, per the maker's annual report"
+        }
+      ],
+      "what": "New Polish amphibious tracked infantry fighting vehicle with the unmanned ZSSW-30 turret (30 mm cannon and Spike anti-tank missiles), replacing Soviet-era BWP-1s. In service since December 2025 in small numbers (about 23 including prototypes) against 257 ordered.",
+      "size": {
+        "length_m": 7.6,
+        "width_or_span_m": 3.4,
+        "height_m": 3.3,
+        "note": "approx"
+      },
+      "look": "Tracked hull with a sharply sloped boat-like nose and a folding trim vane for swimming, six road wheels, a small flat unmanned turret with a 30 mm cannon and a twin missile box on its right side; dark green or Polish camouflage.",
+      "game": {
+        "role": "amphibious infantry fighting vehicle with anti-tank missiles",
+        "archetype": "ifv",
+        "counter": "tanks, ATGMs, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_Army_BWP_Borsuk_right_side_NATO_Days_Ostrava-2023.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Borsuk, right side view, NATO Days Ostrava 2023",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Polish_Army_BWP_Borsuk_right_side_NATO_Days_Ostrava-2023.jpg/960px-Polish_Army_BWP_Borsuk_right_side_NATO_Days_Ostrava-2023.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:BWP_Borsuk_-_221114-Z-YU201-1010.jpg",
+          "license": "Public domain",
+          "what": "Borsuk moving onto a range, Bemowo Piskie, November 2022",
+          "author": "Matthew Foster",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/BWP_Borsuk_-_221114-Z-YU201-1010.jpg/960px-BWP_Borsuk_-_221114-Z-YU201-1010.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:BWP_Borsuk_3-view.svg",
+          "license": "CC BY 4.0",
+          "what": "three-view line drawing",
+          "author": "SkywalkerPL",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/BWP_Borsuk_3-view.svg/960px-BWP_Borsuk_3-view.svg.png",
+          "w": 640,
+          "h": 621,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://polskieradio.pl/395/7784/Artykul/3616526,poland-delivers-first-borsuk-infantry-fighting-vehicles-to-army",
+          "title": "Polskie Radio: Poland delivers first Borsuk infantry fighting vehicles to army",
+          "date": "2025-12-04"
+        },
+        {
+          "url": "https://defence-blog.com/poland-orders-146-more-borsuk-fighting-vehicles-in-2b-deal/",
+          "title": "Defence Blog: Poland orders 146 more Borsuk fighting vehicles in $2B deal",
+          "date": "2026-05"
+        },
+        {
+          "url": "https://defence24.pl/przemysl/trzy-borsuki-dla-wojska-w-2026-roku",
+          "title": "Defence24 (PL): three Borsuks for the army in 2026",
+          "date": "2026"
+        },
+        {
+          "url": "https://fw-mag.com/shownews/1115/poland-begins-its-safe-spending-spree-with-borsuk-ifvs-krab-howitzers-more-rosomak-8x8s",
+          "title": "FW MAG: Poland begins its SAFE spending spree with Borsuk IFVs, Krab howitzers, more Rosomak 8x8s",
+          "date": "2026-06-10"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-rosomak-zssw-30",
+      "name": "KTO Rosomak with ZSSW-30 turret",
+      "also": [
+        "Rosomak",
+        "Wolverine",
+        "Rosomak-L",
+        "ZSSW-30"
+      ],
+      "maker": "Rosomak S.A. (PGZ, Poland; licence of the Finnish Patria AMV); turret by HSW and WB Electronics",
+      "class": "ifv",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2005",
+          "what": "Rosomak 8x8 enters Polish service (older manned turret); later used in Afghanistan"
+        },
+        {
+          "date": "2022-07",
+          "what": "Contract for the first 70 ZSSW-30 turrets on Rosomaks"
+        },
+        {
+          "date": "2023-12",
+          "what": "First vehicles with the new turret delivered"
+        },
+        {
+          "date": "2024-07",
+          "what": "58 more ordered, deliveries 2026-2027"
+        },
+        {
+          "date": "2024-12",
+          "what": "80 lengthened Rosomak-L with ZSSW-30 ordered"
+        }
+      ],
+      "what": "Polish-built 8x8 wheeled armoured vehicle fitted with the new unmanned ZSSW-30 turret: a 30 mm cannon and two Spike anti-tank missiles. About 68 of 128 were listed as delivered by late 2026 (unofficial count); earlier Rosomaks with a manned turret served with Polish troops in Afghanistan.",
+      "size": {
+        "length_m": 7.7,
+        "width_or_span_m": 2.8,
+        "height_m": 3.0,
+        "note": "approx; hull 2.3 m high, about 3 m with turret"
+      },
+      "look": "Eight large wheels, smooth sloped hull with a pointed nose, low flat unmanned turret with a 30 mm gun and a missile pod on its right side, sight heads on the turret roof; Polish woodland camouflage.",
+      "game": {
+        "role": "fast wheeled infantry fighting vehicle with anti-tank missiles",
+        "archetype": "ifv",
+        "counter": "tanks, ATGMs, artillery, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Rosomak_ZSSW30_MSPO25.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Polish Army Rosomak with ZSSW-30 turret, MSPO 2025",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Rosomak_ZSSW30_MSPO25.jpg/960px-Rosomak_ZSSW30_MSPO25.jpg",
+          "w": 640,
+          "h": 384,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:KTO_Rosomak_IFV_with_ZSSW-30_RCWS.jpg",
+          "license": "CC BY 3.0 pl",
+          "what": "Rosomak with ZSSW-30 remote turret",
+          "author": "Unknown authorUnknown author",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/KTO_Rosomak_IFV_with_ZSSW-30_RCWS.jpg/960px-KTO_Rosomak_IFV_with_ZSSW-30_RCWS.jpg",
+          "w": 640,
+          "h": 270,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://armyrecognition.com/news/army-news/2025/poland-sharpens-eastern-flank-as-14-rosomak-infantry-fighting-vehicles-with-zssw-30-turrets",
+          "title": "Army Recognition: 14 Rosomak IFVs with ZSSW-30 turrets delivered",
+          "date": "2025"
+        },
+        {
+          "url": "https://defence-industry.eu/polish-armed-forces-order-58-rosomak-vehicles-with-zssw-30-unmanned-turrets/",
+          "title": "Defence Industry Europe: Polish Armed Forces order 58 Rosomak vehicles with ZSSW-30 unmanned turrets",
+          "date": "2024-07"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Polish_Land_Forces",
+          "title": "Wikipedia: List of equipment of the Polish Land Forces (accessed; source of the running delivery counts)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-wisla-patriot",
+      "name": "Wisła (Patriot with IBCS)",
+      "also": [
+        "Wisla",
+        "Patriot PAC-3 MSE",
+        "IBCS",
+        "LTAMDS"
+      ],
+      "maker": "RTX Raytheon, Lockheed Martin (PAC-3 MSE) and Northrop Grumman (IBCS), with PGZ (launchers, Jelcz trucks)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2018-03",
+          "what": "Phase 1 contract: two batteries (16 launchers) with the IBCS command system"
+        },
+        {
+          "date": "2023-09-05",
+          "what": "Phase 2 contracts: 48 launchers, 12 LTAMDS radars and PAC-3 MSE missiles for six more batteries"
+        },
+        {
+          "date": "2024-03",
+          "what": "USD 2.53 bn IBCS agreement covering Wisła phase 2 and Narew"
+        },
+        {
+          "date": "2025-12-18",
+          "what": "First squadron (37th, Sochaczew) declared fully operational and integrated with NATO"
+        },
+        {
+          "date": "2026-12",
+          "what": "Phase 2 deliveries expected from about the turn of 2026/27 to 2029; no handover publicly confirmed yet"
+        }
+      ],
+      "what": "Poland's medium-range air and missile defence: Patriot launchers firing PAC-3 MSE interceptors, linked by the IBCS battle-command network. Two batteries are fully operational (December 2025). Six more with the new LTAMDS radar are on order; first deliveries were expected around the turn of 2026/27 and were not confirmed as of December 2026.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not a single vehicle: semi-trailer launchers towed by Jelcz 8x8 tractors, radar and command trailers"
+      },
+      "look": "Jelcz 8x8 tractor towing a semi-trailer launcher with four large box canisters (or clusters of smaller PAC-3 tubes) that tilt up at an angle; a separate flat-faced radar trailer, command shelters and generator trucks; green paint.",
+      "game": {
+        "role": "long-range air and missile defence battery",
+        "archetype": "area-sam",
+        "counter": "saturation by cheap drones, anti-radiation missiles, ground raids on the radar"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:28th_MSPO_unveils_Patriot_launcher_for_the_first_time_(6365397).jpg",
+          "license": "Public domain",
+          "what": "Patriot launcher shown at MSPO 2020, Kielce, with Polish and US soldiers",
+          "author": "U.S. Army 10AAMDC by Capt. Rachel Skalisky",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/28th_MSPO_unveils_Patriot_launcher_for_the_first_time_%286365397%29.jpg/960px-28th_MSPO_unveils_Patriot_launcher_for_the_first_time_%286365397%29.jpg",
+          "w": 640,
+          "h": 853,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_and_U_S_Army_Patriot_Forces_Integrate_(6373735).jpg",
+          "license": "Public domain",
+          "what": "Polish and US Patriot crews, exercise Astral Knight 20",
+          "author": "U.S. Army photo by Capt. Rachel Skalisky",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Polish_and_U_S_Army_Patriot_Forces_Integrate_%286373735%29.jpg/960px-Polish_and_U_S_Army_Patriot_Forces_Integrate_%286373735%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://defence-industry.eu/polands-first-patriot-air-defence-squadron-reaches-full-operational-capability-and-nato-integration/",
+          "title": "Defence Industry Europe: Poland's first Patriot squadron reaches full operational capability",
+          "date": "2025-12-18"
+        },
+        {
+          "url": "https://breakingdefense.com/2023/09/poland-drops-big-money-on-air-defense-and-becomes-first-ltamds-buyer-outside-us/",
+          "title": "Breaking Defense: Poland becomes first LTAMDS buyer outside US",
+          "date": "2023-09"
+        },
+        {
+          "url": "https://breakingdefense.com/2024/03/poland-signs-2-5b-air-defense-battle-system-deal-plans-new-fleet-of-light-recon-vehicles/",
+          "title": "Breaking Defense: Poland signs $2.5B air defense battle system deal",
+          "date": "2024-03"
+        },
+        {
+          "url": "https://defence24.pl/przemysl/amerykanie-szykuja-zaplecze-dla-polskich-radarow-ltamds",
+          "title": "Defence24 (PL): Americans prepare support equipment for Polish LTAMDS radars",
+          "date": "2026"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-narew-camm",
+      "name": "Narew (CAMM / CAMM-ER)",
+      "also": [
+        "Mała Narew",
+        "CAMM",
+        "CAMM-ER",
+        "iLauncher"
+      ],
+      "maker": "MBDA UK with the PGZ-Narew consortium (Jelcz trucks, PIT-Radwar radars)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-04",
+          "what": "Urgent 'Mała Narew' (Little Narew) contract for two interim CAMM batteries"
+        },
+        {
+          "date": "2022-10",
+          "what": "First Mała Narew fire unit delivered"
+        },
+        {
+          "date": "2023-09-05",
+          "what": "Executive contracts for 23 Narew batteries (138 launchers) with CAMM-ER missiles; deliveries planned 2027-2035"
+        },
+        {
+          "date": "2025-09",
+          "what": "PLN 5.8 bn contract for passive-location radars for Narew"
+        },
+        {
+          "date": "2026-03",
+          "what": "Agreement to build a CAMM-ER production and service centre in Zielonka"
+        }
+      ],
+      "what": "Short-range air defence built around British CAMM-family missiles launched vertically from iLaunchers on Jelcz 8x8 trucks. Two interim 'Mała Narew' batteries with CAMM serve now; the full 23-battery Narew system with the longer-range CAMM-ER is due from 2027 to 2035.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "truck launcher on Jelcz 8x8, not published; CAMM missile about 3.2 m long, CAMM-ER about 4.2 m"
+      },
+      "look": "Four-axle Jelcz truck carrying a block of eight missile canisters that stands upright behind the cab to fire; missiles pop straight up before turning; works with a radar truck carrying a rotating flat antenna; green paint.",
+      "game": {
+        "role": "mobile short-to-medium range air defence",
+        "archetype": "short-range-ad",
+        "counter": "saturation attacks, artillery, anti-radiation missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:MalaNarew.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "iLauncher on Jelcz chassis (Mała Narew)",
+          "author": "Ministerstwo Obrony Narodowej",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/MalaNarew.jpg/960px-MalaNarew.jpg",
+          "w": 640,
+          "h": 429,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:CAMM.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "CAMM missile",
+          "author": "SilverSho0t",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/CAMM.jpg",
+          "w": 640,
+          "h": 640,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/03/31/poland-missile-facility/",
+          "title": "The Defense Post: Poland to build CAMM-ER missile facility",
+          "date": "2026-03-31"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/land/mspo-2023-poland-signs-new-air-defence-contracts",
+          "title": "Janes: MSPO 2023, Poland signs new air-defence contracts",
+          "date": "2023-09-07"
+        },
+        {
+          "url": "https://www.polskieradio.pl/395/7784/Artykul/3574244,poland-signs-pln-58-bn-radar-deal-for-narew-air-defense",
+          "title": "Polskie Radio: Poland signs PLN 5.8 bn radar deal for Narew air defense",
+          "date": "2025-09"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Polish_Land_Forces",
+          "title": "Wikipedia: List of equipment of the Polish Land Forces (accessed; source of the running delivery counts)",
+          "date": "2026-12-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-pilica-plus",
+      "name": "Pilica+",
+      "also": [
+        "PSR-A Pilica",
+        "Pilica Plus"
+      ],
+      "maker": "PGZ-Pilica+ consortium (ZM Tarnów, PIT-Radwar) with MBDA UK (CAMM)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2016-11",
+          "what": "Contract for six original Pilica gun-missile batteries"
+        },
+        {
+          "date": "2020-12",
+          "what": "First Pilica battery delivered"
+        },
+        {
+          "date": "2023-05",
+          "what": "44 iLaunchers and CAMM missiles ordered to turn Pilica into Pilica+ (deliveries 2025-2029)"
+        },
+        {
+          "date": "2025-09-02",
+          "what": "MBDA delivers the first CAMM missiles and launchers for the first Pilica+ fire unit"
+        },
+        {
+          "date": "2025-11-21",
+          "what": "First Pilica+ set handed to the 34th Air Defence Missile Squadron, Bytom"
+        }
+      ],
+      "what": "Very-short-range defence for air bases and key sites: six towed 23 mm twin guns, each with two Piorun missiles, now being upgraded to 'Pilica+' by adding CAMM missile launchers, a Bystra radar and counter-drone sensors. The first Pilica+ set was handed over in November 2025; 22 batteries are due by 2029.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "towed twin 23 mm gun on a two-wheel carriage with a Jelcz tractor; figures not published"
+      },
+      "look": "Small towed twin-barrel 23 mm gun with a missile tube on each side and an optical sight head, pulled by a Jelcz truck; in Pilica+ it is joined by a truck with eight vertical CAMM canisters and a small radar on a 4x4.",
+      "game": {
+        "role": "point-defence gun and missile battery for bases",
+        "archetype": "short-range-ad",
+        "counter": "saturation attacks, artillery, stand-off weapons from beyond its reach"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Pilica_CA_MSPO21.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Pilica system at MSPO 2021",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Pilica_CA_MSPO21.jpg/960px-Pilica_CA_MSPO21.jpg",
+          "w": 640,
+          "h": 394,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PS-A_Pilica_media_7CzUsk9.jpg",
+          "license": "Public domain",
+          "what": "Pilica set at a handover to the armed forces",
+          "author": "Inspektorat Uzbrojenia",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/PS-A_Pilica_media_7CzUsk9.jpg/960px-PS-A_Pilica_media_7CzUsk9.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://defence-industry.eu/mbda-delivers-first-camm-missiles-and-launchers-to-poland-under-pilica-air-defence-programme/",
+          "title": "Defence Industry Europe: MBDA delivers first CAMM missiles and launchers to Poland under PILICA+",
+          "date": "2025-09-02"
+        },
+        {
+          "url": "https://polskieradio.pl/395/7784/Artykul/3610817,first-pilica-system-delivered-as-poland-expands-multilayered-air-defence-amid-russian-threat",
+          "title": "Polskie Radio: first Pilica+ system delivered",
+          "date": "2025-11"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/poland-orders-ilaunchers-and-camm-missiles",
+          "title": "Janes: Poland orders iLaunchers and CAMM missiles",
+          "date": "2023-05-02"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-piorun-manpads",
+      "name": "Piorun MANPADS",
+      "also": [
+        "PPZR Piorun",
+        "Grom-M",
+        "Piorun 2 (in development)"
+      ],
+      "maker": "Mesko (PGZ, Poland)",
+      "class": "sam",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2016-12",
+          "what": "First order for the Polish Armed Forces"
+        },
+        {
+          "date": "2022",
+          "what": "Supplied to Ukraine and used in combat there"
+        },
+        {
+          "date": "2025-09",
+          "what": "Sweden orders Piorun (deliveries from 2027)"
+        },
+        {
+          "date": "2026-08-24",
+          "what": "PLN 8 bn framework for several thousand launchers and missiles for Poland, Lithuania, Latvia and Norway"
+        },
+        {
+          "date": "2026-09",
+          "what": "Polish executive contract for deliveries in 2026-2030"
+        },
+        {
+          "date": "2026-12",
+          "what": "Lithuania and the Netherlands sign contracts under the EU SAFE joint purchase"
+        }
+      ],
+      "what": "Polish shoulder-fired, heat-seeking anti-aircraft missile for use against helicopters, low-flying jets, cruise missiles and drones out to about 6.5 km. Proven in Ukrainian service since 2022; a PLN 8 bn framework signed in August 2026 covers several thousand more, over 80 percent of them for Poland.",
+      "size": {
+        "length_m": 1.6,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "launch tube about 1.6 m long, missile diameter 72 mm, about 16.5 kg ready to fire"
+      },
+      "look": "Soldier with a long green tube on the shoulder, a boxy grip and battery unit under the front and a folding sight on the side; leaves a thin smoke trail on launch.",
+      "game": {
+        "role": "infantry anti-air missile team",
+        "archetype": "short-range-ad",
+        "counter": "infantry fire, artillery, armour; flares and high-flying aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Piorun_MSPO25.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Piorun launcher at MSPO 2025",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Piorun_MSPO25.jpg/960px-Piorun_MSPO25.jpg",
+          "w": 640,
+          "h": 177,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Piorun_MANPADS.webp",
+          "license": "CC BY-SA 4.0",
+          "what": "Piorun MANPADS",
+          "author": "Unknown authorUnknown author",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Piorun_MANPADS.webp/960px-Piorun_MANPADS.webp",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Forsvarsmateriell_Piorun_28_nov.jpg",
+          "license": "Public domain",
+          "what": "Piorun system overview (Norwegian Defence Materiel Agency)",
+          "author": "Forsvarsmateriell",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Forsvarsmateriell_Piorun_28_nov.jpg/960px-Forsvarsmateriell_Piorun_28_nov.jpg",
+          "w": 640,
+          "h": 309,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.notesfrompoland.com/2026/08/25/polands-mesko-signs-e1-9bn-deal-to-supply-piorun-air-defence-systems-to-four-nato-countries/",
+          "title": "Notes from Poland: Mesko signs EUR 1.9bn deal to supply Piorun to four NATO countries",
+          "date": "2026-08-25"
+        },
+        {
+          "url": "https://thedefensepost.com/2026/12/05/lithuania-netherlands-sign-deals-for-polish-piorun-air-defense-systems/",
+          "title": "The Defense Post: Lithuania, Netherlands sign deals for Polish Piorun air defense systems",
+          "date": "2026-12-05"
+        },
+        {
+          "url": "https://breakingdefense.com/2026/08/polish-firm-mesko-signs-2b-deal-to-arm-4-nato-nations-with-manpads",
+          "title": "Breaking Defense: Polish firm Mesko signs $2B deal to arm 4 NATO nations with MANPADS",
+          "date": "2026-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-san-counter-drone",
+      "name": "SAN counter-drone system",
+      "also": [
+        "System antydronowy SAN",
+        "SA-35",
+        "MEROPS interceptor drones"
+      ],
+      "maker": "PGZ (PIT-Radwar, HSW, Jelcz and others) with Kongsberg (Norway); APKWS guided rockets and MEROPS-based interceptor drones",
+      "class": "c-ram",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2025-09-10",
+          "what": "About 21 Russian drones enter Polish airspace; counter-drone defence becomes an urgent requirement"
+        },
+        {
+          "date": "2026-01-30",
+          "what": "Contract (about PLN 15 bn) with PGZ and Kongsberg for 18 batteries"
+        },
+        {
+          "date": "2026-03",
+          "what": "Polish troops begin operator training on MEROPS interceptor drones"
+        },
+        {
+          "date": "2026-09",
+          "what": "SAN components shown at MSPO 2026, Kielce"
+        },
+        {
+          "date": "2026-10-13",
+          "what": "Kongsberg announces a plant in Poland for counter-drone systems"
+        },
+        {
+          "date": "2026-12",
+          "what": "First three fire platoons were due by the end of 2026; no public confirmation found as of 8 December"
+        }
+      ],
+      "what": "Poland's layered 'drone wall' battery, ordered in January 2026: 35 mm and 30 mm airburst guns, 12.7 mm multi-barrel guns, APKWS laser-guided rockets and interceptor drones on Jelcz trucks and light 4x4s, cued by radars and a Kongsberg command network. 18 batteries (52 fire platoons, about 700 vehicles) are due by early 2028; the first platoons were planned for the end of 2026 and their handover was not publicly confirmed as of 8 December 2026.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published; the 35 mm gun vehicle is a Jelcz 6x6 truck"
+      },
+      "look": "Jelcz 6x6 truck with an armoured cab and a remote turret on the bed carrying a single long 35 mm cannon and a sensor head; lighter 4x4 vehicles with a 30 mm remote turret, a rocket pod or a rack of small propeller interceptor drones; small radar masts; green paint.",
+      "game": {
+        "role": "cheap counter-drone battery: airburst gun plus a rack of interceptor drones",
+        "archetype": "interceptor",
+        "counter": "artillery, armour, attacks larger than its magazine, long-range missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:MSPO_2026_-_defence-industry_exhibit_-_02.jpg",
+          "license": "CC BY 4.0",
+          "what": "Kongsberg 30 mm remote turret shown as part of SAN, MSPO 2026",
+          "author": "Krzysztof Popławski",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/MSPO_2026_-_defence-industry_exhibit_-_02.jpg/960px-MSPO_2026_-_defence-industry_exhibit_-_02.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Jelcz_AG35_MSPO21.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "prototype 35 mm gun on a Jelcz 6x6, MSPO 2021 (forerunner of the SA-35 gun vehicle)",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Jelcz_AG35_MSPO21.jpg/960px-Jelcz_AG35_MSPO21.jpg",
+          "w": 640,
+          "h": 530,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://defensenews.com/global/europe/2026/02/02/poland-picks-kongsberg-pgz-consortium-to-build-anti-drone-wall",
+          "title": "Defense News: Poland picks Kongsberg-PGZ consortium to build anti-drone wall",
+          "date": "2026-02-02"
+        },
+        {
+          "url": "https://www.kongsberg.com/news/news-archive/2026/kongsberg-wins-nok-16-billion-contract-to-deliver-counter-uas-solutions-in-poland/",
+          "title": "Kongsberg: NOK 16 billion contract to deliver counter-UAS solutions in Poland",
+          "date": "2026-01-30"
+        },
+        {
+          "url": "https://www.defensenews.com/global/europe/2026/10/13/kongsberg-to-build-new-plant-in-poland-for-counter-drone-systems/",
+          "title": "Defense News: Kongsberg to build new plant in Poland for counter-drone systems",
+          "date": "2026-10-13"
+        },
+        {
+          "url": "https://defence24.com/armed-forces/from-loara-to-san-what-makes-up-the-polish-c-uas-system",
+          "title": "Defence24: From Loara to SAN, what makes up the Polish C-UAS system",
+          "date": "2026"
+        },
+        {
+          "url": "https://defence-blog.com/poland-begins-fielding-merops-drone-interceptor-system/",
+          "title": "Defence Blog: Poland begins fielding MEROPS drone interceptor system",
+          "date": "2026-03-13"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-f-35a-husarz",
+      "name": "F-35A Husarz",
+      "also": [
+        "F-35A Lightning II",
+        "F-35PL",
+        "Husarz"
+      ],
+      "maker": "Lockheed Martin (USA); 16 of the 32 assembled at Cameri, Italy",
+      "class": "fighter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2020-01-31",
+          "what": "Contract for 32 F-35A"
+        },
+        {
+          "date": "2024-08",
+          "what": "First Polish aircraft rolled out at Fort Worth"
+        },
+        {
+          "date": "2026-01-07",
+          "what": "Last of the Polish training jets arrives at Ebbing Air National Guard Base, Arkansas"
+        },
+        {
+          "date": "2026-05-22",
+          "what": "First three aircraft land at the 32nd Tactical Air Base, Łask"
+        },
+        {
+          "date": "2026-06-12",
+          "what": "Formal induction ceremony at Łask"
+        },
+        {
+          "date": "2026-08",
+          "what": "Five more arrive; eight in Poland"
+        },
+        {
+          "date": "2026-10-01",
+          "what": "First Italian-built aircraft delivered, the ninth at Łask"
+        }
+      ],
+      "what": "US fifth-generation stealth multirole fighter, named 'Husarz' in Polish service. 32 are on order; the first landed at Łask on 22 May 2026 and nine were reported there by October 2026 (14 were planned by year-end, not confirmed), with eight more kept in the US for training.",
+      "size": {
+        "length_m": 15.7,
+        "width_or_span_m": 10.7,
+        "height_m": 4.4,
+        "note": "approx"
+      },
+      "look": "Single-engine stealth jet with a chunky blended body, angular trapezoid wings, twin outward-canted tail fins, angular side intakes and a smooth dark canopy; uniform matt grey with low-visibility Polish checkerboards.",
+      "game": {
+        "role": "stealth multirole fighter",
+        "archetype": "fighter",
+        "counter": "long-range air defence with good radar cover, attacks on its air base"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Poland's_Final_F-35_arriving_at_Ebbing_ANGB_(9472800).jpg",
+          "license": "Public domain",
+          "what": "Polish F-35A arriving at Ebbing ANGB, January 2026",
+          "author": "U.S. Air Force photo by Tech. Sgt. Patricia Teare",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Poland%27s_Final_F-35_arriving_at_Ebbing_ANGB_%289472800%29.jpg/960px-Poland%27s_Final_F-35_arriving_at_Ebbing_ANGB_%289472800%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Kraków_2026_Lockheed_Martin_F-35_Lightning_II_(1).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "F-35 flypast over Kraków, 2026",
+          "author": "Januszk57",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_%281%29.jpg/960px-Krak%C3%B3w_2026_Lockheed_Martin_F-35_Lightning_II_%281%29.jpg",
+          "w": 640,
+          "h": 812,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Luneburg_lens_on_Polish_F-35.png",
+          "license": "CC BY-SA 4.0",
+          "what": "detail of a Polish F-35 Husarz wing",
+          "author": "Matrek",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Luneburg_lens_on_Polish_F-35.png",
+          "w": 640,
+          "h": 398,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2026/05/25/first-polish-f-35s-arrive-at-lask-airbase/",
+          "title": "The Aviationist: First Polish F-35s arrive at Łask airbase",
+          "date": "2026-05-25"
+        },
+        {
+          "url": "https://notesfrompoland.com/2026/05/22/first-of-polands-f-35-stealth-fighters-arrive-from-us/",
+          "title": "Notes from Poland: First of Poland's F-35 stealth fighters arrive from US",
+          "date": "2026-05-22"
+        },
+        {
+          "url": "https://polskieradio.pl/395/7784/Artykul/3725201,five-more-f35-jets-land-at-polish-air-base-bringing-fleet-to-eight",
+          "title": "Polskie Radio: Five more F-35 jets land at Polish air base, bringing fleet to eight",
+          "date": "2026-08"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/poland-receives-first-italian-built-f-35",
+          "title": "Janes: Poland receives first Italian-built F-35",
+          "date": "2026-10-02"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-f-16-jastrzab",
+      "name": "F-16C/D Block 52+ Jastrząb",
+      "also": [
+        "F-16 Jastrzab",
+        "F-16V (after upgrade)",
+        "Hawk"
+      ],
+      "maker": "Lockheed Martin (USA)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2003-04",
+          "what": "Contract for 48 F-16C/D Block 52+"
+        },
+        {
+          "date": "2006-11",
+          "what": "First aircraft arrive at Poznań-Krzesiny"
+        },
+        {
+          "date": "2025-08-13",
+          "what": "About USD 3.8 bn agreement to upgrade all 48 to the F-16V 'Viper' standard, work in Poland from 2028 to 2038"
+        },
+        {
+          "date": "2025-09-10",
+          "what": "Polish F-16s and allied jets respond when about 21 Russian drones enter Polish airspace; at least three are shot down"
+        }
+      ],
+      "what": "The backbone of the Polish Air Force since 2006: 48 single-engine multirole fighters based at Poznań-Krzesiny and Łask, armed with air-to-air missiles, guided bombs and JASSM cruise missiles. All 48 are to be upgraded to the F-16V 'Viper' standard with a new radar between 2028 and 2038.",
+      "size": {
+        "length_m": 15.06,
+        "width_or_span_m": 9.96,
+        "height_m": 4.88,
+        "note": "approx"
+      },
+      "look": "Single-engine jet with one big air intake under the nose, bubble canopy, cropped delta wings with wingtip missiles and a single tail fin; Polish jets carry bulging conformal fuel tanks along the spine and a two-tone grey scheme.",
+      "game": {
+        "role": "multirole fighter",
+        "archetype": "fighter",
+        "counter": "area air defence, stealth fighters, MANPADS at low level"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_Air_Force_(4055)_F-16C_Block_52_(25958655824).jpg",
+          "license": "CC BY 2.0",
+          "what": "Polish F-16C at Leeuwarden, 2016",
+          "author": "Gerard van der Schaaf",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Polish_Air_Force_%284055%29_F-16C_Block_52_%2825958655824%29.jpg/960px-Polish_Air_Force_%284055%29_F-16C_Block_52_%2825958655824%29.jpg",
+          "w": 640,
+          "h": 425,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_F-16C,_Red_Flag-Alaska_12-2.jpg",
+          "license": "Public domain",
+          "what": "Polish F-16C taxiing, Red Flag-Alaska 2012",
+          "author": "Tech. Sgt. Michael R. Holzworth",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Polish_F-16C%2C_Red_Flag-Alaska_12-2.jpg/960px-Polish_F-16C%2C_Red_Flag-Alaska_12-2.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_Air_Force_F-16C_Block_52_(4056)_-_RIAT_2016.jpg",
+          "license": "CC BY-SA 2.0",
+          "what": "Polish F-16C at RIAT 2016",
+          "author": "Tim Felce",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Polish_Air_Force_F-16C_Block_52_%284056%29_-_RIAT_2016.jpg/960px-Polish_Air_Force_F-16C_Block_52_%284056%29_-_RIAT_2016.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2025/08/13/poland-signs-3-8b-deal-for-f-16v-upgrade/",
+          "title": "The Aviationist: Poland signs $3.8B deal for F-16V upgrade",
+          "date": "2025-08-13"
+        },
+        {
+          "url": "https://breakingdefense.com/2025/08/poland-signs-off-on-3-8-billion-f-16-fighter-jet-upgrade/",
+          "title": "Breaking Defense: Poland signs off on $3.8 billion F-16 upgrade",
+          "date": "2025-08"
+        },
+        {
+          "url": "https://www.armscontrol.org/act/2025-10/news/nato-downs-russian-drones-over-poland",
+          "title": "Arms Control Today: NATO downs Russian drones over Poland",
+          "date": "2025-10"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-fa-50",
+      "name": "FA-50GF / FA-50PL Fighting Eagle",
+      "also": [
+        "FA-50GF",
+        "FA-50PL",
+        "FA-50"
+      ],
+      "maker": "Korea Aerospace Industries (South Korea)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-09",
+          "what": "Contract for 48: 12 FA-50GF and 36 FA-50PL"
+        },
+        {
+          "date": "2023-07",
+          "what": "First FA-50GF arrive at Mińsk Mazowiecki"
+        },
+        {
+          "date": "2023-12",
+          "what": "All 12 FA-50GF delivered"
+        },
+        {
+          "date": "2026-01-09",
+          "what": "Contract annex moves the FA-50PL: first aircraft in mid-2027, all 36 by early 2029"
+        },
+        {
+          "date": "2026-10",
+          "what": "First nine FA-50PL reported due from July 2027; AIM-120 integration cleared"
+        }
+      ],
+      "what": "South Korean supersonic light fighter derived from the T-50 trainer. Twelve FA-50GF serve at Mińsk Mazowiecki; the 36 better-equipped FA-50PL (new radar, AIM-9X, later AIM-120) have slipped by about two years and are now due from mid-2027. None had been delivered as of December 2026.",
+      "size": {
+        "length_m": 13.14,
+        "width_or_span_m": 9.45,
+        "height_m": 4.82,
+        "note": "approx"
+      },
+      "look": "Small single-engine jet that looks like a scaled-down F-16 with side air intakes, a long two-seat bubble canopy, mid-set swept wings with wingtip missile rails and a single tail fin; light grey with Polish checkerboard markings.",
+      "game": {
+        "role": "cheap light fighter and ground-attack jet",
+        "archetype": "fighter",
+        "counter": "area air defence, heavier fighters, MANPADS at low level"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:FA-50_PAF_5001_at_NATO_Days_2023.jpg",
+          "license": "CC BY-SA 3.0 de",
+          "what": "Polish Air Force FA-50GF at NATO Days Ostrava 2023",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/FA-50_PAF_5001_at_NATO_Days_2023.jpg/960px-FA-50_PAF_5001_at_NATO_Days_2023.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2026/01/21/poland-to-arm-fa-50pl-aim-9x/",
+          "title": "The Aviationist: Poland moves to arm FA-50PL with AIM-9X",
+          "date": "2026-01-21"
+        },
+        {
+          "url": "https://aviationnews.eu/news/2026/10/poland-delays-fa-50pl-deliveries-to-2027-while-securing-critical-beyond-visual-range-missile-clearance/",
+          "title": "Aviation News EU: Poland delays FA-50PL deliveries to 2027",
+          "date": "2026-10"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-ah-64-apache",
+      "name": "AH-64E Apache Guardian (ordered) / AH-64D (leased)",
+      "also": [
+        "AH-64E",
+        "AH-64D Apache Longbow",
+        "Apache"
+      ],
+      "maker": "Boeing (USA)",
+      "class": "attack-helicopter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-08-13",
+          "what": "About USD 10 bn agreement for 96 AH-64E"
+        },
+        {
+          "date": "2025-02-27",
+          "what": "Lease of US Army AH-64D helicopters signed at Inowrocław"
+        },
+        {
+          "date": "2025-06",
+          "what": "First leased AH-64D arrive for training"
+        },
+        {
+          "date": "2025-11-26",
+          "what": "Boeing production contract for the 96 Polish AH-64E"
+        },
+        {
+          "date": "2026-03-10",
+          "what": "Last of eight leased AH-64D delivered"
+        },
+        {
+          "date": "2028",
+          "what": "First AH-64E deliveries planned"
+        }
+      ],
+      "what": "US twin-engine attack helicopter with a 30 mm gun, anti-tank missiles and rockets. Poland ordered 96 AH-64E (deliveries planned from 2028), which would make it the largest Apache operator outside the US; eight leased AH-64D have been used to train crews at Inowrocław since 2025.",
+      "size": {
+        "length_m": 17.73,
+        "width_or_span_m": 14.63,
+        "height_m": 3.87,
+        "note": "length with rotors turning; rotor diameter given as span"
+      },
+      "look": "Narrow tandem two-seat helicopter with a stepped flat-glass cockpit, stub wings carrying missile racks and rocket pods, a gun under the nose, four-blade rotor with a round radar dome on top of the mast and a tailwheel; dark olive green.",
+      "game": {
+        "role": "tank-hunting attack helicopter",
+        "archetype": "attack-helicopter",
+        "counter": "MANPADS, short-range air defence, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:AH-64_Apache_Polish_night_gunnery_(9749938).jpg",
+          "license": "Public domain",
+          "what": "US Army Apache at gunnery training in Nadarzyce, Poland, May 2026 (US aircraft)",
+          "author": "U.S. Army CAB-3ID by [null Courtesy]",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/AH-64_Apache_Polish_night_gunnery_%289749938%29.jpg/960px-AH-64_Apache_Polish_night_gunnery_%289749938%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:U_S_and_Polish_Soldiers_stand_side_by_side_in_front_of_an_AH-64_Apache_(7590715).jpg",
+          "license": "Public domain",
+          "what": "US and Polish soldiers with an AH-64 at Inowrocław (US aircraft)",
+          "author": "U.S. Army 1ADCAB by Spc. William Thompson",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/U_S_and_Polish_Soldiers_stand_side_by_side_in_front_of_an_AH-64_Apache_%287590715%29.jpg/960px-U_S_and_Polish_Soldiers_stand_side_by_side_in_front_of_an_AH-64_Apache_%287590715%29.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:U_S_and_Polish_Officials_Sign_Apache_Lease_Agreement_(8905907).jpg",
+          "license": "Public domain",
+          "what": "signing of the AH-64D lease, Inowrocław, February 2025",
+          "author": "U.S. Army photo by Sgt. Charlie Duke",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/U_S_and_Polish_Officials_Sign_Apache_Lease_Agreement_%288905907%29.jpg/960px-U_S_and_Polish_Officials_Sign_Apache_Lease_Agreement_%288905907%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2025/12/01/poland-96-ah64e-apache/",
+          "title": "The Aviationist: Boeing contracted for Polish order of 96 AH-64E Apache helicopters",
+          "date": "2025-12-01"
+        },
+        {
+          "url": "https://www.gov.pl/web/primeminister/poland-to-become-worlds-second-largest-apache-operator",
+          "title": "Gov.pl: Poland to become world's second-largest Apache operator",
+          "date": "2024-08-13"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/poland-receives-final-leased-ah-64d-as-preparations-for-ah-64e-continue",
+          "title": "Janes: Poland receives final leased AH-64D as preparations for AH-64E continue",
+          "date": "2026-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-bayraktar-tb2",
+      "name": "Bayraktar TB2",
+      "also": [
+        "TB2"
+      ],
+      "maker": "Baykar (Türkiye)",
+      "class": "ucav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021-05-24",
+          "what": "Contract for 24 aircraft in four sets"
+        },
+        {
+          "date": "2022-10-28",
+          "what": "First set delivered to the 12th Unmanned Aerial Vehicle Base, Mirosławiec"
+        },
+        {
+          "date": "2024-05",
+          "what": "Fourth and final set delivered"
+        },
+        {
+          "date": "2025-10",
+          "what": "Polish TB2s deploy to Türkiye for a NATO patrol mission, replacing a manned patrol aircraft"
+        }
+      ],
+      "what": "Turkish medium-altitude armed drone that can stay up for about a day and carries up to four small laser-guided munitions. Poland has 24 in four sets at Mirosławiec, used for surveillance and, since October 2025, a NATO patrol deployment in Türkiye. No change to the fleet was found in 2026 reporting.",
+      "size": {
+        "length_m": 6.5,
+        "width_or_span_m": 12.0,
+        "height_m": 2.2,
+        "note": "approx"
+      },
+      "look": "Slender grey drone with long straight wings, an inverted-V tail on twin booms, a pusher propeller at the back, a sensor ball under the nose and small bombs under the wings; fixed tricycle landing gear.",
+      "game": {
+        "role": "armed drone that loiters and fires small guided bombs",
+        "archetype": "armed-drone",
+        "counter": "any radar-guided air defence, fighters, jamming"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PAF_Bayraktar_TB2_at_Radom-2023.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Polish Air Force TB2 on static display, Radom Air Show 2023",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/PAF_Bayraktar_TB2_at_Radom-2023.jpg/960px-PAF_Bayraktar_TB2_at_Radom-2023.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/poland-replaces-manned-patrol-mission-with-tb2-uavs",
+          "title": "Janes: Poland replaces manned patrol mission with TB2 UAVs",
+          "date": "2025-10"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/poland-completes-receipt-of-turkish-uavs",
+          "title": "Janes: Poland completes receipt of Turkish UAVs",
+          "date": "2024-05"
+        },
+        {
+          "url": "https://www.gov.pl/web/national-defence/the-first-sets-of-bayraktar-drones-were-delivered-to-the-miroslawiec-base",
+          "title": "Gov.pl: The first sets of Bayraktar drones were delivered to the Mirosławiec base",
+          "date": "2022-10-28"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "poland-warmate",
+      "name": "Warmate loitering munition",
+      "also": [
+        "Warmate 3",
+        "Warmate 5",
+        "Warmate 30 (unveiled 2026)"
+      ],
+      "maker": "WB Group (Poland)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2017-11",
+          "what": "First order for the Polish Armed Forces"
+        },
+        {
+          "date": "2022",
+          "what": "Used in combat by Ukraine; Poland later confirms thousands were delivered there"
+        },
+        {
+          "date": "2025-05",
+          "what": "Framework agreement for nearly 10,000 Warmates (about 1,000 sets of ten)"
+        },
+        {
+          "date": "2025-12-11",
+          "what": "First executive contract: 36 Warmate 3 sets"
+        },
+        {
+          "date": "2026-05-28",
+          "what": "EU SAFE-funded contract for more than 400 Warmate systems"
+        },
+        {
+          "date": "2026-09",
+          "what": "Jet-powered Warmate 30 unveiled at MSPO 2026"
+        }
+      ],
+      "what": "Small Polish electric one-way attack drone launched from a rail: it flies out about 30 km, circles for roughly an hour, then dives on a target with a small warhead. Used in combat by Ukraine; Poland signed a framework for nearly 10,000 in 2025 and ordered more than 400 systems in May 2026.",
+      "size": {
+        "length_m": 1.1,
+        "width_or_span_m": 1.6,
+        "height_m": null,
+        "note": "approx, Warmate 3; the larger Warmate 5 and jet-powered Warmate 30 differ"
+      },
+      "look": "Tiny grey plane with a slim tube body, straight high-set wings, a V-tail and a pusher propeller at the back, with the warhead in the nose behind a small camera; launched from a short rail on a tripod or vehicle.",
+      "game": {
+        "role": "cheap one-way attack drone carried by infantry and vehicles",
+        "archetype": "loitering-munition",
+        "counter": "jamming, air-defence guns, interceptor drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Warmate_3_loitering_munition_-_MSPO_2026,_Poland,_Kielce.jpg",
+          "license": "CC BY 4.0",
+          "what": "Warmate 3 at MSPO 2026",
+          "author": "Krzysztof Popławski",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Warmate_3_loitering_munition_-_MSPO_2026%2C_Poland%2C_Kielce.jpg/960px-Warmate_3_loitering_munition_-_MSPO_2026%2C_Poland%2C_Kielce.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_Army_Warmate_Radom-2023.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Territorial Defence Force Warmate with ground station, Radom 2023",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Polish_Army_Warmate_Radom-2023.jpg/960px-Polish_Army_Warmate_Radom-2023.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:MSPO23_Warmate.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Warmate at MSPO 2023",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/MSPO23_Warmate.jpg/960px-MSPO23_Warmate.jpg",
+          "w": 640,
+          "h": 358,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wbgroup.pl/en/aktualnosci/10000-warmates-for-poland/",
+          "title": "WB Group: 10,000 Warmates for Poland",
+          "date": "2025-05"
+        },
+        {
+          "url": "https://euro-sd.com/2026/06/news/land/51027/gladius-flyeye-and-warmate/",
+          "title": "European Security & Defence: Poland's largest-ever contract for unmanned systems (Gladius, FlyEye, Warmate)",
+          "date": "2026-06"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/wb-group-signs-deal-with-poland-for-delivery-of-warmate-flyeye-and-gladius-uavs",
+          "title": "Janes: WB Group signs deal with Poland for delivery of Warmate, FlyEye and Gladius UAVs",
+          "date": "2026-06"
+        },
+        {
+          "url": "https://breakingdefense.com/2026/09/polands-wb-group-unveils-warmate-30-latest-in-drone-recon-strike-system/",
+          "title": "Breaking Defense: WB Group unveils Warmate 30",
+          "date": "2026-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-flyeye",
+      "name": "FlyEye reconnaissance drone",
+      "also": [
+        "FlyEye 3.0",
+        "FlyEye 3.6",
+        "BSP FlyEye"
+      ],
+      "maker": "WB Group (Poland)",
+      "class": "uav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2015",
+          "what": "In use with Ukrainian forces in combat; later the main artillery-spotting drone of several Ukrainian units"
+        },
+        {
+          "date": "2023-09",
+          "what": "Framework agreement for more than 400 sets (about 1,700 aircraft) by 2035"
+        },
+        {
+          "date": "2025-10-24",
+          "what": "Fourth executive agreement under the framework"
+        },
+        {
+          "date": "2026-05-28",
+          "what": "Nearly 200 more systems ordered with EU SAFE funds"
+        }
+      ],
+      "what": "Hand-launched electric mini-drone used by artillery, scouts and territorial troops to find targets and correct fire; it flies for more than two hours and needs no runway. Combat-proven with Ukraine; Poland ordered nearly 200 more systems in May 2026.",
+      "size": {
+        "length_m": 1.8,
+        "width_or_span_m": 3.6,
+        "height_m": null,
+        "note": "approx"
+      },
+      "look": "Light grey motor-glider shape with long slender wings, a small propeller, a camera pod under the body and a slim tail boom; thrown into the air by a soldier.",
+      "game": {
+        "role": "unarmed scout drone that spots for artillery",
+        "archetype": "recon-drone",
+        "counter": "jamming, air-defence guns, interceptor drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Forged_Together_(7464272).jpg",
+          "license": "Public domain",
+          "what": "Polish soldier hand-launching a FlyEye, 2022",
+          "author": "U.S. Army photo by Sgt. Andrew Greenwood",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Forged_Together_%287464272%29.jpg/960px-Forged_Together_%287464272%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Polish_TDF_FLYEYE_mini_UAV_at_Radom-2023.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Territorial Defence Force FlyEye, Radom 2023",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Polish_TDF_FLYEYE_mini_UAV_at_Radom-2023.jpg/960px-Polish_TDF_FLYEYE_mini_UAV_at_Radom-2023.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:FlyEye_and_Warmate_RR_unmanned_systems_-_MSPO_2026,_Poland,_Kielce.jpg",
+          "license": "CC BY 4.0",
+          "what": "FlyEye at MSPO 2026",
+          "author": "Krzysztof Popławski",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/FlyEye_and_Warmate_RR_unmanned_systems_-_MSPO_2026%2C_Poland%2C_Kielce.jpg/960px-FlyEye_and_Warmate_RR_unmanned_systems_-_MSPO_2026%2C_Poland%2C_Kielce.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://euro-sd.com/2026/06/news/land/51027/gladius-flyeye-and-warmate/",
+          "title": "European Security & Defence: Poland's largest-ever contract for unmanned systems (Gladius, FlyEye, Warmate)",
+          "date": "2026-06"
+        },
+        {
+          "url": "https://defence-industry.eu/wb-group-signs-new-deal-to-supply-more-flyeye-reconnaissance-drones-to-polish-armed-forces/",
+          "title": "Defence Industry Europe: WB Group signs new deal to supply more FlyEye drones",
+          "date": "2025-10"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/air/mspo-2023-wb-group-receives-polish-order-for-flyeye-uas",
+          "title": "Janes: MSPO 2023, WB Group receives Polish order for FlyEye UAS",
+          "date": "2023-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-gladius",
+      "name": "Gladius unmanned search-and-strike system",
+      "also": [
+        "BSP-U",
+        "FT-5 Łoś",
+        "Gladius 2 (unveiled 2026)"
+      ],
+      "maker": "WB Group (Poland)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-05-06",
+          "what": "Contract (about PLN 2 bn) for four battery modules"
+        },
+        {
+          "date": "2023-12",
+          "what": "First battery elements reported delivered"
+        },
+        {
+          "date": "2026-05-28",
+          "what": "Twelve more batteries ordered with EU SAFE funds, delivery by 2030"
+        },
+        {
+          "date": "2026-09",
+          "what": "Jet-powered Gladius 2 strike drone (about 250 km) unveiled at MSPO 2026"
+        }
+      ],
+      "what": "The Polish artillery's own drone strike battery: FT-5 scout drones find targets and BSP-U one-way attack drones hit them at up to about 100 km, launched from vehicles and run through the Topaz fire-control network. Four batteries were ordered in 2022 and twelve more in May 2026.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "strike drone figures not published; the FT-5 scout is about 3.1 m long with a 6.4 m wingspan"
+      },
+      "look": "Truck or 4x4 with a launch rail on the back; the scout is a twin-boom drone with a long straight wing and a pusher propeller; the strike drone is a slimmer winged aircraft launched from a rail.",
+      "game": {
+        "role": "vehicle battery that launches scout drones and long-range one-way attack drones",
+        "archetype": "drone-carrier",
+        "counter": "jamming, short-range air defence, strikes on the launch vehicles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:BSP-U_and_Gladius_unmanned_systems_-_MSPO_2026,_Poland,_Kielce.jpg",
+          "license": "CC BY 4.0",
+          "what": "BSP-U and FT-5 drones of the Gladius system, MSPO 2026",
+          "author": "Krzysztof Popławski",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/BSP-U_and_Gladius_unmanned_systems_-_MSPO_2026%2C_Poland%2C_Kielce.jpg/960px-BSP-U_and_Gladius_unmanned_systems_-_MSPO_2026%2C_Poland%2C_Kielce.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://euro-sd.com/2026/06/news/land/51027/gladius-flyeye-and-warmate/",
+          "title": "European Security & Defence: Poland's largest-ever contract for unmanned systems (Gladius, FlyEye, Warmate)",
+          "date": "2026-06"
+        },
+        {
+          "url": "https://www.shephardmedia.com/news/landwarfareintl/poland-receives-first-gladius-uas-battery/",
+          "title": "Shephard: Poland receives first Gladius UAS battery",
+          "date": "2023-12-22"
+        },
+        {
+          "url": "https://www.armyrecognition.com/archives/archives-defense-exhibitions/2026-archives-news-defense-exhibitions/mspo-2026-news/poland-wb-group-unveils-gladius-2-jet-powered-strike-drone-for-250-km-deep-strikes-in-gps-denied-warfare",
+          "title": "Army Recognition: WB Group unveils Gladius 2 jet-powered strike drone",
+          "date": "2026-09"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-miecznik-frigate",
+      "name": "Wicher-class (Miecznik) frigate",
+      "also": [
+        "Miecznik",
+        "ORP Wicher",
+        "ORP Burza",
+        "ORP Huragan",
+        "Arrowhead 140PL"
+      ],
+      "maker": "PGZ Stocznia Wojenna (Gdynia) with Babcock (Arrowhead 140 design), Thales UK and MBDA UK",
+      "class": "warship",
+      "domain": "sea",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2021-07",
+          "what": "Contract for three frigates"
+        },
+        {
+          "date": "2023-08",
+          "what": "First steel cut in Gdynia"
+        },
+        {
+          "date": "2024-01",
+          "what": "Keel laid for the first ship, Wicher"
+        },
+        {
+          "date": "2026-08-12",
+          "what": "Wicher christened in Gdynia"
+        },
+        {
+          "date": "2026-08-13",
+          "what": "Wicher launched; fitting out to follow"
+        },
+        {
+          "date": "2027-09",
+          "what": "Launch of the second ship, Burza, planned"
+        },
+        {
+          "date": "2029",
+          "what": "Sea trials and delivery of Wicher planned; programme to finish in 2031"
+        }
+      ],
+      "what": "Three large multi-role frigates (about 7,000 t) being built in Gdynia to the British Arrowhead 140 design, with vertical launch cells for CAMM-family air-defence missiles, anti-ship missiles, a 76 mm gun and a helicopter. The first, Wicher, was launched on 13 August 2026 and is due in service in 2029.",
+      "size": {
+        "length_m": 138.7,
+        "width_or_span_m": 19.7,
+        "height_m": null,
+        "note": "approx; about 7,000 t full load"
+      },
+      "look": "Long grey frigate with a clean slab-sided superstructure, a single enclosed mast topped by a rotating radar, a 76 mm gun and a block of vertical missile cells on the foredeck, an angled funnel amidships and a large helicopter deck and hangar aft.",
+      "game": {
+        "role": "air-defence frigate and fleet flagship",
+        "archetype": "warship",
+        "counter": "submarines, massed anti-ship missiles, sea mines"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2026.08.11_ORP_Wicher_Gdynia_07.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "ORP Wicher at the shipyard the day before its christening, August 2026",
+          "author": "Zala",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2026.08.11_ORP_Wicher_Gdynia_07.jpg/960px-2026.08.11_ORP_Wicher_Gdynia_07.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2026.08.11_ORP_Wicher_Gdynia_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "ORP Wicher at the shipyard, August 2026",
+          "author": "Zala",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/2026.08.11_ORP_Wicher_Gdynia_01.jpg/960px-2026.08.11_ORP_Wicher_Gdynia_01.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.navalnews.com/features/2026/08/poland-launches-miecznik-frigate-wicher/",
+          "title": "Naval News: Poland launches Wicher, the first Miecznik frigate",
+          "date": "2026-08"
+        },
+        {
+          "url": "https://notesfrompoland.com/2026/08/12/poland-unveils-first-warship-under-major-naval-modernisation-programme/",
+          "title": "Notes from Poland: Poland unveils first warship under major naval modernisation programme",
+          "date": "2026-08-12"
+        },
+        {
+          "url": "https://breakingdefense.com/2026/08/polish-navy-floats-first-frigate-under-major-modernization-program/",
+          "title": "Breaking Defense: Polish Navy floats first frigate under major modernization program",
+          "date": "2026-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-orka-a26-submarine",
+      "name": "Orka programme (Saab A26 submarine)",
+      "also": [
+        "Orka",
+        "A26 Blekinge class",
+        "HMS Södermanland (interim boat)"
+      ],
+      "maker": "Saab Kockums (Sweden)",
+      "class": "submarine",
+      "domain": "undersea",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2025-11",
+          "what": "Poland selects Sweden's Saab A26 offer after a decade-long competition"
+        },
+        {
+          "date": "2026-06-29",
+          "what": "Contract for three A26 submarines (SEK 47 bn, about USD 4.8 bn) and lease of the older HMS Södermanland"
+        },
+        {
+          "date": "2027",
+          "what": "Leased HMS Södermanland due to transfer to the Polish Navy"
+        },
+        {
+          "date": "2031",
+          "what": "First A26 delivery planned"
+        },
+        {
+          "date": "2038",
+          "what": "Final deliveries planned"
+        }
+      ],
+      "what": "Poland's long-delayed new submarine programme: three Swedish A26 diesel-electric boats with air-independent propulsion and a wide bow hatch for divers and underwater drones, contracted on 29 June 2026. The first is planned for 2031 (Sweden's own A26s are running late); the older Swedish HMS Södermanland is leased as a gap-filler from 2027. None of the new boats exists yet.",
+      "size": {
+        "length_m": 66.1,
+        "width_or_span_m": 6.75,
+        "height_m": null,
+        "note": "Swedish Blekinge-class figures; the Polish version is not published"
+      },
+      "look": "Smooth dark cigar-shaped hull with a rounded bow, a tall streamlined sail set forward of the middle, X-shaped tail fins and a single propeller; black.",
+      "game": {
+        "role": "quiet attack submarine for the shallow Baltic",
+        "archetype": "submarine",
+        "counter": "anti-submarine helicopters and frigates, sea mines, maritime patrol aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HMS_Södermanland_in_Västra_hamnen_in_Malmö_in_2017.jpg",
+          "license": "CC BY-SA 2.0",
+          "what": "HMS Södermanland, the interim boat to be leased to Poland (no free A26 image found)",
+          "author": "Fredrik Lundhag from Malmö, Sweden",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/HMS_S%C3%B6dermanland_in_V%C3%A4stra_hamnen_in_Malm%C3%B6_in_2017.jpg/960px-HMS_S%C3%B6dermanland_in_V%C3%A4stra_hamnen_in_Malm%C3%B6_in_2017.jpg",
+          "w": 640,
+          "h": 959,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HMS_Södermanland_2010_(cropped).JPG",
+          "license": "Public domain",
+          "what": "HMS Södermanland on the surface, Stockholm, 2010",
+          "author": "Poxnar",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/HMS_S%C3%B6dermanland_2010_%28cropped%29.JPG/960px-HMS_S%C3%B6dermanland_2010_%28cropped%29.JPG",
+          "w": 640,
+          "h": 275,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2026/06/poland-signs-4-8-billion-contract-for-saab-made-a26-submarines/",
+          "title": "Breaking Defense: Poland signs $4.8 billion contract for Saab-made A26 submarines",
+          "date": "2026-06-29"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/industry/poland-and-sweden-sign-agreement-for-saab-a26-submarines-announce-baltic-sea-pact",
+          "title": "Janes: Poland and Sweden sign agreement for Saab A26 submarines",
+          "date": "2026-06"
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2026/07/poland-a26-submarine-deal-weapons-interim-boat-schedule/",
+          "title": "Naval News: Poland's A26 submarine deal, weapons package, interim boat and delivery schedule",
+          "date": "2026-07"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-nsm-coastal-battery",
+      "name": "Naval Strike Missile coastal battery",
+      "also": [
+        "NSM",
+        "Morska Jednostka Rakietowa",
+        "Naval Missile Unit",
+        "NSM Coastal Defence System"
+      ],
+      "maker": "Kongsberg (Norway) with Polish Jelcz trucks, PIT-Radwar radars and WB Group communications",
+      "class": "cruise-missile",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2008-12",
+          "what": "First coastal missile squadron ordered"
+        },
+        {
+          "date": "2013",
+          "what": "First squadron operational"
+        },
+        {
+          "date": "2014-12",
+          "what": "Second squadron ordered; the two form the Naval Missile Unit at Siemirowice"
+        },
+        {
+          "date": "2023-09-05",
+          "what": "Contract (about PLN 8 bn) for two more squadrons and several hundred missiles, deliveries 2026-2032"
+        },
+        {
+          "date": "2024-08",
+          "what": "Polish launchers deploy to Iceland for exercise Northern Viking 24"
+        },
+        {
+          "date": "2025",
+          "what": "Plan announced to expand the unit into a Naval Missile Brigade"
+        },
+        {
+          "date": "2026-07",
+          "what": "Chief of the General Staff confirms the unit's readiness"
+        }
+      ],
+      "what": "Truck-mounted Norwegian anti-ship cruise missiles guarding the Baltic coast: each Jelcz launcher carries four sea-skimming missiles with a range of more than 180 km. Two squadrons serve at Siemirowice; two more were ordered in 2023 for delivery in 2026-2032, with no handover publicly confirmed as of December 2026.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "launcher truck not published; the missile is about 4 m long"
+      },
+      "look": "Three-axle Jelcz truck with an armoured cab and four long box canisters in two rows on the bed that tilt up to fire; the convoy includes a radar truck with a folding mast and command cabins; green, often under camouflage nets.",
+      "game": {
+        "role": "coastal anti-ship missile launcher",
+        "archetype": "cruise-missile",
+        "counter": "air strikes, loitering munitions, special-forces raids; ship missile defences"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:PNY_NSM_launcher_on_JELCZ_chassis_at_Radom-2023.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Polish Navy NSM launcher on Jelcz chassis, Radom 2023",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/PNY_NSM_launcher_on_JELCZ_chassis_at_Radom-2023.jpg/960px-PNY_NSM_launcher_on_JELCZ_chassis_at_Radom-2023.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Jelcz_P662D43_NSM.JPG",
+          "license": "CC BY-SA 4.0",
+          "what": "NSM launcher truck",
+          "author": "Michał Derela",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Jelcz_P662D43_NSM.JPG/960px-Jelcz_P662D43_NSM.JPG",
+          "w": 640,
+          "h": 354,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Northern_Viking_2024_(8618545).jpg",
+          "license": "Public domain",
+          "what": "Polish crew reloading an NSM launcher, Iceland, 2024",
+          "author": "U.S. Navy photo by Petty Officer 2nd Class Almagissel Schuring",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Northern_Viking_2024_%288618545%29.jpg/960px-Northern_Viking_2024_%288618545%29.jpg",
+          "w": 640,
+          "h": 457,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensenews.com/global/europe/2023/09/05/poland-buys-hundreds-of-naval-strike-missiles-in-2-billion-deal/",
+          "title": "Defense News: Poland buys hundreds of Naval Strike Missiles in $2 billion deal",
+          "date": "2023-09-05"
+        },
+        {
+          "url": "https://defence24.pl/sily-zbrojne/szef-sztabu-generalnego-potwierdzil-gotowosc-morskiej-jednostki-rakietowej",
+          "title": "Defence24 (PL): Chief of the General Staff confirms readiness of the Naval Missile Unit",
+          "date": "2026-07"
+        },
+        {
+          "url": "https://armyrecognition.com/news/navy-news/2025/flash-news-poland-to-establish-new-naval-missile-brigade-for-enhanced-baltic-sea-defense",
+          "title": "Army Recognition: Poland to establish new Naval Missile Brigade",
+          "date": "2025"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-east-shield",
+      "name": "East Shield (Tarcza Wschód)",
+      "also": [
+        "Tarcza Wschód",
+        "Eastern Shield"
+      ],
+      "maker": "state (Polish Armed Forces engineers with civilian contractors)",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-05",
+          "what": "Programme announced: about PLN 10 bn for 2024-2028 along the borders with Russia's Kaliningrad region and Belarus"
+        },
+        {
+          "date": "2024-11",
+          "what": "First sections built"
+        },
+        {
+          "date": "2026-01-30",
+          "what": "SAN counter-drone contract signed as the shield's anti-drone layer"
+        },
+        {
+          "date": "2026-02-20",
+          "what": "Poland's withdrawal from the Ottawa anti-personnel mine convention takes effect; the prime minister says the border could be mined within 48 hours if threatened"
+        },
+        {
+          "date": "2026-08-11",
+          "what": "General Staff: about 100 km secured and 16 storage sites set up; more than 200 km expected by the end of 2026"
+        }
+      ],
+      "what": "A national programme (2024-2028) to fortify about 700 km of border with Russia's Kaliningrad region and Belarus: anti-tank obstacles and ditches, shelters, depots stocked with concrete barriers and wire, and surveillance and anti-drone sensors, using forests and wetlands as natural barriers. About 100 km was reported secured by August 2026. It is a belt of obstacles to slow and channel an attacker, not a continuous wall.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not a vehicle: an obstacle belt along about 700 km of border"
+      },
+      "look": "Rows of concrete 'hedgehog' blocks and dragon's teeth, a wide anti-tank ditch with an earth bank, coils of razor wire, low concrete shelters and sensor masts with cameras, laid along forest edges and fields.",
+      "game": {
+        "role": "buildable fortification line: obstacles that slow and reveal attackers, with an optional minefield",
+        "archetype": "other",
+        "counter": "engineer vehicles, artillery, going around through gaps, air power"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Jedna_z_baz_na_granicy_polsko_-_białoruskiej_składowania_elementów_do_budowy_Tarczy_Wschód.jpg",
+          "license": "CC0",
+          "what": "storage site for East Shield obstacle elements on the Polish-Belarusian border",
+          "author": "Zmechowiec 75",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Jedna_z_baz_na_granicy_polsko_-_bia%C5%82oruskiej_sk%C5%82adowania_element%C3%B3w_do_budowy_Tarczy_Wsch%C3%B3d.jpg/960px-Jedna_z_baz_na_granicy_polsko_-_bia%C5%82oruskiej_sk%C5%82adowania_element%C3%B3w_do_budowy_Tarczy_Wsch%C3%B3d.jpg",
+          "w": 640,
+          "h": 395,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://polskieradio.pl/395/7784/Artykul/3718348,poland-presses-ahead-with-efforts-to-fortify-eastern-border",
+          "title": "Polskie Radio: Poland presses ahead with efforts to fortify eastern border",
+          "date": "2026-08-11"
+        },
+        {
+          "url": "https://www.fpri.org/article/2026/07/east-shield-polands-role-in-defending-natos-eastern-border/",
+          "title": "FPRI: East Shield, Poland's role in defending NATO's eastern border",
+          "date": "2026-07"
+        },
+        {
+          "url": "https://www.euronews.com/2026/02/20/poland-prepares-to-mine-russian-border-after-exit-from-ottawa-treaty",
+          "title": "Euronews: Poland prepares to mine Russian border after exit from Ottawa treaty",
+          "date": "2026-02-20"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "poland-wot-territorial-defence",
+      "name": "Territorial Defence Force (WOT) light infantry",
+      "also": [
+        "Wojska Obrony Terytorialnej",
+        "WOT",
+        "Terytorialsi"
+      ],
+      "maker": "state",
+      "class": "soldier",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017-01",
+          "what": "Formed as the fifth branch of the Polish Armed Forces"
+        },
+        {
+          "date": "2021-11",
+          "what": "Brigades support the response to the border crisis with Belarus"
+        },
+        {
+          "date": "2026-06",
+          "what": "About 40,000 territorial soldiers, within roughly 220,000 active personnel"
+        },
+        {
+          "date": "2026-07",
+          "what": "'Dronowisko 26' drone exercise run by the force"
+        }
+      ],
+      "what": "Poland's part-time volunteer territorial army: about 40,000 soldiers in regional light-infantry brigades who train at weekends, defend their home areas, support the border and help in floods and other emergencies. Typical kit is the Polish Grot rifle, Javelin anti-tank missiles, Piorun launchers, FlyEye scout drones and Warmate loitering munitions.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "person"
+      },
+      "look": "Soldier in Polish woodland camouflage with an olive-brown beret or helmet, a plate carrier and a modern Grot rifle with a polymer body; small teams carry a missile tube or a hand-launched drone.",
+      "game": {
+        "role": "cheap local-defence rifle infantry that can spot with small drones",
+        "archetype": "line-infantry",
+        "counter": "armoured vehicles, artillery, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Illinois_Army_National_Guard_trains_with_Polish_Territorial_Defence_Force_(9126183).jpg",
+          "license": "Public domain",
+          "what": "territorial soldier firing a Grot rifle, Toruń, June 2025",
+          "author": "U.S. Army National Guard photo by Staff Sgt. Amber Peck",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Illinois_Army_National_Guard_trains_with_Polish_Territorial_Defence_Force_%289126183%29.jpg/960px-Illinois_Army_National_Guard_trains_with_Polish_Territorial_Defence_Force_%289126183%29.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Dark_Rifles_train_Polish_Territorial_Defence_Force_Brigade_soldiers_in_urban_defense_(6950471).jpg",
+          "license": "Public domain",
+          "what": "territorial soldiers in urban training, Sejny, November 2021",
+          "author": "U.S. Army photo by Spc. Jameson Harris",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Dark_Rifles_train_Polish_Territorial_Defence_Force_Brigade_soldiers_in_urban_defense_%286950471%29.jpg/960px-Dark_Rifles_train_Polish_Territorial_Defence_Force_Brigade_soldiers_in_urban_defense_%286950471%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Pierwsze_strzelanie_WOT_z_systemu_JAVELIN.jpg",
+          "license": "CC BY 3.0 pl",
+          "what": "territorial soldiers' first Javelin firing",
+          "author": "Ministerstwo Obrony Narodowej",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Pierwsze_strzelanie_WOT_z_systemu_JAVELIN.jpg/960px-Pierwsze_strzelanie_WOT_z_systemu_JAVELIN.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/08/17/poland-military-220000-active-personnel/",
+          "title": "The Defense Post: Polish military tops 220,000 active personnel",
+          "date": "2026-08-17"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Territorial_Defence_Force_(Poland)",
+          "title": "Wikipedia: Territorial Defence Force (Poland) (accessed)",
+          "date": "2026-12-08"
+        },
+        {
+          "url": "https://defence24.pl/sily-zbrojne/zbudowac-dronowa-mase-krytyczna-dronowisko-26-pokazalo-jak-zmienia-sie-wojsko-polskie",
+          "title": "Defence24 (PL): Dronowisko 26 showed how the Polish military is changing",
+          "date": "2026-07"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    }
+  ]
+}

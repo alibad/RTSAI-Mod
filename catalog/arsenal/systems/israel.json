@@ -1,0 +1,1848 @@
+{
+  "country": "Israel",
+  "countryId": "israel",
+  "factions": [
+    "israel"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "Continuous war since October 2023 (Gaza, the Lebanon front, Yemen, and direct exchanges with Iran in April and October 2024, June 2025 and February-April 2026) turned the layered air defence (Iron Dome, David's Sling, Arrow 2/3) into a high-volume, everyday system; Arrow 4 passed its first flight test (disclosed 2 Dec 2026).",
+    "Directed energy moved from trials to service: lower-power lasers reportedly downed drones in 2024 (revealed May 2025) and the first Iron Beam laser ('Or Eitan') was handed to the IDF on 28 Dec 2025.",
+    "Ground forces pushed small drones down to company level (Spike Firefly first used July 2023; 5,000 XTEND FPV attack drones ordered Aug 2025) and fielded robotic engineer vehicles (remote-controlled D9 'Panda', reported in Gaza 2024-2025).",
+    "Armour and artillery production accelerated: an Aug 2025 plan (about $1.5bn) adds Merkava Barak tanks, Namer and Eitan carriers; the automated wheeled Roem howitzer began replacing the M109 (fielded Dec 2025, first combat use April 2026).",
+    "Air force recapitalisation: 25 more F-35I ordered (June 2024, fleet to 75), 25 F-15IA (Boeing contract Dec 2025, deliveries from 2031), 12 AH-64E signed (Oct 2026), a new Heron Mk II drone squadron (2026); long-range strikes on Iran in Oct 2024, June 2025 and from 28 Feb 2026.",
+    "Navy: Sa'ar 6 corvettes scored the first combat interceptions with naval Iron Dome (C-Dome, April 2024) and Barak Magen (June 2025); five larger Reshef-class corvettes ordered Dec 2024 (steel cut Feb 2025); the last Dolphin submarine (INS Drakon) was delivered Sept 2026 while the new Dakar class is being built."
+  ],
+  "systems": [
+    {
+      "id": "israel-infantry",
+      "name": "IDF infantry squad",
+      "also": [
+        "Golani / Givati / Nahal / Paratroopers infantry",
+        "Tavor X95 rifleman"
+      ],
+      "maker": "state (IDF); rifles by IWI",
+      "class": "soldier",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-10",
+          "what": "Large-scale ground operations in Gaza begin; infantry brigades fight alongside tanks, engineers and drones"
+        },
+        {
+          "date": "2025-08-21",
+          "what": "Defence Ministry picks XTEND to supply 5,000 FPV attack drones to ground forces, expected at company level"
+        }
+      ],
+      "what": "Infantry armed mainly with the compact Tavor X95 and M4 rifles, Negev light machine guns and shoulder-fired rockets, increasingly paired with small drones carried by the squad.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": 1.8,
+        "note": "human scale"
+      },
+      "look": "Olive-green uniform, olive helmet with cover, bulky plate carrier with pouches, short bullpup rifle (X95) held close; often knee pads and a rolled-up mat; squads move in single file.",
+      "game": {
+        "role": "cheap line infantry that clears buildings and holds ground",
+        "archetype": "line-infantry",
+        "counter": "machine guns, artillery, FPV drones, armoured vehicles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Israeli_soldier_operating_in_the_west_bank_2023.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "IDF soldier in field kit, 2023",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Israeli_soldier_operating_in_the_west_bank_2023.jpg/960px-Israeli_soldier_operating_in_the_west_bank_2023.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IDF-Guns--M4A1--X95--Negev--M24.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "IDF infantry weapons laid out: M4A1, X95, Negev, M24",
+          "author": "MathKnight",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/IDF-Guns--M4A1--X95--Negev--M24.jpg",
+          "w": 640,
+          "h": 927,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IWI_Tavor",
+          "title": "IWI Tavor (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-1001519447",
+          "title": "Xtend to supply Israeli army with 5,000 assault drones (Globes)",
+          "date": "2025-08-21"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-spike-firefly",
+      "name": "Spike Firefly",
+      "also": [
+        "FireFly",
+        "Maoz (reported IDF name)"
+      ],
+      "maker": "Rafael Advanced Defense Systems",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-07",
+          "what": "First reported operational use, in a West Bank operation"
+        },
+        {
+          "date": "2023-09",
+          "what": "Infantry units seen training with it as a company-level weapon"
+        },
+        {
+          "date": "2024-02",
+          "what": "Rafael reports increased export interest after combat use in Gaza"
+        }
+      ],
+      "what": "Backpack-portable hovering munition for infantry: the soldier flies it over walls or round corners to look, then dives it onto a target at close range. It can abort and return if not used.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "a few kilograms, carried in a backpack; exact public dimensions not confirmed"
+      },
+      "look": "Very small: a compact tube-like body with stacked (coaxial) rotors on top, roughly thermos-sized; shown at game scale as a soldier kneeling with a tablet and a tiny hovering drone.",
+      "game": {
+        "role": "infantry specialist who launches a short-range hovering kamikaze drone at entrenched infantry or light vehicles",
+        "archetype": "drone-operator",
+        "counter": "anti-drone jammers, shotguns/AA guns, snipers on the operator"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Rafael_Advanced_Defense_Systems",
+          "license": "unverified",
+          "what": "no free Firefly photo found on Commons; manufacturer category"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2023/07/after-use-in-combat-rafael-looks-to-future-for-spike-firefly-loitering-munition/",
+          "title": "After use in combat, Rafael looks to future for Spike Firefly loitering munition (Breaking Defense)",
+          "date": "2023-07"
+        },
+        {
+          "url": "https://breakingdefense.com/2023/09/in-the-desert-with-the-israeli-soldiers-training-on-new-firefly-loitering-munition/",
+          "title": "In the desert with the Israeli soldiers training on new Firefly loitering munition (Breaking Defense)",
+          "date": "2023-09"
+        },
+        {
+          "url": "https://www.shephardmedia.com/news/uv-online/singapore-airshow-2024-interest-in-rafaels-spike-firefly-increases-after-combat-use-in-gaza",
+          "title": "Singapore Airshow 2024: interest in Rafael's Spike FireFly increased after combat use (Shephard)",
+          "date": "2024-02"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-xtend-fpv",
+      "name": "XTEND FPV attack drones (IDF ground forces)",
+      "also": [
+        "XTEND 10-inch FPV",
+        "assault drones"
+      ],
+      "maker": "XTEND",
+      "class": "fpv",
+      "domain": "air",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2025-08-21",
+          "what": "Defence Ministry announces XTEND won a tender for 5,000 FPV drones for IDF ground forces"
+        }
+      ],
+      "what": "Single-use first-person-view quadcopters with a 10-inch frame and up to about 2.5 kg payload, ordered in thousands for combat battalions; delivery and fielding pace not publicly detailed.",
+      "size": {
+        "length_m": 0.4,
+        "width_or_span_m": 0.4,
+        "height_m": null,
+        "note": "approx for a 10-inch-propeller quadcopter"
+      },
+      "look": "Small black X-shaped quadcopter with four propellers and a payload strapped underneath; operator wears goggles and holds a hand controller.",
+      "game": {
+        "role": "cheap short-range kamikaze quadcopters launched in groups by infantry",
+        "archetype": "fpv-swarm",
+        "counter": "jammers (EW), shotguns and AA guns, lasers, APS on vehicles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Israel_Defense_Forces",
+          "license": "unverified",
+          "what": "no free photo of the IDF XTEND FPV found; IDF category"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.globes.co.il/en/article-1001519447",
+          "title": "Xtend to supply Israeli army with 5,000 assault drones (Globes)",
+          "date": "2025-08-21"
+        },
+        {
+          "url": "https://www.armyrecognition.com/archives/archives-land-defense/defense-news-army-2025/breaking-news-israel-to-equip-idf-ground-units-with-thousands-of-fpv-drones-in-new-multimillion-contract",
+          "title": "Israel to equip IDF ground units with thousands of FPV drones (Army Recognition)",
+          "date": "2025-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "israel-merkava-barak",
+      "name": "Merkava Barak",
+      "also": [
+        "Merkava Mk 4 Barak",
+        "Merkava Mk 5",
+        "Merkava 5th generation"
+      ],
+      "maker": "IDF Merkava Tank Administration (MANTAK) with Israeli industry",
+      "class": "mbt",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-09",
+          "what": "First Barak tanks delivered to the 52nd Armored Battalion"
+        },
+        {
+          "date": "2023-10",
+          "what": "Used in ground fighting in Gaza within weeks of delivery"
+        },
+        {
+          "date": "2025-08-20",
+          "what": "Procurement committee approves a plan (about $1.5bn) to accelerate production of Barak tanks, Namer and Eitan"
+        }
+      ],
+      "what": "Newest version of Israel's Merkava tank with a 120 mm gun, Trophy active protection, a helmet-display sensor suite and AI-assisted target finding; the engine is in front for crew protection and there is a rear door.",
+      "size": {
+        "length_m": 9.04,
+        "width_or_span_m": 3.72,
+        "height_m": 2.66,
+        "note": "Merkava Mk 4 baseline figures, gun forward"
+      },
+      "look": "Long, low hull with the engine at the FRONT and a big rear hatch; a flat wedge-shaped turret set well back with a long 120 mm gun; chain-and-ball curtain hanging under the turret rear; Trophy radar panels and launchers on turret sides; sand-grey ('Sinai grey') paint.",
+      "game": {
+        "role": "heavily protected main tank; can carry a few infantry or casualties in the rear",
+        "archetype": "mbt",
+        "counter": "top-attack missiles, loitering munitions, artillery, mines"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Merkava-Mk-4-Barak-0001.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Merkava Mk 4 Barak tank (IDF photo)",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Merkava-Mk-4-Barak-0001.jpg/960px-Merkava-Mk-4-Barak-0001.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Merkava-Mk-4-Barak-0018.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Merkava Mk 4 Barak during the 2023-2024 war",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Merkava-Mk-4-Barak-0018.jpg/960px-Merkava-Mk-4-Barak-0018.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.algemeiner.com/2023/09/19/israel-unveils-its-latest-high-tech-merkava-mk-5-the-barak-lightning-tank/",
+          "title": "Israel unveils its latest high-tech Merkava Mk 5: the 'Barak' (Algemeiner)",
+          "date": "2023-09-19"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-israels-5g-merkava-tank-proves-itself-in-gaza-1001464723",
+          "title": "Israel's 5G Merkava tank proves itself in Gaza (Globes)",
+          "date": "2023-11"
+        },
+        {
+          "url": "https://www.globalsecurity.org/wmd/library/news/israel/2025/08/israel-250820-israel-mod01.htm",
+          "title": "Israel Defense Procurement Committee approves ~$1.5B plan to expand tank and APC production",
+          "date": "2025-08-20"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-trophy",
+      "name": "Trophy active protection system",
+      "also": [
+        "Windbreaker",
+        "Me'il Ruach"
+      ],
+      "maker": "Rafael Advanced Defense Systems (radar by IAI Elta)",
+      "class": "aps",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-10",
+          "what": "Used at large scale on Merkava tanks and Namer carriers in Gaza ground fighting"
+        },
+        {
+          "date": "2025-01-30",
+          "what": "Rafael says upgraded Trophy can also intercept low-flying drones and helicopters with mostly software changes"
+        }
+      ],
+      "what": "Vehicle-mounted system that detects incoming anti-tank rockets and missiles with small radars and destroys them close to the vehicle with a shotgun-like charge. Fitted to Merkava, Namer and Eitan (and exported, e.g. US Abrams).",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "add-on kit; four radar panels plus two launchers"
+      },
+      "look": "Flat rectangular radar panels at the four corners of the turret or hull roof, plus two small boxy launchers on rotating mounts on each side.",
+      "game": {
+        "role": "add-on that shoots down incoming anti-tank missiles and rockets near the vehicle",
+        "archetype": "aps",
+        "counter": "several missiles at once, tandem or top-attack weapons, artillery and tank shells"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Trophy-APS--Merkava-4M-pic01-Zachi-Evenor_(cropped).jpg",
+          "license": "CC BY 2.0",
+          "what": "close-up of Trophy on a Merkava Mk 4M turret",
+          "author": "Zachi Evenor",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Trophy-APS--Merkava-4M-pic01-Zachi-Evenor_%28cropped%29.jpg",
+          "w": 640,
+          "h": 616,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Windbreaker_--_Our-IDF-2018-IZE-173_(29928144837).jpg",
+          "license": "CC BY 2.0",
+          "what": "Trophy (Windbreaker) on display",
+          "author": "Zachi Evenor from Israel",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Windbreaker_--_Our-IDF-2018-IZE-173_%2829928144837%29.jpg/960px-Windbreaker_--_Our-IDF-2018-IZE-173_%2829928144837%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.globes.co.il/en/article-1001500890",
+          "title": "Rafael adapts Trophy tank protection system for aerial threats (Globes)",
+          "date": "2025-01-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Trophy_(countermeasure)",
+          "title": "Trophy (countermeasure) (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-namer",
+      "name": "Namer",
+      "also": [
+        "Leopard (Hebrew)",
+        "Namer heavy APC"
+      ],
+      "maker": "IDF MANTAK; hulls also built by General Dynamics Land Systems (Lima, Ohio)",
+      "class": "apc",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-10",
+          "what": "Used widely in Gaza ground fighting"
+        },
+        {
+          "date": "2025-08-20",
+          "what": "More Namers included in the accelerated armour production plan"
+        }
+      ],
+      "what": "Heavy armoured personnel carrier built on a Merkava tank hull without a turret, carrying a squad behind tank-level armour; a version with an unmanned 30 mm turret has been shown.",
+      "size": {
+        "length_m": 7.45,
+        "width_or_span_m": 3.75,
+        "height_m": null,
+        "note": "approx public figures"
+      },
+      "look": "Merkava tank body with no turret: long, flat-topped heavy box, engine at the front, large rear ramp; a small remote machine-gun station on the roof; often Trophy panels; dark olive-grey.",
+      "game": {
+        "role": "heavy troop carrier that survives where light APCs die",
+        "archetype": "apc",
+        "counter": "tanks, anti-tank missile teams, mines"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IDF-Namer002.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "IDF Namer APC",
+          "author": "MathKnight and Zachi Evenor",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/IDF-Namer002.jpg/960px-IDF-Namer002.jpg",
+          "w": 640,
+          "h": 549,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IDF-Namer003.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "IDF Namer APC, second view",
+          "author": "MathKnight and Zachi Evenor צחי אבנור",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/IDF-Namer003.jpg/960px-IDF-Namer003.jpg",
+          "w": 640,
+          "h": 469,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.globalsecurity.org/wmd/library/news/israel/2025/08/israel-250820-israel-mod01.htm",
+          "title": "Israel Defense Procurement Committee approves ~$1.5B plan to expand tank and APC production",
+          "date": "2025-08-20"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Namer",
+          "title": "Namer (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-eitan",
+      "name": "Eitan",
+      "also": [
+        "Eitan AFV",
+        "Eitan 8x8"
+      ],
+      "maker": "IDF MANTAK with Israeli industry",
+      "class": "apc",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-05",
+          "what": "First serial vehicles delivered to the Nahal infantry brigade"
+        },
+        {
+          "date": "2025-08-20",
+          "what": "Production plan adds more Eitans, including a version with a turreted 30 mm cannon"
+        }
+      ],
+      "what": "Israel's first wheeled 8x8 armoured personnel carrier, faster and cheaper than the tracked Namer, carrying about 12 people; reported to have entered combat in Gaza soon after delivery.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "8x8, roughly 30-35 tonnes; precise public dimensions not confirmed"
+      },
+      "look": "Big boxy 8-wheeled armoured carrier with a sloped nose, high flat sides with add-on armour panels, small remote weapon station on the roof (30 mm turret on the newer version), Trophy panels on some; sand-grey.",
+      "game": {
+        "role": "fast wheeled troop carrier",
+        "archetype": "apc",
+        "counter": "anti-tank missiles, tanks, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Eitan_APC_2026.jpg",
+          "license": "CC0",
+          "what": "Eitan APC, 2026",
+          "author": "MoserB",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Eitan_APC_2026.jpg/960px-Eitan_APC_2026.jpg",
+          "w": 640,
+          "h": 447,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Eitan_apc_side_view.webp",
+          "license": "CC BY-SA 3.0",
+          "what": "Eitan side view",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Eitan_apc_side_view.webp/960px-Eitan_apc_side_view.webp",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2023/05/first-eitan-wheeled-apcs-delivered-to-israels-idf",
+          "title": "First Eitan wheeled APCs delivered to Israel's IDF (Breaking Defense)",
+          "date": "2023-05"
+        },
+        {
+          "url": "https://www.globalsecurity.org/wmd/library/news/israel/2025/08/israel-250820-israel-mod01.htm",
+          "title": "Israel Defense Procurement Committee approves ~$1.5B plan to expand tank and APC production",
+          "date": "2025-08-20"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-d9",
+      "name": "Caterpillar D9 armoured bulldozer and 'Panda' remote-controlled D9",
+      "also": [
+        "Doobi (Teddy bear)",
+        "D9R",
+        "RobDozer (IAI)",
+        "Panda (IDF)"
+      ],
+      "maker": "Caterpillar (US) base vehicle; armour kit Israeli; robotic kit by IAI Elta",
+      "class": "other",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-10",
+          "what": "Armoured D9s used extensively in Gaza ground operations"
+        },
+        {
+          "date": "2025-04",
+          "what": "Reports describe limited combat deployment of the remotely operated D9 ('Panda'/RobDozer) in Gaza; IAI says it has flown fully robotic missions"
+        }
+      ],
+      "what": "Very large armoured bulldozer used by combat engineers to clear obstacles, rubble, roads and suspected explosive devices; the 'Panda' version is driven remotely with no crew aboard.",
+      "size": {
+        "length_m": 8.1,
+        "width_or_span_m": 4.6,
+        "height_m": 4.0,
+        "note": "approx for armoured D9R including blade"
+      },
+      "look": "Huge tracked bulldozer: wide curved blade at the front, ripper claw at the rear, boxy armoured cab with small thick windows and slat armour; sand or olive. The Panda looks the same but with extra antennas and cameras.",
+      "game": {
+        "role": "armoured engineer that clears obstacles, mines and structures; robotic version needs no crew",
+        "archetype": "other",
+        "counter": "anti-tank missiles, large mines, artillery"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IDF-D9-Zachi-Evenor-001.jpg",
+          "license": "CC BY 2.0",
+          "what": "IDF armoured D9R bulldozer",
+          "author": "Zachi Evenor, Israel",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/IDF-D9-Zachi-Evenor-001.jpg/960px-IDF-D9-Zachi-Evenor-001.jpg",
+          "w": 640,
+          "h": 535,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IDF_Caterpillar_D9_'Panda',_June_2022_I1.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "D9 'Panda' remote-controlled armoured bulldozer",
+          "author": "Source: IDF Spokesperson Unit Derivative: User:MathKnight",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/15/IDF_Caterpillar_D9_%27Panda%27%2C_June_2022_I1.jpg",
+          "w": 640,
+          "h": 456,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.al-monitor.com/originals/2025/04/israels-unmanned-bulldozers-breaking-ground-gaza-war",
+          "title": "Israel's unmanned bulldozers breaking ground in Gaza war (Al-Monitor/AFP)",
+          "date": "2025-04"
+        },
+        {
+          "url": "https://thedefensepost.com/2025/04/23/israel-army-robdozer-vehicle/amp/",
+          "title": "Israel army RobDozer vehicle (The Defense Post)",
+          "date": "2025-04-23"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "israel-jaguar-ugv",
+      "name": "Jaguar unmanned ground vehicle",
+      "also": [
+        "Jaguar robot"
+      ],
+      "maker": "Israel Aerospace Industries (Elta) with IDF Ground Forces technology unit",
+      "class": "robot-ground",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021-04",
+          "what": "IDF announces deployment of the semi-autonomous Jaguar on the Gaza border"
+        }
+      ],
+      "what": "A 1.5-tonne six-wheeled semi-autonomous robot for border patrol, able to plan and drive its own route under supervision and carrying a remotely fired 7.62 mm machine gun. Its use since 2023 is not publicly detailed.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "about 1.5 tonnes, six wheels; small car size"
+      },
+      "look": "Low six-wheeled robot buggy with a boxy body, a sensor mast with cameras, and a small machine-gun mount on top; sand/olive.",
+      "game": {
+        "role": "armed patrol robot that guards a line without risking soldiers",
+        "archetype": "ground-robot",
+        "counter": "anti-tank weapons, EW jamming, any armour"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Israel_Aerospace_Industries",
+          "license": "unverified",
+          "what": "no free Jaguar photo found on Commons; manufacturer category"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2021/07/01/israel-machine-gun-robot-gaza-border/amp",
+          "title": "Israel deploys semi-autonomous machine gun robot to Gaza border (The Defense Post)",
+          "date": "2021-07-01"
+        },
+        {
+          "url": "https://www.idf.il/en/minisites/technology-and-innovation/idf-jaguar-robot",
+          "title": "'Jaguar': The IDF's newest, most advanced robot (IDF)",
+          "date": "2021"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-roem",
+      "name": "Roem 155 mm self-propelled howitzer",
+      "also": [
+        "Ro'em",
+        "Sigma 155 (export name)",
+        "SIGMA"
+      ],
+      "maker": "Elbit Systems",
+      "class": "spg",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-06",
+          "what": "IDF says the first Roem entered service and fired its first rounds"
+        },
+        {
+          "date": "2025-12-29",
+          "what": "Formally fielded as the start of the M109 replacement"
+        },
+        {
+          "date": "2026-04",
+          "what": "First combat use, by the 282nd Fire Brigade during operations in Lebanon"
+        }
+      ],
+      "what": "Fully automated 155 mm howitzer on an armoured 8x8 truck, run by a crew of about three; reported 6-8 rounds per minute and ranges up to about 40 km.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "8x8 truck chassis with long 155 mm/52 gun; dimensions not published"
+      },
+      "look": "Large 8-wheeled truck with an armoured crew cab at the front and an automated gun turret on the rear deck; the very long barrel lies forward over the cab when travelling; sand-grey.",
+      "game": {
+        "role": "fast-firing wheeled howitzer that shoots and moves away quickly",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, loitering munitions, drones, aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Roem-0001.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "IDF Roem self-propelled howitzer",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Roem-0001.jpg/960px-Roem-0001.jpg",
+          "w": 640,
+          "h": 852,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Roem-0006.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "IDF Roem, second view",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Roem-0006.jpg/960px-Roem-0006.jpg",
+          "w": 640,
+          "h": 481,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2024/06/10/israel-fully-automatic-howitzer/amp/",
+          "title": "Israel fields fully automatic howitzer (The Defense Post)",
+          "date": "2024-06-10"
+        },
+        {
+          "url": "https://www.defensenews.com/global/mideast-africa/2025/12/29/israel-fields-new-sigma-artillery-cannon-iron-beam-laser-system/",
+          "title": "Israel fields new SIGMA artillery cannon, Iron Beam laser system (Defense News)",
+          "date": "2025-12-29"
+        },
+        {
+          "url": "https://breakingdefense.com/2026/04/israels-new-automatic-roem-howitzer-used-for-first-time-in-combat/",
+          "title": "Israel's new automatic Roem howitzer used for first time in combat (Breaking Defense)",
+          "date": "2026-04"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "israel-puls",
+      "name": "PULS rocket artillery",
+      "also": [
+        "Lahav (IDF)",
+        "Precise and Universal Launching System",
+        "EuroPULS"
+      ],
+      "maker": "Elbit Systems",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-02",
+          "what": "Germany selects PULS (EuroPULS) with KNDS; one of several European buyers"
+        },
+        {
+          "date": "2025-04",
+          "what": "Elbit wins a $130m European order for Accular, EXTRA and Predator Hawk rockets"
+        },
+        {
+          "date": "2026-11",
+          "what": "Elbit wins a further ~$260m PULS contract for a European NATO country"
+        }
+      ],
+      "what": "Truck-mounted launcher with two interchangeable pods that can fire guided rockets of several sizes, from about 35 km (Accular) to about 300 km (Predator Hawk). In IDF service as 'Lahav' on a heavy 8x8 truck (reported from 2020).",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "launcher on a heavy 8x8 truck (HEMTT-type in the IDF)"
+      },
+      "look": "Heavy 8-wheeled truck with a crew cab at the front and a large box launcher holding two rocket pods on the rear deck, which raises and turns to fire; sand in the IDF.",
+      "game": {
+        "role": "long-range precision rocket launcher with selectable rocket sizes",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, aircraft, loitering munitions"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Danish_Elbit_PULS_MLRS.png",
+          "license": "CC BY-SA 4.0",
+          "what": "Danish PULS launcher (export version, different truck)",
+          "author": "NobuttoO",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Danish_Elbit_PULS_MLRS.png",
+          "w": 640,
+          "h": 332,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://euro-sd.com/2025/02/major-news/42458/germany-selects-elbit-puls/",
+          "title": "Germany selects Elbit PULS (ESD)",
+          "date": "2025-02"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-1001506577",
+          "title": "Elbit Systems wins $130m European rocket order (Globes)",
+          "date": "2025-04"
+        },
+        {
+          "url": "https://esut.de/2026/11/meldungen/76769/260-millionen-dollar-puls-nato/",
+          "title": "Fuer 260 Millionen Dollar: Weitere PULS fuer die NATO (ESUT)",
+          "date": "2026-11"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-iron-dome",
+      "name": "Iron Dome",
+      "also": [
+        "Kippat Barzel",
+        "Tamir interceptor",
+        "C-Dome (naval)"
+      ],
+      "maker": "Rafael Advanced Defense Systems (radar IAI Elta, command mPrest)",
+      "class": "c-ram",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-10-07",
+          "what": "Faces the largest rocket barrages in its history; in near-continuous use through the 2023-2025 war"
+        },
+        {
+          "date": "2024-04-14",
+          "what": "Part of the layered defence against Iran's first direct drone and missile attack"
+        },
+        {
+          "date": "2026-03",
+          "what": "In use again during the 2026 war with Iran and fire from Lebanon"
+        }
+      ],
+      "what": "Short-range interceptor battery that shoots down rockets, mortar bombs and drones heading for populated areas, ignoring those that will land in open ground.",
+      "size": {
+        "length_m": 3.0,
+        "width_or_span_m": 0.16,
+        "height_m": null,
+        "note": "Tamir interceptor length and diameter; launcher holds 20 interceptors"
+      },
+      "look": "Truck-towed box launcher with 20 tubes pointing steeply upward, set apart from a flat square radar on its own truck; olive/sand.",
+      "game": {
+        "role": "battery that shoots down rockets, mortars and drones over an area",
+        "archetype": "interceptor",
+        "counter": "saturation with many cheap rockets, strikes on the launcher or radar, ballistic missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:RamatDavid_020517_Iron_Dome_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Iron Dome launcher on display",
+          "author": "Oren Rozen",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/RamatDavid_020517_Iron_Dome_01.jpg/960px-RamatDavid_020517_Iron_Dome_01.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IDF_Iron_Dome_2021.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Iron Dome launcher firing",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/IDF_Iron_Dome_2021.jpg/960px-IDF_Iron_Dome_2021.jpg",
+          "w": 640,
+          "h": 640,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fdd.org/analysis/op-eds/2024/04/14/getting-to-know-the-defense-systems-that-keep-israel-safe-from-iranian-threats/",
+          "title": "Getting to know the defense systems that keep Israel safe from Iranian threats (FDD / Jerusalem Post)",
+          "date": "2024-04-14"
+        },
+        {
+          "url": "https://www.csis.org/analysis/israels-missile-defense-engagements-october-7th",
+          "title": "Israel's missile defense engagements since October 7th (CSIS)",
+          "date": "2024"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Iron_Dome",
+          "title": "Iron Dome (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-davids-sling",
+      "name": "David's Sling",
+      "also": [
+        "Kela David",
+        "Magic Wand",
+        "Stunner interceptor"
+      ],
+      "maker": "Rafael Advanced Defense Systems with RTX (Raytheon)",
+      "class": "sam",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-05",
+          "what": "First operational interception, during fighting with Gaza in May 2023"
+        },
+        {
+          "date": "2023-11-12",
+          "what": "First export: Finland signs for about EUR 317m"
+        },
+        {
+          "date": "2024-04-14",
+          "what": "Used against Iran's drone and missile attack"
+        }
+      ],
+      "what": "Middle layer of Israel's air defence, intercepting heavy rockets, cruise missiles, aircraft and short-range ballistic missiles that are beyond Iron Dome's reach.",
+      "size": {
+        "length_m": 4.6,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "approx length of the Stunner interceptor"
+      },
+      "look": "Large truck-mounted launcher with a box of 12 vertical canisters raised upright; the interceptor has an unusual asymmetric pointed 'dolphin' nose.",
+      "game": {
+        "role": "medium-range interceptor for heavy rockets, cruise missiles and aircraft",
+        "archetype": "area-sam",
+        "counter": "saturation attacks, long-range ballistic missiles, strikes on radar"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:David-Sling-0016.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "David's Sling interceptor launching during the 2023-2024 war",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/David-Sling-0016.jpg/960px-David-Sling-0016.jpg",
+          "w": 640,
+          "h": 431,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:David-Sling-0001.jpg",
+          "license": "Public domain",
+          "what": "2015 test launch",
+          "author": "United States Missile Defense Agency",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/David-Sling-0001.jpg/960px-David-Sling-0001.jpg",
+          "w": 640,
+          "h": 491,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.jns.org/israel-news/davids-sling-makes-first-operational-interception",
+          "title": "David's Sling makes first operational interception (JNS)",
+          "date": "2023-05"
+        },
+        {
+          "url": "https://www.timesofisrael.com/israel-signs-landmark-deal-to-sell-davids-sling-air-defense-system-to-finland/",
+          "title": "Israel signs landmark deal to sell David's Sling air defense system to Finland (Times of Israel)",
+          "date": "2023-11-12"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-arrow-3",
+      "name": "Arrow 3",
+      "also": [
+        "Hetz 3",
+        "Arrow weapon system (with Arrow 2)"
+      ],
+      "maker": "Israel Aerospace Industries with Boeing",
+      "class": "sam",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-11-09",
+          "what": "First operational interception, of a ballistic missile from Yemen, outside the atmosphere"
+        },
+        {
+          "date": "2024-04-14",
+          "what": "Used against Iran's first direct missile attack (again in Oct 2024 and June 2025)"
+        },
+        {
+          "date": "2025-12-03",
+          "what": "Germany declares initial operating capability with Arrow 3, its first export user"
+        },
+        {
+          "date": "2026-04",
+          "what": "After heavy use in the 2026 war, Israel plans a significant production increase"
+        }
+      ],
+      "what": "Upper-tier missile defence that destroys long-range ballistic missiles above or at the edge of the atmosphere, together with the older Arrow 2 and the Green Pine radar.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "interceptor roughly 7 m class; launcher trailer with six canisters (approx)"
+      },
+      "look": "Semi-trailer launcher with a block of six large canisters raised almost vertical, plus a huge flat 'Green Pine' radar on its own trailer.",
+      "game": {
+        "role": "strategic interceptor that kills ballistic missiles at very long range",
+        "archetype": "area-sam",
+        "counter": "large salvos and decoys, strikes on the radar, low-flying cruise missiles and drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Arrow-3_Feb-25-2013.jpg",
+          "license": "Public domain",
+          "what": "Arrow 3 test launch, Feb 2013",
+          "author": "United States Missile Defense Agency",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Arrow-3_Feb-25-2013.jpg/960px-Arrow-3_Feb-25-2013.jpg",
+          "w": 640,
+          "h": 497,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensenews.com/battlefield-tech/space/2023/11/10/israel-announces-first-arrow-3-operational-intercept/",
+          "title": "Israel announces first Arrow 3 operational intercept (Defense News)",
+          "date": "2023-11-10"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/germany-declares-arrow-weapon-system-ioc",
+          "title": "Germany declares Arrow weapon system IOC (Janes)",
+          "date": "2025-12-03"
+        },
+        {
+          "url": "https://breakingdefense.com/2026/04/israel-to-ramp-up-production-of-arrow-interceptors/",
+          "title": "Israel to ramp up production of Arrow interceptors (Breaking Defense)",
+          "date": "2026-04"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-arrow-4",
+      "name": "Arrow 4",
+      "also": [
+        "Hetz 4"
+      ],
+      "maker": "Israel Aerospace Industries with the Israel Missile Defense Organization and US Missile Defense Agency",
+      "class": "sam",
+      "domain": "land",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2021-02",
+          "what": "Development begins"
+        },
+        {
+          "date": "2025-05",
+          "what": "Germany reported to want Arrow 4 alongside its Arrow 3"
+        },
+        {
+          "date": "2026-12-02",
+          "what": "Defence Ministry discloses a successful first flight test; serial production being prepared"
+        }
+      ],
+      "what": "Next-generation upper-tier interceptor meant for newer, manoeuvring ballistic missiles and intended eventually to replace Arrow 2; first flight test disclosed 2 Dec 2026, no service date published.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published"
+      },
+      "look": "Not shown in detail publicly; assume an Arrow-style trailer with large upright canisters.",
+      "game": {
+        "role": "late-tech upgrade: interceptor for manoeuvring ballistic and hypersonic-type missiles",
+        "archetype": "area-sam",
+        "counter": "saturation, strikes on radar, low-flying threats"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Israel_Aerospace_Industries",
+          "license": "unverified",
+          "what": "no Arrow 4 image on Commons; manufacturer category"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/02/israel-flight-test-arrow-4/amp/",
+          "title": "Israel completes first flight test of Arrow 4 missile interceptor (The Defense Post)",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://www.timesofisrael.com/in-major-technological-leap-israel-conducts-flight-test-for-arrow-4-system/",
+          "title": "In 'major technological leap,' Israel conducts flight test for Arrow 4 system (Times of Israel)",
+          "date": "2026-12-02"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-1001509985",
+          "title": "Germany wants to procure Israel's Arrow 4 - report (Globes)",
+          "date": "2025-05"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "israel-iron-beam",
+      "name": "Iron Beam",
+      "also": [
+        "Or Eitan (IDF name)",
+        "Magen Or",
+        "Lite Beam / Iron Beam M (smaller relatives)"
+      ],
+      "maker": "Rafael Advanced Defense Systems with Elbit Systems",
+      "class": "laser",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-05",
+          "what": "Defence Ministry reveals that interim high-power lasers shot down drones during the 2024 fighting"
+        },
+        {
+          "date": "2025-09",
+          "what": "Iron Beam declared operational after final tests"
+        },
+        {
+          "date": "2025-12-28",
+          "what": "First operational system handed to the IDF, named 'Or Eitan'; serial production begins"
+        },
+        {
+          "date": "2026-03-02",
+          "what": "Footage appears to show first combat use against a drone; not officially detailed"
+        }
+      ],
+      "what": "Ground-based high-power laser (about 100 kW class) that burns down drones, rockets and mortar bombs at ranges up to about 10 km for a very low cost per shot; it works poorly in cloud and haze.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "containerised units; dimensions not published"
+      },
+      "look": "A large telescope-like beam director on a turret mounted on a container or trailer, with separate radar and power containers; light grey/sand.",
+      "game": {
+        "role": "cheap-per-shot laser that burns down drones, rockets and mortars at short range; needs power and clear weather",
+        "archetype": "laser-defense",
+        "counter": "bad weather, saturation with many targets at once, ballistic missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Or_Eitan_-_Iron_Beam_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Or Eitan (Iron Beam) laser system, 2025",
+          "author": "Spokesperson and Public Relations Division of the Ministry of Defense of Israel photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Or_Eitan_-_Iron_Beam_01.jpg/960px-Or_Eitan_-_Iron_Beam_01.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Iron_beam_01.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Iron Beam system (Hebrew caption)",
+          "author": "Rafael Advanced Defense Systems photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Iron_beam_01.jpg/960px-Iron_beam_01.jpg",
+          "w": 640,
+          "h": 361,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.globes.co.il/en/article-1001511661",
+          "title": "Defense Ministry: drones already intercepted by laser systems during war (Globes)",
+          "date": "2025-05"
+        },
+        {
+          "url": "https://www.timesofisrael.com/laser-based-iron-beam-interception-system-declared-operational/",
+          "title": "Laser-based 'Iron Beam' interception system declared operational (Times of Israel)",
+          "date": "2025-09"
+        },
+        {
+          "url": "https://www.timesofisrael.com/defense-ministry-hands-idf-first-combat-ready-iron-beam-laser-interception-system",
+          "title": "Defense Ministry hands IDF first combat-ready Iron Beam laser interception system (Times of Israel)",
+          "date": "2025-12-28"
+        },
+        {
+          "url": "https://www.ynetnews.com/article/h13axdmfwx",
+          "title": "Video appears to show first combat use of Israel's Iron Beam laser defense system (Ynet)",
+          "date": "2026-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "israel-spike-nlos",
+      "name": "Spike NLOS",
+      "also": [
+        "Tamuz (IDF)",
+        "Pereh missile carrier (launcher)"
+      ],
+      "maker": "Rafael Advanced Defense Systems",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-03",
+          "what": "US Army flies Spike NLOS on AH-64 Apaches in Iraq; export spread continues"
+        }
+      ],
+      "what": "Long-range, operator-guided precision missile that can hit targets out of sight, reported up to 32 km from ground or ships and 50 km from helicopters. In the IDF it has been fired from ground launchers such as the Pereh (a converted tank with a dummy gun), helicopters and naval craft.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "missile size not confirmed; launcher holds several missiles"
+      },
+      "look": "Pereh: an old tank hull with a tall boxy turret and a fake gun barrel; the turret roof opens to raise a multi-missile launcher. Export versions sit on trucks or pickups as a box launcher with 4 missiles.",
+      "game": {
+        "role": "long-range beyond-line-of-sight precision missile launcher against vehicles and positions",
+        "archetype": "other",
+        "counter": "artillery and drones hunting the launcher, APS on targets"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Spike_NLOS_Missile_FSMU_(ADAS_2016).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "full-scale Spike NLOS missile mockup",
+          "author": "Rhk111",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Spike_NLOS_Missile_FSMU_%28ADAS_2016%29.jpg/960px-Spike_NLOS_Missile_FSMU_%28ADAS_2016%29.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bulgarian_Army_Land_Cruiser_70_with_Spike_NLOS_Mk._5.jpg",
+          "license": "CC BY 4.0",
+          "what": "export vehicle launcher (Bulgaria)",
+          "author": "Petrovbg",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Bulgarian_Army_Land_Cruiser_70_with_Spike_NLOS_Mk._5.jpg/960px-Bulgarian_Army_Land_Cruiser_70_with_Spike_NLOS_Mk._5.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.twz.com/air/u-s-army-ah-64-apaches-armed-with-israeli-spike-missiles-now-flying-in-iraq",
+          "title": "U.S. Army AH-64 Apaches armed with Israeli Spike missiles now flying in Iraq (The War Zone)",
+          "date": "2025-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spike_(missile)",
+          "title": "Spike (missile) (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-hermes-900",
+      "name": "Hermes 900",
+      "also": [
+        "Kochav (IAF)",
+        "Star"
+      ],
+      "maker": "Elbit Systems",
+      "class": "ucav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2025-06",
+          "what": "Used over Iran in the June 2025 war; officials say drones including Hermes 900 struck hundreds of targets"
+        },
+        {
+          "date": "2025-06-18",
+          "what": "One shot down over Iran, the first confirmed Israeli drone loss of that war"
+        },
+        {
+          "date": "2026-03",
+          "what": "Further losses over Iran reported by open-source trackers during the 2026 war"
+        }
+      ],
+      "what": "Large medium-altitude long-endurance drone for surveillance and target finding; Israeli reporting in 2025 describes drones of this class also striking targets.",
+      "size": {
+        "length_m": 8.3,
+        "width_or_span_m": 15.0,
+        "height_m": null,
+        "note": "approx public figures"
+      },
+      "look": "Long thin straight wings, slim fuselage with a rounded nose, V-shaped tail, pusher propeller at the back, sensor ball under the nose; light grey.",
+      "game": {
+        "role": "long-endurance drone that spots for the army and can carry light weapons",
+        "archetype": "armed-drone",
+        "counter": "medium and long-range SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Elbit_Hermes_900.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Hermes 900 on display, Paris Air Show",
+          "author": "Tio Skill",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/34/Elbit_Hermes_900.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Hermes_900_Takeoff.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Hermes 900 taking off",
+          "author": "Nehemia Gershuni-Aylho",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Hermes_900_Takeoff.jpg/960px-Hermes_900_Takeoff.jpg",
+          "w": 640,
+          "h": 401,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2025/06/18/iran-first-kill-war/",
+          "title": "Iran shoots down Israeli Hermes drone: first confirmed Iranian kill since war began (The Aviationist)",
+          "date": "2025-06-18"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-1001513586",
+          "title": "The Israeli weapons controlling Iranian skies (Globes)",
+          "date": "2025-06"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Elbit_Hermes_900",
+          "title": "Elbit Hermes 900 (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-heron-tp",
+      "name": "Heron TP",
+      "also": [
+        "Eitan (IAF drone name)",
+        "Heron Mk II (newer smaller relative)"
+      ],
+      "maker": "Israel Aerospace Industries",
+      "class": "ucav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2025-06",
+          "what": "Used over Iran; several reported lost to Iranian air defences"
+        },
+        {
+          "date": "2026-04-22",
+          "what": "Air force announces a new squadron of about 20 Heron Mk II drones, entering service in 2026"
+        }
+      ],
+      "what": "Israel's largest drone: a turboprop, high-altitude long-endurance aircraft for long-range surveillance and reported strike missions.",
+      "size": {
+        "length_m": 14.0,
+        "width_or_span_m": 26.0,
+        "height_m": null,
+        "note": "approx public figures"
+      },
+      "look": "Very large drone with long straight wings, twin tail booms joined by a high tailplane, one pusher turboprop between the booms, bulging nose and a sensor ball underneath; grey.",
+      "game": {
+        "role": "high-flying long-range drone that spots far behind the front and can strike",
+        "archetype": "armed-drone",
+        "counter": "long-range SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IAI_Eitan_Heron_TP_220_ILA_2016.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Heron TP static display, ILA 2016",
+          "author": "Boevaya mashina",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/IAI_Eitan_Heron_TP_220_ILA_2016.jpg/960px-IAI_Eitan_Heron_TP_220_ILA_2016.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IAF-Eitan--Independence-Day-2017-Tel-Nof-IZE-099.jpg",
+          "license": "CC BY 4.0",
+          "what": "IAF Eitan (Heron TP) at Tel Nof, 2017",
+          "author": "MathKnight and Zachi Evenor",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/IAF-Eitan--Independence-Day-2017-Tel-Nof-IZE-099.jpg/960px-IAF-Eitan--Independence-Day-2017-Tel-Nof-IZE-099.jpg",
+          "w": 640,
+          "h": 296,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ynetnews.com/article/bkeucesazx",
+          "title": "Israeli Air Force to launch new Heron drone squadron as operations surge after Oct. 7 (Ynet)",
+          "date": "2026-04-22"
+        },
+        {
+          "url": "https://defence-blog.com/?p=83008",
+          "title": "Israel lost at least eight drones in Iran (Defence Blog)",
+          "date": "2025-06"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/IAI_Eitan",
+          "title": "IAI Eitan (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-harop",
+      "name": "Harop",
+      "also": [
+        "IAI Harop",
+        "Harpy NG relative"
+      ],
+      "maker": "Israel Aerospace Industries",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2025-05-08",
+          "what": "Reported used by India in its May 2025 conflict with Pakistan (export customer)"
+        },
+        {
+          "date": "2025-10",
+          "what": "IAI markets an updated Harop family"
+        }
+      ],
+      "what": "Canister-launched loitering munition that circles for hours, finds radars or other targets with its camera or seeker and dives onto them. Israel is listed as an operator but its own use is not publicly detailed; combat use by export customers is documented.",
+      "size": {
+        "length_m": 2.5,
+        "width_or_span_m": 3.0,
+        "height_m": null,
+        "note": "Wikipedia figures"
+      },
+      "look": "Small grey drone with swept rear wings and upturned wingtips, small canard wings near the nose, pusher propeller; fired from box canisters on a truck.",
+      "game": {
+        "role": "launch-and-loiter kamikaze drone that hunts radars and vehicles far behind the front",
+        "archetype": "loitering-munition",
+        "counter": "short-range air defence, AA guns, EW, lasers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IAI_Harop_PAS_2013_01.jpg",
+          "license": "CC BY 4.0",
+          "what": "Harop at the 2013 Paris Air Show",
+          "author": "Julian Herzog (Website)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/IAI_Harop_PAS_2013_01.jpg/960px-IAI_Harop_PAS_2013_01.jpg",
+          "w": 640,
+          "h": 425,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IAI_Harop,_ILA_2024,_Schoenefeld_(ILA45473).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Harop at ILA Berlin 2024",
+          "author": "Matti Blume",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/IAI_Harop%2C_ILA_2024%2C_Schoenefeld_%28ILA45473%29.jpg/960px-IAI_Harop%2C_ILA_2024%2C_Schoenefeld_%28ILA45473%29.jpg",
+          "w": 640,
+          "h": 960,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IAI_Harop",
+          "title": "IAI Harop (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-1001509819",
+          "title": "Pakistan claims success intercepting India's IAI suicide drones (Globes)",
+          "date": "2025-05-08"
+        },
+        {
+          "url": "https://www.iai.co.il/wp-content/uploads/2025/10/MSL-HAROP-Brochure.pdf",
+          "title": "HAROP brochure (IAI)",
+          "date": "2025-10"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-f35i",
+      "name": "F-35I Adir",
+      "also": [
+        "Adir (Mighty One)",
+        "F-35A Israeli version"
+      ],
+      "maker": "Lockheed Martin, with Israeli systems",
+      "class": "fighter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-06-04",
+          "what": "Contract for 25 more aircraft (third squadron), taking the fleet to 75; deliveries expected from about 2028"
+        },
+        {
+          "date": "2024-10-26",
+          "what": "Takes part in strikes on Iran"
+        },
+        {
+          "date": "2025-06",
+          "what": "Leads the opening strikes of the June 2025 war with Iran"
+        },
+        {
+          "date": "2026-02-28",
+          "what": "Flies in Operation Roaring Lion against Iran"
+        }
+      ],
+      "what": "Stealth multirole fighter customised with Israeli electronics and weapons, used to open air campaigns by striking air defences and high-value targets.",
+      "size": {
+        "length_m": 15.7,
+        "width_or_span_m": 10.7,
+        "height_m": 4.4,
+        "note": "F-35A figures"
+      },
+      "look": "Single-engine stealth jet: diamond-shaped wings, twin outward-canted tail fins, angular faceted nose and intakes, smooth grey skin with weapons carried inside.",
+      "game": {
+        "role": "stealth strike fighter that is hard to detect and goes in first against air defences",
+        "archetype": "strike-aircraft",
+        "counter": "fighters, long-range SAMs with good radars, airbase strikes"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IAF-F-35I-Adir.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Israeli Air Force F-35I Adir",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/IAF-F-35I-Adir.jpg/960px-IAF-F-35I-Adir.jpg",
+          "w": 640,
+          "h": 423,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:230315-F-WM701-1003_-_F-35I_Adir_at_Red_Flag.jpg",
+          "license": "Public domain",
+          "what": "F-35I at Red Flag, 2023 (USAF photo)",
+          "author": "Airman 1st Class Trevor Bell",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/230315-F-WM701-1003_-_F-35I_Adir_at_Red_Flag.jpg/960px-230315-F-WM701-1003_-_F-35I_Adir_at_Red_Flag.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/israel-inks-deal-to-buy-25-more-f-35-fighter-jets-for-3-billion/",
+          "title": "Israel inks deal to buy 25 more F-35 fighter jets for $3 billion (Times of Israel)",
+          "date": "2024-06-04"
+        },
+        {
+          "url": "https://sldinfo.com/2025/06/operation-rising-lion-marks-unprecedented-use-of-stealth-technology-against-iranian-targets/",
+          "title": "Operation Rising Lion marks unprecedented use of stealth technology (SLDinfo)",
+          "date": "2025-06"
+        },
+        {
+          "url": "https://defence-industry.eu/israeli-air-force-deploys-f-35i-adir-fighter-fleet-in-operation-roaring-lion-amid-pngoing-strikes-on-targets-in-iran/",
+          "title": "Israeli Air Force deploys F-35I Adir fleet in Operation Roaring Lion (Defence Industry Europe)",
+          "date": "2026-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-f15ia",
+      "name": "F-15IA",
+      "also": [
+        "F-15IA Advanced Eagle",
+        "F-15I Ra'am (current version in service)"
+      ],
+      "maker": "Boeing",
+      "class": "fighter",
+      "domain": "air",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "Israel signs a $5.2bn agreement for 25 F-15IA with an option for 25 more"
+        },
+        {
+          "date": "2025-06",
+          "what": "Current F-15I Ra'am fleet flies long-range strikes on Iran"
+        },
+        {
+          "date": "2025-12-29",
+          "what": "Pentagon awards Boeing an ~$8.6bn contract to build the 25 aircraft"
+        }
+      ],
+      "what": "New-build heavy two-seat strike fighter based on the F-15EX, ordered to carry very large weapon loads over long distances alongside the existing F-15I Ra'am fleet. Deliveries are expected to start in 2031 at 4-6 aircraft a year.",
+      "size": {
+        "length_m": 19.4,
+        "width_or_span_m": 13.05,
+        "height_m": 5.6,
+        "note": "F-15E/EX family figures"
+      },
+      "look": "Big twin-engine, twin-tail jet with broad shoulder-mounted wings, conformal fuel tanks hugging the fuselage sides, two-seat bubble canopy and many bombs under the wings and belly; grey.",
+      "game": {
+        "role": "heavy long-range bomber-fighter carrying the biggest weapon load",
+        "archetype": "strike-aircraft",
+        "counter": "SAMs, fighters, airbase strikes"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Israeli_Air_Force_F-15i_%22Ra'am%22_227_of_69_Squadron_%22The_Hammers_Squadron%22_(20238386734).jpg",
+          "license": "CC BY-SA 2.0",
+          "what": "current F-15I Ra'am at Red Flag 2015 (same basic shape)",
+          "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Israeli_Air_Force_F-15i_%22Ra%27am%22_227_of_69_Squadron_%22The_Hammers_Squadron%22_%2820238386734%29.jpg/960px-Israeli_Air_Force_F-15i_%22Ra%27am%22_227_of_69_Squadron_%22The_Hammers_Squadron%22_%2820238386734%29.jpg",
+          "w": 640,
+          "h": 370,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Israeli_Air_Force_fighter_jets_on_their_way_to_attack_Iran,_June_2025._II.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "69 Squadron F-15Is in flight, June 2025",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Israeli_Air_Force_fighter_jets_on_their_way_to_attack_Iran%2C_June_2025._II.jpg/960px-Israeli_Air_Force_fighter_jets_on_their_way_to_attack_Iran%2C_June_2025._II.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ynetnews.com/article/hkrlrxqzjx",
+          "title": "Israel signs $5.2 billion deal for next-generation F-15 fighter jets (Ynet)",
+          "date": "2024-11"
+        },
+        {
+          "url": "https://www.defensenews.com/global/mideast-africa/2025/12/30/us-taps-boeing-to-build-f-15s-for-israel-under-86-billion-contract/",
+          "title": "US taps Boeing to build F-15s for Israel under $8.6 billion contract (Defense News)",
+          "date": "2025-12-30"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "israel-ah64",
+      "name": "AH-64D Saraf / AH-64E Apache",
+      "also": [
+        "Saraf (Serpent)",
+        "Peten (older AH-64A)",
+        "Apache Guardian"
+      ],
+      "maker": "Boeing",
+      "class": "attack-helicopter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-10",
+          "what": "Apaches heavily used from 7 October; the air force later reversed a plan to close one of its two Apache squadrons"
+        },
+        {
+          "date": "2026-01-30",
+          "what": "US approves a possible sale of up to 30 AH-64E (about $3.8bn)"
+        },
+        {
+          "date": "2026-10",
+          "what": "Israel signs for a first 12 AH-64E, deliveries early next decade, to replace older A and D models"
+        }
+      ],
+      "what": "Two-seat attack helicopter armed with guided missiles, rockets and a 30 mm chin gun; the Saraf has the mast-mounted Longbow radar.",
+      "size": {
+        "length_m": 17.7,
+        "width_or_span_m": 14.6,
+        "height_m": 4.9,
+        "note": "length with rotors turning; rotor diameter; height incl. mast radar"
+      },
+      "look": "Narrow tandem-seat helicopter with stub wings holding missiles and rocket pods, a cannon under the chin, a dome-shaped radar on top of the rotor mast, tailwheel; dark olive/grey.",
+      "game": {
+        "role": "tank-hunting attack helicopter",
+        "archetype": "attack-helicopter",
+        "counter": "short-range air defence, MANPADS, AA guns, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IAF_AH-64_(cropped).jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "113 Squadron AH-64D Saraf",
+          "author": "Nehemia Gershuni-Aylho",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/IAF_AH-64_%28cropped%29.jpg/960px-IAF_AH-64_%28cropped%29.jpg",
+          "w": 640,
+          "h": 384,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:RamatDavid_020517_Saraf_01.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "armed Saraf on display at Ramat David",
+          "author": "Oren Rozen",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/RamatDavid_020517_Saraf_01.jpg/960px-RamatDavid_020517_Saraf_01.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dsca.mil/Press-Media/Major-Arms-Sales/Article-Display/Article/4394583/israel-ah-64e-apache-helicopters",
+          "title": "Israel - AH-64E Apache helicopters (DSCA)",
+          "date": "2026-01-30"
+        },
+        {
+          "url": "https://defence-industry.eu/israel-signs-agreement-with-pentagon-to-buy-12-ah-64e-apache-attack-helicopters/",
+          "title": "Israel signs agreement with Pentagon to buy 12 AH-64E Apache attack helicopters (Defence Industry Europe)",
+          "date": "2026-10"
+        },
+        {
+          "url": "https://www.eurasiantimes.com/israel-reverses-u-s-apache-drawdown-in-post-october-7-policy-shift-signs-deal-for-12-ah-64e-helos/",
+          "title": "Israel reverses Apache drawdown in post-October 7 policy shift, signs deal for 12 AH-64E (EurAsian Times)",
+          "date": "2026-10-16"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "israel-saar-6",
+      "name": "Sa'ar 6-class corvette",
+      "also": [
+        "Magen class",
+        "INS Magen, Oz, Atzmaut, Nitzachon"
+      ],
+      "maker": "TKMS / German Naval Yards (hull), Israeli weapons and sensors",
+      "class": "warship",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-04-08",
+          "what": "C-Dome (naval Iron Dome) on INS Magen makes its first combat interception, a drone near Eilat"
+        },
+        {
+          "date": "2025-06-15",
+          "what": "Barak Magen makes its first combat interceptions: eight drones launched from Iran"
+        }
+      ],
+      "what": "Four stealthy corvettes that guard Israel's coast and offshore gas platforms with layered air defence (C-Dome, Barak Magen), anti-ship missiles, a 76 mm gun and a helicopter.",
+      "size": {
+        "length_m": 90.0,
+        "width_or_span_m": 13.5,
+        "height_m": null,
+        "note": "approx; about 1,900 t"
+      },
+      "look": "Angular, flat-sided grey corvette with a tall pyramid mast carrying four flat radar faces, a 76 mm gun on the bow, vertical launch cells, and a helicopter deck and hangar at the stern.",
+      "game": {
+        "role": "multi-role corvette that puts an air-defence umbrella over the coast and fires anti-ship missiles",
+        "archetype": "warship",
+        "counter": "submarines, saturation anti-ship missiles, explosive drone boats"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Sa'ar-6-class-corvette-0026.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Sa'ar 6 corvette with helicopter",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sa%27ar-6-class-corvette-0026.jpg/960px-Sa%27ar-6-class-corvette-0026.jpg",
+          "w": 640,
+          "h": 380,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Saar-6-pic0014.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Sa'ar 6 corvette at sea",
+          "author": "IDF Spokesperson's Unit photographer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Saar-6-pic0014.jpg/960px-Saar-6-pic0014.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.globes.co.il/en/article-1001475989",
+          "title": "Rafael's C-Dome makes first operational interception (Globes)",
+          "date": "2024-04"
+        },
+        {
+          "url": "https://en.globes.co.il/en/article-israel-navys-new-barak-magen-shoots-down-uavs-1001512977",
+          "title": "Israel Navy's new Barak Magen shoots down UAVs (Globes)",
+          "date": "2025-06"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/INS_Magen",
+          "title": "INS Magen (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "israel-dolphin",
+      "name": "Dolphin-class submarine (and Dakar class in build)",
+      "also": [
+        "Dolphin 2 / Tanin class",
+        "INS Drakon",
+        "Dakar class"
+      ],
+      "maker": "thyssenkrupp Marine Systems (TKMS, Germany)",
+      "class": "submarine",
+      "domain": "undersea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-11-12",
+          "what": "INS Drakon launched in Kiel; production of the first Dakar-class boat begins"
+        },
+        {
+          "date": "2026-09-01",
+          "what": "INS Drakon, the last Dolphin-class boat, delivered with a new missile capability"
+        }
+      ],
+      "what": "Diesel-electric attack submarines with air-independent propulsion on the later boats, used for long patrols, intelligence and strike; three larger Dakar-class boats (ordered Jan 2022) are expected from about 2031 to replace the oldest.",
+      "size": {
+        "length_m": 68.6,
+        "width_or_span_m": 6.8,
+        "height_m": null,
+        "note": "Dolphin 2 figures; INS Drakon reportedly longer"
+      },
+      "look": "Dark rounded-hull submarine with a tall sail set forward and diving planes on the sail; only the sail and a thin strip of hull show when surfaced.",
+      "game": {
+        "role": "stealthy attack submarine that sinks ships and launches missiles",
+        "archetype": "submarine",
+        "counter": "anti-submarine helicopters and ships, maritime patrol aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:INS_Tanin_(1).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Dolphin 2 submarine INS Tanin arriving in Haifa",
+          "author": "Ilan Rom",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/INS_Tanin_%281%29.jpg/960px-INS_Tanin_%281%29.jpg",
+          "w": 640,
+          "h": 404,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Dolphin-class_submarine.jpg",
+          "license": "Attribution",
+          "what": "Dolphin-class submarine at a naval parade",
+          "author": "Israeli_Navy_P5080092.JPG: Deror avi derivative work: NatanFlayer (talk)",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Dolphin-class_submarine.jpg",
+          "w": 640,
+          "h": 196,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.navalnews.com/naval-news/2024/11/german-shipbuilder-tkms-hits-two-milestones-with-israels-submarine-programs/",
+          "title": "German shipbuilder TKMS hits two milestones with Israel's submarine programs (Naval News)",
+          "date": "2024-11"
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2026/09/tkms-delivers-ins-drakon-to-israel-final-dolphin-class-submarine-features-new-missile-c",
+          "title": "TKMS delivers INS Drakon to Israel: final Dolphin-class submarine features new missile capability (Naval News)",
+          "date": "2026-09"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    }
+  ]
+}

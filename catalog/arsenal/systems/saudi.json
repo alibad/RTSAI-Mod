@@ -1,0 +1,1639 @@
+{
+  "country": "Saudi Arabia",
+  "countryId": "saudi",
+  "factions": [
+    "saudi-arabia"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "2026 Iran war: from 28 Feb 2026 Iran fired missiles and drones at Riyadh, the Eastern Province and oil sites; Saudi air defences were in near-daily use until ceasefires in April and June 2026, and the WSJ reported covert RSAF strikes on Iranian launch sites.",
+    "Layered missile defence is the top priority: first THAAD battery July 2025, 730 PAC-3 MSE interceptors approved Jan 2026, 10 Korean Cheongung-II batteries due from 2028, and 20,000 APKWS counter-drone rocket kits approved July 2026.",
+    "Nov 2025 US-Saudi Strategic Defense Agreement: about 300 new Abrams and 48 F-35As (State Department approval Sept 2026, still pending Congress and a contract).",
+    "Localisation under Vision 2030: SAMI's HEET vehicles (Feb 2026), Akinci local production, Saudi-made munitions such as Intra's Shalfa, and a reported Shahed-style SKYWASP drone venture (May 2026).",
+    "Strategic missiles of Chinese origin are growing: a larger solid-fuel missile plant at al-Duwadimi and a reported first combat use of a DF-15 in Yemen (Sept 2026) as Houthi attacks resumed.",
+    "The navy is being renewed with five Spanish-built Al Jubail corvettes and four US-built MMSC frigates (first launched Dec 2025, delayed)."
+  ],
+  "systems": [
+    {
+      "id": "saudi-rslf-infantry",
+      "name": "Royal Saudi Land Forces infantryman",
+      "also": [
+        "RSLF soldier",
+        "Saudi Arabian National Guard infantry"
+      ],
+      "maker": "state",
+      "class": "soldier",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2015-03",
+          "what": "Saudi-led intervention in Yemen begins; ground units deployed along the southern border"
+        },
+        {
+          "date": "2025-10",
+          "what": "RSLF units train in a rotation at the US National Training Center"
+        }
+      ],
+      "what": "Saudi infantry of the Land Forces and the National Guard, armed with German-pattern rifles (G3, and G36 built under licence in the Kingdom) and usually carried in Abrams/Bradley or LAV formations.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "person"
+      },
+      "look": "Tan desert-pattern uniform, tan helmet and plate carrier, rifle; often shown dismounting from sand-coloured wheeled or tracked vehicles.",
+      "game": {
+        "role": "basic rifle infantry",
+        "archetype": "line-infantry",
+        "counter": "armoured vehicles, artillery, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Royal_Saudi_Land_Forces_Move_into_'The_Box'_251031-A-JY808-1006.jpg",
+          "license": "Public domain",
+          "what": "RSLF soldiers at a US National Training Center rotation, Oct 2025",
+          "author": "Staff Sgt. Carlie Stonebraker",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Royal_Saudi_Land_Forces_Move_into_%27The_Box%27_251031-A-JY808-1006.jpg/960px-Royal_Saudi_Land_Forces_Move_into_%27The_Box%27_251031-A-JY808-1006.jpg",
+          "w": 640,
+          "h": 415,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Saudi_Soldier_with_G3.JPEG",
+          "license": "Public domain",
+          "what": "Saudi soldier with HK G3 rifle (1990-91, older kit)",
+          "author": "TECH. SGT. H. H. DEFFNER",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Saudi_Soldier_with_G3.JPEG/960px-Saudi_Soldier_with_G3.JPEG",
+          "w": 640,
+          "h": 962,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Saudi_Arabian_Army",
+          "title": "Wikipedia: Royal Saudi Land Forces (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-m1a2s-abrams",
+      "name": "M1A2S Abrams",
+      "also": [
+        "M1A2S Saudi",
+        "Abrams"
+      ],
+      "maker": "General Dynamics Land Systems (USA)",
+      "class": "mbt",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2016",
+          "what": "Saudi Abrams reported damaged and lost in fighting on the Yemen border"
+        },
+        {
+          "date": "2025-11-18",
+          "what": "US-Saudi Strategic Defense Agreement; White House says Saudi Arabia will buy nearly 300 more US tanks"
+        }
+      ],
+      "what": "The main Saudi battle tank, a Saudi-specific M1A2 configuration with a 120 mm gun. A buy of nearly 300 more Abrams was announced in Nov 2025; the variant, contract and delivery dates were not public as of Dec 2026.",
+      "size": {
+        "length_m": 9.8,
+        "width_or_span_m": 3.7,
+        "height_m": 2.4,
+        "note": "with gun forward; hull about 7.9 m"
+      },
+      "look": "Low, wide tank with a flat, slab-sided angular turret, large rear bustle rack, long 120 mm gun, side skirts over seven road wheels; desert sand paint.",
+      "game": {
+        "role": "main battle tank",
+        "archetype": "mbt",
+        "counter": "ATGM infantry, attack helicopters, top-attack drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:BRIGHT_STAR_25-_Task_Force_Reaper_live_fire_training_(9293519).jpg",
+          "license": "Public domain",
+          "what": "RSLF M1 Abrams firing, exercise Bright Star 25",
+          "author": "U.S. Army USARCENT by Joseph Kumzak",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/BRIGHT_STAR_25-_Task_Force_Reaper_live_fire_training_%289293519%29.jpg/960px-BRIGHT_STAR_25-_Task_Force_Reaper_live_fire_training_%289293519%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Eager_Lion_2024_CALFEX_240523-O-RP049-4109.jpg",
+          "license": "Public domain",
+          "what": "RSLF Abrams tanks firing, Eager Lion 2024 (caption says M1A1)",
+          "author": "Capt. Shannon Hanson",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Eager_Lion_2024_CALFEX_240523-O-RP049-4109.jpg/960px-Eager_Lion_2024_CALFEX_240523-O-RP049-4109.jpg",
+          "w": 640,
+          "h": 418,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:RSLF_Conduct_Force_on_Force_Operations_251105-A-QA940-1029.jpg",
+          "license": "Public domain",
+          "what": "RSLF at US National Training Center, Nov 2025",
+          "author": "Staff Sgt. Devon Jones",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/RSLF_Conduct_Force_on_Force_Operations_251105-A-QA940-1029.jpg/960px-RSLF_Conduct_Force_on_Force_Operations_251105-A-QA940-1029.jpg",
+          "w": 640,
+          "h": 375,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.axios.com/2025/11/19/trump-saudi-arabia-crown-prince-mbs-tanks",
+          "title": "Axios: Saudi Arabia wants to buy nearly 300 U.S. tanks, White House says",
+          "date": "2025-11-19"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/M1_Abrams",
+          "title": "Wikipedia: M1 Abrams (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-m2a2-bradley",
+      "name": "M2A2 Bradley",
+      "also": [
+        "Bradley IFV"
+      ],
+      "maker": "BAE Systems (USA)",
+      "class": "ifv",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2015",
+          "what": "Used in fighting on the Yemen border; losses reported in open sources"
+        }
+      ],
+      "what": "Tracked infantry fighting vehicle that carries a squad alongside Saudi Abrams tanks; armed with a 25 mm cannon and TOW anti-tank missiles.",
+      "size": {
+        "length_m": 6.55,
+        "width_or_span_m": 3.6,
+        "height_m": 3.0,
+        "note": "approx"
+      },
+      "look": "Tall boxy tracked hull, small turret offset to one side with a 25 mm cannon and a twin TOW missile box on the turret side, six road wheels; sand paint.",
+      "game": {
+        "role": "infantry fighting vehicle with anti-tank missiles",
+        "archetype": "ifv",
+        "counter": "tanks, ATGMs, attack helicopters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg",
+          "license": "Public domain",
+          "what": "US Bradley in Saudi Arabia, 1990 (same vehicle family)",
+          "author": "SGT. Brian Cumper",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg/960px-US_M2A1_Bradley_deployed_to_Saudi_Arabia_during_Operation_Desert_Shield.jpg",
+          "w": 640,
+          "h": 433,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M2_Bradley",
+          "title": "Wikipedia: M2 Bradley (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-sang-lav",
+      "name": "LAV family (Saudi Arabian National Guard)",
+      "also": [
+        "LAV-25",
+        "LAV II",
+        "LAV 6",
+        "LAV 700"
+      ],
+      "maker": "General Dynamics Land Systems-Canada",
+      "class": "ifv",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2014-02",
+          "what": "Canada announces a very large LAV contract (about CAD 15 bn) for Saudi Arabia"
+        },
+        {
+          "date": "2016-04",
+          "what": "Canadian export permits approved; deliveries continue in following years"
+        }
+      ],
+      "what": "Eight-wheeled armoured vehicles that form the backbone of the National Guard, in troop-carrier, cannon, anti-tank and fire-support versions; reported in Yemen border fighting.",
+      "size": {
+        "length_m": 7.0,
+        "width_or_span_m": 2.7,
+        "height_m": null,
+        "note": "approx, LAV III/LAV 6 family figures; Saudi LAV 700 is larger"
+      },
+      "look": "Eight large wheels, angular sloped steel hull, low turret with 25 mm cannon (or a 90/105 mm gun on fire-support versions), smoke dischargers; sand colour.",
+      "game": {
+        "role": "fast wheeled infantry carrier",
+        "archetype": "ifv",
+        "counter": "tanks, ATGMs, artillery"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Saudi_Arabian_National_Guard",
+          "license": "unverified",
+          "what": "Commons category for the National Guard (no LAV file verified)"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/LAV_6",
+          "title": "Wikipedia: LAV 6 (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-al-masmak",
+      "name": "Al-Masmak MRAP",
+      "also": [
+        "Nyoka Mk2",
+        "Masmak-2"
+      ],
+      "maker": "Saudi Groups (Masmak-2 with Streit Group joint venture)",
+      "class": "mrap",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2011",
+          "what": "Unveiled as a Saudi-designed 4x4 mine-protected armoured personnel carrier"
+        },
+        {
+          "date": "2023-02",
+          "what": "Updated Masmak-2 launched at IDEX 2023 with a joint venture for production in Saudi Arabia"
+        },
+        {
+          "date": "2025-08",
+          "what": "Listed among Saudi MRAPs covered by a SAMI vehicle-support programme"
+        }
+      ],
+      "what": "Saudi-built 4x4 mine-resistant troop carrier for border and internal-security work. Numbers and users are not well documented.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published"
+      },
+      "look": "Tall 4x4 with a V-shaped underbody, boxy armoured cab and troop compartment, big off-road tyres, roof gun ring or remote weapon station; sand paint.",
+      "game": {
+        "role": "mine-protected troop carrier",
+        "archetype": "apc",
+        "counter": "ATGMs, tanks, armed drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Masmak+armoured+vehicle+Saudi&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2025/08/29/saudi-military-vehicles-amentum/",
+          "title": "The Defense Post: Saudi military vehicles support contract",
+          "date": "2025-08-29"
+        },
+        {
+          "url": "https://www.edrmagazine.eu/?p=27325",
+          "title": "EDR Magazine: Streit and Saudi Groups launch the new Masmak-2",
+          "date": "2023-02"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-heet",
+      "name": "SAMI HEET armoured vehicle family",
+      "also": [
+        "HEET 4x4",
+        "HEET 6x6",
+        "HEET 8x8",
+        "HEET 8x8 105 mm"
+      ],
+      "maker": "SAMI Land Company (Saudi Arabian Military Industries)",
+      "class": "apc",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2026-02-08",
+          "what": "SAMI unveils HEET 4x4 and 8x8 at World Defense Show 2026, including an 8x8 fire-support version with a 105 mm turret"
+        }
+      ],
+      "what": "A Saudi-designed family of wheeled armoured vehicles (4x4, 6x6, 8x8) for border protection, reconnaissance and fire support, to be produced in the Kingdom. Few technical details released.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published"
+      },
+      "look": "Modern angular wheeled APC with high flat sides; the 8x8 fire-support version carries a large turret with a long 105 mm gun; sand paint.",
+      "game": {
+        "role": "Saudi-built wheeled APC / fire-support vehicle",
+        "archetype": "apc",
+        "counter": "tanks, ATGMs, drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=SAMI+HEET+armoured+vehicle&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2026/02/saudi-arabias-sami-launches-transformation-into-strategic-group-unveils-new-vehicles/",
+          "title": "Breaking Defense: SAMI launches transformation into strategic group, unveils new vehicles",
+          "date": "2026-02"
+        },
+        {
+          "url": "https://euro-sd.com/2026/02/news/land/49171/heet-armored-vehicles-mark-a-new-chapter-in-the-kingdoms-defense-industrial-sovereignty/",
+          "title": "ESD: HEET armored vehicles",
+          "date": "2026-02"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-caesar",
+      "name": "CAESAR 155 mm self-propelled howitzer",
+      "also": [
+        "CAESAR 6x6"
+      ],
+      "maker": "KNDS France (Nexter)",
+      "class": "spg",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2006",
+          "what": "Saudi Arabian National Guard becomes an early export customer"
+        },
+        {
+          "date": "2019-04",
+          "what": "Leaked French intelligence note says Saudi CAESARs fire into Yemen from the border"
+        }
+      ],
+      "what": "Truck-mounted 155 mm howitzer: fast to set up, fire and move. Operated by the National Guard.",
+      "size": {
+        "length_m": 10.0,
+        "width_or_span_m": 2.55,
+        "height_m": 3.7,
+        "note": "approx, 6x6 version"
+      },
+      "look": "6x6 truck with an armoured cab and a long 155 mm gun lying along the bed pointing forward over the cab; a large spade drops at the rear when firing.",
+      "game": {
+        "role": "mobile long-range artillery",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, drones, fast raids"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:French_Caesar_self-propelled_howitzer_in_Iraq.jpg",
+          "license": "Public domain",
+          "what": "French CAESAR firing (same system)",
+          "author": "Sgt. 1st Class Mikki Sprenkle",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/French_Caesar_self-propelled_howitzer_in_Iraq.jpg/960px-French_Caesar_self-propelled_howitzer_in_Iraq.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer",
+          "title": "Wikipedia: CAESAR self-propelled howitzer (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-astros-ii",
+      "name": "ASTROS II",
+      "also": [
+        "Avibras ASTROS II SS-30"
+      ],
+      "maker": "Avibras (Brazil)",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "1991-01",
+          "what": "Saudi ASTROS fire during the Battle of Khafji, Gulf War"
+        }
+      ],
+      "what": "Truck-mounted multiple rocket launcher with a family of rocket calibres, with fire-control and reload trucks.",
+      "size": {
+        "length_m": 7.0,
+        "width_or_span_m": 2.9,
+        "height_m": 2.6,
+        "note": "approx, Tectran 6x6 launcher"
+      },
+      "look": "6x6 truck with a large boxy rocket pod on the rear that tilts up to fire; separate fire-control and resupply trucks; sand paint.",
+      "game": {
+        "role": "area-saturation rocket artillery",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, air strikes, drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:ASTROS_2_Inside.JPEG",
+          "license": "Public domain",
+          "what": "Saudi soldiers inside an ASTROS II control cab",
+          "author": "DoD photo by: TECH. SGT. H. H. DEFFNER",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/ASTROS_2_Inside.JPEG/960px-ASTROS_2_Inside.JPEG",
+          "w": 640,
+          "h": 430,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Rocket_is_launched_from_an_ASTROS-II_MLRS.JPEG",
+          "license": "Public domain",
+          "what": "ASTROS II firing",
+          "author": "DoD photo by: TECH. SGT. H. H. DEFFNER",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Rocket_is_launched_from_an_ASTROS-II_MLRS.JPEG/960px-Rocket_is_launched_from_an_ASTROS-II_MLRS.JPEG",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Astros_II",
+          "title": "Wikipedia: ASTROS II (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-k239-chunmoo",
+      "name": "K239 Chunmoo",
+      "also": [
+        "Chunmoo MLRS"
+      ],
+      "maker": "Hanwha Aerospace (South Korea)",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-03",
+          "what": "Saudi purchase of launchers and munitions reported around WDS 2022"
+        },
+        {
+          "date": "2023",
+          "what": "Launchers spotted in Saudi Arabia"
+        },
+        {
+          "date": "2024-02",
+          "what": "Saudi Ministry of Defense officially presents Chunmoo at WDS 2024"
+        }
+      ],
+      "what": "Korean 8x8 rocket launcher that fires guided rockets and tactical missiles from two swappable pods.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "8x8 truck; dimensions not verified"
+      },
+      "look": "8x8 truck with two box-shaped rocket pods side by side on a rotating mount behind an armoured cab.",
+      "game": {
+        "role": "long-range guided rocket artillery",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, air strikes, drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:K239_Chunmoo_Image7.jpg",
+          "license": "KOGL Type 1",
+          "what": "K239 launcher",
+          "author": "국방부 - ROK Ministry of National Defense",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/K239_Chunmoo_Image7.jpg/960px-K239_Chunmoo_Image7.jpg",
+          "w": 640,
+          "h": 371,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:K239_Chunmoo_MLRS.png",
+          "license": "CC BY 3.0",
+          "what": "K239 on display, 2022",
+          "author": "북한댁사랑방",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/K239_Chunmoo_MLRS.png/960px-K239_Chunmoo_MLRS.png",
+          "w": 640,
+          "h": 411,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://armyrecognition.com/news/army-news/2023/south-korean-k239-chunmoo-mlrs-deployed-by-saudi-armed-forces",
+          "title": "Army Recognition: K239 Chunmoo deployed by Saudi armed forces",
+          "date": "2023"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/K239_Chunmoo",
+          "title": "Wikipedia: K239 Chunmoo (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-strategic-missiles",
+      "name": "Strategic Missile Force ballistic missiles (DF-21, DF-15, DF-3)",
+      "also": [
+        "Royal Saudi Strategic Missile Force",
+        "CSS-5",
+        "CSS-6",
+        "CSS-2"
+      ],
+      "maker": "China (state), with reported local production",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "1988",
+          "what": "Liquid-fuel DF-3 missiles bought from China; strategic missile force set up"
+        },
+        {
+          "date": "2007",
+          "what": "Solid-fuel DF-21 missiles reportedly bought from China"
+        },
+        {
+          "date": "2021-12",
+          "what": "Reports that Saudi Arabia makes solid-fuel ballistic missiles at al-Duwadimi with Chinese help"
+        },
+        {
+          "date": "2025-04",
+          "what": "Expansion of the al-Duwadimi solid-propellant complex begins (satellite imagery)"
+        },
+        {
+          "date": "2026-09",
+          "what": "WSJ reports DF-15A debris in Yemen, suggesting first Saudi combat use of a Chinese ballistic missile"
+        }
+      ],
+      "what": "Saudi Arabia's road-mobile ballistic missiles of Chinese origin, held by a separate Strategic Missile Force. Numbers, types in service and local production are not officially disclosed.",
+      "size": {
+        "length_m": 10.7,
+        "width_or_span_m": 1.4,
+        "height_m": null,
+        "note": "DF-21 missile; DF-15 about 9 m"
+      },
+      "look": "Long cylindrical missile inside a canister on a large multi-axle launcher truck that raises it upright to fire.",
+      "game": {
+        "role": "long-range ballistic strike",
+        "archetype": "ballistic-missile",
+        "counter": "ballistic missile defence, strikes on launchers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:DF-21A_TEL_-_Chinese_Military_Museum_Beijing.jpg",
+          "license": "Public domain",
+          "what": "Chinese DF-21A launcher (type reported in Saudi service)",
+          "author": "Max Smith, release into the public domain but a photo credit would be nice",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/DF-21A_TEL_-_Chinese_Military_Museum_Beijing.jpg/960px-DF-21A_TEL_-_Chinese_Military_Museum_Beijing.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://asiatimes.com/2026/10/under-houthi-fire-saudi-arabia-looks-to-china-for-missile-support/",
+          "title": "Asia Times: Under Houthi fire, Saudi Arabia looks to China for missile support",
+          "date": "2026-10"
+        },
+        {
+          "url": "https://www.armscontrol.org/act/2022-01/news/saudi-arabia-said-produce-ballistic-missiles",
+          "title": "Arms Control Today: Saudi Arabia said to produce ballistic missiles",
+          "date": "2022-01"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Royal_Saudi_Strategic_Missile_Force",
+          "title": "Wikipedia: Royal Saudi Strategic Missile Force (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-patriot",
+      "name": "Patriot (PAC-2 / PAC-3 MSE)",
+      "also": [
+        "MIM-104 Patriot"
+      ],
+      "maker": "Raytheon (system), Lockheed Martin (PAC-3 MSE)",
+      "class": "sam",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2015-06",
+          "what": "Saudi Patriots begin intercepting Houthi ballistic missiles"
+        },
+        {
+          "date": "2026-01-30",
+          "what": "US approves possible sale of 730 PAC-3 MSE interceptors (about USD 9 bn)"
+        },
+        {
+          "date": "2026-03",
+          "what": "Iranian missile and drone strikes on Saudi Arabia in the 2026 Iran war; Saudi MoD reports repeated intercepts"
+        }
+      ],
+      "what": "The core Saudi long-range air and missile defence system, used against Houthi missiles since 2015 and against Iranian attacks in 2026.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "PAC-3 MSE missile about 5.2 m; launcher is a semitrailer"
+      },
+      "look": "Angled box launcher (4 large or 12-16 small canisters) on a semitrailer, flat square phased-array radar on its own trailer, plus generator and control trucks; sand paint.",
+      "game": {
+        "role": "long-range air and missile defence",
+        "archetype": "area-sam",
+        "counter": "drone saturation, anti-radiation strikes, low-flying cruise missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+          "license": "Public domain",
+          "what": "US Army Patriot battery (same system)",
+          "author": "DoD Photo By Glenn Fawcett",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg/960px-U-s-service-members-stand-by-a-patriot-missile-battery-in-gaziantep-turkey.jpg",
+          "w": 640,
+          "h": 348,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://media.defense.gov/2026/Jan/30/2003868787/-1/-1/0/PRESS%20RELEASE%20-%20SAUDI%20ARABIA%2026-13%20CN.PDF",
+          "title": "DSCA: Saudi Arabia - PAC-3 MSE missiles",
+          "date": "2026-01-30"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Saudi_Arabia_in_the_2026_Iran_war",
+          "title": "Wikipedia: Saudi Arabia in the 2026 Iran war (accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot",
+          "title": "Wikipedia: MIM-104 Patriot (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-thaad",
+      "name": "THAAD",
+      "also": [
+        "Terminal High Altitude Area Defense"
+      ],
+      "maker": "Lockheed Martin (USA)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017-10",
+          "what": "US approves THAAD sale (7 batteries, 44 launchers, 360 interceptors)"
+        },
+        {
+          "date": "2025-07-03",
+          "what": "First Saudi THAAD battery commissioned after training at Fort Bliss and in the Kingdom"
+        },
+        {
+          "date": "2028",
+          "what": "Target: seven batteries in service (reported)"
+        }
+      ],
+      "what": "Upper-tier ballistic missile defence that hits incoming missiles high in or above the atmosphere; Saudi Arabia is the second Gulf operator after the UAE.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "interceptor about 6.2 m; launcher on a large 8x8 truck"
+      },
+      "look": "Big 8-wheel truck carrying a long box launcher of 8 interceptor canisters raised steeply; a very large separate AN/TPY-2 radar on a trailer.",
+      "game": {
+        "role": "high-altitude ballistic missile shield",
+        "archetype": "area-sam",
+        "counter": "low-flying cruise missiles and drones (THAAD does not engage them), saturation"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:The_first_of_two_Terminal_High_Altitude_Area_Defense_(THAAD)_interceptors_is_launched_during_a_successful_intercept_test_-_US_Army.jpg",
+          "license": "Public domain",
+          "what": "THAAD interceptor launch",
+          "author": "The U.S. Army Ralph Scott/Missile Defense Agency/U.S. Department of Defense",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/The_first_of_two_Terminal_High_Altitude_Area_Defense_%28THAAD%29_interceptors_is_launched_during_a_successful_intercept_test_-_US_Army.jpg/960px-The_first_of_two_Terminal_High_Altitude_Area_Defense_%28THAAD%29_interceptors_is_launched_during_a_successful_intercept_test_-_US_Army.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:THAAD_Deployment_(8189220).jpg",
+          "license": "Public domain",
+          "what": "THAAD battery vehicles",
+          "author": "U.S. Army 31ADAB by Capt. Duy Nguyen",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/THAAD_Deployment_%288189220%29.jpg/960px-THAAD_Deployment_%288189220%29.jpg",
+          "w": 640,
+          "h": 853,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thenationalnews.com/news/gulf/2025/07/03/saudi-arabia-inaugurates-first-battery-of-thaad-air-defence-system",
+          "title": "The National: Saudi Arabia inaugurates first battery of THAAD",
+          "date": "2025-07-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Terminal_High_Altitude_Area_Defense",
+          "title": "Wikipedia: Terminal High Altitude Area Defense (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-km-sam-ii",
+      "name": "Cheongung-II (KM-SAM Block II)",
+      "also": [
+        "M-SAM II",
+        "KM-SAM",
+        "Korean Patriot"
+      ],
+      "maker": "LIG Nex1 (prime), Hanwha Aerospace (launcher), Hanwha Systems (radar)",
+      "class": "sam",
+      "domain": "land",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2024-02-06",
+          "what": "Saudi Arabia orders 10 batteries (about USD 3.2 bn)"
+        },
+        {
+          "date": "2024-07",
+          "what": "Hanwha Systems radar subcontract (about USD 867 m)"
+        },
+        {
+          "date": "2026-02",
+          "what": "Hanwha says first deliveries expected in 2028 (WDS 2026)"
+        },
+        {
+          "date": "2026-04-13",
+          "what": "Saudi Arabia asks Korean makers to speed up deliveries"
+        }
+      ],
+      "what": "Korean medium-range air and missile defence system ordered to add a middle layer under Patriot/THAAD; not yet delivered as of Dec 2026.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "missile about 4.6 m; launcher on an 8x8 truck"
+      },
+      "look": "8-wheel truck with a box of 8 vertical launch canisters that raises upright; separate truck-mounted rotating AESA radar.",
+      "game": {
+        "role": "medium-range air and missile defence",
+        "archetype": "area-sam",
+        "counter": "drone saturation, low-level cruise missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M-SAM_Block-2_battery.jpg",
+          "license": "KOGL Type 1",
+          "what": "M-SAM Block 2 radar, launcher and command vehicles",
+          "author": "방위사업청 - Defense Acquisition Program Administration (DAPA)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/M-SAM_Block-2_battery.jpg/960px-M-SAM_Block-2_battery.jpg",
+          "w": 640,
+          "h": 428,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_scale_model_of_the_KM-SAM_Block_2_missile.jpg",
+          "license": "CC BY 3.0",
+          "what": "missile model",
+          "author": "dooyeol Choi Music travel",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/A_scale_model_of_the_KM-SAM_Block_2_missile.jpg/960px-A_scale_model_of_the_KM-SAM_Block_2_missile.jpg",
+          "w": 640,
+          "h": 948,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.koreatimes.co.kr/amp/southkorea/defense/20240206/lig-nex1-bags-32-bil-missile-interceptor-deal-with-saudi-arabia",
+          "title": "Korea Times: LIG Nex1 bags $3.2 bil. missile interceptor deal with Saudi Arabia",
+          "date": "2024-02-06"
+        },
+        {
+          "url": "https://en.sedaily.com/finance/2026/04/13/gulf-states-ask-korea-to-speed-up-cheongung-ii-deliveries",
+          "title": "Seoul Economic Daily: Gulf states ask Korea to speed up Cheongung-II deliveries",
+          "date": "2026-04-13"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/M-SAM",
+          "title": "Wikipedia: M-SAM (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-silent-hunter",
+      "name": "Silent Hunter counter-drone laser",
+      "also": [
+        "Chinese laser in the Sky Shield package"
+      ],
+      "maker": "Poly Technologies (China)",
+      "class": "laser",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-03",
+          "what": "Delivered to Saudi Arabia as part of a Chinese air defence package (reported)"
+        },
+        {
+          "date": "2025-09",
+          "what": "Reports say the laser performed poorly in Saudi desert conditions"
+        }
+      ],
+      "what": "Truck-mounted Chinese fibre laser for burning down small drones at short range. Its effectiveness in Saudi service has been questioned; jamming remains the main Saudi counter-drone tool.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "truck-mounted; not published"
+      },
+      "look": "Truck with a rear cabin and a turret-like beam director (large lens and sensor head) on the bed.",
+      "game": {
+        "role": "short-range drone-burning laser",
+        "archetype": "laser-defense",
+        "counter": "rockets, artillery and missiles (it only handles small drones), dust and bad weather"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Silent+Hunter+laser+weapon&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensenews.com/global/mideast-africa/2025/02/14/as-israel-fields-iron-beam-gulf-states-are-pining-for-the-technology",
+          "title": "Defense News: As Israel fields Iron Beam, Gulf states are pining for the technology",
+          "date": "2025-02-14"
+        },
+        {
+          "url": "https://globaldefensecorp.com/2025/09/08/saudi-arabia-says-chinese-made-hq-17ae-and-silent-hunter-laser-weapon-failed-to-intercept-drones-and-missiles/",
+          "title": "Global Defense Corp (low-reliability outlet): Chinese HQ-17AE and Silent Hunter in Saudi Arabia",
+          "date": "2025-09-08"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-f15sa",
+      "name": "F-15SA Eagle",
+      "also": [
+        "F-15SA",
+        "F-15S upgraded"
+      ],
+      "maker": "Boeing (USA)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2011-12",
+          "what": "84 new F-15SA ordered and 70 older F-15S to be upgraded to the same standard"
+        },
+        {
+          "date": "2015-03",
+          "what": "Saudi F-15s fly strike missions over Yemen"
+        },
+        {
+          "date": "2025-05-13",
+          "what": "RSAF F-15SAs escort Air Force One during the US presidential visit"
+        }
+      ],
+      "what": "The Royal Saudi Air Force's main strike fighter: a heavy two-seat F-15 with modern radar and a large bomb and missile load.",
+      "size": {
+        "length_m": 19.4,
+        "width_or_span_m": 13.05,
+        "height_m": 5.6,
+        "note": "approx"
+      },
+      "look": "Large twin-engine, twin-tail jet with big rectangular intakes, conformal fuel tanks along the fuselage, many underwing pylons; grey camouflage.",
+      "game": {
+        "role": "heavy strike fighter",
+        "archetype": "strike-aircraft",
+        "counter": "long-range SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Boeing_F-15SA_Eagle_Royal_Saudi_Air_Force_5D4_2291_(53919688252).jpg",
+          "license": "CC BY 2.0",
+          "what": "RSAF F-15SA, RIAT 2024",
+          "author": "Ronnie Macdonald from Chelmsford, United Kingdom",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Boeing_F-15SA_Eagle_Royal_Saudi_Air_Force_5D4_2291_%2853919688252%29.jpg/960px-Boeing_F-15SA_Eagle_Royal_Saudi_Air_Force_5D4_2291_%2853919688252%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_state_visit_to_Saudi_Arabia,_2025-05-13_P20250513DT-0056.jpg",
+          "license": "Public domain",
+          "what": "RSAF F-15SAs in flight, May 2025",
+          "author": "The White House",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Donald_Trump_state_visit_to_Saudi_Arabia%2C_2025-05-13_P20250513DT-0056.jpg/960px-Donald_Trump_state_visit_to_Saudi_Arabia%2C_2025-05-13_P20250513DT-0056.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle",
+          "title": "Wikipedia: F-15E Strike Eagle (F-15SA variant) (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-typhoon",
+      "name": "Eurofighter Typhoon",
+      "also": [
+        "Typhoon (RSAF)"
+      ],
+      "maker": "Eurofighter / BAE Systems",
+      "class": "fighter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2007-09",
+          "what": "72 Typhoons ordered"
+        },
+        {
+          "date": "2009-06",
+          "what": "First delivery"
+        },
+        {
+          "date": "2017-06",
+          "what": "Last of 72 delivered"
+        },
+        {
+          "date": "2018-03",
+          "what": "Memorandum of intent for 48 more; still not finalised as of Dec 2026"
+        }
+      ],
+      "what": "Agile twin-engine multirole fighter flown by the RSAF since 2009, used in the Yemen campaign.",
+      "size": {
+        "length_m": 15.96,
+        "width_or_span_m": 10.95,
+        "height_m": 5.28,
+        "note": ""
+      },
+      "look": "Delta wing with small canard foreplanes just behind the cockpit, single tail fin, chin-mounted intake; grey.",
+      "game": {
+        "role": "air-superiority fighter",
+        "archetype": "fighter",
+        "counter": "long-range SAMs, stealth fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Eurofighter_Typhoon_F2_-_Royal_Saudi_Air_Force_-_312_(49597748312).jpg",
+          "license": "CC BY 2.0",
+          "what": "RSAF Typhoon taxiing",
+          "author": "Steve Lynes from Sandshurst, United Kingdom",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Eurofighter_Typhoon_F2_-_Royal_Saudi_Air_Force_-_312_%2849597748312%29.jpg/960px-Eurofighter_Typhoon_F2_-_Royal_Saudi_Air_Force_-_312_%2849597748312%29.jpg",
+          "w": 640,
+          "h": 415,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:95th_Saudi_National_Day_(9365486).jpg",
+          "license": "Public domain",
+          "what": "RSAF Typhoon on display, 2025",
+          "author": "U.S. Air Force photo by Senior Airman Tyler Moody",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/95th_Saudi_National_Day_%289365486%29.jpg/960px-95th_Saudi_National_Day_%289365486%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+          "title": "Wikipedia: Eurofighter Typhoon (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-f35a",
+      "name": "F-35A Lightning II",
+      "also": [
+        "F-35"
+      ],
+      "maker": "Lockheed Martin (USA)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2025-11-17",
+          "what": "President Trump says the US will sell F-35s to Saudi Arabia"
+        },
+        {
+          "date": "2025-11-18",
+          "what": "US-Saudi Strategic Defense Agreement signed"
+        },
+        {
+          "date": "2026-09-17",
+          "what": "State Department approves possible sale of 48 F-35As (about USD 24.3 bn), subject to Congress"
+        }
+      ],
+      "what": "Stealth multirole fighter. If completed, Saudi Arabia would be the first Middle East operator after Israel; first jets would likely arrive several years after a contract.",
+      "size": {
+        "length_m": 15.7,
+        "width_or_span_m": 10.7,
+        "height_m": 4.4,
+        "note": ""
+      },
+      "look": "Single-engine stealth jet with diamond-shaped wings, twin outward-canted tails, smooth faceted body and internal weapons bays; dark grey.",
+      "game": {
+        "role": "stealth multirole fighter",
+        "archetype": "fighter",
+        "counter": "advanced radars, fighters at close range"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+          "license": "Public domain",
+          "what": "USAF F-35A in flight",
+          "author": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/960px-F-35A_flight_%28cropped%29.jpg",
+          "w": 640,
+          "h": 459,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://axios.com/2025/11/17/saudi-f35-trump-mbs-meeting",
+          "title": "Axios: U.S. will sell Saudi Arabia advanced F-35 fighter jets, Trump says",
+          "date": "2025-11-17"
+        },
+        {
+          "url": "https://www.axios.com/2026/09/17/state-department-f-35-saudi-arabia-israel",
+          "title": "Axios: State Department approves potential F-35 sales to Saudi Arabia",
+          "date": "2026-09-17"
+        },
+        {
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/09/18/us-clears-way-for-243-billion-fighter-jet-sale-to-saudi-arabia/",
+          "title": "Military Times: US clears way for $24.3 billion fighter jet sale to Saudi Arabia",
+          "date": "2026-09-18"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-ah64",
+      "name": "AH-64D/E Apache",
+      "also": [
+        "Apache Longbow",
+        "AH-64E Guardian"
+      ],
+      "maker": "Boeing (USA)",
+      "class": "attack-helicopter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "1993",
+          "what": "First AH-64As delivered to Land Forces Aviation"
+        },
+        {
+          "date": "2010-10",
+          "what": "US notifies large sale including AH-64D Block III (later called AH-64E) for Land Forces and National Guard"
+        },
+        {
+          "date": "2015",
+          "what": "Used in Yemen border fighting"
+        }
+      ],
+      "what": "Twin-engine attack helicopter flown by both Land Forces Aviation and the National Guard, armed with Hellfire missiles, rockets and a 30 mm gun.",
+      "size": {
+        "length_m": 17.7,
+        "width_or_span_m": 14.6,
+        "height_m": 3.9,
+        "note": "length with rotors; rotor diameter as span"
+      },
+      "look": "Narrow body with stepped tandem cockpits, stub wings with missile racks and rocket pods, 30 mm chin gun, round radar dome on top of the rotor mast (Longbow), four-blade rotor; sand or olive.",
+      "game": {
+        "role": "tank-hunting attack helicopter",
+        "archetype": "attack-helicopter",
+        "counter": "short-range air defence, MANPADS"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:24-_Saudi_Arabian_National_Guard_AH-64_Apache_(My_Trip_To_Al-Jenadriyah_32).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "National Guard Apache on display",
+          "author": "Qrmoo3",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/24-_Saudi_Arabian_National_Guard_AH-64_Apache_%28My_Trip_To_Al-Jenadriyah_32%29.jpg/960px-24-_Saudi_Arabian_National_Guard_AH-64_Apache_%28My_Trip_To_Al-Jenadriyah_32%29.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Royal_Saudi_Land_Forces_Aviation_AH-64A_Apache_helicopter_(2005).jpg",
+          "license": "Public domain",
+          "what": "Land Forces Aviation AH-64A, 2005",
+          "author": "Eagleamn",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/47/Royal_Saudi_Land_Forces_Aviation_AH-64A_Apache_helicopter_%282005%29.jpg",
+          "w": 640,
+          "h": 429,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache",
+          "title": "Wikipedia: Boeing AH-64 Apache (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-wing-loong-ii",
+      "name": "Wing Loong II",
+      "also": [
+        "GJ-2 (export)"
+      ],
+      "maker": "AVIC Chengdu (CAIG), China",
+      "class": "ucav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2017",
+          "what": "Saudi Arabia reported as an early export customer, with talk of local production"
+        },
+        {
+          "date": "2018",
+          "what": "Reported in use over Yemen"
+        }
+      ],
+      "what": "Chinese medium-altitude armed drone that can stay up for many hours and fire guided missiles and bombs.",
+      "size": {
+        "length_m": 11.0,
+        "width_or_span_m": 20.5,
+        "height_m": 4.1,
+        "note": ""
+      },
+      "look": "Slim fuselage with a bulbous nose, long straight wings, V-tail, rear pusher propeller, sensor ball under the nose, missiles under the wings; light grey.",
+      "game": {
+        "role": "long-endurance armed drone",
+        "archetype": "armed-drone",
+        "counter": "SAMs, fighters, EW jamming"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Wing_Loong_II_side_view.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "side view, Dubai Air Show 2017",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Wing_Loong_II_side_view.jpg/960px-Wing_Loong_II_side_view.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/CAIG_Wing_Loong_II",
+          "title": "Wikipedia: CAIG Wing Loong II (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-akinci",
+      "name": "Bayraktar Akinci (Saudi order, local production)",
+      "also": [
+        "Akıncı"
+      ],
+      "maker": "Baykar (Türkiye), localised with SAMI",
+      "class": "ucav",
+      "domain": "air",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2023-07-18",
+          "what": "Baykar signs Akinci export contract with Saudi Arabia (largest Turkish defence export to date)"
+        },
+        {
+          "date": "2023-08",
+          "what": "SAMI and Baykar sign localisation agreements (up to about 70% made in the Kingdom)"
+        },
+        {
+          "date": "2025-08",
+          "what": "Baykar says Akinci production lines are being set up in Saudi Arabia"
+        },
+        {
+          "date": "2025-10",
+          "what": "Saudi personnel complete Akinci training in Türkiye"
+        }
+      ],
+      "what": "Heavy Turkish armed drone carrying bombs and stand-off missiles. Saudi Arabia ordered it with local production; Saudi deliveries were not publicly confirmed as of Dec 2026.",
+      "size": {
+        "length_m": 12.2,
+        "width_or_span_m": 20.0,
+        "height_m": 4.1,
+        "note": ""
+      },
+      "look": "Large twin-engine drone with engines in nacelles on long straight wings, slim fuselage with a bulged nose, canted twin tail, many underwing pylons; grey.",
+      "game": {
+        "role": "heavy armed drone with stand-off missiles",
+        "archetype": "armed-drone",
+        "counter": "long-range SAMs, fighters, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_Akıncı_UCAV.jpg",
+          "license": "CC BY 4.0",
+          "what": "Akinci UCAV",
+          "author": "ArmyInForm",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bayraktar_Ak%C4%B1nc%C4%B1_UCAV.jpg/960px-Bayraktar_Ak%C4%B1nc%C4%B1_UCAV.jpg",
+          "w": 640,
+          "h": 251,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://janes.com/defence-news/local-production-agreements-signed-for-saudi-bayraktar-akinci-uavs",
+          "title": "Janes: Local production agreements signed for Saudi Bayraktar Akinci UAVs",
+          "date": "2023-08-08"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+          "title": "Wikipedia: Baykar Bayraktar Akıncı (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-karayel-su",
+      "name": "Karayel-SU",
+      "also": [
+        "Karayel"
+      ],
+      "maker": "Vestel/Lentatek (Türkiye), licence co-production in Saudi Arabia",
+      "class": "ucav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2026-02-09",
+          "what": "Shown at WDS 2026 armed with Intra's Shalfa precision munition; described as in Saudi service"
+        },
+        {
+          "date": "2026-12",
+          "what": "Intra aims to start Shalfa production by end of 2026"
+        }
+      ],
+      "what": "Tactical armed drone (about 20 h endurance) co-produced in Saudi Arabia, now paired with a small Saudi-made laser-guided munition.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not verified; extended-wing version of Karayel"
+      },
+      "look": "Medium tactical drone with long straight wings, rear propeller and a sensor ball under the nose; small munitions under the wings; light grey.",
+      "game": {
+        "role": "light armed tactical drone",
+        "archetype": "armed-drone",
+        "counter": "short-range air defence, EW jamming"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Kareyel.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Karayel tactical UAV (base model, not the SU)",
+          "author": "Bks5669",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Kareyel.jpg/960px-Kareyel.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://armyrecognition.com/archives/archives-defense-exhibitions/2026-archives-news-defense-exhibitions/world-defense-show-2026/saudi-arabia-fields-new-indigenous-karayel-armed-drone-system-with-shalfa-strike-weapon",
+          "title": "Army Recognition: Saudi Arabia fields Karayel armed drone system with Shalfa strike weapon",
+          "date": "2026-02-10"
+        },
+        {
+          "url": "https://breakingdefense.com/2026/02/saudi-firm-intra-unveils-counter-ew-platform-eyes-full-production-of-shalfa-munition/",
+          "title": "Breaking Defense: Intra unveils counter-EW platform, eyes full production of Shalfa munition",
+          "date": "2026-02-09"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-samoom",
+      "name": "Samoom",
+      "also": [
+        "Intra Samoom"
+      ],
+      "maker": "Intra Defense Technologies (Saudi Arabia)",
+      "class": "ucav",
+      "domain": "air",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2022-03",
+          "what": "Shown as a mock-up at World Defense Show 2022 as a twin-engine MALE armed drone"
+        },
+        {
+          "date": "2026-02",
+          "what": "Intra describes Samoom among UAVs it has produced in recent years; service details not public"
+        }
+      ],
+      "what": "Saudi-designed medium-altitude long-endurance armed drone. Its flight-test and service status is unclear.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published"
+      },
+      "look": "Large twin-engine drone with long straight wings; details of configuration not well documented.",
+      "game": {
+        "role": "Saudi-made long-endurance armed drone",
+        "archetype": "armed-drone",
+        "counter": "SAMs, fighters, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Samoom+UAV+Intra&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2026/02/saudi-firm-intra-unveils-counter-ew-platform-eyes-full-production-of-shalfa-munition/",
+          "title": "Breaking Defense: Intra at WDS 2026",
+          "date": "2026-02-09"
+        },
+        {
+          "url": "https://www.shephardmedia.com/news/uv-online/wds-2022-saudis-scale-up-with-samoom-ucav/",
+          "title": "Shephard: WDS 2022: Saudis scale up with Samoom UCAV",
+          "date": "2022-03"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-skywasp",
+      "name": "SKYWASP",
+      "also": [
+        "SR2Vector one-way attack drone"
+      ],
+      "maker": "SR2Vector (SR2 Defense Systems, Saudi Arabia + Vector Defense, USA)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2026-05-25",
+          "what": "Semafor reports a US-Saudi joint venture to build Shahed-style long-range attack drones near Riyadh for Saudi use and export"
+        }
+      ],
+      "what": "A Shahed-inspired long-range one-way attack drone, reported range up to 1,500 km. Whether the factory is built or only planned is unclear.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published; Shahed-136-class drones are about 3.5 m long and 2.5 m span"
+      },
+      "look": "Reported to resemble the Shahed-136: delta wing with small fins at the wingtips, rear pusher propeller, launched from racks on trucks.",
+      "game": {
+        "role": "cheap long-range one-way drone",
+        "archetype": "loitering-munition",
+        "counter": "short-range air defence, guns, EW, interceptor drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_(33).jpg",
+          "license": "CC BY 4.0",
+          "what": "lookalike reference only: Iranian Shahed-136, which SKYWASP is reported to be modelled on",
+          "author": "Mohammadreza Jabbari",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/37/2023_IRGC_Aerospace_Force_achievements_Exhibition_in_Qom_%2833%29.jpg",
+          "w": 640,
+          "h": 424,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.semafor.com/article/05/25/2026/us-saudi-venture-to-build-shahed-drone-clones-in-riyadh",
+          "title": "Semafor: US-Saudi venture to build Shahed drone clones in Riyadh",
+          "date": "2026-05-25"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "saudi-al-jubail-corvette",
+      "name": "Al Jubail-class corvette",
+      "also": [
+        "Avante 2200",
+        "Sarawat project",
+        "HMS Al Jubail"
+      ],
+      "maker": "Navantia (Spain)",
+      "class": "warship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2018-07",
+          "what": "Five Avante 2200 corvettes ordered"
+        },
+        {
+          "date": "2020-07-22",
+          "what": "Lead ship Al Jubail launched"
+        },
+        {
+          "date": "2024",
+          "what": "Fifth and last ship due for delivery; Naval News (Nov 2026) says all five delivered"
+        }
+      ],
+      "what": "Five modern corvettes with a 76 mm gun, Millennium 35 mm close-in gun, ESSM air-defence missiles in a Mk 41 launcher and anti-ship missiles.",
+      "size": {
+        "length_m": 99.0,
+        "width_or_span_m": 13.6,
+        "height_m": null,
+        "note": "Avante 2200 design figures; about 2,400-2,500 t"
+      },
+      "look": "Small grey warship: single 76 mm gun on the bow, vertical launch cells behind it, enclosed mast with flat radar panels, helicopter deck at the stern.",
+      "game": {
+        "role": "Saudi corvette",
+        "archetype": "warship",
+        "counter": "anti-ship missiles, submarines, explosive drone boats"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Navantia_Avante_2200.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "model of the Avante 2200 design",
+          "author": "RoyKabanlit",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Navantia_Avante_2200.jpg/960px-Navantia_Avante_2200.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Avante_2200",
+          "title": "Wikipedia: Avante 2200 (Al Jubail class) (accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2026/11/sarawat-and-tuwaiq-strategic-projects-strengthen-royal-saudi-naval-forces-localize-maritime-defense/",
+          "title": "Naval News: Sarawat and Tuwaiq strategic projects strengthen Royal Saudi Naval Forces",
+          "date": "2026-11"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "saudi-mmsc",
+      "name": "Multi-Mission Surface Combatant (Tuwaiq project)",
+      "also": [
+        "MMSC",
+        "HMS King Saud (F820)",
+        "Saudi LCS"
+      ],
+      "maker": "Fincantieri Marinette Marine / Lockheed Martin (USA)",
+      "class": "warship",
+      "domain": "sea",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2017-05",
+          "what": "Foreign Military Sales case for four ships signed"
+        },
+        {
+          "date": "2025-12-16",
+          "what": "First ship, HMS King Saud, launched in Marinette, Wisconsin"
+        },
+        {
+          "date": "2026-08",
+          "what": "Naval News reports more design fixes and delays for all four ships"
+        }
+      ],
+      "what": "Four frigates derived from the US Freedom-class littoral combat ship, with vertical-launch air-defence missiles; launched but not yet delivered as of Dec 2026.",
+      "size": {
+        "length_m": 118.6,
+        "width_or_span_m": 17.5,
+        "height_m": null,
+        "note": "Freedom-class parent figures; about 3,600 t"
+      },
+      "look": "Freedom-class hull: steel semi-planing monohull with a large angular aluminium superstructure, big helicopter deck and hangar aft, 57 mm gun forward, VLS cells; grey.",
+      "game": {
+        "role": "Saudi frigate",
+        "archetype": "warship",
+        "counter": "anti-ship missiles, submarines"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:USS-Freedom-130222-N-DR144-174-crop.jpg",
+          "license": "Public domain",
+          "what": "parent design: USS Freedom (LCS-1)",
+          "author": "Mass Communication Specialist 1st Class James R. Evans",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/USS-Freedom-130222-N-DR144-174-crop.jpg/960px-USS-Freedom-130222-N-DR144-174-crop.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thenationalnews.com/news/gulf/2025/12/17/saudi-arabia-launches-hms-king-saud-first-tuwaiq-project-combat-vessel-for-navys-new-era",
+          "title": "The National: Saudi Arabia launches HMS King Saud",
+          "date": "2025-12-17"
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2026/08/saudi-mmsc-vessels-face-additional-design-fixes-delays/",
+          "title": "Naval News: Saudi MMSC vessels face additional design fixes and delays",
+          "date": "2026-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "about": "The reusable behaviours a real system can map to. state: ready (a unit in the game already behaves this way), wire (the engine has the piece, no unit uses it yet), build (needs new rules or art). See catalog/arsenal/README.md.",
+  "archetypes": [
+    {
+      "id": "line-infantry",
+      "title": "Line infantry",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "at-infantry",
+      "title": "Anti-tank infantry",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "recon-infantry",
+      "title": "Recon infantry",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "drone-operator",
+      "title": "Drone operator",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "mbt",
+      "title": "Main battle tank",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "ifv",
+      "title": "Infantry fighting vehicle",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "apc",
+      "title": "Armoured carrier",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "light-vehicle",
+      "title": "Light vehicle",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "tube-artillery",
+      "title": "Howitzer",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "rocket-artillery",
+      "title": "Rocket artillery",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "ballistic-missile",
+      "title": "Ballistic and hypersonic strike",
+      "state": "wire",
+      "template": null,
+      "actors": [],
+      "how": "long-range strike as a launcher vehicle with a slow, interceptable missile, or a NukePower-style support power; pairs with interceptors"
+    },
+    {
+      "id": "cruise-missile",
+      "title": "Cruise missile launcher",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "loitering-munition",
+      "title": "One-way attack drone",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "fpv-swarm",
+      "title": "FPV drone swarm",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "recon-drone",
+      "title": "Recon drone",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "armed-drone",
+      "title": "Armed drone",
+      "state": "build",
+      "template": null,
+      "actors": [],
+      "how": "Aircraft + AttackAircraft + ammo + return to base (RA2 Harrier pattern)"
+    },
+    {
+      "id": "fighter",
+      "title": "Fighter",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "strike-aircraft",
+      "title": "Strike aircraft",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "attack-helicopter",
+      "title": "Attack helicopter",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "transport-air",
+      "title": "Transport aircraft",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "area-sam",
+      "title": "Long-range air defence",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "short-range-ad",
+      "title": "Short-range air defence",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "interceptor",
+      "title": "Missile and rocket interceptor",
+      "state": "wire",
+      "template": null,
+      "actors": [],
+      "how": "PointDefense (OpenRA fork, WorldWarIII) already intercepts Missile-class projectiles in classic-core; give modern rockets/missiles/drones a PointDefenseType and put PointDefense on Iron Dome / Patriot / THAAD / HQ-29 / Coyote"
+    },
+    {
+      "id": "laser-defense",
+      "title": "Laser defence",
+      "state": "wire",
+      "template": null,
+      "actors": [],
+      "how": "PointDefense + LaserZap beam + power drain; cheap per shot, short range, weak vs saturation; Forge already has laser carrier/turret concepts"
+    },
+    {
+      "id": "ew-jammer",
+      "title": "Jammer",
+      "state": "build",
+      "template": null,
+      "actors": [],
+      "how": "ProximityExternalCondition grants 'jammed' to enemy drones in range (weapons off / drift / crash) + JamsMissiles for missiles"
+    },
+    {
+      "id": "aps",
+      "title": "Active protection",
+      "state": "wire",
+      "template": null,
+      "actors": [],
+      "how": "PointDefense on the tank vs ATGM projectiles with limited charges (ReusableCapability) - Trophy on Merkava Barak, Type 100, M1E3"
+    },
+    {
+      "id": "drone-carrier",
+      "title": "Drone carrier",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "warship",
+      "title": "Warship",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "fast-attack-craft",
+      "title": "Fast attack craft",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "usv-kamikaze",
+      "title": "Explosive drone boat",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "usv-armed",
+      "title": "Armed drone boat",
+      "state": "build",
+      "template": null,
+      "actors": [],
+      "how": "boat with a gun/missile, no crew voice"
+    },
+    {
+      "id": "uuv",
+      "title": "Underwater drone",
+      "state": "build",
+      "template": null,
+      "actors": [],
+      "how": "submarine actor, small and cheap"
+    },
+    {
+      "id": "submarine",
+      "title": "Submarine",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "landing-ship",
+      "title": "Landing ship",
+      "state": "ready",
+      "template": null,
+      "actors": [],
+      "how": ""
+    },
+    {
+      "id": "ground-robot",
+      "title": "Ground robot",
+      "state": "build",
+      "template": null,
+      "actors": [],
+      "how": "small vehicle actor, art is the work (robot wolf, Jaguar, Barkan)"
+    },
+    {
+      "id": "other",
+      "title": "Other",
+      "state": "build",
+      "template": null,
+      "actors": [],
+      "how": ""
+    }
+  ]
+}

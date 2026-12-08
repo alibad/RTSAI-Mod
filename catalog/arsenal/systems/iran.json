@@ -1,0 +1,1732 @@
+{
+  "country": "Iran",
+  "countryId": "iran",
+  "factions": [
+    "iran"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "Mass salvos of ballistic missiles and one-way drones became the core of Iranian strategy: direct strikes on Israel in April and October 2024, the Twelve-Day War of June 2025, and the 2026 Iran war, which began on 28 February 2026 when US and Israeli strikes killed Supreme Leader Ali Khamenei.",
+    "In the 2026 war Iran fired at Israel, US bases and Gulf states (about 650 missiles at Israel before the 8 April ceasefire, many with cluster warheads); a leaked US assessment in May 2026 said about 70% of missiles and launchers survived. Ceasefires in April and June 2026 broke down in July, and attacks were still going on in late November 2026.",
+    "The navies took the heaviest losses: frigate IRIS Dena sunk off Sri Lanka on 4 March 2026, most Moudge-class frigates and all four Shahid Soleimani-class catamarans reported destroyed, the drone carrier Shahid Bagheri struck, and submarines hit in port. What remains is a sea-denial force of fast boats, mines, drone boats and midget submarines in the Strait of Hormuz, which Iran has kept largely closed under a US naval blockade.",
+    "Missile and drone production moved underground ('missile cities'); in November 2026 the IRGC showed a launcher that fires two liquid-fuel missiles at once, and in Mashhad (28 November 2026) small tactical drones: the Qasedak mini loitering munition, a Switchblade-like mini drone and the Sayeh counter-drone quadcopter (claims unverified).",
+    "The air force is old and was hit hard on the ground (F-14s destroyed at Isfahan in June 2025 and March 2026). New Russian aircraft arrive slowly: Yak-130 trainers (2023), Mi-28NE attack helicopters (seen January 2026); Su-35 fighters bought but not delivered as of October 2026."
+  ],
+  "systems": [
+    {
+      "id": "iran-irgc-infantry",
+      "name": "IRGC Ground Forces infantryman",
+      "also": [
+        "Sepah infantry",
+        "Pasdaran",
+        "Revolutionary Guards infantry"
+      ],
+      "maker": "state",
+      "class": "soldier",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-10",
+          "what": "Large IRGC Ground Forces exercise in the Aras region on the north-west border"
+        }
+      ],
+      "what": "Infantry of the Islamic Revolutionary Guard Corps Ground Forces, which fight alongside the regular army (Artesh). Typically armed with Kalashnikov-pattern rifles, machine guns and RPG-7-type launchers, with Iranian-made anti-tank missiles in support.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": 1.75,
+        "note": "human scale"
+      },
+      "look": "Tan or green digital-pattern camouflage, helmet and chest rig, AK-pattern rifle; parade units often wear coloured headbands. Reads as a slim tan figure with a rifle.",
+      "game": {
+        "role": "cheap mass rifle infantry",
+        "archetype": "line-infantry",
+        "counter": "machine guns, artillery, IFVs"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Soldier_of_Islamic_Revolutionary_Guard_Corps_Ground_Forces.jpg",
+          "license": "CC BY 4.0",
+          "what": "IRGC Ground Forces soldier",
+          "author": "Hossein Zohrevand",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Soldier_of_Islamic_Revolutionary_Guard_Corps_Ground_Forces.jpg",
+          "w": 640,
+          "h": 893,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2022_IRGC_army_exercise_in_Aras_region_(72).jpg",
+          "license": "CC BY 4.0",
+          "what": "IRGC ground forces exercise, Aras region, 2022",
+          "author": "Ali Abdollahi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/2022_IRGC_army_exercise_in_Aras_region_%2872%29.jpg/960px-2022_IRGC_army_exercise_in_Aras_region_%2872%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Islamic_Revolutionary_Guard_Corps_Ground_Forces",
+          "title": "Islamic Revolutionary Guard Corps Ground Forces (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-karrar",
+      "name": "Karrar",
+      "also": [
+        "Karrar MBT",
+        "Karar"
+      ],
+      "maker": "state (Ministry of Defence / Defense Industries Organization)",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017-03-12",
+          "what": "Unveiled; mass production announced"
+        },
+        {
+          "date": "2020-11-20",
+          "what": "Production model declared ready for service"
+        }
+      ],
+      "what": "Iran's newest main battle tank: a deep rebuild of the Soviet T-72 with a T-90MS-style turret, a 125 mm gun that can fire guided missiles, an autoloader and explosive reactive armour.",
+      "size": {
+        "length_m": 9.5,
+        "width_or_span_m": 3.6,
+        "height_m": 2.4,
+        "note": "length with gun; sources give 9.5-9.8 m, width 3.5-3.7 m, height 2.3-2.5 m; about 51 t"
+      },
+      "look": "T-72 hull with a boxy, angular T-90MS-like turret; ERA bricks on glacis and turret front, slat cage around the turret rear, remote machine gun on the roof, long 125 mm gun with thermal sleeve. Usually sand/tan.",
+      "game": {
+        "role": "frontline main battle tank",
+        "archetype": "mbt",
+        "counter": "anti-tank infantry, attack helicopters, armed drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Karrar_Great_Prophet_17_(1).jpg",
+          "license": "CC BY 4.0",
+          "what": "T-72M modernised to Karrar standard, IRGC Great Prophet 17 exercise",
+          "author": "Amin Ahouei",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/Karrar_Great_Prophet_17_%281%29.jpg",
+          "w": 640,
+          "h": 430,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Karrar_tank_thermal_2.jpg",
+          "license": "CC BY 4.0",
+          "what": "IRGC Karrar in exercise",
+          "author": "Saeed Sajjadi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Karrar_tank_thermal_2.jpg/960px-Karrar_tank_thermal_2.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Karrar_(tank)",
+          "title": "Karrar (tank) (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-raad-2",
+      "name": "Raad-2",
+      "also": [
+        "Ra'ad-2",
+        "Raad-2M",
+        "Thunder-2"
+      ],
+      "maker": "state (Defense Industries Organization)",
+      "class": "spg",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2018-09",
+          "what": "Shown in the Sacred Defence Week parade in Tabriz"
+        }
+      ],
+      "what": "Iranian-built 155 mm tracked self-propelled howitzer in the style of the US M109, used by the regular army and IRGC; an upgraded Raad-2M has been shown. Exact service dates are poorly documented.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no reliable public figures; comparable to an M109"
+      },
+      "look": "Low tracked hull with a large boxy turret set to the rear and a long 155 mm barrel with a muzzle brake resting on a travel lock at the front. Sand camouflage.",
+      "game": {
+        "role": "long-range tube artillery",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, loitering munitions, strike aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2018_Sacred_Defence_Week_parade_(185).jpg",
+          "license": "CC BY 4.0",
+          "what": "Raad-2 in the 2018 parade in Tabriz",
+          "author": "Vahid Abdi",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/2018_Sacred_Defence_Week_parade_%28185%29.jpg/960px-2018_Sacred_Defence_Week_parade_%28185%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Raad_2.png",
+          "license": "CC BY 3.0",
+          "what": "Raad-2 self-propelled gun",
+          "author": "Aspahbod",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Raad_2.png/960px-Raad_2.png",
+          "w": 640,
+          "h": 379,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Raad-2",
+          "title": "Raad-2 (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://armyrecognition.com/focus-analysis-conflicts/army/defence-security-industry-technology/iran-introduces-new-milestone-in-artillery-systems-with-raad-2m-155mm-self-propelled-howitzer",
+          "title": "Iran introduces Raad-2M 155mm self-propelled howitzer (Army Recognition)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-fajr-5",
+      "name": "Fajr-5",
+      "also": [
+        "Fadjr-5",
+        "Fajr-5C (guided version)"
+      ],
+      "maker": "state",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2014-07",
+          "what": "Fajr-5-type rockets fired from Gaza at Israel in the 2014 war (supplied or copied)"
+        }
+      ],
+      "what": "Truck-mounted heavy rocket launcher firing large 333 mm artillery rockets to about 75 km; a guided Fajr-5C version has been shown. A long-serving IRGC and army system also supplied to allied groups.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "heavy Mercedes-Benz-type truck launcher; rocket about 6.5 m long (approx)"
+      },
+      "look": "Heavy truck with a short rack of a few very thick tubes on a rotating frame at the rear; the rockets are long and fat with tail fins. Reads as a truck with a stubby, chunky launcher.",
+      "game": {
+        "role": "heavy long-reach rocket artillery",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, strike drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Fajr-5_rear_.jpg",
+          "license": "CC BY 4.0",
+          "what": "Fajr-5 launcher, rear view, parade in Bandar Abbas",
+          "author": "Ahmad Jafari",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Fajr-5_rear_.jpg/960px-Fajr-5_rear_.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Iranian_Fajr-5_Rocket_by_tasnimnews.jpg",
+          "license": "CC BY 4.0",
+          "what": "Fajr-5C rocket in front of its truck launcher",
+          "author": "Tasnim News Agency",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Iranian_Fajr-5_Rocket_by_tasnimnews.jpg",
+          "w": 640,
+          "h": 456,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fajr-5",
+          "title": "Fajr-5 (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-kheibar-shekan",
+      "name": "Kheibar Shekan",
+      "also": [
+        "Kheybar Shekan",
+        "Khaibar Shekan",
+        "Castle Breaker"
+      ],
+      "maker": "IRGC Aerospace Force (state)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2022-02",
+          "what": "Unveiled"
+        },
+        {
+          "date": "2024-01-15",
+          "what": "Fired from Iran at targets in Idlib, Syria (about 1,250 km)"
+        },
+        {
+          "date": "2024-10-01",
+          "what": "Reportedly among about 180 ballistic missiles fired at Israel"
+        },
+        {
+          "date": "2026-03",
+          "what": "One of the main missiles fired in the 2026 Iran war"
+        },
+        {
+          "date": "2026-07-17",
+          "what": "Likely used in the attack on Muwaffaq Salti Air Base, Jordan, which killed three US servicemembers"
+        }
+      ],
+      "what": "Solid-fuel medium-range ballistic missile with a claimed range of 1,450 km; some versions have a warhead section that can adjust its path in the final phase. Quick to launch from a truck.",
+      "size": {
+        "length_m": 10.5,
+        "width_or_span_m": 0.8,
+        "height_m": null,
+        "note": "estimates 10.5-11.8 m long, about 0.8 m diameter; not officially disclosed"
+      },
+      "look": "Slim missile with a long tapering nose and small tail fins, carried on a 10-wheel truck that can look like a covered commercial lorry; erects vertically to fire.",
+      "game": {
+        "role": "fast-launch medium-range strike missile",
+        "archetype": "ballistic-missile",
+        "counter": "area air defence and interceptors; hunt the launcher truck with drones or aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Kheibar_Shekan_(2).jpg",
+          "license": "CC BY 4.0",
+          "what": "Kheibar Shekan on display, Tehran, Quds Day 2022",
+          "author": "M. Sadegh Nikgostar",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Kheibar_Shekan_%282%29.jpg/960px-Kheibar_Shekan_%282%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:32-Kheybar_Shekan_missile_system-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%85%D9%88%D8%B4%DA%A9%DB%8C_%D8%AE%DB%8C%D8%A8%D8%B1%D8%B4%DA%A9%D9%86.jpg",
+          "license": "CC BY 4.0",
+          "what": "Kheibar Shekan missile system",
+          "author": "M.Sadegh Nikgostar",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/32-Kheybar_Shekan_missile_system-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%85%D9%88%D8%B4%DA%A9%DB%8C_%D8%AE%DB%8C%D8%A8%D8%B1%D8%B4%DA%A9%D9%86.jpg/960px-32-Kheybar_Shekan_missile_system-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%85%D9%88%D8%B4%DA%A9%DB%8C_%D8%AE%DB%8C%D8%A8%D8%B1%D8%B4%DA%A9%D9%86.jpg",
+          "w": 640,
+          "h": 258,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Kheibar_Shekan",
+          "title": "Kheibar Shekan (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+          "title": "2026 Iran war (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-fattah-1",
+      "name": "Fattah-1",
+      "also": [
+        "Fattah",
+        "Fattah-2 (glide-vehicle version)"
+      ],
+      "maker": "IRGC Aerospace Force (state)",
+      "class": "hypersonic",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-06-06",
+          "what": "Fattah-1 unveiled; Iran calls it hypersonic"
+        },
+        {
+          "date": "2023-11",
+          "what": "Fattah-2 shown, a version with a glide vehicle"
+        },
+        {
+          "date": "2024-10-01",
+          "what": "Possibly used against Israel (debris analysis)"
+        },
+        {
+          "date": "2025-06-18",
+          "what": "Iran claimed Fattah-1 launches at Israel in the Twelve-Day War"
+        },
+        {
+          "date": "2026-03",
+          "what": "Iran said a wave of the 2026 war opened with mass launches of Kheibar and Fattah missiles"
+        }
+      ],
+      "what": "Solid-fuel ballistic missile whose warhead stage can manoeuvre, which Iran markets as hypersonic; claimed range about 1,400 km. Fattah-2 adds a glide vehicle. Performance claims are disputed by analysts.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not officially disclosed"
+      },
+      "look": "Two-part silhouette: a cone-shaped warhead stage with its own small fins sitting on a slimmer booster with tail fins; carried and erected on a truck. Fattah-2 has a pointed glide body on top.",
+      "game": {
+        "role": "hard-to-intercept long-range strike missile",
+        "archetype": "ballistic-missile",
+        "counter": "only top-tier interceptors; destroy the launcher before it fires"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_ceremony_of_Fattah_hypersonic_missile_(35).jpg",
+          "license": "CC BY 4.0",
+          "what": "Fattah unveiling ceremony, June 2023",
+          "author": "Hossein Zohrevand",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Unveiling_ceremony_of_Fattah_hypersonic_missile_%2835%29.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_ceremony_of_Fattah_hypersonic_missile_(31).jpg",
+          "license": "CC BY 4.0",
+          "what": "Fattah unveiling ceremony, June 2023",
+          "author": "Hossein Zohrevand",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Unveiling_ceremony_of_Fattah_hypersonic_missile_%2831%29.jpg",
+          "w": 640,
+          "h": 446,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Fattah-1",
+          "title": "Fattah-1 (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-khorramshahr-4",
+      "name": "Khorramshahr-4",
+      "also": [
+        "Kheibar",
+        "Khaibar",
+        "Khorramshahr"
+      ],
+      "maker": "state (Ministry of Defence / Aerospace Industries Organization)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-05-25",
+          "what": "Unveiled"
+        },
+        {
+          "date": "2025-06",
+          "what": "Reported fired at Israel with a cluster-munition warhead in the Twelve-Day War; Israeli strikes also destroyed stored missiles in Yazd province"
+        },
+        {
+          "date": "2026-02-05",
+          "what": "Test-fired shortly before the 2026 war"
+        },
+        {
+          "date": "2026-03",
+          "what": "IRGC said Khorramshahr-4s were fired at Tel Aviv, Ben Gurion Airport and an air base"
+        }
+      ],
+      "what": "Liquid-fuelled heavy medium-range ballistic missile with about 2,000 km range and a very large warhead (about 1,500 kg); storable fuel cuts launch preparation to about 12 minutes.",
+      "size": {
+        "length_m": 13,
+        "width_or_span_m": 1.5,
+        "height_m": null,
+        "note": "family figures; one account gives a 13 m motor section plus about 4 m warhead"
+      },
+      "look": "Thick, heavy missile (1.5 m wide) with a big blunt cone nose and no large fins, on a long semi-trailer erector. Reads as fat and stubby next to Iran's slim solid-fuel missiles.",
+      "game": {
+        "role": "heavy, slow-to-prepare long-range missile with a big warhead",
+        "archetype": "ballistic-missile",
+        "counter": "area air defence; strike the launcher while it sets up"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_ceremony_of_Khorramshahr-4_ballistic_missile_(41).jpg",
+          "license": "CC BY 4.0",
+          "what": "Khorramshahr-4 unveiling, May 2023",
+          "author": "Ehsan Naderipour",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Unveiling_ceremony_of_Khorramshahr-4_ballistic_missile_%2841%29.jpg/960px-Unveiling_ceremony_of_Khorramshahr-4_ballistic_missile_%2841%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Khorramshahr_Missile_(cropped).jpg",
+          "license": "CC BY 4.0",
+          "what": "Earlier Khorramshahr missile on display",
+          "author": "Mohammad Hassanzadeh",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/39/Khorramshahr_Missile_%28cropped%29.jpg",
+          "w": 640,
+          "h": 224,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Khorramshahr_(missile)",
+          "title": "Khorramshahr (missile) (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Kheibar_(missile)",
+          "title": "Kheibar (missile) (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-sejjil",
+      "name": "Sejjil",
+      "also": [
+        "Sejil",
+        "Sajjil"
+      ],
+      "maker": "state (Aerospace Industries Organization)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2008-11",
+          "what": "First publicised test flight"
+        },
+        {
+          "date": "2025-06-18",
+          "what": "IRGC said it fired a Sejjil at Israel for the first time; Israel said it was intercepted"
+        },
+        {
+          "date": "2026-03",
+          "what": "Iran claimed further Sejjil launches at Israel in the 2026 war"
+        }
+      ],
+      "what": "Two-stage solid-fuel medium-range ballistic missile with about 2,000 km range; in service for years but first claimed in combat only in June 2025.",
+      "size": {
+        "length_m": 18.2,
+        "width_or_span_m": 1.25,
+        "height_m": null,
+        "note": "about 22.5 t"
+      },
+      "look": "Very long, thin two-stage missile (18 m) with a pointed nose and plain cylindrical body, on a large multi-axle truck-trailer erector. Longest-looking missile in the Iranian line-up.",
+      "game": {
+        "role": "long-range solid missile, quick to fire",
+        "archetype": "ballistic-missile",
+        "counter": "area air defence and interceptors"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Sejjil_missile_launch_-_November_2008_(13).jpg",
+          "license": "CC BY 4.0",
+          "what": "Sejjil launch, 12 November 2008",
+          "author": "Vahid Reza Alaei",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Sejjil_missile_launch_-_November_2008_%2813%29.jpg",
+          "w": 640,
+          "h": 446,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Sejjil-2._two_stage_solid_propellant_ballistic_missile.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Sejjil-2 on display",
+          "author": "Alitiger235",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Sejjil-2._two_stage_solid_propellant_ballistic_missile.jpg",
+          "w": 640,
+          "h": 640,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Sejjil",
+          "title": "Sejjil (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-abu-mahdi",
+      "name": "Abu Mahdi",
+      "also": [
+        "Abu Mahdi al-Muhandis missile"
+      ],
+      "maker": "state (Aerospace Industries Organization)",
+      "class": "cruise-missile",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2020-08-20",
+          "what": "Unveiled together with the Haj Qasem ballistic missile"
+        },
+        {
+          "date": "2023-07-25",
+          "what": "Delivered to the Navy and IRGC Navy"
+        }
+      ],
+      "what": "Long-range anti-ship cruise missile with a claimed range of over 1,000 km, fired from coastal trucks and ships to threaten warships far from Iran's coast. Combat performance unconfirmed.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not officially disclosed"
+      },
+      "look": "Slim cruise missile with small pop-out wings and tail fins and a turbojet; fired at an angle from box canisters on a truck (coastal battery) or ship.",
+      "game": {
+        "role": "coastal anti-ship missile battery",
+        "archetype": "cruise-missile",
+        "counter": "ship air defence; strike the launcher truck"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_of_Abu_Mahdi_and_Haj_Qasem_missiles_(08).jpg",
+          "license": "CC BY 4.0",
+          "what": "Unveiling of Abu Mahdi and Haj Qasem missiles, August 2020",
+          "author": "Mohammad Agah",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Unveiling_of_Abu_Mahdi_and_Haj_Qasem_missiles_%2808%29.jpg/960px-Unveiling_of_Abu_Mahdi_and_Haj_Qasem_missiles_%2808%29.jpg",
+          "w": 640,
+          "h": 361,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Induction_ceremony_for_Abu_Mahdi_cruise_missile_(088).jpg",
+          "license": "CC BY 4.0",
+          "what": "Abu Mahdi naval cruise missile induction ceremony, 2023",
+          "author": "Erfan Kouchari",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Induction_ceremony_for_Abu_Mahdi_cruise_missile_%28088%29.jpg",
+          "w": 640,
+          "h": 424,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Abu_Mahdi_(missile)",
+          "title": "Abu Mahdi (missile) (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.globalsecurity.org/wmd/library/news/iran/2023/iran-230725-irna01.htm",
+          "title": "IRNA: navies receive long-range cruise missiles",
+          "date": "2023-07-25"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-shahed-136",
+      "name": "Shahed-136",
+      "also": [
+        "Shahed 136",
+        "Geran-2 (Russian version)"
+      ],
+      "maker": "HESA / Shahed Aviation Industries",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2022-09",
+          "what": "Widely used by Russia in Ukraine as Geran-2"
+        },
+        {
+          "date": "2024-04-13",
+          "what": "Part of Iran's first direct drone and missile attack on Israel"
+        },
+        {
+          "date": "2026-03",
+          "what": "Launched at US bases and Gulf states in the 2026 Iran war"
+        },
+        {
+          "date": "2026-06-09",
+          "what": "A Shahed one-way drone was reportedly used to down a US helicopter near the Strait of Hormuz"
+        }
+      ],
+      "what": "Cheap propeller-driven one-way attack drone with a delta wing, launched in large salvos from truck racks to saturate air defences; range claims run to 2,000-2,500 km with a warhead of about 50 kg.",
+      "size": {
+        "length_m": 3.5,
+        "width_or_span_m": 2.5,
+        "height_m": null,
+        "note": "about 200 kg; about 185 km/h"
+      },
+      "look": "Flat triangular (delta) wing blended into a short body, small upright fins at the wingtips, pusher propeller at the tail. Launched at an angle from multi-rail racks on trucks. Grey, white or black.",
+      "game": {
+        "role": "cheap long-range one-way drone, launched in swarms",
+        "archetype": "loitering-munition",
+        "counter": "anti-aircraft guns, short-range air defence, jammers, interceptor drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Shahed-136-350-250draw.svg",
+          "license": "CC BY 4.0",
+          "what": "Five-view drawing (Geran-2 markings)",
+          "author": "Alexpl",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Shahed-136-350-250draw.svg/960px-Shahed-136-350-250draw.svg.png",
+          "w": 640,
+          "h": 789,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Shahed_136_rendering.png",
+          "license": "CC BY 4.0",
+          "what": "Artist rendering",
+          "author": "Idmental",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Shahed_136_rendering.png/960px-Shahed_136_rendering.png",
+          "w": 640,
+          "h": 327,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/HESA_Shahed_136",
+          "title": "HESA Shahed 136 (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Iran_war",
+          "title": "2026 Iran war (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-shahed-238",
+      "name": "Shahed-238",
+      "also": [
+        "Shahed 238",
+        "Geran-3 (Russian version)"
+      ],
+      "maker": "HESA / Shahed Aviation Industries",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-09",
+          "what": "Jet-powered Shahed shown in an Iranian TV trailer"
+        },
+        {
+          "date": "2023-11",
+          "what": "Publicly unveiled as Shahed-238"
+        },
+        {
+          "date": "2026-02-28",
+          "what": "CSIS records a Shahed-238 strike on the first day of the 2026 war"
+        }
+      ],
+      "what": "Turbojet version of the Shahed-136: same delta-wing layout but much faster (roughly 500-600 km/h), trading range for speed so it is harder to shoot down. Russia builds a similar Geran-3.",
+      "size": {
+        "length_m": 3.5,
+        "width_or_span_m": 3.0,
+        "height_m": null,
+        "note": "CSIS estimates; 250-370 kg"
+      },
+      "look": "Shahed-style delta wing, but a small jet engine pod sits on top of the rear body instead of a propeller. Often painted black.",
+      "game": {
+        "role": "fast one-way jet drone",
+        "archetype": "loitering-munition",
+        "counter": "missile-armed air defence; guns struggle against its speed"
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://missilethreat.csis.org/missile/shahed-238/",
+          "title": "Shahed-238 (CSIS Missile Threat)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/HESA_Shahed_136",
+          "title": "HESA Shahed 136 (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-arash-2",
+      "name": "Arash-2",
+      "also": [
+        "Kian-2",
+        "Arash"
+      ],
+      "maker": "Islamic Republic of Iran Army Ground Forces (state)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2022-09",
+          "what": "Army commander said it was built to strike Israeli cities"
+        },
+        {
+          "date": "2026-03-21",
+          "what": "Iran claimed Arash-2 strikes on Ben Gurion Airport; not independently confirmed"
+        }
+      ],
+      "what": "Large long-range one-way attack drone of the regular army, rocket-boosted from containers; Iran claims about 2,000 km range and a much bigger warhead than the Shahed-136 (figures disputed).",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "reported as a delta-wing airframe about 4.5 m; unverified"
+      },
+      "look": "Bigger than a Shahed: long cylindrical body with a delta wing set at the rear and a pusher propeller; a rocket booster under the tail at launch; fired from box containers on trucks.",
+      "game": {
+        "role": "heavy long-range suicide drone for hitting air defences",
+        "archetype": "loitering-munition",
+        "counter": "SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Islamic_Republic_of_Iran_Army_Day,_2022,_Tehran_(33)_-_Arash_UAVs.jpg",
+          "license": "CC BY 4.0",
+          "what": "Arash drones at the Army Day parade, Tehran, 2022",
+          "author": "Hamid Vakili",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Islamic_Republic_of_Iran_Army_Day%2C_2022%2C_Tehran_%2833%29_-_Arash_UAVs.jpg/960px-Islamic_Republic_of_Iran_Army_Day%2C_2022%2C_Tehran_%2833%29_-_Arash_UAVs.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Arash_drone_launch.png",
+          "license": "CC BY 4.0",
+          "what": "Arash launched from a container",
+          "author": "Fars News Agency",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Arash_drone_launch.png/960px-Arash_drone_launch.png",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Arash_(drone)",
+          "title": "Arash (drone) (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.suasnews.com/2026/04/iranian-arash-2/",
+          "title": "Iranian Arash 2 (sUAS News)",
+          "date": "2026-04"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-mohajer-6",
+      "name": "Mohajer-6",
+      "also": [
+        "Qods Mohajer-6"
+      ],
+      "maker": "Qods Aviation Industries",
+      "class": "ucav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2022",
+          "what": "Supplied to Russia and used in Ukraine (reported)"
+        },
+        {
+          "date": "2024-05",
+          "what": "An armed Mohajer-6 crashed in Russia's Kursk region"
+        },
+        {
+          "date": "2025-02-06",
+          "what": "Shown on the deck of the drone carrier Shahid Bagheri"
+        }
+      ],
+      "what": "Iran's standard medium armed drone: a twin-boom, pusher-propeller aircraft that scouts and drops small guided bombs or missiles. Reported exports include Russia, Sudan and Ethiopia.",
+      "size": {
+        "length_m": 5.7,
+        "width_or_span_m": 10,
+        "height_m": null,
+        "note": "about 600-670 kg max take-off"
+      },
+      "look": "Slim pod body with a straight high wing, twin tail booms joined by a tailplane, pusher propeller between the booms; light grey; two to four small munitions under the wings.",
+      "game": {
+        "role": "medium armed drone that spots and strikes",
+        "archetype": "armed-drone",
+        "counter": "short-range air defence, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Mohajer-6_(8).jpg",
+          "license": "CC BY 4.0",
+          "what": "Mohajer-6 with Qaem missile, Eqtedar 40 exhibition",
+          "author": "Mohsen Ranginkaman",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Mohajer-6_%288%29.jpg/960px-Mohajer-6_%288%29.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Qods_Mohajer-6_(1).png",
+          "license": "CC BY 4.0",
+          "what": "Mohajer-6 side view, exhibition",
+          "author": "Mehdi Bakhtiari",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Qods_Mohajer-6_%281%29.png/960px-Qods_Mohajer-6_%281%29.png",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Mohajer-6",
+          "title": "Qods Mohajer-6 (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://armyrecognition.com/focus-analysis-conflicts/army/conflicts-in-the-world/russia-ukraine-war-2022/first-armed-iranian-made-mohajer-6-uav-used-by-russia-in-ukraine-crashes-near-kursk",
+          "title": "First armed Iranian-made Mohajer-6 used by Russia crashes near Kursk (Army Recognition)",
+          "date": "2024-05"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-mohajer-10",
+      "name": "Mohajer-10",
+      "also": [
+        "Qods Mohajer-10"
+      ],
+      "maker": "Qods Aviation Industries",
+      "class": "ucav",
+      "domain": "air",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2023-08-22",
+          "what": "Unveiled on Defence Industry Day"
+        },
+        {
+          "date": "2024-08",
+          "what": "Displayed at the Army-2024 defence show near Moscow"
+        }
+      ],
+      "what": "Larger successor to the Mohajer-6 that resembles a scaled-down MQ-9 Reaper; Iran claims 2,000 km range, 24-hour endurance and a 300 kg payload. Claims unverified; combat use not documented.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no reliable public dimensions; visibly larger than the Mohajer-6 (10 m span)"
+      },
+      "look": "Reaper-like: rounded sensor nose, long thin fuselage, long straight wing, rear pusher propeller and a V/Y-shaped tail; light grey; weapons under the wings.",
+      "game": {
+        "role": "long-endurance armed drone",
+        "archetype": "armed-drone",
+        "counter": "area SAM, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_of_Mohajer-10_UAV_(01).jpg",
+          "license": "CC BY 4.0",
+          "what": "Mohajer-10 unveiling, August 2023",
+          "author": "Mohammad Taheri",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/66/Unveiling_of_Mohajer-10_UAV_%2801%29.jpg",
+          "w": 640,
+          "h": 446,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_of_Mohajer-10_UAV_(03).jpg",
+          "license": "CC BY 4.0",
+          "what": "Mohajer-10 unveiling, August 2023",
+          "author": "Mohammad Taheri",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Unveiling_of_Mohajer-10_UAV_%2803%29.jpg/960px-Unveiling_of_Mohajer-10_UAV_%2803%29.jpg",
+          "w": 640,
+          "h": 425,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2023/08/iran-unveils-mohajer-10-combat-uav-claiming-extended-range-payload/",
+          "title": "Iran unveils Mohajer-10 combat UAV, claiming extended range, payload (Breaking Defense)",
+          "date": "2023-08-22"
+        },
+        {
+          "url": "https://jewishpress.com/news/middle-east/iran-news/iran-displays-new-long-range-mohajer-10-explosive-drone-at-moscow-defense-show/2024/08/13",
+          "title": "Iran displays Mohajer-10 at Moscow defence show (Jewish Press)",
+          "date": "2024-08-13"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-qasedak",
+      "name": "Qasedak",
+      "also": [
+        "Dandelion",
+        "Ghasedak"
+      ],
+      "maker": "IRGC Aerospace Force (state)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2026-11-28",
+          "what": "Shown at an IRGC Aerospace Force exhibition in Mashhad with the Sayeh counter-drone quadcopter and an unnamed Switchblade-300-like mini drone"
+        }
+      ],
+      "what": "Small one-way attack drone for short-range use against troops and vehicles; Iran claims it can act autonomously under jamming. Not independently verified, and production status is unknown.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "described only as small/miniature"
+      },
+      "look": "Small, man-portable attack drone; exact shape not documented in English-language sources. Its companion mini drone resembles a Switchblade 300 (tube-launched with pop-out wings).",
+      "game": {
+        "role": "short-range anti-personnel suicide drone carried by infantry",
+        "archetype": "loitering-munition",
+        "counter": "jammers, shotguns/guns, counter-drone quadcopters"
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://worldisraelnews.com/iran-debuts-new-anti-personnel-attack-drones/",
+          "title": "Iran debuts new anti-personnel attack drones (World Israel News)",
+          "date": "2026-12-01"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "iran-bavar-373",
+      "name": "Bavar-373",
+      "also": [
+        "Bavar 373",
+        "Sayyad-4"
+      ],
+      "maker": "state (Ministry of Defence)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-08-22",
+          "what": "Formally unveiled and declared operational"
+        },
+        {
+          "date": "2022",
+          "what": "Upgraded version shown, presented as an S-400 competitor"
+        },
+        {
+          "date": "2026-03",
+          "what": "Radars and launchers reported heavily targeted in the 2026 war; damage estimates vary"
+        },
+        {
+          "date": "2026-04-03",
+          "what": "Some analysts attributed the downing of a US F-15E over Iran to Bavar-373 or Khordad-15; not officially confirmed"
+        }
+      ],
+      "what": "Iran's home-built long-range air defence system, its answer to the S-300/S-400: a phased-array radar truck and launcher trucks with box canisters firing Sayyad-4 missiles.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "launcher on a 10x10 Zoljanah heavy truck"
+      },
+      "look": "Big 10x10 truck carrying a block of square box canisters that rise to vertical; separate truck with a large flat phased-array radar panel; sand camouflage.",
+      "game": {
+        "role": "long-range area air defence",
+        "archetype": "area-sam",
+        "counter": "anti-radiation missiles, low-flying cruise missiles, stealth aircraft, drone saturation"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bavar-373_TEL.jpg",
+          "license": "Attribution",
+          "what": "Bavar-373 launcher, 2019 parade",
+          "author": "SNN",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Bavar-373_TEL.jpg",
+          "w": 640,
+          "h": 221,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bavar-373_upgrade_ceremony_(25).jpg",
+          "license": "CC BY 4.0",
+          "what": "Bavar-373 upgrade ceremony",
+          "author": "M. Hasan Zarifmanesh",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Bavar-373_upgrade_ceremony_%2825%29.jpg/960px-Bavar-373_upgrade_ceremony_%2825%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Bavar-373",
+          "title": "Bavar-373 (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_United_States_F-15E_rescue_operation_in_Iran",
+          "title": "2026 United States F-15E rescue operation in Iran (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-khordad-15",
+      "name": "Khordad-15",
+      "also": [
+        "15th Khordad",
+        "Khordad 15",
+        "Sayyad-3"
+      ],
+      "maker": "state (Ministry of Defence)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-06-09",
+          "what": "Unveiled"
+        },
+        {
+          "date": "2026-03",
+          "what": "Reported partly destroyed in the 2026 war; estimates vary and are unverified"
+        }
+      ],
+      "what": "Medium- to long-range truck-mounted air defence firing Sayyad-3 missiles (range claims 75-120 km); each launcher is said to engage several targets at once.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "truck-mounted launcher plus separate radar vehicle"
+      },
+      "look": "Heavy truck carrying large box missile canisters raised at an angle, with a separate radar vehicle; sand camouflage.",
+      "game": {
+        "role": "mid-tier area air defence",
+        "archetype": "area-sam",
+        "counter": "air-defence suppression, low-flying drones and cruise missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:7-15_Khordad_air_missile_system-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%85%D9%88%D8%B4%DA%A9%DB%8C_%D9%87%D9%88%D8%A7%DB%8C%DB%8C_%DB%B1%DB%B5_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF.jpg",
+          "license": "CC BY 4.0",
+          "what": "Khordad-15 missile system",
+          "author": "Masoud Shahrestani",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2b/7-15_Khordad_air_missile_system-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%85%D9%88%D8%B4%DA%A9%DB%8C_%D9%87%D9%88%D8%A7%DB%8C%DB%8C_%DB%B1%DB%B5_%D8%AE%D8%B1%D8%AF%D8%A7%D8%AF.jpg",
+          "w": 640,
+          "h": 397,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://missilethreat.csis.org/iran-displays-new-khordad-15-missile-defense-system/",
+          "title": "Iran displays new Khordad 15 missile defense system (CSIS)",
+          "date": "2019-06"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-majid",
+      "name": "Majid",
+      "also": [
+        "AD-08 Majid"
+      ],
+      "maker": "state (Ministry of Defence)",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2026-05-28",
+          "what": "Armenia displayed AD-08 Majid systems, the first known foreign operator"
+        }
+      ],
+      "what": "Short-range air defence with infrared-guided missiles on a light armoured 4x4, aimed at drones, helicopters and cruise missiles at a few kilometres' range.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "light 4x4 (Aras-type) vehicle"
+      },
+      "look": "Small armoured 4x4 with a rotating launcher of four missile tubes and an electro-optical sensor on the rear deck.",
+      "game": {
+        "role": "mobile short-range anti-drone air defence",
+        "archetype": "short-range-ad",
+        "counter": "artillery, ground attack, stand-off weapons"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Majid_AD-08_Armenia.png",
+          "license": "CC BY-SA 4.0",
+          "what": "AD-08 Majid in the Yerevan parade, 2026",
+          "author": "AllkNotAlyk",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Majid_AD-08_Armenia.png/960px-Majid_AD-08_Armenia.png",
+          "w": 640,
+          "h": 395,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Majid_(air_defense_system)",
+          "title": "Majid (air defense system) (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-mi-28ne",
+      "name": "Mi-28NE (Iran)",
+      "also": [
+        "Mi-28 Havoc"
+      ],
+      "maker": "Russian Helicopters (Mil)",
+      "class": "attack-helicopter",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-11",
+          "what": "Iranian official said deals for Mi-28 helicopters, Su-35 fighters and Yak-130 trainers were finalised"
+        },
+        {
+          "date": "2026-01-28",
+          "what": "Photos showed a Mi-28NE in a Tehran hangar after Russian cargo flights; flight tests over Tehran reported in early 2026"
+        }
+      ],
+      "what": "Russian two-seat attack helicopter with a nose cannon and anti-tank missiles; Iran's first new attack helicopter type in decades. Not officially confirmed; reportedly a handful delivered.",
+      "size": {
+        "length_m": 17.0,
+        "width_or_span_m": 17.2,
+        "height_m": 3.8,
+        "note": "Mi-28 type figures; width is main-rotor diameter"
+      },
+      "look": "Narrow body with stepped tandem cockpits, chin 30 mm cannon, short stub wings with missile racks, five-blade rotor; Iranian example in pixelated desert camouflage without markings.",
+      "game": {
+        "role": "anti-armour attack helicopter",
+        "archetype": "attack-helicopter",
+        "counter": "short-range air defence, MANPADS, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Mil_Mi-28",
+          "license": "unverified",
+          "what": "Mi-28 type, non-Iranian examples (category)"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2026/01/30/iran-mi-28-helicopters/",
+          "title": "Iran Mi-28 helicopters (The Aviationist)",
+          "date": "2026-01-30"
+        },
+        {
+          "url": "https://www.twz.com/air/evidence-of-mi-28-havoc-attack-helicopters-delivered-to-iran-grows",
+          "title": "Evidence of Mi-28 Havoc attack helicopters delivered to Iran grows (TWZ)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "iran-f-14",
+      "name": "F-14A Tomcat (Iran)",
+      "also": [
+        "F-14AM",
+        "Persian Tomcat"
+      ],
+      "maker": "Grumman (US; delivered 1976-1978)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "1976",
+          "what": "First deliveries to Iran"
+        },
+        {
+          "date": "2025-06-21",
+          "what": "Israeli strike destroyed F-14s on the ground near Isfahan"
+        },
+        {
+          "date": "2026-03",
+          "what": "Further Israeli strikes on the Isfahan base believed to hold the remaining F-14s; most or all reported destroyed"
+        }
+      ],
+      "what": "US-built swing-wing interceptor kept flying by Iran for nearly 50 years and its most recognisable combat jet. Most or all remaining aircraft were reported destroyed on the ground in 2025-2026; any surviving number is unknown.",
+      "size": {
+        "length_m": 19.1,
+        "width_or_span_m": 19.5,
+        "height_m": 4.9,
+        "note": "span with wings spread"
+      },
+      "look": "Big twin-tail, twin-engine jet with variable-sweep wings, widely spaced engines and a flat 'pancake' body between them; Iranian sand-brown desert camouflage.",
+      "game": {
+        "role": "long-range interceptor (legacy hero jet)",
+        "archetype": "fighter",
+        "counter": "modern fighters, area SAMs"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:F-14_Tomcat_at_Mehrabad_preparing_for_Iranian_Army_Day_2013_(1).jpg",
+          "license": "CC BY 4.0",
+          "what": "Iranian F-14 at Mehrabad, 2013",
+          "author": "Mohammad Shaltouki",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/F-14_Tomcat_at_Mehrabad_preparing_for_Iranian_Army_Day_2013_%281%29.jpg/960px-F-14_Tomcat_at_Mehrabad_preparing_for_Iranian_Army_Day_2013_%281%29.jpg",
+          "w": 640,
+          "h": 403,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Overhaul_of_Iranian_F-14s_in_2015_(14).jpg",
+          "license": "CC BY 4.0",
+          "what": "Overhauled Iranian F-14, 2015",
+          "author": "Hamed Jafarnejad",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Overhaul_of_Iranian_F-14s_in_2015_%2814%29.jpg",
+          "w": 640,
+          "h": 446,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.npr.org/2026/03/24/nx-s1-5752380/f14-tomcats-iran-us-israel-airstrikes-top-gun",
+          "title": "Airstrikes may have destroyed Iran's last F-14s (NPR)",
+          "date": "2026-03-24"
+        },
+        {
+          "url": "https://theaviationist.com/2026/03/08/iranian-f-14-fleet-update/",
+          "title": "Israeli Air Force strikes Iranian F-14 fleet at Isfahan (The Aviationist)",
+          "date": "2026-03-08"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-irgcn-fast-attack-craft",
+      "name": "IRGC Navy fast attack craft",
+      "also": [
+        "Zolfaghar",
+        "Peykaap III",
+        "Ashura-class speedboat",
+        "Seraj"
+      ],
+      "maker": "state (IRGC Navy yards)",
+      "class": "fast-attack-craft",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2026-03-01",
+          "what": "Strait of Hormuz closed; tanker MKD Vyom hit by a drone boat"
+        },
+        {
+          "date": "2026-04",
+          "what": "IRGC boats fired RPGs and machine guns at merchant ships crossing the strait (UKMTO)"
+        },
+        {
+          "date": "2026-05-03",
+          "what": "CENTCOM said US Navy forces destroyed six IRGC fast-attack craft approaching a commercial convoy"
+        },
+        {
+          "date": "2026",
+          "what": "US officials said about half of the fast boats were destroyed; the remaining number is uncertain"
+        }
+      ],
+      "what": "Hundreds of small, very fast boats armed with machine guns, rockets, short-range anti-ship missiles or torpedoes, used in swarms to harass and attack ships in the Gulf; the IRGC Navy also uses explosive drone boats and mines.",
+      "size": {
+        "length_m": 17,
+        "width_or_span_m": 3.75,
+        "height_m": null,
+        "note": "Zolfaghar/Peykaap III missile boat (16-17 m); Ashura and other speedboats are smaller open boats"
+      },
+      "look": "Low, sleek angular hull with a small enclosed cockpit; two missile tubes aft on the Zolfaghar; smaller open fibreglass boats with a bow machine gun; big white wake at speed; grey or blue-grey.",
+      "game": {
+        "role": "fast swarm boats that harass and attack ships",
+        "archetype": "fast-attack-craft",
+        "counter": "helicopters, ship guns, armed drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Chitgar_Naval_Exhibition_-_Peykaap_III.jpg",
+          "license": "CC BY 4.0",
+          "what": "Peykaap III missile boat on display",
+          "author": "Mohammad Delkesh",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Chitgar_Naval_Exhibition_-_Peykaap_III.jpg",
+          "w": 640,
+          "h": 446,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IRGC_Ashura_boat_in_2003.jpg",
+          "license": "Public domain",
+          "what": "IRGC Ashura-type speedboat, 2003",
+          "author": "David B. Crist",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2e/IRGC_Ashura_boat_in_2003.jpg",
+          "w": 640,
+          "h": 299,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/04/22/iran-fast-boat-attacks-intensify-us-iran-hormuz-confrontation/",
+          "title": "Iran's fast boat attacks intensify Strait of Hormuz confrontation (The National)",
+          "date": "2026-04-22"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/2026_Strait_of_Hormuz_crisis",
+          "title": "2026 Strait of Hormuz crisis (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Peykaap_III-class_missile_boat",
+          "title": "Peykaap III-class missile boat (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-shahid-soleimani-class",
+      "name": "Shahid Soleimani-class corvette",
+      "also": [
+        "FS313",
+        "Shahid Soleimani catamaran"
+      ],
+      "maker": "state (IRGC Navy)",
+      "class": "warship",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2022",
+          "what": "Lead ship Shahid Soleimani commissioned"
+        },
+        {
+          "date": "2025-02",
+          "what": "Fourth ship, Shahid Rais-Ali Delvari, entered service"
+        },
+        {
+          "date": "2026-03-03",
+          "what": "US strike hit Shahid Sayyad Shirazi"
+        },
+        {
+          "date": "2026-03-11",
+          "what": "CENTCOM said all ships of the class had been destroyed"
+        }
+      ],
+      "what": "IRGC Navy catamaran missile corvettes (65 m) with radar-reducing angled sides, vertical missile cells, a helicopter deck and a crane for fast boats; the IRGC Navy's largest combat ships until all four were reported destroyed in March 2026.",
+      "size": {
+        "length_m": 65,
+        "width_or_span_m": 14.5,
+        "height_m": null,
+        "note": "about 600 t; aluminium twin hull"
+      },
+      "look": "Twin-hull catamaran, wide and short, with a broad flat helicopter deck at the stern and an angular faceted superstructure; grey.",
+      "game": {
+        "role": "missile corvette with a helicopter pad",
+        "archetype": "warship",
+        "counter": "anti-ship missiles, submarines, strike aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Shahid_Soleimani_corvette_in_January_2023_(1).jpg",
+          "license": "Attribution",
+          "what": "Shahid Soleimani in Bandar Abbas, January 2023",
+          "author": "Mohammad Javad Karimian",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Shahid_Soleimani_corvette_in_January_2023_%281%29.jpg/960px-Shahid_Soleimani_corvette_in_January_2023_%281%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Shahid_Soleimani-class_corvette",
+          "title": "Shahid Soleimani-class corvette (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.janes.com/osint-insights/defence-news/sea/iran-conflict-2026-centcom-commander-says-all-irgcn-soleimani-class-destroyed",
+          "title": "Iran conflict 2026: CENTCOM commander says all IRGCN Soleimani class destroyed (Janes)",
+          "date": "2026-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-shahid-bagheri",
+      "name": "IRIS Shahid Bagheri",
+      "also": [
+        "Shahid Bagheri drone carrier",
+        "C110-4"
+      ],
+      "maker": "state (IRGC Navy conversion of a container ship)",
+      "class": "carrier",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "Sea trials began"
+        },
+        {
+          "date": "2025-02-06",
+          "what": "Unveiled and commissioned into the IRGC Navy"
+        },
+        {
+          "date": "2026-03-02",
+          "what": "CENTCOM said it struck the ship in the opening strikes of the 2026 war"
+        },
+        {
+          "date": "2026-03-05",
+          "what": "Reported on fire; whether it sank has not been independently confirmed"
+        }
+      ],
+      "what": "A 240 m container ship converted into the IRGC Navy's drone carrier, with an angled flight deck and a ski-jump for drones and helicopters and room to deploy fast boats.",
+      "size": {
+        "length_m": 240.8,
+        "width_or_span_m": 32.2,
+        "height_m": null,
+        "note": "about 42,000 t"
+      },
+      "look": "Large merchant hull with a long flat deck, an angled runway and a small ski-jump at the bow, bridge block at the stern, drones and helicopters parked on deck; dark grey.",
+      "game": {
+        "role": "drone mothership that launches drones and fast boats",
+        "archetype": "drone-carrier",
+        "counter": "anti-ship missiles, submarines"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Commissioning_ceremony_of_IRIS_C110-4_Shahid_Bagheri_(20).jpg",
+          "license": "CC BY 4.0",
+          "what": "Commissioning ceremony, February 2025",
+          "author": "Masomeh Paybarjay (MehrNews Agency)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Commissioning_ceremony_of_IRIS_C110-4_Shahid_Bagheri_%2820%29.jpg/960px-Commissioning_ceremony_of_IRIS_C110-4_Shahid_Bagheri_%2820%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:DroneCarrierShahidBagheri.jpg",
+          "license": "CC BY 3.0",
+          "what": "Shahid Bagheri drone carrier",
+          "author": "TECHNO THUNDER",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/DroneCarrierShahidBagheri.jpg/960px-DroneCarrierShahidBagheri.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IRIS_Shahid_Bagheri",
+          "title": "IRIS Shahid Bagheri (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/us-says-it-struck-iranian-naval-drone-carrier-during-the-opening-strikes-on-saturday/",
+          "title": "US says it struck Iranian naval drone carrier during the opening strikes (Times of Israel)",
+          "date": "2026-03-02"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "iran-moudge-class",
+      "name": "Moudge-class frigate",
+      "also": [
+        "Jamaran class",
+        "IRIS Dena",
+        "Sahand",
+        "Deylaman",
+        "Zagros"
+      ],
+      "maker": "state (Islamic Republic of Iran Navy)",
+      "class": "warship",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2021",
+          "what": "IRIS Dena commissioned"
+        },
+        {
+          "date": "2026-03-04",
+          "what": "IRIS Dena torpedoed and sunk by the US submarine USS Charlotte off Galle, Sri Lanka, returning from an exercise in India"
+        },
+        {
+          "date": "2026-03",
+          "what": "Sahand, Jamaran, Deylaman and Zagros listed as war losses; Damavand under repair"
+        }
+      ],
+      "what": "Iran's largest home-built surface warships (about 95 m): light frigates with a 76 mm gun, anti-ship missiles, torpedoes and a helicopter pad. Most of the class was lost in the 2026 war.",
+      "size": {
+        "length_m": 95,
+        "width_or_span_m": 11.1,
+        "height_m": null,
+        "note": "estimated beam"
+      },
+      "look": "Small conventional frigate: raked bow, 76 mm gun turret forward, tall boxy superstructure and mast, anti-ship missile canisters amidships, helicopter deck at the stern; grey.",
+      "game": {
+        "role": "light frigate with guns and anti-ship missiles",
+        "archetype": "warship",
+        "counter": "submarines, anti-ship missiles, strike aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Iranian_Velayat-90_Naval_Exercise_by_IRIN_(6).jpg",
+          "license": "CC BY 4.0",
+          "what": "Frigate Jamaran with an AB-212 helicopter, Velayat-90 exercise",
+          "author": "Mohammad Sadegh Heydari",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/82/Iranian_Velayat-90_Naval_Exercise_by_IRIN_%286%29.jpg",
+          "w": 640,
+          "h": 419,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Departure_of_Iranian_frigate_Jamaran_for_trip_to_international_waters_(02).jpg",
+          "license": "CC BY 4.0",
+          "what": "Frigate Jamaran leaving port",
+          "author": "Majid Jamshidi",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Departure_of_Iranian_frigate_Jamaran_for_trip_to_international_waters_%2802%29.jpg",
+          "w": 640,
+          "h": 446,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/IRIS_Dena",
+          "title": "IRIS Dena (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "iran-ghadir",
+      "name": "Ghadir-class submarine",
+      "also": [
+        "Ghadir midget submarine",
+        "IS-120"
+      ],
+      "maker": "state (Iranian Navy)",
+      "class": "submarine",
+      "domain": "undersea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2026-03-03",
+          "what": "CENTCOM strikes targeted Iran's submarine fleet; the larger submarine Fateh was announced sunk"
+        },
+        {
+          "date": "2026-07-12",
+          "what": "Three US Saronic Corsair drone boats struck a docked Ghadir-class boat at Bandar Abbas, the first US combat use of such drone boats"
+        }
+      ],
+      "what": "Small coastal submarines (about 29 m) built in numbers for the shallow Persian Gulf, armed with two torpedo tubes and able to lay mines. Estimates of how many remain after 2026 losses range widely (reports of 14-20 operational).",
+      "size": {
+        "length_m": 29,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "approximate; about 120 t"
+      },
+      "look": "Short, small submarine with a low rounded hull, a small sail (conning tower) and stern control fins; usually black; mostly seen surfaced.",
+      "game": {
+        "role": "cheap coastal submarine and minelayer",
+        "archetype": "submarine",
+        "counter": "anti-submarine helicopters and ships, drone boats in port"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2012_Bandar_Abbas_new_equipment_induction_ceremony_-_Ghadir-class_submarine_(22).jpg",
+          "license": "CC BY 4.0",
+          "what": "Ghadir-class submarine induction ceremony, Bandar Abbas, 2012",
+          "author": "Ebrahim Noroozi",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2012_Bandar_Abbas_new_equipment_induction_ceremony_-_Ghadir-class_submarine_%2822%29.jpg",
+          "w": 640,
+          "h": 446,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://news.usni.org/2026/07/13/video-3-lethal-u-s-drones-attack-iranian-sub-port-facility",
+          "title": "Video: 3 lethal US drones attack Iranian sub, port facility (USNI News)",
+          "date": "2026-07-13"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Fateh-class_submarine",
+          "title": "Fateh-class submarine (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "country": "Lebanon",
+  "countryId": "lebanon",
+  "factions": [
+    "lebanon"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "The Lebanese Armed Forces (LAF) expanded their deployment in the south after the November 2024 ceasefire; donors now fund patrol, engineering and ordnance-clearance capacity (e.g. an EU EUR 100m package adopted June 2026 with nearly fifty engineering vehicles).",
+    "Almost all new equipment is donated or US-funded: roughly $150m a year of US assistance, Qatar (salary grants plus 162 vehicles, first 37 delivered Jan 2026), Greece (26 M113s and 20 trucks in 2026), Jordan (62 M113s, 2024), France (VABs, 2024).",
+    "Purchases stay small and American: 90 M1151A1 Humvees and M1085A2/M1078A2 trucks approved Dec 2025, A-29 Super Tucano support approved July 2025; 47 Humvees and 5 trucks arrived Sept 2026.",
+    "The air arm is light attack and helicopters only (A-29, AC-208B, Huey II, MD 530F+, Gazelle); there are no fighters and no modern surface-to-air missiles, so air defence rests on guns and old shoulder-fired missiles.",
+    "The navy is a coastal patrol force of small boats; three ex-US Coast Guard Marine Protector boats arrived in 2023.",
+    "No new tanks since 2009: the armour mix is old M60A3, M48A5 and T-54/55 tanks plus M113s and 32 M2A2 Bradleys."
+  ],
+  "systems": [
+    {
+      "id": "lebanon-infantry",
+      "name": "Lebanese Army infantry",
+      "also": [
+        "LAF infantry brigades",
+        "Maghawir (Commando) and Marine Commando regiments"
+      ],
+      "maker": "state (LAF); mostly US-supplied rifles",
+      "class": "soldier",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "Army begins expanding its deployment in southern Lebanon after the ceasefire"
+        },
+        {
+          "date": "2026-06-04",
+          "what": "EU adopts a EUR 100m package to support the army's redeployment in the south"
+        }
+      ],
+      "what": "Infantry and commando units armed mainly with US M16/M4-pattern rifles, machine guns, AT4 rockets and TOW or MILAN anti-tank missile teams, used for border, internal security and patrol duties.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": 1.8,
+        "note": "human scale"
+      },
+      "look": "Woodland or desert camouflage, olive helmet, plate carrier, M4/M16 rifle; commandos wear maroon or green berets; the red-white cedar flag patch on the shoulder.",
+      "game": {
+        "role": "cheap line infantry for holding ground and patrols",
+        "archetype": "line-infantry",
+        "counter": "armour, artillery, drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:LAF_and_UNIFIL_Joint_Patrol_along_the_Blue_Line_with_Pte_Mark_Slattery_of_Clare(3)_(6868975337).jpg",
+          "license": "CC BY 2.0",
+          "what": "LAF and UNIFIL joint patrol with Humvee",
+          "author": "Irish Defence Forces from Ireland",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/LAF_and_UNIFIL_Joint_Patrol_along_the_Blue_Line_with_Pte_Mark_Slattery_of_Clare%283%29_%286868975337%29.jpg/960px-LAF_and_UNIFIL_Joint_Patrol_along_the_Blue_Line_with_Pte_Mark_Slattery_of_Clare%283%29_%286868975337%29.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/Category:Military_of_Lebanon",
+          "license": "unverified",
+          "what": "Commons category: Military of Lebanon"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.eeas.europa.eu/eeas/eu-scales-up-support-lebanese-armed-forces_en",
+          "title": "EU scales up support to Lebanese Armed Forces (EEAS)",
+          "date": "2026-06-12"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Lebanese_Armed_Forces",
+          "title": "List of equipment of the Lebanese Armed Forces (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-m60a3",
+      "name": "M60A3 Patton",
+      "also": [
+        "M60A3 TTS",
+        "(older M48A5 and T-54/55 also in service)"
+      ],
+      "maker": "Chrysler / General Dynamics (US), supplied by the US",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2009-05",
+          "what": "First M60A3 tanks and an M88 recovery vehicle delivered from the US"
+        }
+      ],
+      "what": "Cold War US main battle tank with a 105 mm gun; the LAF has only a small number (about 10 reported), alongside 60+ M48A5s and around 230 T-54/55s.",
+      "size": {
+        "length_m": 9.44,
+        "width_or_span_m": 3.63,
+        "height_m": 3.27,
+        "note": "M60A3, gun forward"
+      },
+      "look": "Tall, boxy US tank: rounded cast hull nose, big rounded turret with a commander's cupola on top, long 105 mm gun with a fume extractor, six road wheels; olive or sand camouflage.",
+      "game": {
+        "role": "old but sturdy main tank",
+        "archetype": "mbt",
+        "counter": "modern tanks, anti-tank missiles, attack helicopters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M60A3_tank.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "M60A3 tank (not Lebanese, same type)",
+          "author": "Thornfield Hall",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/M60A3_tank.jpg/960px-M60A3_tank.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Army_tank_of_Lebanon_2009.JPG",
+          "license": "CC BY-SA 3.0",
+          "what": "Lebanese Army tank, 2009 (type not stated)",
+          "author": "DAVID HOLT",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Army_tank_of_Lebanon_2009.JPG/960px-Army_tank_of_Lebanon_2009.JPG",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Lebanese_Armed_Forces",
+          "title": "List of equipment of the Lebanese Armed Forces (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-m2a2-bradley",
+      "name": "M2A2 Bradley",
+      "also": [
+        "M2A2 ODS Bradley Fighting Vehicle"
+      ],
+      "maker": "BAE Systems (US), donated by the US",
+      "class": "ifv",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017-08-14",
+          "what": "First 8 of 32 Bradleys handed over at Beirut port"
+        }
+      ],
+      "what": "US tracked infantry fighting vehicle with a 25 mm cannon and TOW missile launcher, carrying a small squad; the LAF's most modern armoured vehicle. Deliveries of the 32 vehicles were completed in 2018.",
+      "size": {
+        "length_m": 6.55,
+        "width_or_span_m": 3.6,
+        "height_m": 2.98,
+        "note": "approx public figures"
+      },
+      "look": "Tall, slab-sided tracked box with a sloped front, a small two-man turret offset to one side with a slim 25 mm cannon and a boxy twin TOW launcher on the turret's left; rear ramp; sand or olive.",
+      "game": {
+        "role": "infantry fighting vehicle that carries troops and kills light armour and tanks",
+        "archetype": "ifv",
+        "counter": "tanks, anti-tank missiles, artillery"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M2A2_ODS-SA_Bradley_Fighting_Vehicle.JPG",
+          "license": "Public domain",
+          "what": "M2A2 ODS-SA Bradley (US, same type)",
+          "author": "Army Staff Sgt. Matthew Jones, Pennsylvania National Guard",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/M2A2_ODS-SA_Bradley_Fighting_Vehicle.JPG/960px-M2A2_ODS-SA_Bradley_Fighting_Vehicle.JPG",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.globalsecurity.org/military/library/news/2017/08/mil-170814-sputnik04.htm",
+          "title": "US delivers first batch of 32 Bradley combat vehicles to Lebanon - Ambassador",
+          "date": "2017-08-14"
+        },
+        {
+          "url": "https://defence-blog.com/us-donates-8-bradley-fighting-vehicles-to-lebanese-army/",
+          "title": "US donates 8 Bradley fighting vehicles to Lebanese Army (Defence Blog)",
+          "date": "2017-08"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-m113",
+      "name": "M113 armoured personnel carrier",
+      "also": [
+        "M113A1/A2",
+        "M113 with ZU-23 or ZPU-4 turret (local conversions)"
+      ],
+      "maker": "FMC (US); donated by the US, Jordan, Greece and others",
+      "class": "apc",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2026-01-15",
+          "what": "Greece delivers 13 M113s and 10 trucks"
+        },
+        {
+          "date": "2026-08-29",
+          "what": "Second Greek batch: 13 more M113s and 10 trucks"
+        }
+      ],
+      "what": "The backbone of the army's armour: well over 1,000 simple tracked aluminium carriers, many armed with a heavy machine gun or locally fitted anti-aircraft guns. Recent donations: 62 from Jordan (2024) and 26 from Greece (2026).",
+      "size": {
+        "length_m": 4.86,
+        "width_or_span_m": 2.69,
+        "height_m": 2.5,
+        "note": "approx public figures"
+      },
+      "look": "Small, plain tracked aluminium box with a sloped front, flat roof, rear ramp, a .50-calibre machine gun with a shield at the commander's hatch; olive or sand.",
+      "game": {
+        "role": "cheap light troop carrier",
+        "archetype": "apc",
+        "counter": "anti-tank weapons, autocannon, tanks"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lebanese_tanks.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Lebanese Army M113s at a base in Akkar",
+          "author": "FunkMonk",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/54/Lebanese_tanks.jpg",
+          "w": 640,
+          "h": 379,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Military_vehicles_in_downtown_Tripoli,_Lebanon.jpg",
+          "license": "CC BY 4.0",
+          "what": "Lebanese APCs in Tripoli",
+          "author": "Vyacheslav Argenberg",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Military_vehicles_in_downtown_Tripoli%2C_Lebanon.jpg/960px-Military_vehicles_in_downtown_Tripoli%2C_Lebanon.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://greekcitytimes.com/2026/01/16/greece-completes-delivery-armored-vehicles-lebanon-m113-2026/",
+          "title": "Greece completes delivery of armored vehicles to Lebanese Armed Forces (Greek City Times)",
+          "date": "2026-01-16"
+        },
+        {
+          "url": "https://www.lebarmy.gov.lb/en/node/141320",
+          "title": "Receipt of the second batch of military vehicles donated to the Army by the Greek authorities (Lebanese Army)",
+          "date": "2026-08-29"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Lebanese_Armed_Forces",
+          "title": "List of equipment of the Lebanese Armed Forces (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "lebanon-humvee",
+      "name": "HMMWV (Humvee)",
+      "also": [
+        "M1151A1 / M1152",
+        "TOW Humvee"
+      ],
+      "maker": "AM General (US)",
+      "class": "light-vehicle",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-04-03",
+          "what": "Army receives 150 Humvees donated by the US"
+        },
+        {
+          "date": "2025-12-16",
+          "what": "US approves sale of 90 more armoured M1151A1 Humvees (about $34.5m)"
+        },
+        {
+          "date": "2026-09-29",
+          "what": "47 Humvees and 5 trucks arrive at Beirut port under US aid programmes"
+        }
+      ],
+      "what": "The army's main light vehicle (1,600+ of all versions): armoured Humvees with machine guns, and versions carrying TOW or MILAN anti-tank missiles.",
+      "size": {
+        "length_m": 4.6,
+        "width_or_span_m": 2.2,
+        "height_m": 1.9,
+        "note": "approx for armoured M1151"
+      },
+      "look": "Wide, low four-wheeled jeep with a flat bonnet, armoured doors with small thick windows, and a roof turret ring with a gunner's shield and machine gun (or a TOW launcher); olive or sand.",
+      "game": {
+        "role": "fast scout and anti-tank missile carrier",
+        "archetype": "light-vehicle",
+        "counter": "autocannon, tanks, artillery, drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lebnavysealhumvee.jpg",
+          "license": "Public domain",
+          "what": "Lebanese Navy SEALs Humvee at a Beirut expo",
+          "author": "Zaher1988 from en:wikipedia, transfered to commons by Captainm",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Lebnavysealhumvee.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lebanese_army_convoy.jpg",
+          "license": "CC BY-SA 3.0",
+          "what": "Lebanese Army vehicle convoy",
+          "author": "FunkMonk",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Lebanese_army_convoy.jpg/960px-Lebanese_army_convoy.jpg",
+          "w": 640,
+          "h": 439,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dsca.mil/Press-Media/Major-Arms-Sales/Article-Display/Article/4361462/lebanon-m1151a1-high-mobility-multi-purpose-wheeled-vehicles",
+          "title": "Lebanon - M1151A1 High Mobility Multi-Purpose Wheeled Vehicles (DSCA)",
+          "date": "2025-12-16"
+        },
+        {
+          "url": "https://nna-leb.gov.lb/en/%D8%B3%D9%8A%D8%A7%D8%B3%D8%A9/559266/lebanese-army-receives-150-humvees-donated-by-us-a",
+          "title": "Lebanese Army receives 150 Humvees donated by US (NNA)",
+          "date": "2025-04-03"
+        },
+        {
+          "url": "https://menafn.com/1111737652/US-Delivers-47-Humvees-5-Trucks-to-Lebanese-Army-in-Beirut",
+          "title": "US delivers 47 Humvees, 5 trucks to Lebanese Army in Beirut (MENAFN)",
+          "date": "2026-09-29"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "lebanon-m198",
+      "name": "M198 155 mm towed howitzer",
+      "also": [
+        "(also 12 M109 self-propelled guns from Jordan)"
+      ],
+      "maker": "Rock Island Arsenal (US), supplied by the US",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [],
+      "what": "The army's main heavy artillery: about 200 US towed 155 mm howitzers, some firing laser-guided Copperhead shells; smaller numbers of older Soviet and French guns and 12 M109 self-propelled howitzers also serve.",
+      "size": {
+        "length_m": 11.0,
+        "width_or_span_m": 2.8,
+        "height_m": null,
+        "note": "approx in firing position"
+      },
+      "look": "Long towed gun with a big two-wheeled carriage, split trails spread wide behind when firing, a long thin barrel with a muzzle brake; towed by a 6x6 truck; olive.",
+      "game": {
+        "role": "slow towed long-range artillery that must set up before firing",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, drones, aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:An_M198_155_mm_Howitzer_protects_a_US_Marine_Corps_encampment_near_Beirut._The_Marines_have_been_deployed_in_Lebanon_as_part_of_a_multi-national_peacekeeping_force_following_confron_-_DPLA_-_2fc7120af1c1b01412f7a0f92216410d.jpeg",
+          "license": "Public domain",
+          "what": "M198 howitzer near Beirut, 1980s (US Marine gun, same type)",
+          "author": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/An_M198_155_mm_Howitzer_protects_a_US_Marine_Corps_encampment_near_Beirut._The_Marines_have_been_deployed_in_Lebanon_as_part_of_a_multi-national_peacekeeping_force_following_confron_-_DPLA_-_2fc7120af1c1b01412f7a0f92216410d.jpeg/960px-thumbnail.jpeg",
+          "w": 640,
+          "h": 429,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Lebanese_Armed_Forces",
+          "title": "List of equipment of the Lebanese Armed Forces (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-zu-23-2",
+      "name": "ZU-23-2 anti-aircraft gun (towed, truck- and M113-mounted)",
+      "also": [
+        "ZU-23",
+        "M113 with locally made ZU-23 turret"
+      ],
+      "maker": "Soviet design; local conversions by the LAF",
+      "class": "other",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [],
+      "what": "Twin 23 mm cannon, in service in the hundreds, towed or mounted on trucks and M113s; together with old shoulder-fired SA-7 missiles it is the army's air defence against helicopters and drones.",
+      "size": {
+        "length_m": 4.57,
+        "width_or_span_m": 1.83,
+        "height_m": 1.22,
+        "note": "towed gun in travel position"
+      },
+      "look": "Two long thin barrels side by side on a low mount with two seats; on the M113 version, an open turret with the twin barrels sits on the carrier roof.",
+      "game": {
+        "role": "short-range gun air defence against helicopters and drones; also fires at ground targets",
+        "archetype": "short-range-ad",
+        "counter": "jets and stand-off missiles, artillery, armour"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lebanese_M113_ZU23.jpg",
+          "license": "CC0",
+          "what": "Lebanese M113A1 with locally made ZU-23 turret",
+          "author": "Samer Kassis",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Lebanese_M113_ZU23.jpg/960px-Lebanese_M113_ZU23.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lebanese_M113_ZPU4.jpg",
+          "license": "CC0",
+          "what": "Lebanese M113A1 with ZPU-4 heavy machine gun turret",
+          "author": "Samer Kassis",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Lebanese_M113_ZPU4.jpg/960px-Lebanese_M113_ZPU4.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Lebanese_Armed_Forces",
+          "title": "List of equipment of the Lebanese Armed Forces (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-a29",
+      "name": "A-29 Super Tucano",
+      "also": [
+        "EMB 314 Super Tucano",
+        "A-29B"
+      ],
+      "maker": "Embraer (Brazil) with Sierra Nevada Corp. (US)",
+      "class": "strike-aircraft",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-07-11",
+          "what": "US approves an A-29 sustainment package (reported about $100m)"
+        }
+      ],
+      "what": "Single-engine turboprop light attack plane with machine guns, rockets and guided bombs, used for close air support and surveillance; six delivered in 2017-2018. One was lost in a 2023 accident, leaving five.",
+      "size": {
+        "length_m": 11.38,
+        "width_or_span_m": 11.14,
+        "height_m": 3.97,
+        "note": "approx public figures"
+      },
+      "look": "Small propeller plane with a long pointed nose and four-blade propeller, tandem two-seat bubble canopy, straight low wings with weapons pylons, grey camouflage.",
+      "game": {
+        "role": "cheap light attack plane for close air support",
+        "archetype": "strike-aircraft",
+        "counter": "short-range air defence, AA guns, MANPADS, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lebanese_air_force_A-29B_super_tucano.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Lebanese Air Force A-29B on display",
+          "author": "Hkfoursixteen",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Lebanese_air_force_A-29B_super_tucano.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dsca.mil/Press-Media/Major-Arms-Sales/Article-Display/Article/4241763/lebanon-a-29-super-tucano-aircraft-sustainment",
+          "title": "Lebanon - A-29 Super Tucano aircraft sustainment (DSCA)",
+          "date": "2025-07-11"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lebanese_Air_Force",
+          "title": "Lebanese Air Force (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "lebanon-ac208",
+      "name": "Cessna AC-208B Combat Caravan",
+      "also": [
+        "Cessna 208B Grand Caravan (armed)"
+      ],
+      "maker": "Cessna (US), modified with Orbital ATK kit; donated by the US",
+      "class": "strike-aircraft",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [],
+      "what": "Single-engine utility turboprop fitted with cameras and two Hellfire missiles, used for surveillance and precision strikes; three in service, delivered in 2009, 2013 and 2017.",
+      "size": {
+        "length_m": 12.67,
+        "width_or_span_m": 15.88,
+        "height_m": 4.32,
+        "note": "Cessna 208B figures"
+      },
+      "look": "High-wing boxy utility plane with a single nose propeller, fixed tricycle landing gear, a sensor ball under the fuselage and a missile rail under each wing strut; grey.",
+      "game": {
+        "role": "slow armed spotter plane that finds targets and fires guided missiles",
+        "archetype": "strike-aircraft",
+        "counter": "any air defence, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lebanese_air_force_Cessna_208_Caravan_.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Lebanese Air Force Cessna 208 Caravan on display",
+          "author": "Hkfoursixteen",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Lebanese_air_force_Cessna_208_Caravan_.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lebanese_Air_Force",
+          "title": "Lebanese Air Force (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.defensenews.com/interviews/2019/07/03/lebanese-air-force-commander-on-expanding-the-light-attack-fleet/",
+          "title": "Lebanese Air Force commander on expanding the light-attack fleet (Defense News)",
+          "date": "2019-07-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-huey-ii",
+      "name": "Bell UH-1H Huey II",
+      "also": [
+        "Huey II",
+        "(older UH-1H also in service)"
+      ],
+      "maker": "Bell / US Army upgrade; donated by the US",
+      "class": "transport",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021-02",
+          "what": "Three more Huey IIs delivered by the US (last batch Dec 2022)"
+        }
+      ],
+      "what": "Upgraded Vietnam-era utility helicopter used for troop transport, medical evacuation, firefighting and door-gun support; the backbone of the air force's helicopter fleet. One was lost in a 2023 accident; 14 remain.",
+      "size": {
+        "length_m": 17.4,
+        "width_or_span_m": 14.6,
+        "height_m": 4.4,
+        "note": "length with rotors turning; rotor diameter"
+      },
+      "look": "Classic Huey shape: rounded cabin nose, big sliding side doors, two-blade main rotor, long thin tail boom with a small tail rotor, skid landing gear; olive drab.",
+      "game": {
+        "role": "troop transport helicopter",
+        "archetype": "transport-air",
+        "counter": "AA guns, MANPADS, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:LAF_Huey_R44_Bulldog.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Lebanese Air Force Huey with R44 and Bulldog, Rayak open day 2021",
+          "author": "Briangemayel",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/LAF_Huey_R44_Bulldog.jpg/960px-LAF_Huey_R44_Bulldog.jpg",
+          "w": 640,
+          "h": 272,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lebanese_Air_Force",
+          "title": "Lebanese Air Force (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-scaneagle",
+      "name": "ScanEagle",
+      "also": [
+        "Boeing Insitu ScanEagle"
+      ],
+      "maker": "Insitu (Boeing), supplied by the US",
+      "class": "uav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019-04",
+          "what": "Six delivered"
+        }
+      ],
+      "what": "Small catapult-launched surveillance drone that stays up for many hours and is caught by a hook-and-rope system on landing; unarmed. One of the six was lost in a 2025 crash.",
+      "size": {
+        "length_m": 1.6,
+        "width_or_span_m": 3.1,
+        "height_m": null,
+        "note": "approx public figures"
+      },
+      "look": "Small grey tube-shaped drone with long straight swept-back wings with winglets, no tail, rear pusher propeller, sensor turret under the nose; launched from a ramp on a trailer.",
+      "game": {
+        "role": "cheap long-endurance spotter drone",
+        "archetype": "recon-drone",
+        "counter": "AA guns, short-range air defence, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:ScanEagle_UAV_catapult_launcher_2005-04-16.jpg",
+          "license": "Public domain",
+          "what": "ScanEagle on its catapult (US, same type)",
+          "author": "Gunnery Sergeant Shannon Arledge of the 2nd Marine Aircraft Wing",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/ScanEagle_UAV_catapult_launcher_2005-04-16.jpg/960px-ScanEagle_UAV_catapult_launcher_2005-04-16.jpg",
+          "w": 640,
+          "h": 417,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Lebanese_Air_Force",
+          "title": "Lebanese Air Force (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "lebanon-marine-protector",
+      "name": "Marine Protector-class patrol boat",
+      "also": [
+        "Hull numbers 2701-2703",
+        "ex-USCGC Dorado, Chinook, Shearwater"
+      ],
+      "maker": "Bollinger Shipyards (US); ex-US Coast Guard",
+      "class": "fast-attack-craft",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2023-08-21",
+          "what": "Three patrol boats arrive from the US"
+        },
+        {
+          "date": "2024-02-23",
+          "what": "Formal handover with four quick-reaction boats, about $25m in total"
+        }
+      ],
+      "what": "27 m coastal patrol boats with machine guns and a stern ramp for a small rigid-hull boat, used for coastal security, search-and-rescue and smuggling interdiction; the largest of the navy's small patrol fleet.",
+      "size": {
+        "length_m": 26.5,
+        "width_or_span_m": 5.8,
+        "height_m": null,
+        "note": "approx public figures"
+      },
+      "look": "Small white-and-grey patrol boat with a raised wheelhouse forward, a short mast with radar, open aft deck with a launch ramp at the stern, machine guns on the bow and sides.",
+      "game": {
+        "role": "coastal patrol boat with machine guns",
+        "archetype": "fast-attack-craft",
+        "counter": "warships, attack helicopters, anti-ship missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:USCG_Marine_Protector_showing_stern_launching_ramp.jpg",
+          "license": "Public domain",
+          "what": "Marine Protector-class boat showing its stern ramp (US Coast Guard)",
+          "author": "USCG",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a3/USCG_Marine_Protector_showing_stern_launching_ramp.jpg",
+          "w": 640,
+          "h": 975,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_USCGC_Petrel_of_the_Marine_Protector_class_--_in_San_Diego.jpg",
+          "license": "CC BY 2.0",
+          "what": "Marine Protector-class boat (US Coast Guard)",
+          "author": "Thomas",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/A_USCGC_Petrel_of_the_Marine_Protector_class_--_in_San_Diego.jpg/960px-A_USCGC_Petrel_of_the_Marine_Protector_class_--_in_San_Diego.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2023/08/lebanese-navy-to-soon-receive-3-protector-class-boats-from-the-us-eyes-3-more/",
+          "title": "Lebanese Navy to soon receive 3 Protector-class boats from the US, eyes 3 more (Breaking Defense)",
+          "date": "2023-08"
+        },
+        {
+          "url": "https://www.lebarmy.gov.lb/en/node/133270",
+          "title": "Three patrol boats and four quick reaction boats delivered as a donation from the United States (Lebanese Army)",
+          "date": "2024-02-23"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lebanese_Navy",
+          "title": "Lebanese Navy (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    }
+  ]
+}

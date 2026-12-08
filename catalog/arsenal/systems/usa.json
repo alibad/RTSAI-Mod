@@ -1,0 +1,2016 @@
+{
+  "country": "United States",
+  "countryId": "usa",
+  "factions": [
+    "united-states"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "May 2025 Army Transformation Initiative: the Army stopped buying Humvees, JLTVs, AH-64D Apaches and Gray Eagle drones, cancelled the M10 Booker light tank, and set drones and launched effects in every division by end of 2026, with counter-drone kit down to platoons.",
+    "Mass small drones: squads get expendable drones (PBAS FPVs, Black Hornet) and the Army set a goal of about one million drones in 2-3 years (Nov 2025); Switchblade loitering munitions are fielded across 20+ brigades.",
+    "First combat use in the US-Iran conflict that began in early March 2026 (Operation Epic Fury): LUCAS one-way attack drones, the PrSM missile and GARC drone boats (patrols); heavy Patriot and THAAD use cut interceptor stocks and triggered production increases.",
+    "Air power is shifting to uncrewed wingmen: both CCA drones (FQ-42A, FQ-44A) were ordered into production in June 2026; the F-47 is being built for a 2028 first flight and two B-21s are in flight test.",
+    "Navy: the Constellation frigate was cut to the two ships already building (Nov 2025) in favour of the FF(X) cutter-based frigate; the 'Golden Fleet' Trump-class battleship was announced in Dec 2025; drone boats and ship-launched attack drones are entering the fleet.",
+    "Counter-drone and missile defence move from trials to production: the first laser production contract (E-HEL, Sept 2026), Coyote and Roadrunner interceptors on ships, and the Golden Dome homeland shield with space-based interceptor prototypes (demos planned 2026-2028)."
+  ],
+  "systems": [
+    {
+      "id": "usa-m1e3-abrams",
+      "name": "M1E3 Abrams",
+      "also": [
+        "next-generation Abrams",
+        "M1A3 (planned production name)"
+      ],
+      "maker": "General Dynamics Land Systems",
+      "class": "mbt",
+      "domain": "land",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-09",
+          "what": "Army ends SEPv4 upgrade and starts M1E3"
+        },
+        {
+          "date": "2025-12",
+          "what": "first pre-prototype delivered to the Army"
+        },
+        {
+          "date": "2026-01-14",
+          "what": "early prototype unveiled at the Detroit auto show"
+        },
+        {
+          "date": "2027",
+          "what": "Army hopes production can begin (not confirmed)"
+        }
+      ],
+      "what": "A lighter, more automated Abrams with an uncrewed turret, autoloader and a three-person crew in the hull. The shown vehicle is a demonstrator; the production design will differ.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures; Army goal ~10 t lighter than current Abrams, estimates ~66 t"
+      },
+      "look": "Abrams-style long tracked hull but a much lower, compact unmanned turret with a long 120 mm gun and a remote weapon station on top; prototype in tan/desert paint.",
+      "game": {
+        "role": "next-generation main battle tank, lighter and harder to spot",
+        "archetype": "mbt",
+        "counter": "top-attack FPV drones, loitering munitions, attack helicopters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M1E3_Abrams_early_prototype.jpg",
+          "license": "Public domain",
+          "what": "early prototype, three-quarter view",
+          "author": "U.S. Army",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/M1E3_Abrams_early_prototype.jpg/960px-M1E3_Abrams_early_prototype.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.army.mil/article/290052/us_army_unveils_early_abrams_prototype_at_north_american_international_auto_show",
+          "title": "US Army unveils early Abrams prototype at North American International Auto Show",
+          "date": "2026-01-14"
+        },
+        {
+          "url": "https://www.everycrsreport.com/files/2026-04-23_IF12495_f950343f0ea597d3bebbf0c44154884b86177755.pdf",
+          "title": "CRS: The Army's M-1E3 Abrams Tank Modernization Program",
+          "date": "2026-04-23"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-m1a2-sepv3",
+      "name": "M1A2 SEPv3 Abrams",
+      "also": [
+        "M1A2C"
+      ],
+      "maker": "General Dynamics Land Systems",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2020",
+          "what": "SEPv3 fielding to Army armored brigades"
+        },
+        {
+          "date": "2023-09",
+          "what": "further SEPv4 upgrade cancelled in favour of M1E3"
+        }
+      ],
+      "what": "The Army's current main battle tank: a 120 mm gun, heavy composite armour and a turbine engine, upgraded with better electronics and power.",
+      "size": {
+        "length_m": 9.77,
+        "width_or_span_m": 3.66,
+        "height_m": 2.44,
+        "note": "length with gun forward; ~66-73 t"
+      },
+      "look": "Long, flat, angular turret on a long tracked hull; big rectangular turret with bustle rack, 120 mm gun, commander's remote gun; tan or green paint.",
+      "game": {
+        "role": "heavy front-line tank",
+        "archetype": "mbt",
+        "counter": "anti-tank missiles, top-attack drones, attack helicopters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M1A2_SEPv3_Abrams_tanks_arrive_in_CENTCOM_(8732126).jpg",
+          "license": "Public domain",
+          "what": "SEPv3 tanks, side/three-quarter",
+          "author": "U.S. Army photo by Sgt. Richard Cole",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/M1A2_SEPv3_Abrams_tanks_arrive_in_CENTCOM_%288732126%29.jpg/960px-M1A2_SEPv3_Abrams_tanks_arrive_in_CENTCOM_%288732126%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/M1_Abrams",
+          "title": "M1 Abrams (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.army.mil/article/285100/letter_to_the_force_army_transformation_initiative",
+          "title": "Letter to the Force: Army Transformation Initiative (US Army)",
+          "date": "2025-05-01"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-xm30",
+      "name": "XM30 Mechanized Infantry Combat Vehicle",
+      "also": [
+        "Bradley replacement",
+        "Lynx XM30 (American Rheinmetall)",
+        "Wolf XM30 (General Dynamics)"
+      ],
+      "maker": "American Rheinmetall and General Dynamics Land Systems (competing)",
+      "class": "ifv",
+      "domain": "land",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-06",
+          "what": "two teams picked for detailed design and prototypes"
+        },
+        {
+          "date": "2026-02",
+          "what": "Army leaders declined to sign Milestone B, leaving room to rework the program"
+        },
+        {
+          "date": "2026-08",
+          "what": "first prototypes from both teams delivered to Aberdeen"
+        },
+        {
+          "date": "2026-09-01",
+          "what": "first Lynx XM30 prototype delivery announced; soldier tests from fall 2026"
+        },
+        {
+          "date": "2027",
+          "what": "single-vendor choice planned (may change)"
+        }
+      ],
+      "what": "The planned replacement for the M2 Bradley: a tracked infantry carrier with an uncrewed 50 mm cannon turret, carrying a squad. Two competing designs are in testing.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures; large tracked IFV, heavier than Bradley"
+      },
+      "look": "Large boxy tracked hull with a rear ramp, low uncrewed turret with a 50 mm cannon and missile pods; Lynx version has a high, slab-sided hull.",
+      "game": {
+        "role": "infantry carrier that fights alongside tanks",
+        "archetype": "ifv",
+        "counter": "tanks, anti-tank missiles, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Lynx_KF41.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "base Lynx KF41 vehicle (not the XM30 configuration)",
+          "author": "Reise Reise",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Lynx_KF41.jpg/960px-Lynx_KF41.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.stripes.com/theaters/us/2026-09-01/army-receives-prototype-replace-bradley-22720127.html",
+          "title": "Army receives prototype to replace Bradley (Stars and Stripes)",
+          "date": "2026-09-01"
+        },
+        {
+          "url": "https://www.everycrsreport.com/files/2026-10-15_IF12094_54ac7be20cc6496ce7659b2d40028d56ae7277bd.html",
+          "title": "CRS: The Army's XM-30 Mechanized Infantry Combat Vehicle",
+          "date": "2026-10-15"
+        },
+        {
+          "url": "https://thedefensepost.com/2026/09/04/general-dynamics-xm30-wolf/",
+          "title": "General Dynamics XM30 Wolf delivered (The Defense Post)",
+          "date": "2026-09-04"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-rifleman-ngsw",
+      "name": "US Army rifleman with XM7 (Next Generation Squad Weapon)",
+      "also": [
+        "XM7 rifle",
+        "XM250/M250 machine gun",
+        "NGSW"
+      ],
+      "maker": "SIG Sauer (weapons); state",
+      "class": "soldier",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-04",
+          "what": "SIG Sauer picked for the Next Generation Squad Weapon"
+        },
+        {
+          "date": "2023",
+          "what": "first close-combat units receive XM7 and XM250"
+        },
+        {
+          "date": "2026-09",
+          "what": "Army reports enough small drones fielded to reach every squad (trade-press figure)"
+        }
+      ],
+      "what": "Front-line infantry carrying the new 6.8 mm XM7 rifle with a suppressor and computerised optic, now also equipped at squad level with small drones.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "human scale"
+      },
+      "look": "Soldier in multicam-style OCP uniform and helmet; long suppressed rifle with a large box optic; squads may carry a small quadcopter.",
+      "game": {
+        "role": "general infantry, holds ground and spots for drones",
+        "archetype": "line-infantry",
+        "counter": "artillery, FPV drones, armoured vehicles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:XM7_rifle.jpg",
+          "license": "Public domain",
+          "what": "XM7 rifle",
+          "author": "U.S. Army photo by Capt. Andrew Lightsey IV",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/XM7_rifle.jpg/960px-XM7_rifle.jpg",
+          "w": 640,
+          "h": 350,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:XM7_firing.jpg",
+          "license": "Public domain",
+          "what": "soldier firing XM7",
+          "author": "U.S. Army photo by Spc. Zachery Blevins",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/XM7_firing.jpg/960px-XM7_firing.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Next_Generation_Squad_Weapon",
+          "title": "Next Generation Squad Weapon (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.everycrsreport.com/files/2026-05-06_IF12668_f42a93ab9b1567541d2a59c075100f79daa78db3.html",
+          "title": "CRS: U.S. Army Small Uncrewed Aircraft Systems Programs",
+          "date": "2026-05-06"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-pbas-fpv",
+      "name": "Purpose-Built Attritable System (PBAS) FPV drones",
+      "also": [
+        "Neros Archer",
+        "platoon FPV drones"
+      ],
+      "maker": "Neros and others (Envision Technology, Strategic Logix)",
+      "class": "fpv",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-11-06",
+          "what": "Neros Archer picked as a PBAS Tranche 1 supplier"
+        },
+        {
+          "date": "2025-11-07",
+          "what": "Army sets goal of about one million drones in 2-3 years"
+        },
+        {
+          "date": "2026-09-30",
+          "what": "2d Cavalry Regiment's first live FPV strike in training (reported)"
+        }
+      ],
+      "what": "Cheap first-person-view quadcopters for Army platoons, in 10-inch and 5-inch classes, used for scouting and as explosive one-way drones. Being fielded in 2026; numbers still growing.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "small quadcopters, ~0.25-0.5 m across"
+      },
+      "look": "Tiny four-rotor drone with exposed props and a camera nose; shown as a swarm of dots; launched by a soldier with goggles and a hand controller.",
+      "game": {
+        "role": "short-range cheap kamikaze quadcopters launched by squads",
+        "archetype": "fpv-swarm",
+        "counter": "electronic jammers, shotguns/guns, counter-drone lasers and microwaves"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:First_Person_View_Drone_(9192507).jpg",
+          "license": "Public domain",
+          "what": "Army FPV drone",
+          "author": "U.S. Army 107MPAD by Staff Sgt. Dylan Bailey",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/First_Person_View_Drone_%289192507%29.jpg/960px-First_Person_View_Drone_%289192507%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2ID-RUCD,_Marines,_strengthen_lethality_during_FPV_drone_training_(9853479).jpg",
+          "license": "Public domain",
+          "what": "FPV drone training",
+          "author": "U.S. Army photo by Sgt. Tyler Wassmer",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2ID-RUCD%2C_Marines%2C_strengthen_lethality_during_FPV_drone_training_%289853479%29.jpg/960px-2ID-RUCD%2C_Marines%2C_strengthen_lethality_during_FPV_drone_training_%289853479%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.businesswire.com/news/home/20251106525503/en/U.S.-Army-Selects-Neros-Archer-FPV-and-Flatbow-Ground-Control-System-for-Purpose-Built-Attritable-Systems-PBAS-Program",
+          "title": "U.S. Army selects Neros Archer FPV for PBAS (Business Wire)",
+          "date": "2025-11-06"
+        },
+        {
+          "url": "https://www.militarytimes.com/breaking-news/2025/11/07/army-aims-to-produce-1-million-drones-in-next-2-3-years/",
+          "title": "Army aims to produce 1 million drones in next 2-3 years (Military Times)",
+          "date": "2025-11-07"
+        },
+        {
+          "url": "https://www.everycrsreport.com/files/2026-05-06_IF12668_f42a93ab9b1567541d2a59c075100f79daa78db3.html",
+          "title": "CRS: U.S. Army Small Uncrewed Aircraft Systems Programs",
+          "date": "2026-05-06"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-switchblade-600",
+      "name": "Switchblade 600",
+      "also": [
+        "LASSO (Low Altitude Stalking and Strike Ordnance)"
+      ],
+      "maker": "AeroVironment",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-08",
+          "what": "Army IDIQ for Switchblade 300 and 600 worth up to $990M"
+        },
+        {
+          "date": "2026-02",
+          "what": "$186M order for Block 2 variants"
+        },
+        {
+          "date": "2026-08",
+          "what": "further Switchblade 600 Block 2 order"
+        }
+      ],
+      "what": "A tube-launched loitering munition carried by infantry: it flies out tens of kilometres, circles while the operator looks for a target, then dives on armour. Fielded across more than 20 Army brigades.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "man-portable launch tube; folding-wing missile ~1.3 m long (approx)"
+      },
+      "look": "Small missile-like body with pop-out X wings front and rear and a rear propeller; launched from a tube on a tripod.",
+      "game": {
+        "role": "infantry-launched anti-armour loitering munition",
+        "archetype": "loitering-munition",
+        "counter": "jammers, short-range air defence, counter-drone guns"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Low_Altitude_Stalking_and_Strike_Ordnance_(LASSO)_(Switchblade_600).jpg",
+          "license": "Public domain",
+          "what": "Switchblade 600 with launch tube",
+          "author": "Kevin Sterling Payne",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Low_Altitude_Stalking_and_Strike_Ordnance_%28LASSO%29_%28Switchblade_600%29.jpg/960px-Low_Altitude_Stalking_and_Strike_Ordnance_%28LASSO%29_%28Switchblade_600%29.jpg",
+          "w": 640,
+          "h": 640,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/08/27/us-aerovironment-switchblade-600-order/",
+          "title": "US orders more Switchblade 600s (The Defense Post)",
+          "date": "2026-08-27"
+        },
+        {
+          "url": "https://defensescoop.com/2026/05/04/army-award-aerovironment-switchblade-400-drone-lasso-program/",
+          "title": "Army awards AeroVironment Switchblade 400 for LASSO (DefenseScoop)",
+          "date": "2026-05-04"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-lucas",
+      "name": "LUCAS one-way attack drone",
+      "also": [
+        "Low-cost Uncrewed Combat Attack System",
+        "FLM-136 (maker's target-drone name)"
+      ],
+      "maker": "SpektreWorks",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2025-07",
+          "what": "shown at a Pentagon drone display as a low-cost Shahed-style drone"
+        },
+        {
+          "date": "2025-12-16",
+          "what": "first launch from a US Navy ship at sea (USS Santa Barbara, Arabian Gulf)"
+        },
+        {
+          "date": "2026-03",
+          "what": "first combat use against Iran in Operation Epic Fury (CENTCOM)"
+        }
+      ],
+      "what": "A cheap delta-wing one-way attack drone, similar in layout to Iran's Shahed-136, flown long distances to strike fixed targets. Reported cost around $35,000 each.",
+      "size": {
+        "length_m": 3.0,
+        "width_or_span_m": 2.5,
+        "height_m": 0.45,
+        "note": "figures for the related FLM-136; LUCAS assumed similar"
+      },
+      "look": "Flat delta (triangle) wing with small vertical fins at the wingtips, pusher propeller at the back, slim nose; usually grey.",
+      "game": {
+        "role": "cheap long-range one-way strike drone, launched in salvos from trucks or ships",
+        "archetype": "loitering-munition",
+        "counter": "air defence guns, interceptor drones, lasers, jammers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:U.S._LUCAS_drone_(251123-D-D0477-1031).jpg",
+          "license": "Public domain",
+          "what": "LUCAS on display",
+          "author": "VIRIN: 251123-D-D0477-1031.JPG",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/U.S._LUCAS_drone_%28251123-D-D0477-1031%29.jpg/960px-U.S._LUCAS_drone_%28251123-D-D0477-1031%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:U_S_Navy_in_Middle_East_Employs_Attack_Drone_at_Sea_for_First_Time_(9450497).jpg",
+          "license": "Public domain",
+          "what": "ship launch, Dec 2025",
+          "author": "U.S. Army photo by Cpl. Kayla Mc Guire",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/U_S_Navy_in_Middle_East_Employs_Attack_Drone_at_Sea_for_First_Time_%289450497%29.jpg/960px-U_S_Navy_in_Middle_East_Employs_Attack_Drone_at_Sea_for_First_Time_%289450497%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://defensescoop.com/2025/12/19/drone-lucas-navy-first-ship-launch-sea-middle-east/",
+          "title": "LUCAS drone launched from Navy ship at sea for first time (DefenseScoop)",
+          "date": "2025-12-19"
+        },
+        {
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/03/02/us-uses-anthropic-ai-b-2-bombers-and-suicide-drones-in-iran-strikes",
+          "title": "US uses B-2 bombers and suicide drones in Iran strikes (Reuters via FMT)",
+          "date": "2026-03-02"
+        },
+        {
+          "url": "https://www.euronews.com/2026/03/10/flm-136-americas-cheap-iran-designed-shahed-drone-clone",
+          "title": "FLM-136: America's cheap Shahed clone (Euronews)",
+          "date": "2026-03-10"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-himars-prsm",
+      "name": "M142 HIMARS with PrSM",
+      "also": [
+        "HIMARS",
+        "Precision Strike Missile",
+        "PrSM Increment 1/2"
+      ],
+      "maker": "Lockheed Martin",
+      "class": "mlrs",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2022",
+          "what": "HIMARS combat use in Ukraine (supplied)"
+        },
+        {
+          "date": "2023-12",
+          "what": "PrSM Increment 1 early fielding"
+        },
+        {
+          "date": "2026-03",
+          "what": "PrSM first combat use against Iran from HIMARS (Operation Epic Fury)"
+        },
+        {
+          "date": "2026-03-12",
+          "what": "PrSM Increment 2 (ship-hunting seeker) first flight, ~350 km"
+        },
+        {
+          "date": "2026-09",
+          "what": "$1.2B order for Increment 2 early-capability missiles"
+        }
+      ],
+      "what": "A wheeled truck launcher that fires guided rockets or one large missile pod; PrSM is a 500+ km ballistic missile, and Increment 2 adds a seeker to hit moving ships.",
+      "size": {
+        "length_m": 7.0,
+        "width_or_span_m": 2.4,
+        "height_m": 3.2,
+        "note": "M142 truck"
+      },
+      "look": "Six-wheel army truck with a boxy armoured cab and a large rectangular launch pod on the rear that tilts up; tan or green.",
+      "game": {
+        "role": "long-range precision rocket and missile truck",
+        "archetype": "rocket-artillery",
+        "counter": "counter-battery fire, strike drones, aircraft"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:HIMARS_Support_Operation_Epic_Fury_(9564976).jpg",
+          "license": "Public domain",
+          "what": "HIMARS during Epic Fury, 2026",
+          "author": "[null Courtesy]",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/HIMARS_Support_Operation_Epic_Fury_%289564976%29.jpg/960px-HIMARS_Support_Operation_Epic_Fury_%289564976%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Precision_Strike_Missile_(PrSM)_Increment_1_Limited_User_Test.jpg",
+          "license": "Public domain",
+          "what": "PrSM launch from HIMARS",
+          "author": "Darrell Ames",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg/960px-Precision_Strike_Missile_%28PrSM%29_Increment_1_Limited_User_Test.jpg",
+          "w": 640,
+          "h": 600,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M142_HIMARS_firing.jpg",
+          "license": "Public domain",
+          "what": "HIMARS firing",
+          "author": "US Army Staff Sergeant Jameson Harris",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/M142_HIMARS_firing.jpg/960px-M142_HIMARS_firing.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://news.lockheedmartin.com/2026-03-12-PrSM-Increment-2-Takes-Flight-and-Advances-Army-s-Moving-Target-and-maritime-capability",
+          "title": "PrSM Increment 2 takes flight (Lockheed Martin)",
+          "date": "2026-03-12"
+        },
+        {
+          "url": "https://news.usni.org/2026/09/21/u-s-army-contracts-first-batch-of-maritime-precision-strike-missiles",
+          "title": "U.S. Army contracts first batch of maritime Precision Strike Missiles (USNI News)",
+          "date": "2026-09-21"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-typhon",
+      "name": "Typhon (Mid-Range Capability)",
+      "also": [
+        "MRC",
+        "Strategic Mid-Range Fires"
+      ],
+      "maker": "Lockheed Martin",
+      "class": "cruise-missile",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-04-11",
+          "what": "first deployment abroad, Northern Luzon, Philippines (Exercise Salaknib)"
+        },
+        {
+          "date": "2025-07",
+          "what": "first live use in Talisman Sabre 25, Australia"
+        },
+        {
+          "date": "2025-09",
+          "what": "first deployment to Japan (MCAS Iwakuni)"
+        },
+        {
+          "date": "2026-10",
+          "what": "Army reports 30+ months of Typhon deployment in the Philippines"
+        }
+      ],
+      "what": "A ground launcher that fires Navy missiles from land: Tomahawk cruise missiles for long-range strike and SM-6 for air defence or anti-ship use. A battery has four trailer launchers.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "tractor-trailer launchers carrying ship-style vertical launch cells"
+      },
+      "look": "Big semi-trailer with a box launcher that tilts up to vertical, pulled by a heavy army tractor; command and support trucks alongside.",
+      "game": {
+        "role": "long-range cruise-missile battery",
+        "archetype": "cruise-missile",
+        "counter": "strike aircraft, ballistic missiles, special forces raids"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2024-04-07_Typhon_MRC_Salaknib_001.jpg",
+          "license": "Public domain",
+          "what": "Typhon launchers in the Philippines",
+          "author": "Capt. Ryan DeBooy, United States (US) Army",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/2024-04-07_Typhon_MRC_Salaknib_001.jpg/960px-2024-04-07_Typhon_MRC_Salaknib_001.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Talisman_Sabre_25-_Joint_forces_Fires_Mid-Range_Capability_(9189491).jpg",
+          "license": "Public domain",
+          "what": "Typhon at Talisman Sabre 25",
+          "author": "U.S. Marine Corps photo by Sgt. Brian Stippey",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Talisman_Sabre_25-_Joint_forces_Fires_Mid-Range_Capability_%289189491%29.jpg/960px-Talisman_Sabre_25-_Joint_forces_Fires_Mid-Range_Capability_%289189491%29.jpg",
+          "w": 640,
+          "h": 1045,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.twz.com/land/army-deploys-typhon-missile-system-to-japan-for-the-first-time",
+          "title": "Army deploys Typhon missile system to Japan for the first time (TWZ)",
+          "date": "2025-09"
+        },
+        {
+          "url": "https://www.armscontrol.org/act/2024-05/news/us-sends-once-barred-missiles-philippines-exercise",
+          "title": "U.S. sends once-barred missiles to Philippines exercise (Arms Control Association)",
+          "date": "2024-05"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-dark-eagle",
+      "name": "Dark Eagle (Long-Range Hypersonic Weapon)",
+      "also": [
+        "LRHW"
+      ],
+      "maker": "Lockheed Martin (with Navy common hypersonic glide body)",
+      "class": "hypersonic",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-12",
+          "what": "first successful end-to-end flight test"
+        },
+        {
+          "date": "2025-07",
+          "what": "shown in Australia at Talisman Sabre 25"
+        },
+        {
+          "date": "2025-12",
+          "what": "Bravo Battery, 1-17 FA (3rd Multi-Domain Task Force) activated at Joint Base Lewis-McChord"
+        },
+        {
+          "date": "2026-11",
+          "what": "first battery reported fully fielded; second battery planned"
+        }
+      ],
+      "what": "A trailer-launched hypersonic glide missile with a reported range around 2,700-3,500 km. A battery has four launchers with two missiles each.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "two-round launcher on a long semi-trailer pulled by a heavy tractor"
+      },
+      "look": "Long semi-trailer carrying two large canisters that raise to vertical; heavy 8x8 army tractor; command vehicle.",
+      "game": {
+        "role": "very long-range hypersonic strike, slow reload",
+        "archetype": "ballistic-missile",
+        "counter": "special forces, strike aircraft finding the launchers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:U_S_Army_Showcases_Long-Range_Hypersonic_Weapon_During_TS25_in_Australia_(9234491).jpg",
+          "license": "Public domain",
+          "what": "LRHW launcher in Australia, 2025",
+          "author": "U.S. Army photo by Sgt. Perla Alfaro",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/U_S_Army_Showcases_Long-Range_Hypersonic_Weapon_During_TS25_in_Australia_%289234491%29.jpg/960px-U_S_Army_Showcases_Long-Range_Hypersonic_Weapon_During_TS25_in_Australia_%289234491%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.army.mil/article/289679/long_range_hypersonic_weapon_system_battery_activates_on_joint_base_lewis_mcchord",
+          "title": "Long-Range Hypersonic Weapon System battery activates (US Army)",
+          "date": "2025-12"
+        },
+        {
+          "url": "https://www.everycrsreport.com/files/2026-07-07_IF11991_9778d81c5187ff7d17b8e732515b46db4c1cccc9.html",
+          "title": "CRS: The U.S. Army's Long-Range Hypersonic Weapon (LRHW): Dark Eagle",
+          "date": "2026-07-07"
+        },
+        {
+          "url": "https://defensescoop.com/2026/01/21/dark-eagle-hypersonic-weapon-army-fielding-plans/",
+          "title": "Dark Eagle fielding plans (DefenseScoop)",
+          "date": "2026-01-21"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-nmesis",
+      "name": "NMESIS",
+      "also": [
+        "Navy Marine Expeditionary Ship Interdiction System",
+        "ROGUE-Fires"
+      ],
+      "maker": "Oshkosh Defense (vehicle), Kongsberg/Raytheon (Naval Strike Missile)",
+      "class": "cruise-missile",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-04",
+          "what": "first deployment to Batan Island, Philippines (Balikatan 25)"
+        },
+        {
+          "date": "2026-06",
+          "what": "Batanes operations again in KAMANDAG 10"
+        }
+      ],
+      "what": "A Marine Corps anti-ship missile launcher on an uncrewed JLTV chassis carrying two Naval Strike Missiles, used to deny sea lanes from islands.",
+      "size": {
+        "length_m": 6.2,
+        "width_or_span_m": 2.5,
+        "height_m": null,
+        "note": "JLTV-based chassis, approximate"
+      },
+      "look": "JLTV-like four-wheel vehicle with no cab; a twin-box launcher on the back raises to fire; sand or green paint.",
+      "game": {
+        "role": "robotic anti-ship missile truck that hides on islands",
+        "archetype": "cruise-missile",
+        "counter": "drones and aircraft that find it, special forces"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:NMESIS_launcher.jpg",
+          "license": "Public domain",
+          "what": "NMESIS launcher",
+          "author": "U.S. Marine Corps photo by Major Nick Mannweiler",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/NMESIS_launcher.jpg/960px-NMESIS_launcher.jpg",
+          "w": 640,
+          "h": 457,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:1.12th_Marine_operates_NMESIS.jpg",
+          "license": "Public domain",
+          "what": "NMESIS with Marines",
+          "author": "U.S. Marine Corps photo by Cpl. Luke Cohen",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/1.12th_Marine_operates_NMESIS.jpg/960px-1.12th_Marine_operates_NMESIS.jpg",
+          "w": 640,
+          "h": 457,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://news.usni.org/2025/05/26/u-s-marine-nmesis-army-himars-to-deploy-to-philippine-islands-for-kamandag",
+          "title": "Marine NMESIS, Army HIMARS to deploy to Philippine islands (USNI News)",
+          "date": "2025-05-26"
+        },
+        {
+          "url": "https://news.usni.org/2026/07/13/specialized-u-s-marine-corps-group-trains-to-defend-the-northern-philippines",
+          "title": "Marine group trains to defend the northern Philippines (USNI News)",
+          "date": "2026-07-13"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-patriot",
+      "name": "Patriot (PAC-3 MSE)",
+      "also": [
+        "MIM-104 Patriot"
+      ],
+      "maker": "Raytheon (system), Lockheed Martin (PAC-3 MSE)",
+      "class": "sam",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2025-06",
+          "what": "used against Iranian missile attacks on US bases and Israel"
+        },
+        {
+          "date": "2026-03",
+          "what": "heavy use in the US-Iran conflict; stocks fell from ~2,330 to ~1,030 by the April ceasefire (CSIS estimate)"
+        },
+        {
+          "date": "2026-07",
+          "what": "deals announced to multiply PAC-3 production"
+        }
+      ],
+      "what": "The main US long-range air and missile defence system: radar, control station and truck-towed launchers that intercept aircraft, cruise and ballistic missiles.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "launcher on a semi-trailer; battery spread over several vehicles"
+      },
+      "look": "Semi-trailer launcher with a big angled box of four or more missile canisters, separate flat-faced radar trailer; desert or green.",
+      "game": {
+        "role": "long-range air and missile defence battery",
+        "archetype": "area-sam",
+        "counter": "missile saturation, low-flying drones, anti-radiation missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Sun_rises_over_Patriot_missile_launcher_in_Slovakia_(7337597).jpg",
+          "license": "Public domain",
+          "what": "Patriot launcher",
+          "author": "U.S. Army photo by 2nd Lt. Emily Park",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Sun_rises_over_Patriot_missile_launcher_in_Slovakia_%287337597%29.jpg/960px-Sun_rises_over_Patriot_missile_launcher_in_Slovakia_%287337597%29.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.stripes.com/theaters/middle_east/2026-07-30/iran-war-missile-stockpiles-patriots-22406307.html",
+          "title": "Iran war missile stockpiles: Patriots (Stars and Stripes)",
+          "date": "2026-07-30"
+        },
+        {
+          "url": "https://axios.com/2026/05/28/iran-missile-defense-patriot-ukraine-taiwan",
+          "title": "Iran war drives multi-year missile defense gap (Axios)",
+          "date": "2026-05-28"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-thaad",
+      "name": "THAAD",
+      "also": [
+        "Terminal High Altitude Area Defense"
+      ],
+      "maker": "Lockheed Martin",
+      "class": "sam",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2025-06",
+          "what": "used to defend Israel in the 12-day war; reportedly ~150 interceptors fired"
+        },
+        {
+          "date": "2026-03",
+          "what": "used in the US-Iran conflict; stocks fell from ~452 to ~234-278 (CSIS estimate)"
+        },
+        {
+          "date": "2026-07",
+          "what": "deal to quadruple THAAD interceptor production announced"
+        }
+      ],
+      "what": "An upper-tier missile defence system that hits ballistic missiles high in their final phase with hit-to-kill interceptors, cued by a large AN/TPY-2 radar.",
+      "size": {
+        "length_m": 12.0,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "launcher on a heavy truck, approximate"
+      },
+      "look": "Heavy 10-wheel truck with a rectangular eight-round launcher box that tilts up; huge separate flat radar panel on a trailer.",
+      "game": {
+        "role": "anti-ballistic-missile umbrella",
+        "archetype": "area-sam",
+        "counter": "cruise missiles and drones flying under it, saturation"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Two_THAAD_launchers_arriving_in_South_Korea_in_March_2017.jpg",
+          "license": "Public domain",
+          "what": "THAAD launchers",
+          "author": "MSgt Jeremy Larlee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Two_THAAD_launchers_arriving_in_South_Korea_in_March_2017.jpg/960px-Two_THAAD_launchers_arriving_in_South_Korea_in_March_2017.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:THAAD_missile_launch_on_Wake_Island.jpg",
+          "license": "Public domain",
+          "what": "THAAD launch",
+          "author": "Ben Listerman",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/fe/THAAD_missile_launch_on_Wake_Island.jpg",
+          "w": 640,
+          "h": 496,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://wtop.com/government/2026/07/recent-fighting-with-iran-further-draws-down-key-us-air-defense-stockpiles-analysis-says/",
+          "title": "Recent fighting with Iran further draws down US air defense stockpiles (AP via WTOP)",
+          "date": "2026-07"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Terminal_High_Altitude_Area_Defense",
+          "title": "THAAD (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-sgt-stout",
+      "name": "SGT Stout (M-SHORAD Increment 1)",
+      "also": [
+        "M-SHORAD",
+        "Stryker M-SHORAD"
+      ],
+      "maker": "General Dynamics Land Systems, Leonardo DRS",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021-04",
+          "what": "first Stryker M-SHORAD delivered to a unit in Germany"
+        },
+        {
+          "date": "2026",
+          "what": "configuration with eight Stingers replaces the Hellfire launcher; Stinger replacement (NGSRI) in testing"
+        }
+      ],
+      "what": "An 8x8 Stryker with a turret carrying a 30 mm cannon, a machine gun and Stinger missiles, protecting moving units from drones, helicopters and low aircraft.",
+      "size": {
+        "length_m": 6.95,
+        "width_or_span_m": 2.72,
+        "height_m": 2.64,
+        "note": "Stryker hull; turret adds height"
+      },
+      "look": "Eight-wheel armoured carrier with a compact turret: short 30 mm cannon in the middle and missile boxes on each side; green or tan.",
+      "game": {
+        "role": "mobile short-range air defence escort",
+        "archetype": "short-range-ad",
+        "counter": "tanks, artillery, long-range missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:M-SHORAD_Stryker.jpg",
+          "license": "Public domain",
+          "what": "Stryker M-SHORAD",
+          "author": "Christopher Kaufmann",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/M-SHORAD_Stryker.jpg/960px-M-SHORAD_Stryker.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.everycrsreport.com/files/2026-04-28_IF12397_135f31284ea6fe4ec88885aae6b4fd465f2ff712.html",
+          "title": "CRS: U.S. Army's M-SHORAD System - SGT Stout",
+          "date": "2026-04-28"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-e-hel",
+      "name": "Enduring High Energy Laser (E-HEL)",
+      "also": [
+        "LOCUST X3",
+        "DE M-SHORAD (dropped predecessor)"
+      ],
+      "maker": "AeroVironment (BlueHalo)",
+      "class": "laser",
+      "domain": "land",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2024",
+          "what": "50 kW Stryker DE M-SHORAD lasers tested in the Middle East; disappointing feedback"
+        },
+        {
+          "date": "2026-03",
+          "what": "Army drops DE M-SHORAD for E-HEL"
+        },
+        {
+          "date": "2026-09",
+          "what": "first production contract for a US military laser weapon: $464.8M for 26+ LOCUST X3 units"
+        },
+        {
+          "date": "2028",
+          "what": "Army target for counter-drone readiness"
+        }
+      ],
+      "what": "A vehicle-mounted 30 kW-class laser that burns small drones out of the sky at very low cost per shot. In production, with first deliveries expected 2027.",
+      "size": {
+        "length_m": 6.2,
+        "width_or_span_m": 2.5,
+        "height_m": null,
+        "note": "JLTV-mounted version, approximate"
+      },
+      "look": "Light armoured 4x4 with a turret-like beam director (round optical window) on the back; generator box; tan.",
+      "game": {
+        "role": "cheap-shot drone killer, needs power",
+        "archetype": "laser-defense",
+        "counter": "artillery and missiles, bad weather, drone swarms that overwhelm it"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:JLTV-Mounted_LOCUST_High-Energy_Laser_Counter-Drone_System.jpg",
+          "license": "CC BY 4.0",
+          "what": "LOCUST laser on JLTV",
+          "author": "AeroVironment",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/JLTV-Mounted_LOCUST_High-Energy_Laser_Counter-Drone_System.jpg/960px-JLTV-Mounted_LOCUST_High-Energy_Laser_Counter-Drone_System.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Stryker_DE_M-SHORAD.jpg",
+          "license": "Public domain",
+          "what": "predecessor 50 kW Stryker laser",
+          "author": "Venetia Gonzales",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Stryker_DE_M-SHORAD.jpg/960px-Stryker_DE_M-SHORAD.jpg",
+          "w": 640,
+          "h": 496,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.army.mil/article/295045/army_awards_production_contract_for_enduring_high_energy_laser_system",
+          "title": "Army awards production contract for Enduring-High Energy Laser system (US Army)",
+          "date": "2026-09"
+        },
+        {
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/10/13/us-army-targets-2028-for-first-high-energy-laser-counter-drone-weapons/",
+          "title": "US Army targets 2028 for first high-energy laser counter-drone weapons (Military Times)",
+          "date": "2026-10-13"
+        },
+        {
+          "url": "https://militarytimes.com/industry/techwatch/2026/03/23/the-us-army-is-already-ditching-its-most-powerful-laser-weapon-yet",
+          "title": "The US Army is already ditching its most powerful laser weapon yet (Military Times)",
+          "date": "2026-03-23"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-coyote",
+      "name": "Coyote interceptor",
+      "also": [
+        "Coyote Block 2",
+        "Coyote Block 2C rocket version",
+        "LIDS"
+      ],
+      "maker": "Raytheon (RTX)",
+      "class": "sam",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-11",
+          "what": "Army reports 170 combat kills on deployments (later reports cite 600+)"
+        },
+        {
+          "date": "2026-04",
+          "what": "Pentagon moves to secure long-term Coyote supply"
+        },
+        {
+          "date": "2026-07",
+          "what": "rocket-powered Coyote 2C flight tests at Dugway"
+        },
+        {
+          "date": "2026",
+          "what": "Coyote and Anduril Roadrunner-M interceptors added to Navy destroyers"
+        }
+      ],
+      "what": "A small jet-powered interceptor drone fired from a ground launcher (LIDS) or ship to blow up attacking drones. Costs about $100,000-125,000 each, far below a full missile.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "small tube-launched drone, roughly 1-1.5 m long (approx)"
+      },
+      "look": "Launcher box on a truck or trailer firing small tube-shaped drones with pop-out wings; paired with a radar mast.",
+      "game": {
+        "role": "kills incoming drones and cruise missiles",
+        "archetype": "interceptor",
+        "counter": "saturation by many cheap drones, jamming of its radar"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Raytheon_Coyote_Block_2_at_IDEX_2025.jpg",
+          "license": "CC BY 4.0",
+          "what": "Coyote Block 2 on display",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Raytheon_Coyote_Block_2_at_IDEX_2025.jpg/960px-Raytheon_Coyote_Block_2_at_IDEX_2025.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-04-13/us-looks-to-ensure-long-term-supply-of-rtx-drone-interceptors",
+          "title": "US looks to ensure long-term supply of RTX drone interceptor (Bloomberg)",
+          "date": "2026-04-13"
+        },
+        {
+          "url": "https://www.twz.com/land/new-coyote-anti-drone-interceptor-swaps-jet-engine-for-rocket-power",
+          "title": "New Coyote anti-drone interceptor swaps jet engine for rocket power (TWZ)",
+          "date": "2026-10"
+        },
+        {
+          "url": "https://www.twz.com/air/army-coyote-drone-hunting-drones-have-scored-170-combat-kills",
+          "title": "Army Coyote drone-hunting drones have scored 170 combat kills (TWZ)",
+          "date": "2024-11-01"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-ah-64e",
+      "name": "AH-64E Apache Guardian",
+      "also": [
+        "Apache"
+      ],
+      "maker": "Boeing",
+      "class": "attack-helicopter",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2025-05",
+          "what": "Army Transformation Initiative ends AH-64D funding and removes Apache battalions from the active force; E models kept, four battalions in the Guard to get AH-64E"
+        }
+      ],
+      "what": "The Army's twin-engine attack helicopter with a 30 mm chin gun, Hellfire missiles and a mast-top radar on some aircraft; numbers are being cut.",
+      "size": {
+        "length_m": 17.73,
+        "width_or_span_m": 14.63,
+        "height_m": 3.87,
+        "note": "length with rotors; rotor diameter as width"
+      },
+      "look": "Narrow tandem two-seat cockpit, stub wings with missile racks, chin gun, four-blade rotor, round radar dome on top of the rotor (Longbow); dark green.",
+      "game": {
+        "role": "anti-tank attack helicopter",
+        "archetype": "attack-helicopter",
+        "counter": "short-range air defence, MANPADS, interceptor drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:AH-64E_Apache-Guardian-0002.jpg",
+          "license": "Public domain",
+          "what": "AH-64E",
+          "author": "U.S. Army photo by Capt. Jesse Paulsboe",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/AH-64E_Apache-Guardian-0002.jpg/960px-AH-64E_Apache-Guardian-0002.jpg",
+          "w": 640,
+          "h": 321,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.army.mil/article/285100/letter_to_the_force_army_transformation_initiative",
+          "title": "Letter to the Force: Army Transformation Initiative (US Army)",
+          "date": "2025-05-01"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Boeing_AH-64_Apache",
+          "title": "Boeing AH-64 Apache (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-mq-9a",
+      "name": "MQ-9A Reaper",
+      "also": [
+        "Reaper"
+      ],
+      "maker": "General Atomics",
+      "class": "ucav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-11",
+          "what": "repeated losses to Houthi air defences over Yemen begin"
+        },
+        {
+          "date": "2025-05",
+          "what": "Army stops buying its own Gray Eagle (MQ-1C) drones; Air Force/USMC Reapers remain"
+        }
+      ],
+      "what": "A large propeller-driven armed drone that circles for many hours, watching and firing Hellfire missiles or guided bombs.",
+      "size": {
+        "length_m": 11.0,
+        "width_or_span_m": 20.0,
+        "height_m": 3.8,
+        "note": "standard wing; extended-range wings are longer"
+      },
+      "look": "Long thin straight wings, bulbous nose, rear pusher propeller, Y-shaped tail (fins pointing down); light grey.",
+      "game": {
+        "role": "long-endurance armed drone",
+        "archetype": "armed-drone",
+        "counter": "SAMs, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:MQ-9A_Reaper_refuels_at_Subic_during_Balikatan_2023.jpg",
+          "license": "Public domain",
+          "what": "MQ-9A on the ground",
+          "author": "U.S. Marine Corps photo by Cpl. Kyle Chan",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/MQ-9A_Reaper_refuels_at_Subic_during_Balikatan_2023.jpg/960px-MQ-9A_Reaper_refuels_at_Subic_during_Balikatan_2023.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper",
+          "title": "General Atomics MQ-9 Reaper (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.army.mil/article/285100/letter_to_the_force_army_transformation_initiative",
+          "title": "Letter to the Force: Army Transformation Initiative (US Army)",
+          "date": "2025-05-01"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-fq-42a",
+      "name": "FQ-42A Dark Merlin (CCA Increment 1)",
+      "also": [
+        "YFQ-42A",
+        "Collaborative Combat Aircraft"
+      ],
+      "maker": "General Atomics",
+      "class": "ucav",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2024-04",
+          "what": "picked for CCA Increment 1 prototypes"
+        },
+        {
+          "date": "2025-08-27",
+          "what": "first flight"
+        },
+        {
+          "date": "2026-04",
+          "what": "crash; six-week flight pause"
+        },
+        {
+          "date": "2026-06-17",
+          "what": "ordered into production with the FQ-44A (both bought)"
+        }
+      ],
+      "what": "A jet-powered drone wingman meant to fly with crewed fighters, carrying air-to-air missiles and sensors under AI-assisted control.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures; small single-engine jet"
+      },
+      "look": "Slim jet with a dorsal engine intake on top behind the nose, swept wings, V-tail; grey.",
+      "game": {
+        "role": "drone wingman that escorts fighters",
+        "archetype": "armed-drone",
+        "counter": "fighters, long-range SAMs, jamming of its data link"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_USAF_YFQ-42A_Dark_Merlin_descends_before_landing_at_Creech_AFB_260722-F-HX125-1082.jpg",
+          "license": "Public domain",
+          "what": "landing, 2026",
+          "author": "Staff Sgt. Jake Jacobsen, U.S. Air Force",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/A_USAF_YFQ-42A_Dark_Merlin_descends_before_landing_at_Creech_AFB_260722-F-HX125-1082.jpg/960px-A_USAF_YFQ-42A_Dark_Merlin_descends_before_landing_at_Creech_AFB_260722-F-HX125-1082.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_YFQ-42A_lifts_off_during_a_flight_test_at_a_range_in_California_250827-F-AF000-9001.jpg",
+          "license": "Public domain",
+          "what": "first flight, Aug 2025",
+          "author": "Courtesy photo",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/A_YFQ-42A_lifts_off_during_a_flight_test_at_a_range_in_California_250827-F-AF000-9001.jpg/960px-A_YFQ-42A_lifts_off_during_a_flight_test_at_a_range_in_California_250827-F-AF000-9001.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.af.mil/News/Article-Display/Article/4288255/collaborative-combat-aircraft-yfq-42a-takes-to-the-air-for-flight-testing/",
+          "title": "YFQ-42A takes to the air for flight testing (US Air Force)",
+          "date": "2025-08-27"
+        },
+        {
+          "url": "https://defensescoop.com/2026/06/17/air-force-picks-anduril-general-atomics-to-build-first-operational-cca-drones/",
+          "title": "Air Force picks Anduril, General Atomics to build first operational CCA drones (DefenseScoop)",
+          "date": "2026-06-17"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-fq-44a",
+      "name": "FQ-44A Fury (CCA Increment 1)",
+      "also": [
+        "YFQ-44A",
+        "Fury"
+      ],
+      "maker": "Anduril",
+      "class": "ucav",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2025-10-31",
+          "what": "first flight, semi-autonomous"
+        },
+        {
+          "date": "2026-06-17",
+          "what": "ordered into production with the FQ-42A"
+        },
+        {
+          "date": "2026-07",
+          "what": "operating at Creech AFB; inert AIM-120 loading shown"
+        }
+      ],
+      "what": "Anduril's jet drone wingman, the second CCA type bought by the Air Force, built for autonomy and low cost.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures; small single-engine jet"
+      },
+      "look": "Compact jet with a top-mounted engine intake behind a pointed nose, swept wings, twin canted tails; grey.",
+      "game": {
+        "role": "drone wingman that escorts fighters",
+        "archetype": "armed-drone",
+        "counter": "fighters, long-range SAMs, jamming"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_USAF_YFQ-44A_Fury_sits_on_the_flightline_at_Creech_AFB_260720-F-NV774-1009.jpg",
+          "license": "Public domain",
+          "what": "on the flightline, 2026",
+          "author": "Senior Airman Renee Blundon, U.S. Air Force",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/A_USAF_YFQ-44A_Fury_sits_on_the_flightline_at_Creech_AFB_260720-F-NV774-1009.jpg/960px-A_USAF_YFQ-44A_Fury_sits_on_the_flightline_at_Creech_AFB_260720-F-NV774-1009.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Airmen_prepare_to_load_inert_AIM-120_missiles_onto_a_YFQ-44A_Fury_260720-F-UT528-1020.jpg",
+          "license": "Public domain",
+          "what": "with inert AIM-120s",
+          "author": "William R. Lewis, U.S. Air Force",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Airmen_prepare_to_load_inert_AIM-120_missiles_onto_a_YFQ-44A_Fury_260720-F-UT528-1020.jpg/960px-Airmen_prepare_to_load_inert_AIM-120_missiles_onto_a_YFQ-44A_Fury_260720-F-UT528-1020.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.airandspaceforces.com/anduril-cca-first-flight",
+          "title": "Anduril's CCA makes first flight (Air & Space Forces)",
+          "date": "2025-10-31"
+        },
+        {
+          "url": "https://defensescoop.com/2026/06/17/air-force-picks-anduril-general-atomics-to-build-first-operational-cca-drones/",
+          "title": "Air Force picks Anduril, General Atomics to build first operational CCA drones (DefenseScoop)",
+          "date": "2026-06-17"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-f-35",
+      "name": "F-35 Lightning II",
+      "also": [
+        "F-35A",
+        "F-35B",
+        "F-35C"
+      ],
+      "maker": "Lockheed Martin",
+      "class": "fighter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2026-03",
+          "what": "used in strikes on Iran in Operation Epic Fury (reported)"
+        }
+      ],
+      "what": "The single-engine stealth fighter flown by all US services, used for strike, air combat and sensing; the B model lands vertically.",
+      "size": {
+        "length_m": 15.7,
+        "width_or_span_m": 10.7,
+        "height_m": 4.4,
+        "note": "F-35A"
+      },
+      "look": "Chunky single-engine stealth jet with a diamond-shaped wing, twin canted tails, side intakes, no external weapons when stealthy; grey.",
+      "game": {
+        "role": "stealth multirole fighter",
+        "archetype": "fighter",
+        "counter": "long-range SAMs, enemy stealth fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+          "license": "Public domain",
+          "what": "F-35A in flight",
+          "author": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/960px-F-35A_flight_%28cropped%29.jpg",
+          "w": 640,
+          "h": 459,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.airandspaceforces.com/weapons-of-epic-fury-fighters-missiles-and-special-capabilities",
+          "title": "Weapons of Epic Fury: fighters, missiles and special capabilities (Air & Space Forces)",
+          "date": "2026-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+          "title": "Lockheed Martin F-35 Lightning II (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-f-47",
+      "name": "F-47",
+      "also": [
+        "NGAD fighter"
+      ],
+      "maker": "Boeing",
+      "class": "fighter",
+      "domain": "air",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2025-03-21",
+          "what": "Boeing wins the Next Generation Air Dominance contract; named F-47"
+        },
+        {
+          "date": "2025-09",
+          "what": "first aircraft in production"
+        },
+        {
+          "date": "2026-07-27",
+          "what": "Air Force reaffirms 2028 first flight"
+        },
+        {
+          "date": "2028",
+          "what": "planned first flight"
+        }
+      ],
+      "what": "The Air Force's planned sixth-generation crewed fighter to replace the F-22, meant to lead CCA drone wingmen. Only renderings are public; at least 185 planned.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no public figures"
+      },
+      "look": "From official renderings: tailless-looking stealth fighter with a canard-like forward shape and blended body; details partly hidden.",
+      "game": {
+        "role": "future air-dominance fighter that leads drone wingmen",
+        "archetype": "fighter",
+        "counter": "long-range SAMs, enemy stealth fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:F-47_Rendering.jpg",
+          "license": "Public domain",
+          "what": "official rendering",
+          "author": "United States Air Force",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/F-47_Rendering.jpg/960px-F-47_Rendering.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/07/30/f-47-program-producing-test-aircraft-on-schedule-for-2028-flight/",
+          "title": "F-47 program producing test aircraft, on schedule for 2028 flight (Military Times)",
+          "date": "2026-07-30"
+        },
+        {
+          "url": "https://theaviationist.com/2025/09/22/first-boeing-f-47-in-production/",
+          "title": "First Boeing F-47 in production (The Aviationist)",
+          "date": "2025-09-22"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-b-21",
+      "name": "B-21 Raider",
+      "also": [],
+      "maker": "Northrop Grumman",
+      "class": "bomber",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-11-10",
+          "what": "first flight"
+        },
+        {
+          "date": "2024-01",
+          "what": "low-rate production approved"
+        },
+        {
+          "date": "2025-09-11",
+          "what": "second test aircraft flies and joins testing at Edwards AFB"
+        }
+      ],
+      "what": "A new long-range stealth flying-wing bomber replacing the B-1 and B-2, able to carry conventional and nuclear weapons.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no official figures; smaller than the B-2 (52 m span)"
+      },
+      "look": "Pure flying wing with a jagged trailing edge, no tail, engines buried with intakes on top; dark grey.",
+      "game": {
+        "role": "stealth long-range bomber",
+        "archetype": "strike-aircraft",
+        "counter": "fighters, long-range SAMs with strong radars"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:B-21_Raider_at_Edwards_Air_Force_Base.jpg",
+          "license": "Public domain",
+          "what": "B-21 at Edwards",
+          "author": "Secretary of the Air Force Public Affairs",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/46/B-21_Raider_at_Edwards_Air_Force_Base.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:B-21_Raider_taking_off_from_Edwards_Air_Force_Base.jpg",
+          "license": "Public domain",
+          "what": "takeoff",
+          "author": "Secretary of the Air Force Public Affairs",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/B-21_Raider_taking_off_from_Edwards_Air_Force_Base.jpg/960px-B-21_Raider_taking_off_from_Edwards_Air_Force_Base.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.af.mil/News/Article-Display/Article/4301502/us-air-force-announces-arrival-of-second-b-21-test-aircraft-at-edwards-afb/",
+          "title": "US Air Force announces arrival of second B-21 test aircraft at Edwards AFB",
+          "date": "2025-09-11"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-ford-carrier",
+      "name": "Gerald R. Ford-class aircraft carrier",
+      "also": [
+        "CVN-78",
+        "USS Gerald R. Ford"
+      ],
+      "maker": "Huntington Ingalls Industries",
+      "class": "carrier",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2017-07",
+          "what": "USS Gerald R. Ford commissioned"
+        },
+        {
+          "date": "2026",
+          "what": "Ford group destroyers to carry Coyote and Roadrunner anti-drone interceptors (TWZ)"
+        }
+      ],
+      "what": "The newest US nuclear supercarrier with electromagnetic catapults, carrying about 75 aircraft. A second ship (John F. Kennedy) is being completed.",
+      "size": {
+        "length_m": 337,
+        "width_or_span_m": 78,
+        "height_m": null,
+        "note": "flight deck width as width"
+      },
+      "look": "Huge flat deck with an angled landing strip and a small island set far aft on the right side; grey.",
+      "game": {
+        "role": "mobile airbase that launches fighters and drones",
+        "archetype": "other",
+        "counter": "submarines, anti-ship ballistic and hypersonic missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:USS_Gerald_R._Ford_(CVN_78)_shock_ttrial_1.jpg",
+          "license": "Public domain",
+          "what": "Ford at sea",
+          "author": "Mass Communication Specialist 3rd Class Novalee Manzella",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/USS_Gerald_R._Ford_%28CVN_78%29_shock_ttrial_1.jpg/960px-USS_Gerald_R._Ford_%28CVN_78%29_shock_ttrial_1.jpg",
+          "w": 640,
+          "h": 457,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/USS_Gerald_R._Ford",
+          "title": "USS Gerald R. Ford (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.twz.com/sea/coyote-roadrunner-loitering-drone-interceptors-to-arm-u-s-navy-destroyers",
+          "title": "Coyote, Roadrunner drone interceptors to arm US Navy destroyers (TWZ)",
+          "date": "2026"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-arleigh-burke",
+      "name": "Arleigh Burke-class destroyer (Flight III, with HELIOS/ODIN lasers)",
+      "also": [
+        "DDG-51",
+        "HELIOS laser (USS Preble)",
+        "ODIN dazzler"
+      ],
+      "maker": "Huntington Ingalls Industries, General Dynamics Bath Iron Works",
+      "class": "warship",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-10",
+          "what": "destroyers intercept Houthi missiles and drones in the Red Sea (through 2025)"
+        },
+        {
+          "date": "2024",
+          "what": "USS Preble's 60 kW HELIOS laser downs a target drone (disclosed Feb 2025)"
+        },
+        {
+          "date": "2026-02",
+          "what": "Lockheed says HELIOS downed four drones in a Navy test"
+        },
+        {
+          "date": "2026-03",
+          "what": "destroyers fire Tomahawks in Operation Epic Fury"
+        }
+      ],
+      "what": "The Navy's main destroyer with 96 missile cells and Aegis radar for air defence, strike and anti-submarine work; one ship carries the HELIOS laser and others ODIN dazzlers.",
+      "size": {
+        "length_m": 155,
+        "width_or_span_m": 20,
+        "height_m": null,
+        "note": "Flight III"
+      },
+      "look": "Long grey hull with a flat-faced block superstructure carrying four large radar panels, one 5-inch gun forward, missile hatches fore and aft, a helicopter deck at the stern.",
+      "game": {
+        "role": "multi-role missile destroyer and fleet air defence",
+        "archetype": "warship",
+        "counter": "submarines, missile saturation, drone boats"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_portside_profile_of_the_US_Navy_(USN)_Arleigh_Burke_Class_Guided_Missile_Destroyer_USS_HOWARD_(DDG_83)_underway_in_the_Pacific_Ocean_-_DPLA_-_34491dbd11f4534e8d5e9bae975f5697.jpeg",
+          "license": "Public domain",
+          "what": "side profile",
+          "author": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_portside_profile_of_the_US_Navy_%28USN%29_Arleigh_Burke_Class_Guided_Missile_Destroyer_USS_HOWARD_%28DDG_83%29_underway_in_the_Pacific_Ocean_-_DPLA_-_34491dbd11f4534e8d5e9bae975f5697.jpeg/960px-thumbnail.jpeg",
+          "w": 640,
+          "h": 424,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:DDG-125_After_Launch.jpg",
+          "license": "Public domain",
+          "what": "first Flight III ship after launch",
+          "author": "Huntington Ingalls Industries",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/DDG-125_After_Launch.jpg/960px-DDG-125_After_Launch.jpg",
+          "w": 640,
+          "h": 853,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.twz.com/sea/uss-preble-used-helios-laser-to-zap-four-drones-in-expanding-testing",
+          "title": "USS Preble used HELIOS laser to zap four drones (TWZ)",
+          "date": "2026-02"
+        },
+        {
+          "url": "https://www.militarytimes.com/news/your-navy/2025/02/04/us-navy-hits-drone-with-helios-laser-in-successful-test",
+          "title": "US Navy hits drone with HELIOS laser in successful test (Military Times)",
+          "date": "2025-02-04"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer",
+          "title": "Arleigh Burke-class destroyer (Wikipedia, accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "usa-bbg-x-trump-class",
+      "name": "Trump-class battleship (BBG(X))",
+      "also": [
+        "USS Defiant (BBG-1)",
+        "Golden Fleet"
+      ],
+      "maker": "not yet chosen",
+      "class": "warship",
+      "domain": "sea",
+      "status": "announced",
+      "milestones": [
+        {
+          "date": "2025-12-22",
+          "what": "announced by the President; lead ship to be USS Defiant"
+        },
+        {
+          "date": "2026",
+          "what": "design and planning phase"
+        },
+        {
+          "date": "2028",
+          "what": "first purchase planned in FY2028 budget"
+        },
+        {
+          "date": "2030",
+          "what": "construction start targeted early 2030s"
+        }
+      ],
+      "what": "A planned very large surface combatant (840-880 ft, 35,000+ tons) built around many missile cells, hypersonic missiles, lasers and guns. Still a concept; several planned weapons do not yet exist.",
+      "size": {
+        "length_m": 262,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "reported 840-880 ft long, >35,000 t; concept figures"
+      },
+      "look": "From Navy graphics: very long, wide warship with a tall central superstructure, big gun turret forward and many missile hatches; grey.",
+      "game": {
+        "role": "flagship heavy missile ship (future)",
+        "archetype": "warship",
+        "counter": "submarines, massed anti-ship missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:USS_Defiant_BBG-1_graphic_1.jpg",
+          "license": "Public domain",
+          "what": "official concept graphic",
+          "author": "U.S. Navy",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/USS_Defiant_BBG-1_graphic_1.jpg/960px-USS_Defiant_BBG-1_graphic_1.jpg",
+          "w": 640,
+          "h": 384,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.navy.mil/Press-Office/Press-Releases/display-pressreleases/Article/4366856/president-trump-announces-new-battleship/",
+          "title": "President Trump announces new battleship (US Navy)",
+          "date": "2025-12-22"
+        },
+        {
+          "url": "https://news.usni.org/2025/12/22/trump-unveils-new-battleship-class-proposed-uss-defiant-will-be-largest-u-s-surface-combatant-since-wwii",
+          "title": "Trump unveils new battleship class (USNI News)",
+          "date": "2025-12-22"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-garc",
+      "name": "Global Autonomous Reconnaissance Craft (GARC)",
+      "also": [
+        "GARC drone boat"
+      ],
+      "maker": "BlackSea Technologies",
+      "class": "usv",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-05",
+          "what": "Navy stands up Unmanned Surface Vessel Squadron 3 with GARCs"
+        },
+        {
+          "date": "2025-06",
+          "what": "used in BALTOPS 25"
+        },
+        {
+          "date": "2026-03-26",
+          "what": "Pentagon confirms GARCs patrolling in the Iran conflict, first confirmed US drone boats in an active conflict"
+        },
+        {
+          "date": "2026-07-17",
+          "what": "first live-fire use: GARC is the attack craft in the sinking exercise against ex-USS Peleliu"
+        }
+      ],
+      "what": "A small, fast uncrewed speedboat used for patrol and scouting that can also carry a strike payload; the Navy is buying them in large numbers.",
+      "size": {
+        "length_m": 4.9,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "about 16 ft long (approx)"
+      },
+      "look": "Small low dark-grey speedboat with no cockpit, a short sensor mast and antennas; often seen in groups.",
+      "game": {
+        "role": "fast scouting drone boat, can make one-way strikes",
+        "archetype": "usv-armed",
+        "counter": "deck guns, helicopters, armed drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_Global_Autonomous_Reconnaissance_Craft_is_Deployed_during_BALTOPS_25_(9097210).jpg",
+          "license": "Public domain",
+          "what": "GARC at BALTOPS 25",
+          "author": "U.S. Navy photo by Petty Officer 2nd Class Ryan LeCompte",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_Global_Autonomous_Reconnaissance_Craft_is_Deployed_during_BALTOPS_25_%289097210%29.jpg/960px-A_Global_Autonomous_Reconnaissance_Craft_is_Deployed_during_BALTOPS_25_%289097210%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.militarytimes.com/news/your-military/2026/03/26/us-deploys-uncrewed-drone-boats-in-conflict-with-iran/",
+          "title": "US deploys uncrewed drone boats in conflict with Iran (Reuters via Military Times)",
+          "date": "2026-03-26"
+        },
+        {
+          "url": "https://www.militarytimes.com/news/your-military/2026/07/29/us-navy-deploys-garc-uncrewed-surface-vessel-in-first-live-fire-training-exercise/",
+          "title": "US Navy deploys GARC in first live-fire training exercise (Military Times)",
+          "date": "2026-07-29"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "usa-orca-xluuv",
+      "name": "Orca XLUUV",
+      "also": [
+        "Extra Large Unmanned Undersea Vehicle"
+      ],
+      "maker": "Boeing",
+      "class": "uuv",
+      "domain": "undersea",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-12",
+          "what": "first test vehicle delivered"
+        },
+        {
+          "date": "2026-05",
+          "what": "Navy shipbuilding plan moves Orca toward fleet acquisition (reported)"
+        },
+        {
+          "date": "2026-07",
+          "what": "first long-range transit, ~1,000 nautical miles in the Pacific"
+        }
+      ],
+      "what": "A diesel-electric robot submarine the size of a bus, built for long missions such as laying mines, launched from a pier instead of a ship.",
+      "size": {
+        "length_m": 26,
+        "width_or_span_m": 2.6,
+        "height_m": null,
+        "note": "~85 ft with payload module; ~8.5 ft diameter"
+      },
+      "look": "Long black cylinder like a small submarine, rounded nose, small sail/mast and tail fins.",
+      "game": {
+        "role": "robot submarine that lays mines and scouts",
+        "archetype": "uuv",
+        "counter": "anti-submarine ships, helicopters and sonar"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:XLUUV_(Orca)_-a.png",
+          "license": "Public domain",
+          "what": "Orca drawing",
+          "author": "US Navy",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/XLUUV_%28Orca%29_-a.png/960px-XLUUV_%28Orca%29_-a.png",
+          "w": 640,
+          "h": 216,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:CNO_Adm._Lisa_Franchetti_speaks_in_front_of_Boeing’s_Orca_Extra_Large_Unmanned_Undersea_Vehicle.jpg",
+          "license": "Public domain",
+          "what": "Orca on land",
+          "author": "U.S. Navy photo by Chief Mass Communication Specialist William Spears",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/CNO_Adm._Lisa_Franchetti_speaks_in_front_of_Boeing%E2%80%99s_Orca_Extra_Large_Unmanned_Undersea_Vehicle.jpg/960px-CNO_Adm._Lisa_Franchetti_speaks_in_front_of_Boeing%E2%80%99s_Orca_Extra_Large_Unmanned_Undersea_Vehicle.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://navalnews.com/naval-news/2026/08/u-s-navy-orca-xluuv-completes-1000-mile-pacific-transit",
+          "title": "U.S. Navy Orca XLUUV completes 1,000-mile Pacific transit (Naval News)",
+          "date": "2026-08"
+        },
+        {
+          "url": "https://news.usni.org/2023/12/21/navy-receives-first-of-six-prototype-extra-large-orca-underwater-drones",
+          "title": "Navy receives first of six prototype Orca underwater drones (USNI News)",
+          "date": "2023-12-21"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    }
+  ]
+}

@@ -1,0 +1,1014 @@
+{
+  "country": "Yemen",
+  "countryId": "yemen",
+  "factions": [
+    "yemen"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "From October 2023 the Houthis (Ansar Allah), who hold Sanaa and the north-west, turned Iranian-designed missiles, drones and explosive drone boats on Red Sea and Gulf of Aden shipping and on Israel. They became the first force to fire anti-ship ballistic missiles in combat and sank ships (Rubymar and Tutor in 2024; Magic Seas and Eternity C in July 2025).",
+    "US/UK strikes (from January 2024), Israeli strikes (from July 2024) and the US Operation Rough Rider (15 March to 6 May 2025) did not stop launches. An Oman-brokered US-Houthi truce (6 May 2025) and the Gaza ceasefire (10 October 2025) paused attacks on ships.",
+    "2026: the Houthis fired at Israel again during the Iran war (from 28 March 2026), then struck Saudi Arabia (from July) and in September 2026 took Mocha, Yemen's Red Sea coast and the Perim and Hanish islands, threatening the Bab al-Mandab strait. Saudi oil sites, the East-West pipeline and Riyadh airport (10 October 2026) were hit. Government forces counter-attacked from October; control of Mocha was still contested.",
+    "The anti-Houthi camp was reshaped: the UAE-backed Southern Transitional Council seized Hadramawt and al-Mahra in December 2025, Saudi-backed government forces retook them in January 2026, the UAE withdrew, and the Giants Brigades and National Resistance now rely on Saudi support. The government showed its own attack drones for the first time in July 2026.",
+    "Houthi weapons are increasingly assembled locally from Iranian designs and commercial parts (Conflict Armament Research found most 2025-seized components came from countries other than Iran). Cheap FPV drones, including fibre-optic types, appeared on the Marib front by 2026."
+  ],
+  "systems": [
+    {
+      "id": "yemen-houthi-fighter",
+      "name": "Houthi fighter",
+      "also": [
+        "Ansar Allah fighter",
+        "Houthi infantry"
+      ],
+      "maker": "Houthi movement (Ansar Allah)",
+      "class": "soldier",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2014-09",
+          "what": "Houthi forces took control of Sanaa"
+        },
+        {
+          "date": "2026-09-10",
+          "what": "Houthi forces captured the Red Sea port of Mocha after a week-long offensive from three directions"
+        }
+      ],
+      "what": "Light infantry of the Houthi movement, experienced in mountain and coastal fighting; mostly armed with Kalashnikov rifles, machine guns, RPGs and Iranian-pattern anti-tank missiles, moving in pickups.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": 1.7,
+        "note": "human scale"
+      },
+      "look": "Mixed military camouflage or traditional Yemeni dress (shirt and wrap-skirt), headscarf or shawl, AK rifle, often a curved jambiya dagger at the belt. Reads as a lightly equipped rifleman without body armour.",
+      "game": {
+        "role": "cheap, fast light infantry",
+        "archetype": "line-infantry",
+        "counter": "machine guns, artillery, armed drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Houthis_protest_against_airstrikes_2.png",
+          "license": "Public domain",
+          "what": "Houthi supporters at a protest in Sanaa, September 2015",
+          "author": "Henry Ridgwell (VOA)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Houthis_protest_against_airstrikes_2.png/960px-Houthis_protest_against_airstrikes_2.png",
+          "w": 640,
+          "h": 358,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/9/10/houthis-capture-yemeni-town-of-mocha-why-it-matters",
+          "title": "Houthis capture Yemeni town of Mocha: why it matters (Al Jazeera)",
+          "date": "2026-09-10"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-technical",
+      "name": "Pickup technical",
+      "also": [
+        "technical",
+        "gun truck"
+      ],
+      "maker": "improvised (commercial pickups, both sides)",
+      "class": "light-vehicle",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2026-09-10",
+          "what": "Footage from Mocha port after its capture showed armoured vehicles and pickup technicals left behind by government forces"
+        },
+        {
+          "date": "2026-10",
+          "what": "Government-aligned fighters filmed firing from technicals in Taiz during counter-offensives"
+        }
+      ],
+      "what": "Civilian pickup trucks fitted with heavy machine guns, anti-aircraft cannons or recoilless guns; the main fast vehicle of both Houthi and government forces.",
+      "size": {
+        "length_m": 5.3,
+        "width_or_span_m": 1.9,
+        "height_m": 2.5,
+        "note": "typical Toyota Hilux-size pickup with a gun mount; approximate"
+      },
+      "look": "Pickup truck (often white or sand) with a pedestal heavy machine gun or twin anti-aircraft cannon in the bed, gunner standing behind it, fighters riding in the back.",
+      "game": {
+        "role": "fast, cheap raider and fire support",
+        "archetype": "light-vehicle",
+        "counter": "anything with armour, machine guns, armed drones"
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/9/12/yemen-government-forces-say-houthi-members-vehicles-targeted-in-mocha",
+          "title": "Yemen government forces say Houthi 'members, vehicles' targeted in Mocha (Al Jazeera)",
+          "date": "2026-09-12"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/10/7/yemeni-forces-launch-offensive-to-retake-houthi-held-al-waziiya-in-taiz",
+          "title": "Yemeni forces launch offensive to retake Houthi-held al-Waziiya in Taiz (Al Jazeera)",
+          "date": "2026-10-07"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-govt-mrap",
+      "name": "Giants Brigades MRAPs (M-ATV, MaxxPro)",
+      "also": [
+        "Oshkosh M-ATV",
+        "International MaxxPro",
+        "Caiman"
+      ],
+      "maker": "US manufacturers (Oshkosh, Navistar, BAE), supplied via the UAE",
+      "class": "mrap",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2019-02",
+          "what": "Amnesty International documented US-made M-ATV, Caiman and MaxxPro vehicles with UAE-backed Yemeni groups including the Giants Brigades"
+        },
+        {
+          "date": "2025-12",
+          "what": "UAE announced withdrawal from Yemen; Giants Brigades and National Resistance turned to Saudi support"
+        },
+        {
+          "date": "2026-10",
+          "what": "Videos from fighting near Dhubab showed government-aligned armoured vehicles in action against the Houthi coastal offensive"
+        }
+      ],
+      "what": "Mine-resistant armoured trucks with roof machine guns used by the UAE-trained Giants Brigades and other government-aligned forces; the best-protected vehicles on the anti-Houthi side.",
+      "size": {
+        "length_m": 6.2,
+        "width_or_span_m": 2.5,
+        "height_m": 2.7,
+        "note": "M-ATV figures; MaxxPro is larger (about 6.5 m)"
+      },
+      "look": "Tall, angular four-wheeled armoured truck with a V-shaped hull, big tyres, small thick windows and a roof turret with a machine gun; sand colour.",
+      "game": {
+        "role": "armoured troop carrier resistant to mines and IEDs",
+        "archetype": "apc",
+        "counter": "anti-tank missiles, RPG teams, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Oshkosh_M-ATV_na_MSPO_2024.jpg",
+          "license": "CC BY 3.0",
+          "what": "Oshkosh M-ATV (type reference, not a Yemeni vehicle)",
+          "author": "www.gov.pl",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Oshkosh_M-ATV_na_MSPO_2024.jpg/960px-Oshkosh_M-ATV_na_MSPO_2024.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.newarab.com/news/uae-recklessly-arming-yemen-militias-advanced-weaponry-amnesty",
+          "title": "UAE recklessly arming Yemen militias with advanced weaponry: Amnesty (The New Arab)",
+          "date": "2019-02"
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/10/yemeni-government-fighters-shown-driving-vehicles-over-houthi-opponents",
+          "title": "Yemeni government fighters shown driving vehicles over Houthi opponents (Al-Monitor)",
+          "date": "2026-10"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-houthi-fpv",
+      "name": "Houthi FPV drones",
+      "also": [
+        "fibre-optic FPV",
+        "first-person-view drones"
+      ],
+      "maker": "Houthi movement (commercial parts)",
+      "class": "fpv",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2026-08",
+          "what": "Fibre-optic-controlled FPV drones reported on the Marib front; Yemeni authorities intercepted fibre-optic drone components"
+        }
+      ],
+      "what": "Small explosive quadcopters flown by camera, reportedly assembled for about 1,500 US dollars each from online-bought parts; fibre-optic versions cannot be jammed. Government forces also use small drones to drop munitions.",
+      "size": {
+        "length_m": 0.3,
+        "width_or_span_m": 0.3,
+        "height_m": null,
+        "note": "typical FPV quadcopter; fibre-optic types carry a cable spool"
+      },
+      "look": "Tiny four-rotor drone with a bomb or RPG warhead strapped underneath; fibre-optic type trails a thin cable from a spool.",
+      "game": {
+        "role": "cheap short-range kamikaze drones against vehicles and troops",
+        "archetype": "fpv-swarm",
+        "counter": "jammers (not fibre-optic types), shotguns/guns, cages on vehicles"
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/8/17/yemens-drone-war-rivals-flex-growing-aerial-muscle",
+          "title": "Yemen's drone war: rivals flex growing aerial muscle (Al Jazeera)",
+          "date": "2026-08-17"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/08/12/how-houthis-gained-enough-firepower-to-be-major-military-player/",
+          "title": "How Houthis gained enough firepower to be a major military player (The National)",
+          "date": "2026-08-12"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "yemen-samad-3",
+      "name": "Samad-3 / Yafa",
+      "also": [
+        "Sammad-3",
+        "Yafa",
+        "Jaffa (modified Samad-3)"
+      ],
+      "maker": "Houthi movement (Iranian-linked design)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2019",
+          "what": "Samad-2/-3 long-range drones introduced"
+        },
+        {
+          "date": "2024-07-19",
+          "what": "A modified drone the Houthis called 'Yafa' hit an apartment building in Tel Aviv, killing one person, after an indirect route over Egypt"
+        },
+        {
+          "date": "2026-08",
+          "what": "Still listed as a main long-range drone (about 1,500 km, 18 kg warhead)"
+        }
+      ],
+      "what": "Long-range one-way attack drone with a claimed range of about 1,500-1,800 km and a small (about 18 kg) warhead; slow and inaccurate but cheap and hard to detect. The 'Yafa' that hit Tel Aviv was a modified version.",
+      "size": {
+        "length_m": 2.8,
+        "width_or_span_m": 4.5,
+        "height_m": null,
+        "note": "Samad-2 figures; Samad-3 is similar with an added fuel tank"
+      },
+      "look": "Slim body with a long straight high wing, V-shaped tail fins and a rear pusher propeller; Samad-3 has a hump-like fuel tank on its back; launched from a truck-mounted ramp.",
+      "game": {
+        "role": "very long-range cheap suicide drone",
+        "archetype": "loitering-munition",
+        "counter": "short-range air defence, fighters, guns"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Samad-1_UAV_in_flight.jpg",
+          "license": "CC BY 4.0",
+          "what": "Samad-1 (same family) in flight during an Iranian exercise",
+          "author": "Fars News Agency",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/be/Samad-1_UAV_in_flight.jpg",
+          "w": 640,
+          "h": 386,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wilsoncenter.org/article/houthi-arsenal",
+          "title": "Houthi Arsenal (Wilson Center)",
+          "date": "2024-07-26"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2024/7/19/drone-attack-on-israels-tel-aviv-leaves-one-dead-at-least-10-injured",
+          "title": "Drone attack on Israel's Tel Aviv leaves one dead, at least 10 injured (Al Jazeera)",
+          "date": "2024-07-19"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Samad_(UAV)",
+          "title": "Samad (UAV) (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-qasef-2k",
+      "name": "Qasef-2K",
+      "also": [
+        "Qasef-1",
+        "Ababil-T derivative"
+      ],
+      "maker": "Houthi movement (Iranian Ababil-2 design)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2016",
+          "what": "Qasef-1 first used, mainly against Patriot radar components"
+        },
+        {
+          "date": "2019",
+          "what": "Qasef-2K introduced with an airburst warhead"
+        },
+        {
+          "date": "2021-03-30",
+          "what": "Video showed a Saudi F-15 downing a Qasef-2K"
+        }
+      ],
+      "what": "Short-range explosive drone (about 30 kg warhead, up to about 200 km) designed to burst about 20 m above its target, used against radars, air-defence sites and troop positions.",
+      "size": {
+        "length_m": 2.9,
+        "width_or_span_m": 3.25,
+        "height_m": 0.9,
+        "note": "Ababil-2 airframe figures"
+      },
+      "look": "Cylindrical body with a swept wing set at the rear, small canard foreplanes at the front, twin tail fins and a pusher propeller; launched from a rail on a truck.",
+      "game": {
+        "role": "short-range anti-radar suicide drone",
+        "archetype": "loitering-munition",
+        "counter": "guns, short-range air defence"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Qasef-1.jpg",
+          "license": "Public domain",
+          "what": "Qasef-1 recovered from Yemen, US display at Joint Base Anacostia-Bolling, May 2018",
+          "author": "DoD photo by EJ Hersom)",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Qasef-1.jpg/960px-Qasef-1.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Qasef-1",
+          "title": "Qasef-1 / HESA Ababil (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.wilsoncenter.org/article/houthi-arsenal",
+          "title": "Houthi Arsenal (Wilson Center)",
+          "date": "2024-07-26"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-waid",
+      "name": "Waid",
+      "also": [
+        "Wa'id-2",
+        "Waid-1",
+        "Houthi Shahed-136/131 type"
+      ],
+      "maker": "Houthi movement (Iranian Shahed design)",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021-03",
+          "what": "Waid-2 (Shahed-136 type) introduced"
+        },
+        {
+          "date": "2023",
+          "what": "Waid-1 (Shahed-131 type) introduced"
+        }
+      ],
+      "what": "Houthi name for Shahed-style delta-wing one-way attack drones; claimed range up to 2,500 km with a warhead of up to about 50 kg.",
+      "size": {
+        "length_m": 3.5,
+        "width_or_span_m": 2.5,
+        "height_m": null,
+        "note": "Shahed-136 class figures"
+      },
+      "look": "Flat delta (triangle) wing with small wingtip fins and a rear propeller, identical in shape to the Iranian Shahed-136; launched from angled racks.",
+      "game": {
+        "role": "long-range swarm drone",
+        "archetype": "loitering-munition",
+        "counter": "guns, short-range air defence, jammers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Shahed-136-350-250draw.svg",
+          "license": "CC BY 4.0",
+          "what": "Shahed-136 five-view drawing (same airframe type)",
+          "author": "Alexpl",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Shahed-136-350-250draw.svg/960px-Shahed-136-350-250draw.svg.png",
+          "w": 640,
+          "h": 789,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wilsoncenter.org/article/houthi-arsenal",
+          "title": "Houthi Arsenal (Wilson Center)",
+          "date": "2024-07-26"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-burkan-3",
+      "name": "Burkan-3",
+      "also": [
+        "Volcano-3",
+        "Zulfiqar (Houthi)",
+        "Badr and Burkan series"
+      ],
+      "maker": "Houthi movement (Iranian Qiam design)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2019",
+          "what": "Burkan-3 shown"
+        },
+        {
+          "date": "2026-10",
+          "what": "Burkan- and Badr-series missiles listed among those used in the cross-border campaign against Saudi Arabia"
+        }
+      ],
+      "what": "Liquid-fuel short/medium-range ballistic missile based on Iran's Qiam, with up to about 1,200 km range; the Burkan family has been the Houthis' standard missile against Saudi Arabia.",
+      "size": {
+        "length_m": 12,
+        "width_or_span_m": 0.9,
+        "height_m": null,
+        "note": "Qiam-class approximations"
+      },
+      "look": "Scud-like missile but without tail fins, with a separating pointed warhead; carried and raised on a trailer or truck erector.",
+      "game": {
+        "role": "standard ballistic strike missile",
+        "archetype": "ballistic-missile",
+        "counter": "Patriot-class interceptors; strike launchers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Burkan_2.svg",
+          "license": "CC BY-SA 4.0",
+          "what": "Line drawing of the earlier Burkan-2 (Scud-based)",
+          "author": "Kivaan",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Burkan_2.svg/960px-Burkan_2.svg.png",
+          "w": 640,
+          "h": 3638,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wilsoncenter.org/article/houthi-arsenal",
+          "title": "Houthi Arsenal (Wilson Center)",
+          "date": "2024-07-26"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/10/11/why-are-houthi-missiles-breaking-through-saudi-arabias-air-defences",
+          "title": "Why are Houthi missiles breaking through Saudi Arabia's air defences? (Al Jazeera)",
+          "date": "2026-10-11"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-toufan",
+      "name": "Toufan",
+      "also": [
+        "Tufan",
+        "Typhoon"
+      ],
+      "maker": "Houthi movement (Iranian Ghadr design)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-09-21",
+          "what": "Unveiled at a parade in Sanaa"
+        },
+        {
+          "date": "2023-10",
+          "what": "Long-range Houthi missiles fired toward Eilat began to be intercepted by Israel's Arrow system"
+        }
+      ],
+      "what": "Large liquid-fuel medium-range ballistic missile that analysts judge to be a rebranded Iranian Ghadr; estimated range 1,350-1,950 km, enough to reach Israel from Yemen.",
+      "size": {
+        "length_m": 16,
+        "width_or_span_m": 1.25,
+        "height_m": null,
+        "note": "Ghadr/Shahab-3-class approximations"
+      },
+      "look": "Big Shahab-3-style missile with a distinctive narrow-waisted 'baby bottle' warhead nose and small tail fins, on a long trailer erector.",
+      "game": {
+        "role": "long-range heavy ballistic missile",
+        "archetype": "ballistic-missile",
+        "counter": "upper-tier interceptors (Arrow, THAAD); strike the launcher"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_ceremony_of_Soumar_cruise_missile_and_other_missiles_(09).jpg",
+          "license": "CC BY 4.0",
+          "what": "Iranian Qadr (Ghadr) missiles, the type the Toufan is reportedly based on",
+          "author": "Mohammad Agah",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Unveiling_ceremony_of_Soumar_cruise_missile_and_other_missiles_%2809%29.jpg/960px-Unveiling_ceremony_of_Soumar_cruise_missile_and_other_missiles_%2809%29.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://breakingdefense.com/2023/12/analysis-houthi-targeting-of-israel-suggests-new-longer-range-missile-in-play/",
+          "title": "Analysis: Houthi targeting of Israel suggests new longer-range missile in play (Breaking Defense)",
+          "date": "2023-12"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/10/11/why-are-houthi-missiles-breaking-through-saudi-arabias-air-defences",
+          "title": "Why are Houthi missiles breaking through Saudi Arabia's air defences? (Al Jazeera)",
+          "date": "2026-10-11"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-palestine-2",
+      "name": "Palestine-2",
+      "also": [
+        "Falastin-2",
+        "Palestine (missile)"
+      ],
+      "maker": "Houthi movement (likely Iranian-supplied, per IISS)",
+      "class": "hypersonic",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-06-06",
+          "what": "Houthis unveiled the solid-fuel 'Palestine' missile, resembling Iran's Fattah"
+        },
+        {
+          "date": "2024-09-15",
+          "what": "First Houthi claim of a 'hypersonic' missile launch at Israel; it landed in an open area near Ben Gurion Airport. A later Houthi video named it Palestine-2"
+        },
+        {
+          "date": "2025-05",
+          "what": "A Houthi missile, claimed as a Palestine-2, struck near Terminal 3 of Ben Gurion Airport, injuring civilians"
+        },
+        {
+          "date": "2026-03-28",
+          "what": "Houthis fired ballistic missiles at Israel again during the 2026 Iran war; types not confirmed"
+        }
+      ],
+      "what": "Solid-fuel medium-range ballistic missile (claimed 1,500-2,000 km) that the Houthis call hypersonic and say carries manoeuvring or multiple warheads; analysts dispute the claims and think it is likely Iranian-supplied.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not disclosed"
+      },
+      "look": "Fattah-like: slim solid-fuel missile whose cone-shaped warhead stage carries its own small fins, on a truck erector.",
+      "game": {
+        "role": "hard-to-intercept long-range missile",
+        "archetype": "ballistic-missile",
+        "counter": "upper-tier interceptors; strike the launcher"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Unveiling_ceremony_of_Fattah_hypersonic_missile_(35).jpg",
+          "license": "CC BY 4.0",
+          "what": "Iranian Fattah, which the Palestine-2 is reported to resemble",
+          "author": "Hossein Zohrevand",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Unveiling_ceremony_of_Fattah_hypersonic_missile_%2835%29.jpg",
+          "w": 640,
+          "h": 426,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/houthis-unveil-solid-fuel-palestine-that-resembles-iranian-hypersonic-missile/",
+          "title": "Houthis unveil solid-fuel 'Palestine' that resembles Iranian hypersonic missile (Times of Israel)",
+          "date": "2024-06-06"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/08/12/how-houthis-gained-enough-firepower-to-be-major-military-player/",
+          "title": "How Houthis gained enough firepower to be a major military player (The National)",
+          "date": "2026-08-12"
+        },
+        {
+          "url": "https://www.atlanticcouncil.org/blogs/menasource/yemen-iran-houthis-hypersonic-missile-israel/",
+          "title": "Do the Houthis really have a hypersonic missile? (Atlantic Council)",
+          "date": "2024-09-24"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "yemen-quds-4",
+      "name": "Quds-4",
+      "also": [
+        "Quds series",
+        "Quds-1/-2/-3"
+      ],
+      "maker": "Houthi movement (Iranian Project 351 / Paveh design)",
+      "class": "cruise-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2019",
+          "what": "Quds-series land-attack cruise missiles introduced; used against Saudi oil and economic sites"
+        },
+        {
+          "date": "2023-10-19",
+          "what": "USS Carney shot down Houthi cruise missiles and drones flying north over the Red Sea"
+        },
+        {
+          "date": "2026-09",
+          "what": "Houthis said they used cruise missiles with ballistic missiles and drones against Riyadh and Yanbu"
+        }
+      ],
+      "what": "Low-flying land-attack cruise missile with a claimed range up to about 2,000 km, launched from ground rails with a booster; the Houthis' main tool for precise strikes on oil and economic facilities.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "no reliable public figures"
+      },
+      "look": "Slim cylinder with straight wings mid-body, small tail fins and a small jet engine slung under the rear; fired at an angle from a ground rail with a rocket booster.",
+      "game": {
+        "role": "low-flying long-range land-attack missile",
+        "archetype": "cruise-missile",
+        "counter": "fighters, short- and medium-range air defence"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:USS_Carney_engages_Houthi_missiles.jpg",
+          "license": "Public domain",
+          "what": "USS Carney engaging Houthi missiles and drones, Red Sea, 19 October 2023",
+          "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class Aaron Lau",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/USS_Carney_engages_Houthi_missiles.jpg/960px-USS_Carney_engages_Houthi_missiles.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wilsoncenter.org/article/houthi-arsenal",
+          "title": "Houthi Arsenal (Wilson Center)",
+          "date": "2024-07-26"
+        },
+        {
+          "url": "https://www.aljazeera.com/features/2026/9/29/are-houthis-using-new-modified-cruise-missiles-in-yemens-war",
+          "title": "Are Houthis using new modified cruise missiles in Yemen's war? (Al Jazeera)",
+          "date": "2026-09-29"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-asif",
+      "name": "Asif",
+      "also": [
+        "Asef",
+        "Houthi anti-ship ballistic missile",
+        "Mohit",
+        "Tankil"
+      ],
+      "maker": "Houthi movement (Iranian Khalij Fars design)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2022",
+          "what": "Shown by the Houthis"
+        },
+        {
+          "date": "2023-11",
+          "what": "Houthis began firing anti-ship ballistic missiles at ships and warships, the first combat use of such weapons by any force"
+        },
+        {
+          "date": "2024-03-06",
+          "what": "A Houthi missile hit the bulk carrier True Confidence in the Gulf of Aden, killing three crew"
+        }
+      ],
+      "what": "Anti-ship ballistic missile based on Iran's Khalij Fars (itself from the Fateh-110), up to about 400 km, that dives on ships from above; the Houthis also field smaller Mohit and Tankil anti-ship variants.",
+      "size": {
+        "length_m": 8.9,
+        "width_or_span_m": 0.6,
+        "height_m": null,
+        "note": "Khalij Fars / Fateh-110-class approximations"
+      },
+      "look": "Slim single-stage missile with small canard fins near the nose and tail fins, on a truck launcher.",
+      "game": {
+        "role": "coastal anti-ship ballistic missile",
+        "archetype": "ballistic-missile",
+        "counter": "ship-based interceptors; strike the launcher"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Khalij_Fars_(%E2%80%9CPersian_Gulf%E2%80%9D)_ballistic_missile.jpg",
+          "license": "CC BY 4.0",
+          "what": "Iranian Khalij Fars, the design Asif is based on",
+          "author": "Mohammad Hossein Velayati",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Khalij_Fars_%28%E2%80%9CPersian_Gulf%E2%80%9D%29_ballistic_missile.jpg",
+          "w": 640,
+          "h": 420,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Houthi_attack_on_MV_True_Confidence.webp",
+          "license": "Public domain",
+          "what": "Houthi ballistic missile striking MV True Confidence",
+          "author": "Unknown authorUnknown author",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/71/Houthi_attack_on_MV_True_Confidence.webp",
+          "w": 640,
+          "h": 378,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wilsoncenter.org/article/houthi-arsenal",
+          "title": "Houthi Arsenal (Wilson Center)",
+          "date": "2024-07-26"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis",
+          "title": "Red Sea crisis (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-358",
+      "name": "358 loitering SAM",
+      "also": [
+        "Saqr",
+        "Missile 358",
+        "SA-67"
+      ],
+      "maker": "Iranian design, supplied to the Houthis",
+      "class": "sam",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2020-02-09",
+          "what": "USS Normandy seized a Houthi-bound shipment including 358 missile components"
+        },
+        {
+          "date": "2025",
+          "what": "Over the 2023-2025 Red Sea campaign the Houthis downed at least 17 US MQ-9 Reapers (they claim 25); some losses attributed to 358 missiles"
+        },
+        {
+          "date": "2026-09",
+          "what": "Yemen's government alleged the Houthis converted Iranian air-defence missiles into heat-seeking loitering weapons (unverified)"
+        }
+      ],
+      "what": "Small jet-powered surface-to-air missile that loiters in an area and dives at drones or helicopters it detects; weak against fast, high jets but effective against slow drones.",
+      "size": {
+        "length_m": 2.7,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "Iranian state media figure (about 9 ft); about 10 kg warhead"
+      },
+      "look": "Slender cylinder with cross-shaped wings and tail fins and a small jet engine at the rear; fired from a ramp or truck rail.",
+      "game": {
+        "role": "loitering anti-drone and anti-helicopter missile",
+        "archetype": "short-range-ad",
+        "counter": "fast jets, artillery on the launch site"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Normandy_intercepts_an_illicit_shipment_of_advanced_weapons_(04).jpg",
+          "license": "Public domain",
+          "what": "Seized shipment bound for the Houthis that included 358 missile components, February 2020",
+          "author": "Michael H. Lehman",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Normandy_intercepts_an_illicit_shipment_of_advanced_weapons_%2804%29.jpg/960px-Normandy_intercepts_an_illicit_shipment_of_advanced_weapons_%2804%29.jpg",
+          "w": 640,
+          "h": 479,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/358_missile",
+          "title": "358 missile (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Red_Sea_crisis",
+          "title": "Red Sea crisis (Wikipedia)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.aljazeera.com/features/2026/9/29/are-houthis-using-new-modified-cruise-missiles-in-yemens-war",
+          "title": "Are Houthis using new modified cruise missiles in Yemen's war? (Al Jazeera)",
+          "date": "2026-09-29"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-drone-boat",
+      "name": "Houthi explosive drone boat",
+      "also": [
+        "USV",
+        "bomb boat",
+        "Toufan/Tufan drone boat (name reported, unverified)"
+      ],
+      "maker": "Houthi movement (Iranian-supplied guidance parts)",
+      "class": "usv",
+      "domain": "sea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-02-17",
+          "what": "CENTCOM struck a Houthi drone boat along with the first observed Houthi underwater drone"
+        },
+        {
+          "date": "2024-06-12",
+          "what": "Two drone boats and missiles hit the bulk carrier Tutor off Hodeidah; it sank about a week later and one crew member was killed"
+        },
+        {
+          "date": "2025-07-06",
+          "what": "Bomb boats among the weapons that hit Magic Seas, which sank; Eternity C was sunk days later"
+        }
+      ],
+      "what": "Remote-controlled explosive boats, often disguised as fishing skiffs, that ram ships; used since 2017 and decisive in sinking merchant ships in 2024-2025.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "small fibreglass or wooden boats; no reliable figures"
+      },
+      "look": "Small open skiff like a local fishing boat, low in the water, explosive charge in the bow, outboard motor(s), sometimes dummy figures on board; white or blue fibreglass.",
+      "game": {
+        "role": "one-way explosive boat against ships",
+        "archetype": "usv-kamikaze",
+        "counter": "ship guns, helicopters, armed drones"
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2024/6/19/greek-owned-tutor-believed-to-have-sunk-a-week-after-houthi-missile-attack",
+          "title": "Greek-owned Tutor believed to have sunk a week after Houthi missile attack (Al Jazeera)",
+          "date": "2024-06-19"
+        },
+        {
+          "url": "https://fortune.com/2025/07/10/second-cargo-ship-sinks-red-sea-houthi-rebel-attack-bomb-drone-boats/",
+          "title": "Second cargo ship sinks in Red Sea after Houthi attack with bomb drone boats (Fortune)",
+          "date": "2025-07-10"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "yemen-uuv",
+      "name": "Houthi underwater drone",
+      "also": [
+        "UUV",
+        "unmanned underwater vessel"
+      ],
+      "maker": "Houthi movement (Iranian-supplied components reported)",
+      "class": "uuv",
+      "domain": "undersea",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2024-02-17",
+          "what": "First observed Houthi use of an underwater drone; destroyed by a US strike"
+        }
+      ],
+      "what": "Explosive underwater drone meant to approach ships below the surface; details unpublished, and analysts still list it as an emerging capability in 2026.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not disclosed"
+      },
+      "look": "Torpedo-like body running just under the surface with a rear propeller; design details not public.",
+      "game": {
+        "role": "hidden explosive underwater drone against ships",
+        "archetype": "uuv",
+        "counter": "sonar-equipped ships and helicopters"
+      },
+      "images": [],
+      "sources": [
+        {
+          "url": "https://www.axios.com/2024/02/19/us-houthi-strike-underwater-drone-red-sea",
+          "title": "US military says it struck a Houthi underwater drone for first time (Axios)",
+          "date": "2024-02-19"
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/08/12/how-houthis-gained-enough-firepower-to-be-major-military-player/",
+          "title": "How Houthis gained enough firepower to be a major military player (The National)",
+          "date": "2026-08-12"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "yemen-mi-171sh",
+      "name": "Mi-171Sh (Galaxy Leader raid helicopter)",
+      "also": [
+        "Mi-17",
+        "Mi-8/17 Hip"
+      ],
+      "maker": "Mil / Russian Helicopters (likely a former Yemeni air force aircraft)",
+      "class": "transport",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2023-11-19",
+          "what": "A Houthi Mi-171Sh landed at least ten fighters on the car carrier Galaxy Leader in the Red Sea and seized it"
+        },
+        {
+          "date": "2025-01-22",
+          "what": "The 25 crew, held for 430 days, released via Oman"
+        },
+        {
+          "date": "2026-04-30",
+          "what": "Photos showed the seized ship partly sunk near the coast after US and Israeli strikes in 2025"
+        }
+      ],
+      "what": "Medium transport helicopter of the former Yemeni air force used by the Houthis for the heliborne seizure of a merchant ship; the Houthis have no real air force, so this is a rare, high-value asset.",
+      "size": {
+        "length_m": 18.4,
+        "width_or_span_m": 21.3,
+        "height_m": 4.8,
+        "note": "Mi-17 type; width is main-rotor diameter"
+      },
+      "look": "Big transport helicopter with a rounded glazed nose, two engines on top of the cabin, five-blade rotor, side door and outrigger pylons with rocket pods; camouflage paint.",
+      "game": {
+        "role": "transport helicopter for boarding raids",
+        "archetype": "transport-air",
+        "counter": "ship guns, short-range air defence, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:7682_Bangladesh_Air_Force_Mil_Mi-171sh_171S00170507682U_VGTJ.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Mi-171Sh (type reference, not the Houthi aircraft)",
+          "author": "Md Shaifuzzaman Ayon",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/7682_Bangladesh_Air_Force_Mil_Mi-171sh_171S00170507682U_VGTJ.jpg/960px-7682_Bangladesh_Air_Force_Mil_Mi-171sh_171S00170507682U_VGTJ.jpg",
+          "w": 640,
+          "h": 361,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Car_carrier_Galaxy_Leader.jpg",
+          "license": "Public domain",
+          "what": "The car carrier Galaxy Leader before its seizure",
+          "author": "Garitzko",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Car_carrier_Galaxy_Leader.jpg/960px-Car_carrier_Galaxy_Leader.jpg",
+          "w": 640,
+          "h": 470,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.twz.com/houthi-helicopter-raid-on-ship-in-red-sea-seen-in-new-video",
+          "title": "Houthi helicopter raid on ship in Red Sea seen in new video (TWZ)",
+          "date": "2023-11-20"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Galaxy_Leader_hijacking",
+          "title": "Galaxy Leader hijacking (Wikipedia)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    }
+  ]
+}

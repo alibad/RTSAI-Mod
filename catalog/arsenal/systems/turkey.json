@@ -1,0 +1,1708 @@
+{
+  "country": "Türkiye",
+  "countryId": "turkey",
+  "factions": [
+    "turkey"
+  ],
+  "checked": "2026-12-03",
+  "trends": [
+    "Drones lead the force: from TB2 to the heavy Akinci, the ship-based TB3 on TCG Anadolu, the stealth Anka-3, and the Kızılelma jet drone, which entered service on 19 Nov 2026 as the first unmanned fighter in a military inventory.",
+    "Steel Dome (Çelik Kubbe) layered air defence: first deliveries Aug 2025 (Siper, Hisar, Korkut, radars, EW), Siper Block 1 in the network from Jan 2026, lasers like Gökberk in testing.",
+    "Home-built heavy platforms arrive: Altay series deliveries from Oct 2025, KAAN flying since Feb 2024, İstif frigates, and a MUGEM aircraft carrier under construction for about 2032.",
+    "Longer-range strike: Tayfun Block 4 (2025), Kara Atmaca land-attack cruise missiles, and the Yıldırımhan long-range missile mock-up (May 2026).",
+    "Exports boom (KAAN and Kızılelma to Indonesia, Hürjet to Spain, Kargu to a NATO country) while Türkiye also buys 20 new Eurofighter Typhoons (Oct 2025 deal) plus used ones from Qatar and Oman.",
+    "Combat use continues in Iraq and Syria against PKK-linked groups, mostly by armed drones."
+  ],
+  "systems": [
+    {
+      "id": "turkey-infantry",
+      "name": "Turkish Land Forces infantryman (Mehmetçik)",
+      "also": [
+        "Mehmetçik",
+        "Turkish soldier"
+      ],
+      "maker": "state (MKE rifles)",
+      "class": "soldier",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2016-08",
+          "what": "Cross-border operations in Syria begin (Euphrates Shield), followed by Olive Branch, Peace Spring and Spring Shield"
+        },
+        {
+          "date": "2022-04",
+          "what": "Operation Claw-Lock begins in northern Iraq"
+        }
+      ],
+      "what": "Turkish infantry armed with the domestic MKE MPT-76 rifle, with long experience of cross-border operations in Syria and Iraq, usually backed by drones, MRAPs and artillery.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "person"
+      },
+      "look": "Turkish green-brown pixel camouflage, helmet and plate carrier, MPT-76 rifle; often shown with Kirpi MRAPs.",
+      "game": {
+        "role": "basic rifle infantry",
+        "archetype": "line-infantry",
+        "counter": "armoured vehicles, artillery, FPV drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:230816-Z-LS332-1018.jpg",
+          "license": "Public domain",
+          "what": "Turkish KFOR soldiers on patrol, Aug 2023",
+          "author": "Sgt. Noah Moroski",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/230816-Z-LS332-1018.jpg/960px-230816-Z-LS332-1018.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:A_group_of_Turkish_Army_soldiers_stand_in_formation_in_Erzurum_2017-684.jpg",
+          "license": "Public domain",
+          "what": "Turkish Army soldiers in formation, 2017",
+          "author": "Frank N. Roberts Papers",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/A_group_of_Turkish_Army_soldiers_stand_in_formation_in_Erzurum_2017-684.jpg",
+          "w": 640,
+          "h": 418,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Turkish_Land_Forces",
+          "title": "Wikipedia: Turkish Land Forces (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-altay",
+      "name": "Altay",
+      "also": [
+        "Altay T1",
+        "Altay T2"
+      ],
+      "maker": "BMC",
+      "class": "mbt",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2023-04",
+          "what": "Two pre-series Altays handed over for trials"
+        },
+        {
+          "date": "2025-09-05",
+          "what": "Official start of mass production (reported)"
+        },
+        {
+          "date": "2025-10-28",
+          "what": "First serial-production Altay T1 tanks delivered at BMC's new Ankara plant"
+        }
+      ],
+      "what": "Turkey's own main battle tank with a 120 mm L55 gun, developed with Korean K2 technology; T1 uses a South Korean engine and transmission. Contract for 250 (85 T1, 165 T2) with an option to 1,000; plant built for about 8 tanks a month.",
+      "size": {
+        "length_m": 10.3,
+        "width_or_span_m": 3.9,
+        "height_m": 2.6,
+        "note": "with gun forward; hull about 7.3 m"
+      },
+      "look": "Angular modular-armour turret similar to the Korean K2, long 120 mm gun, flat hull with side skirts; olive green.",
+      "game": {
+        "role": "main battle tank",
+        "archetype": "mbt",
+        "counter": "ATGM infantry, attack helicopters, top-attack drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Altay_Tank.jpg",
+          "license": "CC0",
+          "what": "front-left view",
+          "author": "Emir GEÇİR",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Altay_Tank.jpg/960px-Altay_Tank.jpg",
+          "w": 640,
+          "h": 800,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TankAltayT1_(1).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Altay at IDEF 2019",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/TankAltayT1_%281%29.jpg/960px-TankAltayT1_%281%29.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensenews.com/global/europe/2025/10/31/turkey-wants-eight-altay-battle-tanks-yearly-from-new-bmc-factory/",
+          "title": "Defense News: Turkey wants Altay tanks from new BMC factory",
+          "date": "2025-10-31"
+        },
+        {
+          "url": "https://thedefensepost.com/2025/10/29/turkey-altay-tanks/",
+          "title": "The Defense Post: Turkey Altay tanks",
+          "date": "2025-10-29"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Altay_(tank)",
+          "title": "Wikipedia: Altay (tank) (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-kirpi",
+      "name": "BMC Kirpi / Kirpi II",
+      "also": [
+        "Kirpi MRAP"
+      ],
+      "maker": "BMC",
+      "class": "mrap",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2010",
+          "what": "Enters Turkish service; widely used in internal security and cross-border operations"
+        },
+        {
+          "date": "2022",
+          "what": "Used by Ukrainian forces after the Russian invasion"
+        }
+      ],
+      "what": "4x4 mine-resistant troop carrier, Turkey's most common protected vehicle; the Kirpi II is the improved version.",
+      "size": {
+        "length_m": 7.0,
+        "width_or_span_m": 2.5,
+        "height_m": null,
+        "note": "approx"
+      },
+      "look": "Tall boxy 4x4 with V-shaped underbody, large armoured windows, roof gunner station or remote weapon station; olive green.",
+      "game": {
+        "role": "mine-protected troop carrier",
+        "archetype": "apc",
+        "counter": "ATGMs, tanks, armed drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:BMC_Kirpi_II,_Vatan_Caddesi_100._Yıl_Kutlamaları.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Kirpi II in a parade",
+          "author": "Bjelica",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/BMC_Kirpi_II%2C_Vatan_Caddesi_100._Y%C4%B1l_Kutlamalar%C4%B1.jpg/960px-BMC_Kirpi_II%2C_Vatan_Caddesi_100._Y%C4%B1l_Kutlamalar%C4%B1.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:UA_Marines_BMC_Kirpi_04.jpg",
+          "license": "CC BY 4.0",
+          "what": "Kirpi in Ukrainian service",
+          "author": "АрміяInform",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/UA_Marines_BMC_Kirpi_04.jpg/960px-UA_Marines_BMC_Kirpi_04.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/BMC_Kirpi",
+          "title": "Wikipedia: BMC Kirpi (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-pars",
+      "name": "FNSS Pars",
+      "also": [
+        "Pars 6x6",
+        "Pars 8x8",
+        "Pars Alpha",
+        "AV-8 Gempita (Malaysia)"
+      ],
+      "maker": "FNSS",
+      "class": "ifv",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2023-07",
+          "what": "Pars Alpha 8x8 shown as the newest family member"
+        },
+        {
+          "date": "2024",
+          "what": "Family in Turkish service and exported (Malaysia, Oman)"
+        }
+      ],
+      "what": "Family of 6x6 and 8x8 wheeled armoured vehicles used as troop carriers, cannon vehicles and anti-tank missile carriers.",
+      "size": {
+        "length_m": 8.0,
+        "width_or_span_m": 2.7,
+        "height_m": 2.2,
+        "note": "approx, 8x8 hull"
+      },
+      "look": "Eight-wheeled low angular hull with a turret carrying a 25/30 mm cannon or an anti-tank missile launcher; olive green.",
+      "game": {
+        "role": "wheeled infantry fighting vehicle",
+        "archetype": "ifv",
+        "counter": "tanks, ATGMs, artillery"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:FNSS_-_PARS_ALPHA_8x8.jpg",
+          "license": "CC0",
+          "what": "Pars Alpha 8x8",
+          "author": "Ciko1213",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/FNSS_-_PARS_ALPHA_8x8.jpg/960px-FNSS_-_PARS_ALPHA_8x8.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:ParsScout6x6_(1).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Pars Scout 6x6, IDEF 2019",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/ParsScout6x6_%281%29.jpg/960px-ParsScout6x6_%281%29.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/FNSS_Pars",
+          "title": "Wikipedia: FNSS Pars (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-t155-firtina",
+      "name": "T-155 Fırtına",
+      "also": [
+        "Firtina",
+        "Fırtına II"
+      ],
+      "maker": "Turkish Land Forces / MKE, based on the Korean K9",
+      "class": "spg",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2016-08",
+          "what": "Used in Operation Euphrates Shield in Syria"
+        },
+        {
+          "date": "2018-01",
+          "what": "Used in Operation Olive Branch (Afrin)"
+        }
+      ],
+      "what": "Tracked 155 mm self-propelled howitzer, Turkey's standard heavy artillery; an upgraded Fırtına II version followed.",
+      "size": {
+        "length_m": 12.0,
+        "width_or_span_m": 3.4,
+        "height_m": 2.7,
+        "note": "with gun forward"
+      },
+      "look": "K9-type tracked howitzer: long 155 mm gun on a large boxy rear turret, flat hull, six road wheels; olive green.",
+      "game": {
+        "role": "long-range tracked artillery",
+        "archetype": "tube-artillery",
+        "counter": "counter-battery fire, drones, air strikes"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:T-155Fırtına_(1).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "T-155 at IDEF 2019",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/T-155F%C4%B1rt%C4%B1na_%281%29.jpg/960px-T-155F%C4%B1rt%C4%B1na_%281%29.jpg",
+          "w": 640,
+          "h": 383,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/T-155_Firtina",
+          "title": "Wikipedia: T-155 Fırtına (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-tayfun",
+      "name": "Tayfun",
+      "also": [
+        "Tayfun Block 1",
+        "Tayfun Block 4"
+      ],
+      "maker": "Roketsan",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-10-20",
+          "what": "First test launch"
+        },
+        {
+          "date": "2023-05-29",
+          "what": "Mass production begins"
+        },
+        {
+          "date": "2025-07-23",
+          "what": "Much larger Tayfun Block 4 unveiled at IDEF 2025"
+        },
+        {
+          "date": "2025-10",
+          "what": "Block 4 test reported successful"
+        },
+        {
+          "date": "2026-05",
+          "what": "Block 4 shown on an 8x8 launcher at SAHA 2026; Block 2 enters inventory"
+        },
+        {
+          "date": "2026-07-04",
+          "what": "Block 3 test strikes an unmanned boat, first use against a naval target"
+        }
+      ],
+      "what": "Turkey's road-mobile short-range ballistic missile (Block 1 about 800 km by Wikipedia's figure); the Block 4 is a much larger, faster version with disputed range estimates of 1,000 km or more.",
+      "size": {
+        "length_m": 6.5,
+        "width_or_span_m": 0.61,
+        "height_m": null,
+        "note": "Block 1 missile; Block 4 about 10 m long, 0.94 m diameter"
+      },
+      "look": "Large 8x8 truck carrying box canisters that are raised to near-vertical for launch; Block 4 is a very long single missile on an 8x8.",
+      "game": {
+        "role": "long-range ballistic strike",
+        "archetype": "ballistic-missile",
+        "counter": "ballistic missile defence, strikes on launchers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Tayfun+Roketsan+ballistic+missile&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Tayfun_(missile)",
+          "title": "Wikipedia: Tayfun (missile) (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-yildirimhan",
+      "name": "Yıldırımhan",
+      "also": [
+        "Yildirimhan"
+      ],
+      "maker": "MSB ARGE (Ministry of National Defence R&D)",
+      "class": "ballistic-missile",
+      "domain": "land",
+      "status": "unveiled",
+      "milestones": [
+        {
+          "date": "2026-05-05",
+          "what": "Mock-up shown at SAHA 2026 in Istanbul; claimed 6,000 km range, 3,000 kg payload, liquid fuel"
+        }
+      ],
+      "what": "Long-range ballistic missile project presented as Turkey's first ICBM; analysts call the 6,000 km claim closer to an intermediate-range missile. Only a mock-up has been shown; no flight test confirmed as of Dec 2026.",
+      "size": {
+        "length_m": 17.5,
+        "width_or_span_m": 1.2,
+        "height_m": null,
+        "note": "Wikipedia figures; diameter estimated"
+      },
+      "look": "Very long multi-stage missile (about 17.5 m); shown only as a mock-up; would need a large multi-axle launcher or silo.",
+      "game": {
+        "role": "strategic long-range missile (future)",
+        "archetype": "ballistic-missile",
+        "counter": "ballistic missile defence, strikes on the launch site"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Yildirimhan+missile+SAHA+2026&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/5/7/turkiye-unveils-its-first-intercontinental-ballistic-missile-what-we-know",
+          "title": "Al Jazeera: Turkiye unveils its first intercontinental ballistic missile: What we know",
+          "date": "2026-05-07"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Yıldırımhan",
+          "title": "Wikipedia: Yıldırımhan (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "low",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-atmaca",
+      "name": "Atmaca / Kara Atmaca",
+      "also": [
+        "ATMACA",
+        "Kara Atmaca"
+      ],
+      "maker": "Roketsan",
+      "class": "cruise-missile",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021",
+          "what": "Anti-ship Atmaca enters serial production for the Turkish Navy"
+        },
+        {
+          "date": "2025-07",
+          "what": "Kara Atmaca land-attack container launcher shown at IDEF 2025"
+        },
+        {
+          "date": "2026-04-22",
+          "what": "Malaysia signs for anti-ship Atmaca"
+        },
+        {
+          "date": "2026-07",
+          "what": "Türkiye commits to buying a significant number of land-based Atmaca cruise missiles (NATO summit)"
+        }
+      ],
+      "what": "Turbojet cruise missile: the naval version attacks ships (about 250 km) and the land version Kara Atmaca hits land targets (about 280 km) from truck launchers.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "range about 250-280 km, warhead about 220-250 kg (Janes)"
+      },
+      "look": "Ship version fires from angled box launchers on deck; land version from box containers on an 8x8 truck; slim missile with small wings and a belly air intake.",
+      "game": {
+        "role": "low-flying land-attack and anti-ship cruise missile",
+        "archetype": "cruise-missile",
+        "counter": "short-range air defence, fighters, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Missile_Rocketsan_Teknofest2023_(1).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Roketsan missile at Teknofest 2023 (lead image of the Wikipedia Atmaca article)",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Missile_Rocketsan_Teknofest2023_%281%29.jpg/960px-Missile_Rocketsan_Teknofest2023_%281%29.jpg",
+          "w": 640,
+          "h": 424,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Atmaca",
+          "title": "Wikipedia: Atmaca (accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/nato-summit-2026-turkiye-furthers-atmaca-procurement-munitions-provision",
+          "title": "Janes: NATO Summit 2026: Turkiye furthers Atmaca procurement",
+          "date": "2026-07"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-siper",
+      "name": "SİPER",
+      "also": [
+        "Siper Block 1",
+        "Siper Block 2",
+        "Siper-1D (naval)"
+      ],
+      "maker": "Roketsan, Aselsan, TÜBİTAK SAGE",
+      "class": "sam",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-10",
+          "what": "Block 1 (over 100 km) enters inventory"
+        },
+        {
+          "date": "2025-08-27",
+          "what": "Delivered in the first Steel Dome batch"
+        },
+        {
+          "date": "2025-10",
+          "what": "Naval Siper-1D test-fired from a Turkish vertical launcher"
+        },
+        {
+          "date": "2026-01",
+          "what": "First battery passes acceptance and joins the Steel Dome network"
+        },
+        {
+          "date": "2026-06",
+          "what": "Block 2 (over 150 km) hits a manoeuvring target in a live test"
+        },
+        {
+          "date": "2026-10",
+          "what": "Block 2 switches targets in mid-flight in a test"
+        }
+      ],
+      "what": "Turkey's long-range air and missile defence system, the top layer of the Steel Dome network; Block 3 and an anti-ballistic Block 4 were announced in 2026.",
+      "size": {
+        "length_m": 5.4,
+        "width_or_span_m": 0.37,
+        "height_m": null,
+        "note": "Block 1 missile; Block 2 6.3 m"
+      },
+      "look": "8x8 truck with a 6-round box launcher raised vertically; separate radar and command trucks; olive green.",
+      "game": {
+        "role": "long-range air and missile defence",
+        "archetype": "area-sam",
+        "counter": "drone saturation, anti-radiation strikes, low-flying cruise missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=SIPER+air+defence+Roketsan&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/SİPER",
+          "title": "Wikipedia: SİPER (accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://overtdefense.com/2024/11/05/turkeys-long-range-siper-block-1-air-defense-system-with-a-range-of-over-100km-has-entered-service",
+          "title": "Overt Defense: Siper Block-1 has entered service",
+          "date": "2024-11-05"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-korkut",
+      "name": "Korkut",
+      "also": [
+        "Korkut 35 mm SPAAG",
+        "Korkut 100/25"
+      ],
+      "maker": "Aselsan",
+      "class": "c-ram",
+      "domain": "land",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2019",
+          "what": "Enters service as a tracked 35 mm air defence gun system"
+        },
+        {
+          "date": "2025-08-27",
+          "what": "Delivered in the first Steel Dome batch"
+        },
+        {
+          "date": "2025-09",
+          "what": "Lighter Korkut 100/25 counter-drone version shown at DSEI 2025"
+        }
+      ],
+      "what": "Tracked self-propelled twin 35 mm anti-aircraft gun firing programmable airburst rounds against drones, helicopters and cruise missiles; the close-in gun layer of Steel Dome.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "ACV-30 tracked chassis, about 25 t"
+      },
+      "look": "Tracked armoured hull with a boxy turret carrying twin 35 mm cannons on its sides; command vehicle has a tall radar mast; olive green.",
+      "game": {
+        "role": "anti-drone air defence gun",
+        "archetype": "short-range-ad",
+        "counter": "artillery, ATGMs, long-range strikes"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Korkut+Aselsan+air+defence&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dailysabah.com/business/defense/big-day-as-turkiye-sees-new-steel-dome-air-defense-deliveries",
+          "title": "Daily Sabah: Big day as Turkiye sees new Steel Dome air defense deliveries",
+          "date": "2025-08-27"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-gokberk",
+      "name": "Gökberk",
+      "also": [
+        "Gokberk mobile laser weapon"
+      ],
+      "maker": "Aselsan",
+      "class": "laser",
+      "domain": "land",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2025-03-10",
+          "what": "Aselsan says Gökberk destroyed FPV drones in tests"
+        }
+      ],
+      "what": "Truck-mounted counter-drone system combining a laser, the Kangal jammer and the İHTAR sensors on one 6x6 vehicle; planned for bases, airports and refineries as part of Steel Dome.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "6x6 truck; not published"
+      },
+      "look": "6x6 armoured truck with a sensor mast and a turret-like laser beam director on the rear bed.",
+      "game": {
+        "role": "cheap-shot drone-killing laser",
+        "archetype": "laser-defense",
+        "counter": "artillery and missiles (drones only), bad weather"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Gokberk+Aselsan+laser&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://m.washingtontimes.com/news/2025/mar/12/aselsan-turkish-defense-firm-successfully-tests-anti-drone-laser/",
+          "title": "Washington Times: Aselsan successfully tests anti-drone laser",
+          "date": "2025-03-12"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-koral",
+      "name": "KORAL",
+      "also": [
+        "KORAL radar electronic warfare system"
+      ],
+      "maker": "Aselsan",
+      "class": "ew",
+      "domain": "land",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2016-02",
+          "what": "Delivered to the Turkish Air Force"
+        },
+        {
+          "date": "2020-03",
+          "what": "Credited with a key role in Operation Spring Shield in Idlib"
+        },
+        {
+          "date": "2020-11",
+          "what": "New-generation KORAL unveiled"
+        }
+      ],
+      "what": "Land-based radar jammer and detector that blinds enemy air defence radars at long range (about 150-200 km) so drones and jets can operate.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "two 8x8 trucks"
+      },
+      "look": "Two 8x8 trucks with box shelters and folding antenna masts.",
+      "game": {
+        "role": "radar jammer that blinds enemy SAMs",
+        "archetype": "ew-jammer",
+        "counter": "anti-radiation missiles, long-range artillery and missiles"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=KORAL+Aselsan+electronic+warfare&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensenews.com/air/2016/02/23/aselsan-delivers-radar-electronic-attack-system-to-turk-air-force/",
+          "title": "Defense News: Aselsan delivers radar electronic attack system to Turk air force",
+          "date": "2016-02-23"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/KORAL_electronic_warfare_system",
+          "title": "Wikipedia: KORAL electronic warfare system (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-kaan",
+      "name": "KAAN",
+      "also": [
+        "TF Kaan",
+        "TF-X",
+        "MMU"
+      ],
+      "maker": "TUSAŞ (Turkish Aerospace)",
+      "class": "fighter",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2024-02-21",
+          "what": "First flight of the P0 prototype"
+        },
+        {
+          "date": "2025-07",
+          "what": "Indonesia signs for 48 KAAN at IDEF 2025"
+        },
+        {
+          "date": "2026",
+          "what": "Second prototype in system integration; further prototypes with internal weapons bay and air refuelling due to fly"
+        },
+        {
+          "date": "2028",
+          "what": "Planned start of serial production; first Turkish deliveries planned 2029"
+        }
+      ],
+      "what": "Turkey's twin-engine fifth-generation stealth fighter, in flight testing; first export order from Indonesia.",
+      "size": {
+        "length_m": 21.0,
+        "width_or_span_m": 14.0,
+        "height_m": 6.0,
+        "note": "approx"
+      },
+      "look": "Large twin-engine stealth fighter with twin canted tails, broad diamond-like wings and side intakes; grey.",
+      "game": {
+        "role": "stealth air-superiority fighter",
+        "archetype": "fighter",
+        "counter": "advanced radars, long-range SAMs"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:IMG-TAI-TFX.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "KAAN taxi trials, March 2023",
+          "author": "Dimir",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/IMG-TAI-TFX.jpg/960px-IMG-TAI-TFX.jpg",
+          "w": 640,
+          "h": 427,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Scale_model_of_TAI_Kaan.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "scale model",
+          "author": "BSRF",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Scale_model_of_TAI_Kaan.jpg/960px-Scale_model_of_TAI_Kaan.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.defensenews.com/global/mideast-africa/2025/07/28/turkey-indonesia-sign-multibillion-dollar-warplane-frigate-deals/",
+          "title": "Defense News: Turkey, Indonesia sign multibillion-dollar warplane, frigate deals",
+          "date": "2025-07-28"
+        },
+        {
+          "url": "https://thedefensepost.com/2026/05/12/turkey-kaan-stealth-fighter-2/",
+          "title": "The Defense Post: KAAN stealth fighter second prototype",
+          "date": "2026-05-12"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/TAI_TF_Kaan",
+          "title": "Wikipedia: TAI TF Kaan (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-t129",
+      "name": "T129 ATAK",
+      "also": [
+        "TAI/AgustaWestland T129"
+      ],
+      "maker": "TUSAŞ (with Leonardo)",
+      "class": "attack-helicopter",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2014",
+          "what": "Enters Turkish Land Forces service"
+        },
+        {
+          "date": "2018-01",
+          "what": "Used in Operation Olive Branch (Afrin)"
+        }
+      ],
+      "what": "Light two-seat attack helicopter based on the A129 Mangusta, used against PKK targets and in Syria; exported to the Philippines and Nigeria.",
+      "size": {
+        "length_m": 14.5,
+        "width_or_span_m": 11.9,
+        "height_m": 3.4,
+        "note": "length with rotors; rotor diameter as span"
+      },
+      "look": "Slim tandem-seat gunship, stub wings with missile and rocket pods, nose sensor turret, 20 mm chin gun, four-blade rotor; olive or grey.",
+      "game": {
+        "role": "light anti-armour attack helicopter",
+        "archetype": "attack-helicopter",
+        "counter": "short-range air defence, MANPADS"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:T129_Atak_at_IDEX2023.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "T129 at IDEX 2023",
+          "author": "Mztourist",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/T129_Atak_at_IDEX2023.jpg/960px-T129_Atak_at_IDEX2023.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:BG12-1001_(14662033896).jpg",
+          "license": "CC BY-SA 2.0",
+          "what": "T129 in flight",
+          "author": "wiltshirespotter",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/BG12-1001_%2814662033896%29.jpg/960px-BG12-1001_%2814662033896%29.jpg",
+          "w": 640,
+          "h": 398,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TAI/AgustaWestland_T129_ATAK",
+          "title": "Wikipedia: TAI/AgustaWestland T129 ATAK (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-t929",
+      "name": "T929 ATAK-II",
+      "also": [
+        "ATAK 2",
+        "heavy attack helicopter"
+      ],
+      "maker": "TUSAŞ",
+      "class": "attack-helicopter",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-04-28",
+          "what": "Prototype first flight"
+        },
+        {
+          "date": "2026",
+          "what": "Planned service entry; delivery not confirmed as of Dec 2026"
+        }
+      ],
+      "what": "Heavy twin-engine attack helicopter (about 11 t class, two 2,500 hp engines), much larger than the T129; in testing.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published"
+      },
+      "look": "Bigger, wider gunship than T129: tandem cockpit, large stub wings with many pylons, nose sensor turret and chin gun.",
+      "game": {
+        "role": "heavy attack helicopter",
+        "archetype": "attack-helicopter",
+        "counter": "short-range air defence, MANPADS"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TAI_ATAK-2_Teknofest2019_(1).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "ATAK-2 mock-up, Teknofest 2019",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/TAI_ATAK-2_Teknofest2019_%281%29.jpg/960px-TAI_ATAK-2_Teknofest2019_%281%29.jpg",
+          "w": 640,
+          "h": 424,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://overtdefense.com/2023/05/05/turkeys-heavy-duty-t929-atak-2-attack-helicopter-takes-off-for-the-first-time",
+          "title": "Overt Defense: T929 ATAK-2 takes off for the first time",
+          "date": "2023-05-05"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/TAI_T929_ATAK_2",
+          "title": "Wikipedia: TAI T929 ATAK 2 (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-tb2",
+      "name": "Bayraktar TB2",
+      "also": [
+        "TB2"
+      ],
+      "maker": "Baykar",
+      "class": "ucav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2014",
+          "what": "Enters Turkish service"
+        },
+        {
+          "date": "2020",
+          "what": "Used in Idlib, Libya and the Nagorno-Karabakh war"
+        },
+        {
+          "date": "2022",
+          "what": "Used by Ukraine against Russian forces"
+        },
+        {
+          "date": "2025-03",
+          "what": "Launches Kemankeş 1 mini cruise missiles in long-range tests"
+        }
+      ],
+      "what": "Small medium-altitude armed drone with laser-guided mini munitions; the drone that made Turkey a major drone exporter.",
+      "size": {
+        "length_m": 6.5,
+        "width_or_span_m": 12.0,
+        "height_m": 2.2,
+        "note": ""
+      },
+      "look": "Slender fuselage, long straight wings, inverted-V tail, rear pusher propeller, sensor ball under the nose, small munitions under the wings; light grey.",
+      "game": {
+        "role": "light armed drone",
+        "archetype": "armed-drone",
+        "counter": "SAMs, EW jamming, fighters"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_TB2_S-IHA_TurkishArmy_Teknofest2021_(3).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Turkish Army TB2, Teknofest 2021",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Bayraktar_TB2_S-IHA_TurkishArmy_Teknofest2021_%283%29.jpg/960px-Bayraktar_TB2_S-IHA_TurkishArmy_Teknofest2021_%283%29.jpg",
+          "w": 640,
+          "h": 418,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar-TB2-draw.svg",
+          "license": "CC BY-SA 4.0",
+          "what": "5-view drawing (good for modelling)",
+          "author": "Alexpl",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Bayraktar-TB2-draw.svg/960px-Bayraktar-TB2-draw.svg.png",
+          "w": 640,
+          "h": 775,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2",
+          "title": "Wikipedia: Baykar Bayraktar TB2 (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-tb3",
+      "name": "Bayraktar TB3",
+      "also": [
+        "TB3"
+      ],
+      "maker": "Baykar",
+      "class": "ucav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2023-10-27",
+          "what": "First flight"
+        },
+        {
+          "date": "2024-11",
+          "what": "First take-off and landing on TCG Anadolu"
+        },
+        {
+          "date": "2026-02",
+          "what": "Live maritime strike from TCG Anadolu in NATO exercise Steadfast Dart 2026"
+        },
+        {
+          "date": "2026-09",
+          "what": "Drops sonobuoys from Anadolu in an anti-submarine test"
+        }
+      ],
+      "what": "Larger, folding-wing armed drone that takes off from and lands on the short deck of TCG Anadolu; three reported operational on board.",
+      "size": {
+        "length_m": 8.35,
+        "width_or_span_m": 14.0,
+        "height_m": 2.6,
+        "note": ""
+      },
+      "look": "TB2-like but bigger, with folding wings for ship storage, rear propeller, sensor ball under the nose; grey naval paint.",
+      "game": {
+        "role": "ship-launched armed drone",
+        "archetype": "armed-drone",
+        "counter": "ship air defence, fighters, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_TB3_on_the_runway_of_TCG_Anadolu_-_2.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "TB3 on the deck of TCG Anadolu",
+          "author": "Ata Barış",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bayraktar_TB3_on_the_runway_of_TCG_Anadolu_-_2.jpg/960px-Bayraktar_TB3_on_the_runway_of_TCG_Anadolu_-_2.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://theaviationist.com/2026/02/25/turkeys-tb3-nato-steadfast-dart-26/",
+          "title": "The Aviationist: Turkey's TB3 flies from TCG Anadolu in Steadfast Dart 26",
+          "date": "2026-02-25"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB3",
+          "title": "Wikipedia: Baykar Bayraktar TB3 (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-akinci",
+      "name": "Bayraktar Akinci",
+      "also": [
+        "Akıncı"
+      ],
+      "maker": "Baykar",
+      "class": "ucav",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2019-12",
+          "what": "First flight"
+        },
+        {
+          "date": "2021-08",
+          "what": "Enters Turkish service"
+        },
+        {
+          "date": "2025-10",
+          "what": "Fires Kemankeş 1 at fast aerial targets in a test"
+        },
+        {
+          "date": "2026-01",
+          "what": "SDF says a Turkish Akinci struck its positions near Tabqa, Syria (claim, not confirmed by Ankara)"
+        }
+      ],
+      "what": "Heavy high-altitude armed drone carrying bombs, cruise missiles and air-to-air weapons; exported to several countries including Saudi Arabia.",
+      "size": {
+        "length_m": 12.2,
+        "width_or_span_m": 20.0,
+        "height_m": 4.1,
+        "note": ""
+      },
+      "look": "Large twin-engine drone with engines in nacelles on long straight wings, slim fuselage with a bulged nose, canted twin tail, many underwing pylons; grey.",
+      "game": {
+        "role": "heavy armed drone with stand-off missiles",
+        "archetype": "armed-drone",
+        "counter": "long-range SAMs, fighters, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_Akıncı_TurkishArmy_Teknofest2021_(2).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Turkish Akinci, Teknofest 2021",
+          "author": "CeeGee",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Bayraktar_Ak%C4%B1nc%C4%B1_TurkishArmy_Teknofest2021_%282%29.jpg/960px-Bayraktar_Ak%C4%B1nc%C4%B1_TurkishArmy_Teknofest2021_%282%29.jpg",
+          "w": 640,
+          "h": 384,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_Akıncı_UCAV.jpg",
+          "license": "CC BY 4.0",
+          "what": "Akinci",
+          "author": "ArmyInForm",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bayraktar_Ak%C4%B1nc%C4%B1_UCAV.jpg/960px-Bayraktar_Ak%C4%B1nc%C4%B1_UCAV.jpg",
+          "w": 640,
+          "h": 251,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Akıncı",
+          "title": "Wikipedia: Baykar Bayraktar Akıncı (accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://shafaq.com/en/Middle-East/SDF-accuses-Turkiye-of-drone-strike-in-Syria-s-Tabqa",
+          "title": "Shafaq News: SDF accuses Turkiye of drone strike in Syria's Tabqa",
+          "date": "2026-01"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-kizilelma",
+      "name": "Bayraktar Kızılelma",
+      "also": [
+        "Kizilelma",
+        "MIUS"
+      ],
+      "maker": "Baykar",
+      "class": "ucav",
+      "domain": "air",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2022-12-14",
+          "what": "First flight"
+        },
+        {
+          "date": "2025-11-29",
+          "what": "Shoots down a target drone with a Gökdoğan air-to-air missile guided by its MURAD AESA radar (Baykar)"
+        },
+        {
+          "date": "2026-05",
+          "what": "First export: Indonesia, 12 aircraft plus 48 options, deliveries from 2028"
+        },
+        {
+          "date": "2026-07-13",
+          "what": "Fires a supersonic JET-230 missile in a test"
+        },
+        {
+          "date": "2026-11-19",
+          "what": "Three aircraft handed to the Turkish military; Baykar calls it the first unmanned fighter jet in a military inventory"
+        }
+      ],
+      "what": "Jet-powered unmanned fighter for air-to-air and strike missions, now in Turkish service.",
+      "size": {
+        "length_m": 14.7,
+        "width_or_span_m": 10.0,
+        "height_m": 3.3,
+        "note": ""
+      },
+      "look": "Single-engine jet-shaped drone with no cockpit canopy, small canards near the nose, twin canted tails, faceted low-observable body; grey.",
+      "game": {
+        "role": "unmanned jet fighter",
+        "archetype": "fighter",
+        "counter": "fighters, long-range SAMs, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_Kizilelma_UCAV_at_Teknofest_2023_in_Istanbul.jpg",
+          "license": "CC BY 4.0",
+          "what": "Kızılelma at Teknofest 2023",
+          "author": "Erişim",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Bayraktar_Kizilelma_UCAV_at_Teknofest_2023_in_Istanbul.jpg/960px-Bayraktar_Kizilelma_UCAV_at_Teknofest_2023_in_Istanbul.jpg",
+          "w": 640,
+          "h": 360,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Bayraktar_Kızılelma_Teknofest_2023.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Kızılelma at Teknofest 2023",
+          "author": "Erişim",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bayraktar_K%C4%B1z%C4%B1lelma_Teknofest_2023.jpg/960px-Bayraktar_K%C4%B1z%C4%B1lelma_Teknofest_2023.jpg",
+          "w": 640,
+          "h": 272,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/turkeys-unmanned-kizilelma-fighter-jet-enters-military-service-what-know",
+          "title": "Al-Monitor: Turkey's unmanned Kizilelma fighter jet enters military service",
+          "date": "2026-11-19"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_Kızılelma",
+          "title": "Wikipedia: Baykar Bayraktar Kızılelma (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-anka3",
+      "name": "Anka-3",
+      "also": [
+        "ANKA III",
+        "flying-wing UCAV"
+      ],
+      "maker": "TUSAŞ (Turkish Aerospace)",
+      "class": "ucav",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-12-28",
+          "what": "First flight"
+        },
+        {
+          "date": "2024-10",
+          "what": "First public flight at Teknofest Adana"
+        },
+        {
+          "date": "2026",
+          "what": "Critical design review passed; design frozen for production"
+        },
+        {
+          "date": "2026-10",
+          "what": "Turkish forces reported to order 80; first delivery expected 2027"
+        }
+      ],
+      "what": "Jet-powered tailless flying-wing stealth drone for deep strike and suppression of air defences.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": 12.0,
+        "height_m": null,
+        "note": "approx span; length not verified"
+      },
+      "look": "Tailless flying wing with a pointed nose, single buried jet engine with a dorsal intake, no tail fins; grey.",
+      "game": {
+        "role": "stealth deep-strike drone",
+        "archetype": "armed-drone",
+        "counter": "fighters, advanced radars"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Hürjet,_Anka-3_ve_Hürkuş.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Anka-3 flying with Hürjet and Hürkuş, Teknofest 2024",
+          "author": "UnknownYazar",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/23/H%C3%BCrjet%2C_Anka-3_ve_H%C3%BCrku%C5%9F.jpg",
+          "w": 640,
+          "h": 480,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.turkiyetoday.com/nation/turkish-military-orders-80-anka-3-drones-as-tai-readies-second-line-3230475",
+          "title": "Turkiye Today: Turkish military orders 80 Anka-3 drones",
+          "date": "2026-10"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/TAI_Anka-3",
+          "title": "Wikipedia: TAI Anka-3 (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-kargu",
+      "name": "STM Kargu",
+      "also": [
+        "Kargu-2"
+      ],
+      "maker": "STM",
+      "class": "loitering-munition",
+      "domain": "air",
+      "status": "combat-used",
+      "milestones": [
+        {
+          "date": "2020",
+          "what": "In Turkish service; a 2021 UN panel report says Kargu-2s were used in Libya in 2020"
+        },
+        {
+          "date": "2025-05-13",
+          "what": "First export contract for an armour-piercing warhead version"
+        },
+        {
+          "date": "2026-01-16",
+          "what": "Kargu and Alpagu delivered to an unnamed European NATO and EU country"
+        },
+        {
+          "date": "2026-05",
+          "what": "JINN radar-jamming payload tested on Kargu"
+        }
+      ],
+      "what": "Backpack-portable rotary-wing kamikaze drone that can work in swarms and dive on targets even where GPS is jammed.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": 0.6,
+        "height_m": null,
+        "note": "approx rotor span; about 7 kg"
+      },
+      "look": "Small quadcopter with four rotors on arms and a warhead pod with a camera under the central body.",
+      "game": {
+        "role": "short-range kamikaze quadcopters",
+        "archetype": "fpv-swarm",
+        "counter": "EW jammers, anti-drone guns, lasers"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:STM_Kargu.png",
+          "license": "CC BY 4.0",
+          "what": "Kargu",
+          "author": "Armyinform.com.ua",
+          "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/69/STM_Kargu.png",
+          "w": 640,
+          "h": 357,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Turkish_STM_Kargu_kamikaze_drone.jpg",
+          "license": "CC BY 4.0",
+          "what": "Kargu",
+          "author": "Armyinform.com.ua",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Turkish_STM_Kargu_kamikaze_drone.jpg/960px-Turkish_STM_Kargu_kamikaze_drone.jpg",
+          "w": 640,
+          "h": 347,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.stm.com.tr/en/news/kargu-and-alpagu-head-europe",
+          "title": "STM: Kargu and Alpagu head to Europe",
+          "date": "2026-01-16"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/STM_Kargu",
+          "title": "Wikipedia: STM Kargu (accessed)",
+          "date": "2026-12-03"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": false
+    },
+    {
+      "id": "turkey-kemankes",
+      "name": "Kemankeş",
+      "also": [
+        "Kemankeş 1",
+        "Kemankeş 2",
+        "mini smart cruise missile"
+      ],
+      "maker": "Baykar",
+      "class": "cruise-missile",
+      "domain": "air",
+      "status": "testing",
+      "milestones": [
+        {
+          "date": "2023-06",
+          "what": "First test firing"
+        },
+        {
+          "date": "2024-04-17",
+          "what": "Kemankeş 2 completes first firing test"
+        },
+        {
+          "date": "2025-03",
+          "what": "Two Kemankeş 1 launched from a TB2 fly over 100 km in a range test"
+        },
+        {
+          "date": "2025-10",
+          "what": "First live launch from an Akinci against fast aerial targets"
+        }
+      ],
+      "what": "Small jet-powered 'mini smart cruise missile' launched from drones, with AI-based target recognition; flies 100-200 km class distances and dives on its target.",
+      "size": {
+        "length_m": null,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "not published"
+      },
+      "look": "Small slim missile with straight folding wings and a small tail, carried under a drone's wing.",
+      "game": {
+        "role": "drone-launched mini cruise missile",
+        "archetype": "cruise-missile",
+        "counter": "short-range air defence, guns, EW"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/w/index.php?search=Kemankes+Baykar+missile&title=Special:MediaSearch&type=image",
+          "license": "unverified",
+          "what": "no verified Commons file found; Commons media search for reference"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://baykartech.com/en/press/kemankes-2-mini-cruise-missile-completes-first-firing-test",
+          "title": "Baykar: KEMANKEŞ 2 completes first firing test",
+          "date": "2024-04-17"
+        },
+        {
+          "url": "https://overtdefense.com/2023/06/16/baykar-conducts-the-first-test-fire-of-bayraktar-kemankes-mini-smart-cruise-missile",
+          "title": "Overt Defense: first test-fire of Kemankeş",
+          "date": "2023-06-16"
+        }
+      ],
+      "confidence": "medium",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-anadolu",
+      "name": "TCG Anadolu (L-400)",
+      "also": [
+        "Anadolu LHD",
+        "drone carrier"
+      ],
+      "maker": "Sedef Shipyard (Navantia Juan Carlos I design)",
+      "class": "landing-ship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2023-04-10",
+          "what": "Commissioned as the Turkish Navy flagship"
+        },
+        {
+          "date": "2024-11",
+          "what": "Bayraktar TB3 makes its first take-off and landing on board"
+        },
+        {
+          "date": "2026-02",
+          "what": "Operates TB3 drones in NATO exercise Steadfast Dart 2026 in the Baltic"
+        }
+      ],
+      "what": "Amphibious assault ship turned drone carrier: carries troops, landing craft, helicopters and TB3 armed drones. A larger national carrier, MUGEM, is under construction for about 2032.",
+      "size": {
+        "length_m": 232.0,
+        "width_or_span_m": 32.0,
+        "height_m": null,
+        "note": "about 27,000 t"
+      },
+      "look": "Big flat-deck ship with a ski-jump at the bow, island superstructure on the starboard side, stern well dock; grey.",
+      "game": {
+        "role": "drone carrier and landing ship",
+        "archetype": "drone-carrier",
+        "counter": "submarines, anti-ship missiles, drone boats"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Turkish_Navy_amphibious_assault_ship_TCG_Anadolu_(L400)_steams_in_the_Mediterranean_Sea.jpg",
+          "license": "Public domain",
+          "what": "Anadolu under way",
+          "author": "Mass Communication Specialist 2nd Class Jackson Adkins",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Turkish_Navy_amphibious_assault_ship_TCG_Anadolu_%28L400%29_steams_in_the_Mediterranean_Sea.jpg/960px-Turkish_Navy_amphibious_assault_ship_TCG_Anadolu_%28L400%29_steams_in_the_Mediterranean_Sea.jpg",
+          "w": 640,
+          "h": 383,
+          "licenseChecked": "2026-12-08"
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TCG_Anadolu_(L-400).jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "Anadolu",
+          "author": "2020 Istanbul",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/TCG_Anadolu_%28L-400%29.jpg/960px-TCG_Anadolu_%28L-400%29.jpg",
+          "w": 640,
+          "h": 291,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/TCG_Anadolu",
+          "title": "Wikipedia: TCG Anadolu (accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://theaviationist.com/2026/02/25/turkeys-tb3-nato-steadfast-dart-26/",
+          "title": "The Aviationist: TB3 flies from TCG Anadolu in Steadfast Dart 26",
+          "date": "2026-02-25"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-istif-frigate",
+      "name": "İstif-class frigate (TCG İstanbul)",
+      "also": [
+        "I-class frigate",
+        "MILGEM 5",
+        "TCG İstanbul F-515"
+      ],
+      "maker": "Istanbul Naval Shipyard and Turkish yards (MILGEM)",
+      "class": "warship",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2024-01-19",
+          "what": "Lead ship TCG İstanbul commissioned"
+        },
+        {
+          "date": "2025-01",
+          "what": "TCG İzmir and TCG İzmit launched"
+        },
+        {
+          "date": "2026-07",
+          "what": "TCG İzmir in sea trials; more ships of the class launched"
+        }
+      ],
+      "what": "Turkish-designed multipurpose frigate with Atmaca anti-ship missiles, a domestic vertical launcher (MİDLAS) for air-defence missiles and a CENK AESA radar.",
+      "size": {
+        "length_m": 113.2,
+        "width_or_span_m": 14.4,
+        "height_m": null,
+        "note": "about 3,000 t"
+      },
+      "look": "Angular stealthy grey frigate: 76 mm gun forward, vertical launch cells behind it, single integrated mast with flat radar panels, helicopter deck aft.",
+      "game": {
+        "role": "Turkish frigate",
+        "archetype": "warship",
+        "counter": "anti-ship missiles, submarines, drone boats"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:TCG_İstanbul_(F-515)_(edited).jpg",
+          "license": "CC BY 4.0",
+          "what": "TCG İstanbul on the Bosphorus",
+          "author": "Adem",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/TCG_%C4%B0stanbul_%28F-515%29_%28edited%29.jpg/960px-TCG_%C4%B0stanbul_%28F-515%29_%28edited%29.jpg",
+          "w": 640,
+          "h": 350,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.janes.com/defence-news/turkish-navy-commissions-four-new-vessels-into-the-fleet/",
+          "title": "Janes: Turkish Navy commissions four new vessels into the fleet",
+          "date": "2024-01-24"
+        },
+        {
+          "url": "https://www.navalnews.com/naval-news/2025/01/turkish-shipyards-perform-dual-i-class-frigate-launch/",
+          "title": "Naval News: Turkish shipyards perform dual I-class frigate launch",
+          "date": "2025-01"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    },
+    {
+      "id": "turkey-ulaq",
+      "name": "ULAQ",
+      "also": [
+        "ULAQ AUSV",
+        "ULAQ ASuW"
+      ],
+      "maker": "ARES Shipyard and Meteksan Defence",
+      "class": "usv",
+      "domain": "sea",
+      "status": "in-service",
+      "milestones": [
+        {
+          "date": "2021-02-12",
+          "what": "Prototype launched"
+        },
+        {
+          "date": "2021-05-25",
+          "what": "First firing: a Cirit missile hits its target"
+        },
+        {
+          "date": "2025-12",
+          "what": "Qatar receives its first ULAQ"
+        },
+        {
+          "date": "2025-12-21",
+          "what": "Anti-surface ULAQ delivered to the Turkish Navy together with a Reis-class submarine and a landing ship"
+        }
+      ],
+      "what": "Armed unmanned surface vessel firing small guided missiles (Cirit, L-UMTAS) or anti-ship missiles; variants include an expendable strike craft. The Navy also uses the earlier MARLIN USV.",
+      "size": {
+        "length_m": 11.0,
+        "width_or_span_m": null,
+        "height_m": null,
+        "note": "about 35 knots, about 400 km range"
+      },
+      "look": "Small fast angular grey boat with no crew windows, a short sensor mast and missile launchers on the rear deck.",
+      "game": {
+        "role": "armed drone boat",
+        "archetype": "usv-armed",
+        "counter": "ship guns, helicopters, armed drones"
+      },
+      "images": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:2022-04-29_ULAQ_001.jpg",
+          "license": "CC BY-SA 4.0",
+          "what": "ULAQ scale model",
+          "author": "rhk111",
+          "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/2022-04-29_ULAQ_001.jpg/960px-2022-04-29_ULAQ_001.jpg",
+          "w": 640,
+          "h": 350,
+          "licenseChecked": "2026-12-08"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://en.wikipedia.org/wiki/ULAQ",
+          "title": "Wikipedia: ULAQ (accessed)",
+          "date": "2026-12-03"
+        },
+        {
+          "url": "https://www.navalnews.com/?p=81537",
+          "title": "Naval News: Turkish Navy receives new submarine, landing ship and USV during major ceremony",
+          "date": "2025-12"
+        }
+      ],
+      "confidence": "high",
+      "newSince2024": true
+    }
+  ]
+}
