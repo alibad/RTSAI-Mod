@@ -26,6 +26,9 @@ namespace OpenRA.Mods.RTSAI.Traits
 		[Desc("OrderNames of enemy support powers whose charge is reset to empty when this fires.")]
 		public readonly ImmutableArray<string> ResetEnemyPowers = [];
 
+		[Desc("Also empty every enemy orbital interceptor (OrbitalInterceptor).")]
+		public readonly bool DrainEnemyInterceptors = false;
+
 		[Desc("Line shown to the firing player.")]
 		public readonly string FiredText = null;
 
@@ -67,6 +70,11 @@ namespace OpenRA.Mods.RTSAI.Traits
 
 			if (!string.IsNullOrEmpty(info.FiredText) && self.Owner == self.World.LocalPlayer)
 				TextNotificationsManager.AddMissionLine("Orbit", info.FiredText, self.Owner.Color);
+
+			if (info.DrainEnemyInterceptors)
+				foreach (var i in self.World.ActorsWithTrait<OrbitalInterceptor>())
+					if (self.Owner.RelationshipWith(i.Actor.Owner) == PlayerRelationship.Enemy)
+						i.Trait.Drain();
 
 			if (info.ResetEnemyPowers.IsEmpty)
 				return;

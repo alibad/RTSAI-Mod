@@ -27,6 +27,9 @@ namespace OpenRA.Mods.RTSAI.Traits
 		[Desc("Grant while escalation is at or above this state index (0 = calm). -1 ignores escalation.")]
 		public readonly int MinEscalationState = -1;
 
+		[Desc("Only grant when the actor's owner is a bot (for AI restraint rules).")]
+		public readonly bool BotsOnly = false;
+
 		public override object Create(ActorInitializer init) { return new GrantConditionOnOrbitalState(this); }
 	}
 
@@ -52,6 +55,14 @@ namespace OpenRA.Mods.RTSAI.Traits
 				return;
 
 			var want = false;
+			if (info.BotsOnly && !self.Owner.IsBot)
+			{
+				if (token != Actor.InvalidConditionToken)
+					token = self.RevokeCondition(token);
+
+				return;
+			}
+
 			if (info.WhileSkyClosed && layer.SkyClosed)
 				want = true;
 

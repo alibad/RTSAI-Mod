@@ -11,6 +11,8 @@
 
 # The AI uses the targeted orbital powers it is given (satellite pass, jamming, glide strike).
 # It never fires the ASAT strike or calls the hotline: restraint is the default, and those are the player's call.
+# It holds its glide strike once the meter is at CRISIS (orbital-bot-restraint below).
+# Bots build the Orbital Uplink once its prerequisites are met (only when the layer is on: it needs global-orbital).
 Player:
 	LobbyPrerequisiteCheckbox@ORBITAL:
 		ID: orbital
@@ -19,10 +21,44 @@ Player:
 		Enabled: False
 		DisplayOrder: 20
 		Prerequisites: global-orbital
+	DoctrineBaseBuilderBotModule@normal:
+		BuildingFractions:
+			orbuplink: 1
+		BuildingLimits:
+			orbuplink: 1
+	DoctrineBaseBuilderBotModule@medium:
+		BuildingFractions:
+			orbuplink: 1
+		BuildingLimits:
+			orbuplink: 1
+	DoctrineBaseBuilderBotModule@rush:
+		BuildingFractions:
+			orbuplink: 1
+		BuildingLimits:
+			orbuplink: 1
+	DoctrineBaseBuilderBotModule@turtle:
+		BuildingFractions:
+			orbuplink: 1
+		BuildingLimits:
+			orbuplink: 1
+	DoctrineBaseBuilderBotModule@naval:
+		BuildingFractions:
+			orbuplink: 1
+		BuildingLimits:
+			orbuplink: 1
 	SupportPowerBotModule@normal:
 		Decisions:
 			orbitalpass:
 				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitalpasspad:
+				OrderName: OrbitalPassPad
 				MinimumAttractiveness: 1
 				Consideration@1:
 					Against: Enemy
@@ -65,6 +101,15 @@ Player:
 					Attractiveness: 1
 					TargetMetric: None
 					CheckRadius: 6c0
+			orbitalpasspad:
+				OrderName: OrbitalPassPad
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
 			orbitaljam:
 				OrderName: OrbitalJam
 				MinimumAttractiveness: 3
@@ -93,6 +138,15 @@ Player:
 		Decisions:
 			orbitalpass:
 				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitalpasspad:
+				OrderName: OrbitalPassPad
 				MinimumAttractiveness: 1
 				Consideration@1:
 					Against: Enemy
@@ -135,6 +189,15 @@ Player:
 					Attractiveness: 1
 					TargetMetric: None
 					CheckRadius: 6c0
+			orbitalpasspad:
+				OrderName: OrbitalPassPad
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
 			orbitaljam:
 				OrderName: OrbitalJam
 				MinimumAttractiveness: 3
@@ -163,6 +226,15 @@ Player:
 		Decisions:
 			orbitalpass:
 				OrderName: OrbitalPass
+				MinimumAttractiveness: 1
+				Consideration@1:
+					Against: Enemy
+					Types: Structure, Vehicle
+					Attractiveness: 1
+					TargetMetric: None
+					CheckRadius: 6c0
+			orbitalpasspad:
+				OrderName: OrbitalPassPad
 				MinimumAttractiveness: 1
 				Consideration@1:
 					Against: Enemy
@@ -275,6 +347,11 @@ orbuplink:
 	GrantConditionOnOrbitalState@alert:
 		Condition: orbital-alert
 		MinEscalationState: 2
+	# AI restraint: a bot holds its glide strike once the meter is at CRISIS, so bots alone never end the match.
+	GrantConditionOnOrbitalState@botrestraint:
+		Condition: orbital-bot-restraint
+		MinEscalationState: 3
+		BotsOnly: true
 	AirstrikePower@pass:
 		OrderName: OrbitalPass
 		IconImage: orbital-icon
@@ -317,13 +394,14 @@ orbuplink:
 		ChargeInterval: 3000
 		Name: orbital-asat-name
 		Description: orbital-asat-description
-		ResetEnemyPowers: OrbitalPass, OrbitalJam, OrbitalGlide
+		ResetEnemyPowers: OrbitalPass, OrbitalPassPad, OrbitalJam, OrbitalGlide
+		DrainEnemyInterceptors: true
 		FiredText: ASAT away. Their satellites are down, and the debris is everyone's problem now.
-		EnemyText: An enemy ASAT strike knocked out our satellites. All orbital charges lost.
+		EnemyText: An enemy ASAT strike knocked out our satellites and interceptors. All orbital charges lost.
 		LaunchSound: snuklaun.wav
 		PauseOnCondition: lowpower
 		SupportPowerPaletteOrder: 42
-	NukePower@glide:
+	InterceptableNukePower@glide:
 		OrderName: OrbitalGlide
 		IconImage: orbital-icon
 		Icon: glide
@@ -345,7 +423,7 @@ orbuplink:
 		CameraRemoveDelay: 60
 		ArrowSequence: arrow
 		CircleRanges: 3c0, 2c0, 1c0
-		PauseOnCondition: lowpower || orbital-sky-closed || !orbital-alert
+		PauseOnCondition: lowpower || orbital-sky-closed || !orbital-alert || orbital-bot-restraint
 		SupportPowerPaletteOrder: 43
 	OrbitalStrikePower@hotline:
 		OrderName: OrbitalHotline
@@ -400,3 +478,59 @@ orbsat:
 		Range: 7c0
 		Type: GroundPosition
 		ValidRelationships: Ally
+
+# The orbital launch pad: a neutral tech building placed on maps, captured with an engineer.
+# Whoever holds it gets interceptors that can stop an enemy glide strike, and a second satellite pass.
+# Offline while the sky is closed. An enemy ASAT strike empties its interceptors.
+orbpad:
+	Inherits: ^TechBuilding
+	Inherits@shape: ^4x3Shape
+	Tooltip:
+		Name: actor-orbpad-name
+	TooltipDescription:
+		Description: actor-orbpad-description
+	RenderSprites:
+		Image: gacsph
+	Building:
+		Footprint: xxx xxx xxx xxx
+		Dimensions: 4,3
+	IsometricSelectable:
+		Height: 60
+	Health:
+		HP: 1500
+	Armor:
+		Type: Concrete
+	RevealsShroud:
+		Range: 5c0
+	GrantConditionOnOrbitalState@closed:
+		Condition: orbital-sky-closed
+		WhileSkyClosed: true
+	OrbitalInterceptor:
+		MaxCharges: 2
+		ChargeDelay: 1500
+		InterceptChance: 75
+		RequiresCondition: !orbital-sky-closed
+	AirstrikePower@padpass:
+		OrderName: OrbitalPassPad
+		IconImage: orbital-icon
+		Icon: pass
+		ChargeInterval: 1500
+		Name: orbital-padpass-name
+		Description: orbital-padpass-description
+		UnitType: orbsat
+		SquadSize: 1
+		QuantizedFacings: 8
+		Cordon: 2c0
+		CameraActor: camera
+		CameraRemoveDelay: 100
+		DisplayBeacon: false
+		PauseOnCondition: orbital-sky-closed
+		SupportPowerPaletteOrder: 45
+	SupportPowerChargeBar:
+	OrbitalTensionOnSupportPower:
+		Escalation:
+			OrbitalPassPad: 2
+		Labels:
+			OrbitalPassPad: satellite pass
+	MapEditorData:
+		Categories: Tech building

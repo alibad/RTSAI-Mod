@@ -25,3 +25,10 @@ orbital-glide-description = A conventional hypersonic strike with a short warnin
 orbital-hotline-name = Hotline
 orbital-hotline-description = Costs $1500. Calls the other side and talks the crisis down.
     Escalation -30
+
+actor-orbpad-name = Orbital Launch Pad
+actor-orbpad-description =
+    Capture with an engineer. Holds interceptors that can stop an enemy glide strike,
+    and launches a second satellite pass. Offline while the sky is closed.
+orbital-padpass-name = Launch pad pass
+orbital-padpass-description = A satellite launched from the captured pad crosses the map and reveals a strip below it.

@@ -73,5 +73,8 @@ Rules:
 			Amount: 0
 		OrbitalStrikePower@asat:
 			ChargeInterval: 750
-		NukePower@glide:
+		InterceptableNukePower@glide:
 			ChargeInterval: 500
+	orbpad:
+		OrbitalInterceptor:
+			ChargeDelay: 750

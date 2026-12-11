@@ -27,6 +27,9 @@ namespace OpenRA.Mods.RTSAI.Traits
 		[Desc("ID of the LobbyPrerequisiteCheckbox (on the player actor) that switches the layer on.")]
 		public readonly string LobbyOptionID = "orbital";
 
+		[Desc("Escalation the match starts at (for test maps and scenarios).")]
+		public readonly int StartEscalation = 0;
+
 		[Desc("Escalation at which the match ends in a mutual loss.")]
 		public readonly int MaxEscalation = 100;
 
@@ -88,6 +91,8 @@ namespace OpenRA.Mods.RTSAI.Traits
 				.FirstOrDefault(c => c.ID == Info.LobbyOptionID);
 			var byDefault = checkbox != null && checkbox.Enabled;
 			Enabled = w.LobbyInfo.GlobalSettings.OptionOrDefault(Info.LobbyOptionID, byDefault);
+			if (Enabled)
+				Escalation = Info.StartEscalation.Clamp(0, Info.MaxEscalation - 1);
 		}
 
 		public int State

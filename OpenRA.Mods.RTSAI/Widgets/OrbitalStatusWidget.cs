@@ -9,6 +9,7 @@
  */
 #endregion
 
+using System;
 using System.Numerics;
 using OpenRA.Mods.Common.Traits;
 using OpenRA.Mods.Common.Widgets;
@@ -152,6 +153,42 @@ namespace OpenRA.Mods.RTSAI.Widgets
 				var ew = small.Measure(layer.LastEvent).X;
 				small.DrawTextWithShadow(layer.LastEvent, new Vector2(rb.Right - pad - ew, rY), layer.LastEventColor, Color.Black, 1);
 			}
+
+			// Row 5: interceptors held by each side (launch pads), and who holds the pads.
+			var iY = rY + 16;
+			var shield = ShieldCounts();
+			var ours = shield.Mine == 0 && shield.MinePads == 0 ? "Interceptors: none (take a launch pad)"
+				: $"Interceptors: {shield.Mine} ready ({shield.MinePads} pad{(shield.MinePads == 1 ? "" : "s")})";
+			var oursColor = shield.Mine > 0 && !closed ? Color.FromArgb(255, 120, 220, 140) : Muted;
+			small.DrawTextWithShadow(ours, new Vector2(x, iY), oursColor, Color.Black, 1);
+			var theirs = $"Enemy: {shield.Enemy} ready";
+			var tw = small.Measure(theirs).X;
+			small.DrawTextWithShadow(theirs, new Vector2(rb.Right - pad - tw, iY), shield.Enemy > 0 && !closed ? Color.FromArgb(255, 230, 150, 90) : Muted, Color.Black, 1);
+		}
+
+		(int Mine, int MinePads, int Enemy) ShieldCounts()
+		{
+			var viewer = world.RenderPlayer ?? world.LocalPlayer;
+			int mine = 0, pads = 0, enemy = 0;
+			if (viewer == null)
+				return (0, 0, 0);
+
+			foreach (var a in world.ActorsWithTrait<OrbitalInterceptor>())
+			{
+				if (a.Actor.IsDead || !a.Actor.IsInWorld || a.Trait.IsTraitDisabled)
+					continue;
+
+				var rel = viewer.RelationshipWith(a.Actor.Owner);
+				if (rel == PlayerRelationship.Ally)
+				{
+					pads++;
+					mine += a.Trait.Charges;
+				}
+				else if (rel == PlayerRelationship.Enemy)
+					enemy += a.Trait.Charges;
+			}
+
+			return (mine, pads, enemy);
 		}
 
 		string EnemyPassText()
@@ -169,7 +206,7 @@ namespace OpenRA.Mods.RTSAI.Widgets
 
 				foreach (var power in spm.Powers.Values)
 				{
-					if (!power.Active || power.Info == null || power.Info.OrderName != PassOrderName)
+					if (!power.Active || power.Info == null || !power.Info.OrderName.StartsWith(PassOrderName, StringComparison.Ordinal))
 						continue;
 
 					if (best == null || power.RemainingTicks < best)

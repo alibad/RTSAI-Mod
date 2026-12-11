@@ -1,6 +1,10 @@
 -- Orbital test map: every player starts with an Orbital Uplink (and a power plant) at home, and a tank squad
--- already out at the fords, close enough to the enemy squad that jamming and strikes can be tried in the first minute.
+-- and an engineer already out at the fords, next to a neutral launch pad. The squads stand close enough that jamming
+-- and strikes can be tried in the first minute.
 WorldLoaded = function()
+	-- A neutral launch pad in the middle, for either side's engineer to take.
+	Actor.Create("orbpad", true, { Owner = Player.GetPlayer("Neutral"), Location = CPos.New(66, -6) })
+
 	local players = Player.GetPlayers(function(p) return p.InternalName:sub(1, 5) == "Multi" end)
 	for _, p in ipairs(players) do
 		local home = p.HomeLocation
@@ -14,6 +18,7 @@ WorldLoaded = function()
 		for i = 1, 5 do
 			Actor.Create("mtnk", true, { Owner = p, Location = CPos.New(sx - 2 + i, sy) })
 		end
+		Actor.Create("engineer", true, { Owner = p, Location = CPos.New(sx, sy + 1) })
 
 		if p.IsLocalPlayer then
 			Camera.Position = Map.CenterOfCell(CPos.New(sx, sy))
