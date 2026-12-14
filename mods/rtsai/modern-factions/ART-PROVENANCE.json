@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "scope": "Every art file under mods/rtsai/modern-factions (vehicles, infantry, buildings, icons, ui). Rules, Fluent text, audio and this record are out of scope.",
+ "scope": "Every art file under mods/rtsai/modern-factions (vehicles, infantry, buildings, icons, forge, ui). Rules, Fluent text, audio and this record are out of scope.",
  "generatedBy": "tools/art-provenance.py",
  "sources": {
   "RTSAI-Art (local)": {
@@ -24,15 +24,25 @@
    "kind": "flag atlases drawn with PIL primitives (rectangles, lines, ellipses, polygons)",
    "license": "GPL-3.0-or-later (project code); national flags are public symbols; the korea/cuba/libya/iraq regions are flag-icons national flags (MIT; docs/art-provenance.md)",
    "inputs": "Drawn by OpenRA-AI scripts/build-levant-flags.py. The korea/cuba/libya/iraq regions import approved flag-icons SVGs from tools/flag-sources with companion/scripts/build-levant-flags.py. The tiles decided on 6 Dec 2026 are drawn by tools/identity-flags.py: original emblems for Cedar Guard (lebanon), Tidebreakers (yemen), Orchid Shield and the Directorate, the usa/poland/rusfed/ukr national flags and the doctrine-family random tiles. The EA chrome is never copied."
+  },
+  "concept-forge": {
+   "kind": "renders of the project's own procedural models, made on the CPU by RTSAI-Art tools/forge",
+   "license": "GPL-3.0-or-later (project code and its output)",
+   "inputs": "Parametric models authored in Python (RTSAI-Art tools/forge, e.g. forge_directorate.py), built and rendered in Blender Cycles (CPU) with per-pixel light and material passes, then indexed to the faction's forge palette. No image-to-3D, no external pictures and no RA2 pixels.",
+   "routes": {
+    "forge-v1": "forge_build.py / forge_infantry.py (render) -> forge_export.py (indexed sheets, palette) -> forge_install.py (OpenRA sheets); cameos from forge_views.py hero renders with a name bar"
+   }
   }
  },
- "commercialRa2Data": "None found. Every unit sprite and cameo is a render of the project's own 3D model (a GLB generated locally from the project's concept picture), installed from a committed RTSAI-Art candidate with the same bytes; original RA2 files were read only locally to measure target statistics, never as input pixels; the flags are drawn from code. See docs/art-provenance.md.",
+ "commercialRa2Data": "None found. Every unit sprite and cameo is a render of the project's own 3D model (a GLB generated locally from the project's concept picture, or a Concept Forge model authored in code), installed from a committed RTSAI-Art candidate with the same bytes; original RA2 files were read only locally to measure target statistics, never as input pixels; the flags are drawn from code. See docs/art-provenance.md.",
  "removed": "2026-10-06: the pre-promotion placeholder art left the mod (procedural voxels and infantry/defense SHPs, faction palettes, Qwen-Image cameos, Levant previews). RTSAI-Art history/ keeps every superseded file with a manifest (what it was, which release used it, its generator) and the old record (history/_records/ART-PROVENANCE.json).",
  "summary": {
-  "files": 313,
+  "files": 327,
   "byOrigin": {
+   "procedural/concept-forge": 1,
    "procedural/procedural-flag": 3,
    "procedural/project-geometry": 61,
+   "rendered-from-procedural-model/concept-forge": 13,
    "rendered-from-project-geometry/project-geometry": 249
   },
   "flags": {}
@@ -1464,6 +1474,227 @@
    },
    "runtime": "referenced by rules/sequences"
   },
+  "forge/directorate.pal": {
+   "sha256": "fb06c9b6a4f5ecab4176264cc3b6e4db62153240906e4f5222b02389f9c59e37",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirghost/candidates/forge-v1/directorate.pal",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "palette (index 0 transparent, 1 shadow, 16-31 player remap)",
+   "origin": "procedural",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "script": "computed by the route from the project's material classes and faction colours",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-phantom-jet",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirghost/hull.png": {
+   "sha256": "40e1cf15b083129ed691e1a9f987a8eee88fb4f09bb1f3ab1223391b94ed7b7a",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirghost/candidates/forge-v1/hull.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-phantom-jet",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirhouse/base.png": {
+   "sha256": "4287312c88cffaf5585faaf97679d6a8ccc7bc5fd04cef4e835325498a2f9d3e",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirhouse/candidates/forge-v1/base.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-picture-house",
+    "forgeCommit": "169778093dbc81f816120c8016b33d69124289ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirhouse/build.png": {
+   "sha256": "35a0abfdabb8b99d598b3361d12d97effe0d7e4dc8c99a0c58e9a0b55441ceb8",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirhouse/candidates/forge-v1/build.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-picture-house",
+    "forgeCommit": "169778093dbc81f816120c8016b33d69124289ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirhouse/cameo-nolabel.png": {
+   "sha256": "d61f06e093c4a7c92149b32e5c7ccd1f10e7340856e75dd22479710f5b3fd244",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirhouse/candidates/forge-v1/cameo-nolabel.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-picture-house",
+    "forgeCommit": "169778093dbc81f816120c8016b33d69124289ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirjammer/hull.png": {
+   "sha256": "4983c84bb2b1c53d366d1b5f10e460fd0c406eb2f0ee8753c16ecd09d67b40de",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirjammer/candidates/forge-v1/hull.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept og-jammer-truck",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirmast/base.png": {
+   "sha256": "eaa721613217035718b6cdc03eca49a88c18b86772fb0b8c46e63801cbbf5ed7",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirmast/candidates/forge-v1/base.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-mast",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirmast/build.png": {
+   "sha256": "8d98f075d2d952b7786d93c15d9959cbb4acf4d4bea352ec5d47884021ad1f99",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirmast/candidates/forge-v1/build.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-mast",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirmast/cameo-nolabel.png": {
+   "sha256": "08b491d88e20adb46794703c91d4b455671fdebb17fdac5b1722f5eae781b1c4",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirmast/candidates/forge-v1/cameo-nolabel.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-mast",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2diroperative/body.png": {
+   "sha256": "c35afc9e000f9624d7e49fca00cb9f39bcae356bc9e66c1c7e0618bbdb751b33",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2diroperative/candidates/forge-v1/body.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-operative",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
   "icons/r2ah64sa.png": {
    "sha256": "fde65a070969f846b99c2fcc12674733577db2fe31e47fc1629b3cb841c5842e",
    "source": {
@@ -2099,6 +2330,154 @@
      "model": "built-in image generation tool (model ID unavailable)",
      "costUsd": null
     }
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2dirhouse.png": {
+   "sha256": "72d513beb6420074a98370447071e59174d9443f6f8aca56f2206196e3bd49e9",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirhouse/candidates/forge-v1/cameo.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "nameBar": {
+    "text": "PIC HOUSE",
+    "fluentKey": "directorate-r2dirhouse-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2dirhouse/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-picture-house",
+    "forgeCommit": "169778093dbc81f816120c8016b33d69124289ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2dirjammer.png": {
+   "sha256": "cf59c07cfa4c2c947c3a360a8f4f3251ca91f1d8aa893a712cc49697fc67ab93",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirjammer/candidates/forge-v1/cameo.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "nameBar": {
+    "text": "JAMMER",
+    "fluentKey": "directorate-r2dirjammer-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2dirjammer/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept og-jammer-truck",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2dirmast.png": {
+   "sha256": "c81d2551db92e0071b9132a90b2b408c2bb4ccb83daf104eb8a220962943ee95",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirmast/candidates/forge-v1/cameo.png",
+    "commit": "169778093dbc81f816120c8016b33d69124289ef",
+    "date": "2026-12-14"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "nameBar": {
+    "text": "MAST",
+    "fluentKey": "directorate-r2dirmast-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2dirmast/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-mast",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2diroperative.png": {
+   "sha256": "532a969561af8e9ef3a643aaacd19417042e59956e0a24cbab632cf30c828393",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2diroperative/candidates/forge-v1/cameo.png",
+    "commit": "533eedbd973c3ad573cc2bf8db715da5c8336876",
+    "date": "2026-12-14"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_build.py / forge_infantry.py (render, light and material per pixel) -> forge_export.py (indexed sheets, Directorate palette) -> forge_install.py (OpenRA sheets)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-14",
+   "approved": "owner, 14 Dec 2026: 'Put all five in' (decision card after the Directorate art page)",
+   "nameBar": {
+    "text": "GLASS OP",
+    "fluentKey": "directorate-r2diroperative-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2diroperative/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept dir-operative",
+    "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
    },
    "runtime": "referenced by rules/sequences"
   },

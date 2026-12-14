@@ -1,0 +1,177 @@
+# Obsidian Directorate signature art: the Concept Forge set (RTSAI-Art tools/forge/forge_directorate.py), installed on
+# 14 Dec 2026 after the owner chose "Put all five in". Sheets are indexed PNGs (FrameSize/FrameAmount chunks) on the
+# Directorate palette (forge/directorate.pal, defined in directorate.yaml); their sources are the forge-v1 candidates
+# in RTSAI-Art units/<actor>/candidates/forge-v1 (ART-PROVENANCE.json). The Phantom Tank keeps the Battle Tank look on
+# purpose. Damaged states fall back to the intact frames. Offset z lifts each unit in front of its ground by the depth
+# its frames reach below the anchor (tools/unit-depth.py).
+
+r2dirmast:
+	idle:
+		Filename: ra2|modern-factions/forge/r2dirmast/base.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0, -19.5, 22
+	make:
+		Filename: ra2|modern-factions/forge/r2dirmast/build.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0, -19.5, 22
+	icon:
+		Filename: ra2|modern-factions/icons/r2dirmast.png
+		Offset: 0, 0
+	power-icon:
+		Filename: ra2|modern-factions/forge/r2dirmast/cameo-nolabel.png
+		Offset: 0, 0
+
+r2dirhouse:
+	idle:
+		Filename: ra2|modern-factions/forge/r2dirhouse/base.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0, -8.5, 36
+	make:
+		Filename: ra2|modern-factions/forge/r2dirhouse/build.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0, -8.5, 36
+	active:
+		Filename: ra2|modern-factions/forge/r2dirhouse/base.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0, -8.5, 36
+	icon:
+		Filename: ra2|modern-factions/icons/r2dirhouse.png
+		Offset: 0, 0
+	power-icon:
+		Filename: ra2|modern-factions/forge/r2dirhouse/cameo-nolabel.png
+		Offset: 0, 0
+
+r2dirjammer:
+	Inherits@MC: ^MindControllable
+	Inherits@Muzzle: ^WithCannonMuzzle
+	idle:
+		Filename: ra2|modern-factions/forge/r2dirjammer/hull.png
+		Length: 1
+		Stride: 3
+		Facings: 32
+		Tick: 200
+		Offset: 0.5, -8, 24
+	move:
+		Filename: ra2|modern-factions/forge/r2dirjammer/hull.png
+		Length: 3
+		Facings: 32
+		Tick: 90
+		Offset: 0.5, -8, 24
+	icon:
+		Filename: ra2|modern-factions/icons/r2dirjammer.png
+		Offset: 0, 0
+
+r2diroperative:
+	Inherits@MC: ^MindControllable
+	stand:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Length: 1
+		Facings: 8
+		Tick: 160
+		Offset: 7, -9.5, 13
+	run:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 90
+		Offset: 7, -9.5, 13
+	idle1:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 72
+		Length: 12
+		Facings: 8
+		Tick: 120
+		Offset: 7, -9.5, 13
+	idle2:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 168
+		Length: 12
+		Facings: 8
+		Tick: 120
+		Offset: 7, -9.5, 13
+	prone-run:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 264
+		Length: 6
+		Facings: 8
+		Tick: 110
+		Offset: 7, -9.5, 13
+	prone-stand:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 312
+		Length: 1
+		Facings: 8
+		Tick: 160
+		Offset: 7, -9.5, 13
+	die1:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 320
+		Length: 14
+		Facings: 1
+		Tick: 70
+		Offset: 7, -9.5, 13
+	die2:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 334
+		Length: 14
+		Facings: 1
+		Tick: 70
+		Offset: 7, -9.5, 13
+	shoot:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 348
+		Length: 6
+		Facings: 8
+		Tick: 80
+		Offset: 7, -9.5, 13
+	prone-shoot:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 396
+		Length: 6
+		Facings: 8
+		Tick: 80
+		Offset: 7, -9.5, 13
+	liedown:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 444
+		Length: 4
+		Facings: 8
+		Tick: 80
+		Offset: 7, -9.5, 13
+	standup:
+		Filename: ra2|modern-factions/forge/r2diroperative/body.png
+		Start: 476
+		Length: 4
+		Facings: 8
+		Tick: 80
+		Offset: 7, -9.5, 13
+	icon:
+		Filename: ra2|modern-factions/icons/r2diroperative.png
+		Offset: 0, 0
+
+r2dirghost:
+	Inherits@MC: ^MindControllable
+	Inherits@Muzzle: ^WithCannonMuzzle
+	idle:
+		Filename: ra2|modern-factions/forge/r2dirghost/hull.png
+		Length: 3
+		Facings: 32
+		Tick: 90
+		Offset: 3, 27.8, 17
+	move:
+		Filename: ra2|modern-factions/forge/r2dirghost/hull.png
+		Length: 3
+		Facings: 32
+		Tick: 90
+		Offset: 3, 27.8, 17

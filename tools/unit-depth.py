@@ -22,6 +22,7 @@ from __future__ import annotations
 import re
 import struct
 import sys
+import zlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -32,6 +33,7 @@ CHECKED = [
     "modern-factions/art-vehicles-sequences.yaml",
     "modern-factions/art-infantry-sequences.yaml",
     "standalone/units/units-sequences.yaml",
+    "modern-factions/directorate-sequences.yaml",
 ]
 
 
@@ -130,6 +132,60 @@ def boxes(path: Path):
     return _boxes[path]
 
 
+# ------------------------------------------------------------------------------------------------ PNG sheets
+PNGS = {p.relative_to(MOD).as_posix(): p for p in MOD.rglob("*.png")}
+
+
+def png_boxes(path: Path):
+    """(frame height, [(top, bottom) of each frame's opaque box]) of an indexed PNG sheet (FrameSize/FrameAmount
+    text chunks, frames in rows, index 0 transparent), as the Concept Forge writes them."""
+    if path in _boxes:
+        return _boxes[path]
+    b = path.read_bytes()
+    pos, idat, text = 8, b"", {}
+    while pos < len(b):
+        n, kind = struct.unpack_from(">I4s", b, pos)
+        data = b[pos + 8:pos + 8 + n]
+        if kind == b"IHDR":
+            w, h, depth, ctype = struct.unpack_from(">IIBB", data)
+        elif kind == b"IDAT":
+            idat += data
+        elif kind == b"tEXt":
+            k, _, v = data.partition(b"\0")
+            text[k.decode()] = v.decode()
+        pos += 12 + n
+    if depth != 8 or ctype != 3 or "FrameSize" not in text:
+        _boxes[path] = (0, [])
+        return _boxes[path]
+    raw, rows, prev = zlib.decompress(idat), [], bytearray(w)
+    for y in range(h):
+        f, line = raw[y * (w + 1)], bytearray(raw[y * (w + 1) + 1:(y + 1) * (w + 1)])
+        for x in range(w):
+            a = line[x - 1] if x else 0
+            up, ul = prev[x], (prev[x - 1] if x else 0)
+            if f == 1:
+                line[x] = (line[x] + a) & 255
+            elif f == 2:
+                line[x] = (line[x] + up) & 255
+            elif f == 3:
+                line[x] = (line[x] + (a + up) // 2) & 255
+            elif f == 4:
+                pa, pb, pc = abs(up - ul), abs(a - ul), abs(a + up - 2 * ul)
+                line[x] = (line[x] + (a if pa <= pb and pa <= pc else up if pb <= pc else ul)) & 255
+        rows.append(bytes(line))
+        prev = line
+    fw, fh = (int(v) for v in text["FrameSize"].split(","))
+    count = int(text.get("FrameAmount", (w // fw) * (h // fh)))
+    per_row = w // fw
+    out = []
+    for i in range(count):
+        x0, y0 = (i % per_row) * fw, (i // per_row) * fh
+        opaque = [y for y in range(fh) if any(rows[y0 + y][x0:x0 + fw])]
+        out.append((opaque[0], opaque[-1] + 1) if opaque else None)
+    _boxes[path] = (fh, out)
+    return _boxes[path]
+
+
 def frames_of(seq, defaults, count):
     start = int(field(seq, defaults, "Start", "0"))
     length = field(seq, defaults, "Length", "1")
@@ -157,10 +213,15 @@ def reach(seq, defaults):
     if field(seq, defaults, "ZRamp") not in (None, "0") or field(seq, defaults, "DepthSprite"):
         return None
     fn = field(seq, defaults, "Filename", "")
-    path = FILES.get(fn.split("|")[-1].split("/")[-1].lower())
-    if not fn.lower().endswith(".shp") or path is None:
-        return None
-    h, rows = boxes(path)
+    if fn.lower().endswith(".png") and fn.split("|")[-1] in PNGS:
+        h, rows = png_boxes(PNGS[fn.split("|")[-1]])
+        if not rows:
+            return None
+    else:
+        path = FILES.get(fn.split("|")[-1].split("/")[-1].lower())
+        if not fn.lower().endswith(".shp") or path is None:
+            return None
+        h, rows = boxes(path)
     dy, _ = offset(seq, defaults)
     bottoms = [rows[i][1] for i in frames_of(seq, defaults, len(rows)) if rows[i]]
     return max(bottoms) - h / 2 + dy if bottoms else None

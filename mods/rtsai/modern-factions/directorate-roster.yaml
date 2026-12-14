@@ -1,13 +1,12 @@
 # Obsidian Directorate signature actors (directorate.yaml has the faction, its doctrine and the shared receivers).
-# First pass: every actor reuses approved in-game art, so the owner can commission the forge set later
-# (RTSAI-Art tools/forge/forge_directorate.py: sensor mast, picture house, jammer truck and the rest are concepts only):
-#   r2dirphantom    the Battle Tank (mtnk, web-mtnk sprite), on purpose: enemies must not tell it from the real one
-#   r2dirjammer     Israel's Mobile Air Shield sprite and cameo (r2ilshield)
-#   r2diroperative  Israel's Recon Specialist sprite and cameo (r2ilrecon)
-#   r2dirmast       China's Spectrum EW Station sprite and cameo (r2spectrum)
-#   r2dirhouse      the base kit's array tower (sw2-israel; the EW Array and Israel's Beam Lance Director use it too)
-#   r2dirghost      Israel's Falcon Multirole Jet sprite (r2ilfalcon)
-# The cameos keep their old name bars (AIR SHIELD, RECON, SPECTRUM, EW ARRAY) until relabelled cameos are approved.
+# Art: the Concept Forge set (RTSAI-Art tools/forge/forge_directorate.py), approved by the owner on 14 Dec 2026 ("Put all
+# five in") and installed from the forge-v1 candidates (directorate-sequences.yaml, forge/, icons/):
+#   r2dirjammer     jammer truck with the open coil on its roof            cameo JAMMER
+#   r2diroperative  hooded operative with a suppressed SMG and a radio     cameo OPERATIVE
+#   r2dirmast       black-glass sensor mast                                cameo MAST
+#   r2dirhouse      the Picture House: roof screen, glass face, two coils  cameo PIC HOUSE (3x3, rendered at size 3)
+#   r2dirghost      the Retouch phantom jet
+#   r2dirphantom    still the Battle Tank (mtnk), on purpose: enemies must not tell it from the real one
 # Voices: China's English unit lines (directorate-voices.yaml); announcer: Israel's (eva-notifications.yaml).
 
 # Phantom contacts. A hollow decoy: enemies see a Battle Tank (Tooltip GenericName), at full health and with the same
@@ -88,14 +87,16 @@ r2dirjammer:
 		IsPlayerPalette: true
 	-RenderVoxels:
 	RenderSprites:
-		Image: r2ilshield
-		PlayerPalette: r2prerender-israelplayer
+		Image: r2dirjammer
+		PlayerPalette: forge-directorateplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithFacingSpriteBody:
+	WithMoveAnimation:
+		MoveSequence: move
+	# The coil is part of the hull sprite: the turret stays only to aim the machine gun.
 	Turreted:
 		Offset: -14,0,0
-	WithSpriteTurret:
 	RTSAIVoiced:
 		VoiceSet: R2DirectoratevehicleVoice
 	StrategicRole:
@@ -129,12 +130,12 @@ r2diroperative:
 		DetectionTypes: Cloak
 		IsPlayerPalette: true
 	RenderSprites:
-		Image: r2ilrecon
-		PlayerPalette: r2ilrecon-glb-player
+		Image: r2diroperative
+		PlayerPalette: forge-directorateplayer
 	TakeCover:
 		ProneSequencePrefix: prone-
 	WithDeathAnimation@normal:
-		DeathSequencePalette: r2ilrecon-glb-player
+		DeathSequencePalette: forge-directorateplayer
 		DeathPaletteIsPlayerPalette: true
 	RTSAIVoiced:
 		VoiceSet: R2DirectorateinfantryVoice
@@ -159,7 +160,10 @@ r2dirmast:
 	Power:
 		Amount: -60
 	RenderSprites:
-		Image: r2spectrum
+		Image: r2dirmast
+		PlayerPalette: forge-directorateplayer
+	# The mast's own sheet animates; Spectrum's spinning dish overlay is not part of it.
+	-WithIdleOverlay@dish:
 	-ProximityExternalCondition@network:
 	ProximityExternalCondition@tap:
 		Condition: sensor-tapped
@@ -187,11 +191,12 @@ r2dirhouse:
 	Valued:
 		Cost: 3000
 	RenderSprites:
-		Image: sw2-israel
+		Image: r2dirhouse
+		PlayerPalette: forge-directorateplayer
 	AirstrikePower@retouch:
 		OrderName: R2DirRetouch
-		IconImage: sw2-israel
-		Icon: icon
+		IconImage: r2dirhouse
+		Icon: power-icon
 		ChargeInterval: 7500
 		Name: directorate-retouch-name
 		Description: directorate-retouch-description
@@ -218,8 +223,8 @@ r2dirhouse:
 		SupportPowerPaletteOrder: 30
 	GrantExternalConditionPower@tap:
 		OrderName: R2DirSensorTap
-		IconImage: r2spectrum
-		Icon: icon
+		IconImage: r2dirmast
+		Icon: power-icon
 		ChargeInterval: 3000
 		Name: directorate-tap-name
 		Description: directorate-tap-description
@@ -271,8 +276,8 @@ r2dirghost:
 	-RenderVoxels:
 	-WithVoxelBody:
 	RenderSprites:
-		Image: r2ilfalcon
-		PlayerPalette: r2prerender-israelplayer
+		Image: r2dirghost
+		PlayerPalette: forge-directorateplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithShadow:

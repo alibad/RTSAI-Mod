@@ -16,6 +16,9 @@ Sources (since the owner-approved art preview was promoted on 2026-10-06):
   * infantry/  GLB-rigged infantry sprites and palettes          RTSAI-Art units/<actor>/candidates/sprite-v3-glb
   * buildings/ building and defense sprites and palettes         RTSAI-Art units/<actor>/candidates/sprite-v3-glb
   * icons/     build-menu cameos with a name bar                 RTSAI-Art units/<actor>/candidates/cameo-v3-render
+               (forge actors: units/<actor>/candidates/forge-v1/cameo.png)
+  * forge/     Concept Forge sheets and the faction's forge palette RTSAI-Art units/<actor>/candidates/forge-v1
+               (owner-approved forge sets, first the Obsidian Directorate on 14 Dec 2026)
   * ui/        lobby flag atlases drawn by OpenRA-AI scripts/build-levant-flags.py (PIL primitives); the tiles decided
                on 6 Dec 2026 (emblems, usa/poland/rusfed/ukr, family random pools) by tools/identity-flags.py
 Each candidate's file must match the installed file byte for byte, and its bytes must be committed in RTSAI-Art.
@@ -47,7 +50,10 @@ ROUTES = {  # folder -> (candidate id, file type)
     "buildings": ("sprite-v3-glb", "building or defense sprite (TS/RA2 SHP: idle, damaged, build-up, turret and fire "
                                    "where armed, shadow frames)"),
     "icons": ("cameo-v3-render", "build-palette cameo, 60x48 RGB PNG with a name bar"),
+    "forge": ("forge-v1", "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's "
+                          "forge palette)"),
 }
+FORGE_ICON = ("forge-v1", "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)")
 FONT = "tools/fonts/kenney/kenpixel.ttf"
 FONT_LICENSE = "tools/fonts/kenney/LICENSE.txt"
 
@@ -68,6 +74,17 @@ GENERATORS = {
             "sprite-v3-glb (buildings)": "tools/building_sprites.py: the GLB rendered isometrically with damage, "
                                          "build-up, turret and fire frames",
             "cameo-v3-render": "tools/cameo_render.py: a perspective render of the installed model, 60x48 post, name bar",
+        },
+    },
+    "concept-forge": {
+        "kind": "renders of the project's own procedural models, made on the CPU by RTSAI-Art tools/forge",
+        "license": "GPL-3.0-or-later (project code and its output)",
+        "inputs": "Parametric models authored in Python (RTSAI-Art tools/forge, e.g. forge_directorate.py), built and "
+                  "rendered in Blender Cycles (CPU) with per-pixel light and material passes, then indexed to the "
+                  "faction's forge palette. No image-to-3D, no external pictures and no RA2 pixels.",
+        "routes": {
+            "forge-v1": "forge_build.py / forge_infantry.py (render) -> forge_export.py (indexed sheets, palette) -> "
+                        "forge_install.py (OpenRA sheets); cameos from forge_views.py hero renders with a name bar",
         },
     },
     "procedural-flag": {
@@ -161,8 +178,18 @@ def route_entry(rel: str, digest: str, art: Art) -> dict:
     cid, kind = ROUTES[folder]
     entry: dict = {"sha256": digest}
     stem = name.rsplit(".", 1)[0]
+    forge = folder == "forge"
     if folder == "icons":
         cand = art.repo / "units" / stem / "candidates" / cid / "cameo.png"
+        if not cand.exists() and (art.repo / "units" / stem / "candidates" / FORGE_ICON[0] / "cameo.png").exists():
+            cid, kind = FORGE_ICON
+            cand = art.repo / "units" / stem / "candidates" / cid / "cameo.png"
+            forge = True
+    elif forge and "/" not in name:
+        cand = art.find(cid, name, digest)            # the faction's forge palette, shared by its actors
+    elif forge:
+        actor_dir, fname = name.split("/", 1)
+        cand = art.repo / "units" / actor_dir / "candidates" / cid / fname
     elif name.endswith(".pal") and folder == "vehicles":
         cand = art.find(cid, name, digest)            # one palette per faction, shared by its units
     else:
@@ -177,8 +204,8 @@ def route_entry(rel: str, digest: str, art: Art) -> dict:
     entry["source"] = {"repo": ART_REPO, "path": cand.relative_to(art.repo).as_posix(), **(ref or {})}
     pal = name.endswith(".pal")
     entry["type"] = "palette (index 0 transparent, 1 shadow, 16-31 player remap)" if pal else kind
-    entry["origin"] = "procedural" if pal else "rendered-from-project-geometry"
-    entry["generator"] = "project-geometry"
+    entry["origin"] = "procedural" if pal else ("rendered-from-procedural-model" if forge else "rendered-from-project-geometry")
+    entry["generator"] = "concept-forge" if forge else "project-geometry"
     entry["candidate"] = cid
     entry["route"] = meta.get("route") or meta.get("model")
     entry["tool"] = meta.get("createdBy") or meta.get("model")
@@ -186,11 +213,15 @@ def route_entry(rel: str, digest: str, art: Art) -> dict:
     if pal:
         entry["script"] = "computed by the route from the project's material classes and faction colours"
     geo = art.geometry(actor, meta)
+    if forge:
+        geo = {"model": f"RTSAI-Art tools/forge concept {meta.get('concept')}", "forgeCommit": meta.get("forgeCommit")}
+        entry["approved"] = meta.get("approved")
     if folder == "icons":
-        src = (meta.get("source") or {}).get("candidate")
-        entry["renderedFrom"] = src
-        if src:
-            geo = art.geometry(actor, art.meta(art.repo / src))
+        if not forge:
+            src = (meta.get("source") or {}).get("candidate")
+            entry["renderedFrom"] = src
+            if src:
+                geo = art.geometry(actor, art.meta(art.repo / src))
         label = meta.get("label") or {}
         font = art.repo / FONT
         entry["nameBar"] = {"text": label.get("text"), "fluentKey": label.get("fluentKey"),
@@ -253,13 +284,14 @@ def build(args) -> dict:
     used_generators = {e.get("generator") for e in files.values()}
     return {
         "schemaVersion": 1,
-        "scope": "Every art file under mods/rtsai/modern-factions (vehicles, infantry, buildings, icons, ui). Rules, "
+        "scope": "Every art file under mods/rtsai/modern-factions (vehicles, infantry, buildings, icons, forge, ui). Rules, "
                  "Fluent text, audio and this record are out of scope.",
         "generatedBy": "tools/art-provenance.py",
         "sources": {ART_REPO: {"repo": args.art.name, "head": art.head}},
         "generators": {k: v for k, v in GENERATORS.items() if k in used_generators},
         "commercialRa2Data": "None found. Every unit sprite and cameo is a render of the project's own 3D model (a GLB "
-                             "generated locally from the project's concept picture), installed from a committed RTSAI-Art "
+                             "generated locally from the project's concept picture, or a Concept Forge model authored in "
+                             "code), installed from a committed RTSAI-Art "
                              "candidate with the same bytes; original RA2 files were read only locally to measure target "
                              "statistics, never as input pixels; the flags are drawn from code. See docs/art-provenance.md.",
         "removed": "2026-10-06: the pre-promotion placeholder art left the mod (procedural voxels and infantry/defense "

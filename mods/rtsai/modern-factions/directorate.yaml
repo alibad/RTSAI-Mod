@@ -15,8 +15,9 @@
 # No nuclear weapon, as for every faction. Engine id directorate; catalog id obsidian-directorate. It is never part of
 # the random pools (rules/world.yaml Faction@random and experience/directorate.yaml).
 #
-# Art and voices are reused from approved in-game work until the forge set (RTSAI-Art tools/forge/forge_directorate.py,
-# concepts only) is commissioned: see directorate-roster.yaml and the faction's catalog entry.
+# Art: the five signature actors use the Concept Forge set (RTSAI-Art tools/forge/forge_directorate.py), approved by
+# the owner on 14 Dec 2026, on the Directorate palette below (directorate-sequences.yaml). Voices are still reused from
+# approved in-game work: see directorate-roster.yaml and the faction's catalog entry.
 World:
 	Faction@directorate:
 		Name: ra2-modern-directorate-name
@@ -147,3 +148,14 @@ gaspysat:
 
 ^Aircraft:
 	Inherits@dirtapped: ^R2DirectorateTappable
+
+# The forge sheets' palette (index 0 transparent, 1 shadow, 16-31 player remap).
+^Palettes:
+	PaletteFromFile@forge-directorate:
+		Name: forge-directorate
+		Filename: ra2|modern-factions/forge/directorate.pal
+		ShadowIndex: 1
+	PlayerColorPalette@forge-directorate:
+		BasePalette: forge-directorate
+		BaseName: forge-directorateplayer
+		RemapIndex: 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31
