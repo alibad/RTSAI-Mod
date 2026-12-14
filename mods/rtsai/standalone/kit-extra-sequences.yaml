@@ -97,30 +97,72 @@ unit-htk-lebanon:
 unit-sapc-china:
 	Inherits@sapc: sapc
 	Inherits@kit: sapc-china
+	swim:
+		Filename: sapcswim-china.shp
+		Start: 0
+		Facings: 32
+		ShadowStart: 32
+		Offset: 0, 0, 16
 
 unit-sapc-iran:
 	Inherits@sapc: sapc
 	Inherits@kit: sapc-iran
+	swim:
+		Filename: sapcswim-iran.shp
+		Start: 0
+		Facings: 32
+		ShadowStart: 32
+		Offset: 0, 0, 16
 
 unit-sapc-turkey:
 	Inherits@sapc: sapc
 	Inherits@kit: sapc-turkey
+	swim:
+		Filename: sapcswim-turkey.shp
+		Start: 0
+		Facings: 32
+		ShadowStart: 32
+		Offset: 0, 0, 16
 
 unit-sapc-saudi:
 	Inherits@sapc: sapc
 	Inherits@kit: sapc-saudi
+	swim:
+		Filename: sapcswim-saudi.shp
+		Start: 0
+		Facings: 32
+		ShadowStart: 32
+		Offset: 0, 0, 16
 
 unit-sapc-israel:
 	Inherits@sapc: sapc
 	Inherits@kit: sapc-israel
+	swim:
+		Filename: sapcswim-israel.shp
+		Start: 0
+		Facings: 32
+		ShadowStart: 32
+		Offset: 0, 0, 16
 
 unit-sapc-yemen:
 	Inherits@sapc: sapc
 	Inherits@kit: sapc-yemen
+	swim:
+		Filename: sapcswim-yemen.shp
+		Start: 0
+		Facings: 32
+		ShadowStart: 32
+		Offset: 0, 0, 16
 
 unit-sapc-lebanon:
 	Inherits@sapc: sapc
 	Inherits@kit: sapc-lebanon
+	swim:
+		Filename: sapcswim-lebanon.shp
+		Start: 0
+		Facings: 32
+		ShadowStart: 32
+		Offset: 0, 0, 16
 
 unit-lcrf-china:
 	Inherits@lcrf: lcrf

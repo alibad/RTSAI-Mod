@@ -545,7 +545,15 @@ sapc:
 			lebanon: unit-sapc-lebanon
 	BodyOrientation:
 		QuantizedFacings: 32
+	GrantConditionOnTerrain@AFLOAT:
+		Condition: afloat
+		TerrainTypes: Water
 	WithFacingSpriteBody:
+		RequiresCondition: !afloat
+	WithFacingSpriteBody@AFLOAT:
+		Name: afloat
+		Sequence: swim
+		RequiresCondition: afloat
 
 lcrf:
 	WithVoxelBody:

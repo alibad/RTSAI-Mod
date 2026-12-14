@@ -116,6 +116,10 @@ UNITS = {
     "dog": ("dog", None, [], ""),
     "engineer": ("engineer", None, [], ""),
 }
+# Kit units with an afloat picture (RTSAI-Art base_kit <role>swim: no wheels, hull sunk to the water line), drawn on
+# water instead of the land body (owner, 14 Dec 2026: the amphibious transport looked like it had wheels in water).
+AFLOAT = {"sapc": "sapcswim"}
+AFLOAT_TERRAIN = "Water"
 # Actors that inherit a converted unit but keep their own look.
 UNIT_INHERITORS = {
     # China's Kunlun landing ship inherits lcrf and renders its own prerendered sprite.
@@ -147,9 +151,14 @@ def units() -> str:
         if off is None:                              # infantry: same body traits, kit image
             out.append(f"{actor}:\n{sprite}{extra}\n")
             continue
+        body = "\tWithFacingSpriteBody:\n"
+        if role in AFLOAT and kit_has(f"{AFLOAT[role]}-china", units=True):
+            body = (f"\tGrantConditionOnTerrain@AFLOAT:\n\t\tCondition: afloat\n\t\tTerrainTypes: {AFLOAT_TERRAIN}\n"
+                    "\tWithFacingSpriteBody:\n\t\tRequiresCondition: !afloat\n"
+                    "\tWithFacingSpriteBody@AFLOAT:\n\t\tName: afloat\n\t\tSequence: swim\n\t\tRequiresCondition: afloat\n")
         out.append(f"{actor}:\n" + "".join(f"\t{t}:\n\t\tRequiresCondition: {VOXEL_OFF}\n" for t in off)
                    + "".join(f"\t-{t}:\n" for t in drop) + sprite
-                   + "\tBodyOrientation:\n\t\tQuantizedFacings: 32\n\tWithFacingSpriteBody:\n" + extra + "\n")
+                   + "\tBodyOrientation:\n\t\tQuantizedFacings: 32\n" + body + extra + "\n")
     parents = {"r2kunlun": "lcrf", "amcv.colorpicker": "amcv"}
     for actor, text in UNIT_INHERITORS.items():
         if parents[actor] in done:
@@ -248,6 +257,9 @@ def kit_extra_sequences() -> str:
                 out.append(f"unit-{role}-{f}:\n" + "".join(f"\tInherits@{s.lstrip('^')}: {s}\n" for s in stock)
                            + f"\tInherits@kit: {role}-{f}\n"
                            + "".join(f"\t{s}:\n\t\tFilename: {role}-{f}.shp\n" for s in KIT_FILE_SEQUENCES.get(role, []))
+                           + (f"\tswim:\n\t\tFilename: {AFLOAT[role]}-{f}.shp\n\t\tStart: 0\n\t\tFacings: 32\n"
+                              "\t\tShadowStart: 32\n\t\tOffset: 0, 0, 16\n"
+                              if role in AFLOAT and kit_has(f"{AFLOAT[role]}-{f}", units=True) else "")
                            + "\n")
     written = set()
     for f in FACTIONS:
