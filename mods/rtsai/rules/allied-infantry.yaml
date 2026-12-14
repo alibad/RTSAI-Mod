@@ -177,6 +177,11 @@ e1:
 	WithInfantryBody:
 		DefaultAttackSequence: shoot
 		RequiresCondition: undeployed
+	# Dug in behind sandbags a G.I. takes half damage, as deploying promises (owner, 14 Dec 2026: deployed G.I.s lost to
+	# conscripts, which go prone and take half; Red Alert 2 itself gives a deployed G.I. no protection).
+	DamageMultiplier@SANDBAGS:
+		Modifier: 50
+		RequiresCondition: deployed
 	GrantConditionOnDeploy:
 		DeployedCondition: deployed
 		UndeployedCondition: undeployed

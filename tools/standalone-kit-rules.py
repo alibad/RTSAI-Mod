@@ -105,7 +105,7 @@ UNITS = {
     "smcv": ("mcv", ["WithVoxelBody"], [], ""),
     "cmin": ("harv", [], ["WithVoxelUnloadBody"], ""),
     "harv": ("harv", ["WithVoxelTurret"], ["WithVoxelUnloadBody"], ""),
-    "htk": ("htk", ["WithVoxelTurret", "WithVoxelBody"], [],
+    "htk": ("htk", ["WithVoxelTurret", "WithVoxelBarrel", "WithVoxelBody"], [],
             "\tWithSpriteTurret:\n\tTurreted:\n\t\tOffset: 0,0,582\n"
             "\tArmament@primary:\n\t\tLocalOffset: 489,-244,212, 489,244,212\n"
             "\tArmament@secondary:\n\t\tLocalOffset: 489,-244,212, 489,244,212\n"),
