@@ -41,6 +41,22 @@ function page(f,s,body){
 }
 const b=await chromium.launch(); const p=await b.newPage({viewport:{width:1280,height:720}});
 let n=0;
+// Optional third argument: a job list (tools/voice-bakeoff.py jobs), one card per line and model with the model's name on it.
+const JOBS=process.argv[3];
+if(JOBS){
+  const scripts=Object.fromEntries(fs.readdirSync(SCRIPTS).filter(x=>x.endsWith('.json')).map(x=>{const d=JSON.parse(fs.readFileSync(`${SCRIPTS}/${x}`,'utf8'));return [d.faction,d];}));
+  for(const j of JSON.parse(fs.readFileSync(JOBS,'utf8'))){
+    const d=scripts[j.faction], f=fac[j.faction], s=d.sets.find(x=>x.voiceSet===j.voiceSet);
+    const dest=`${OUT}/${j.file}`; fs.mkdirSync(path.dirname(dest),{recursive:true});
+    const model=`<div class="model">${esc(j.label)}</div>`;
+    const body=j.title
+      ?`<div class="mid"><div class="chip">Voice models</div><div class="who">${esc(j.label)}</div><div class="units">${esc(d.nativeLanguage)} · ${esc(s.persona.name)}</div></div>`
+      :(l=>`<div class="mid"><div class="chip">${SLOT[l.slot]||l.slot}</div><div class="nat" dir="auto" style="font-size:64px;margin-top:0">${esc(l.native)}</div><div class="lit">${esc(l.translit)}</div><div class="lit">“${esc(l.en)}”</div></div>${model}`)(s.lines.find(x=>x.id===j.lineId));
+    await p.setContent(page(f,s,body).replace('</style>','.model{position:absolute;left:56px;bottom:84px;font-size:40px;font-weight:800;padding:10px 22px;border-radius:12px;background:#ffffff14;border:2px solid '+f.accent+'}</style>'),{waitUntil:'load'});
+    await p.evaluate(()=>document.fonts.ready); await p.screenshot({path:dest,type:'jpeg',quality:90}); n++;
+  }
+  await b.close(); console.log(n,'cards'); process.exit(0);
+}
 for(const file of fs.readdirSync(SCRIPTS).filter(x=>x.endsWith('.json'))){
   const d=JSON.parse(fs.readFileSync(`${SCRIPTS}/${file}`,'utf8')); const f=fac[d.faction];
   for(const s of d.sets){
