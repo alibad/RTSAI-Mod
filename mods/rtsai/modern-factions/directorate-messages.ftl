@@ -5,19 +5,20 @@ ra2-modern-directorate-description =
     Directorate family. A stateless sensor broker that fights the
     picture, not the army: phantom tanks, black-glass jammers, stolen
     sight, and the Retouch, a false strike that blinds radar.
+    Black budget: units cost 20% less; tapped enemies take 25% more damage.
     Signature: The Retouch
 
 directorate-r2dirphantom-name = Phantom Tank
 directorate-r2dirphantom-description = A hollow decoy. Enemies see a Battle Tank at full health; its gun barely scratches. Draws fire, fills their radar and hides the real column. Fragile, leaves no wreck and does not count towards defeat.
 
 directorate-r2dirjammer-name = Glass Jammer
-directorate-r2dirjammer-description = Jams enemy units within six cells (less range, wider spread) and may deflect guided missiles. Hidden while it stands still; moving, firing or damage reveals it. Weak gun; detectors and armor counter it.
+directorate-r2dirjammer-description = Jams and taps enemy units within six cells: less range, wider spread, and they take 25% more damage. May deflect guided missiles. Hidden while it stands still; moving, firing or damage reveals it. Weak gun; detectors and armor counter it.
 
 directorate-r2diroperative-name = Glass Operative
-directorate-r2diroperative-description = Concealed while still. Its suppressed rifle taps whatever it hits: for 20 seconds the target shows you everything it sees. Weak against armor; detectors and dogs find it.
+directorate-r2diroperative-description = Concealed while still. Its suppressed rifle taps whatever it hits: for 20 seconds the target shows you everything it sees and takes 25% more damage. Weak against armor; detectors and dogs find it.
 
 directorate-r2dirmast-name = Sensor Mast
-directorate-r2dirmast-description = Powered black-glass mast: eleven-cell sight, seven-cell cloak detection, and every enemy unit within nine cells shows you what it sees. Unarmed.
+directorate-r2dirmast-description = Powered black-glass mast: eleven-cell sight, seven-cell cloak detection, every enemy unit within nine cells shows you what it sees and takes 25% more damage, and those within six are jammed. Unarmed.
 
 directorate-r2dirghost-name = Retouch Phantom
 
@@ -35,7 +36,8 @@ directorate-retouch-description =
 directorate-tap-name = Sensor Tap
 directorate-tap-description =
     Every enemy unit in the area shows you
-    what it sees for 45 seconds.
+    what it sees and takes 25% more damage
+    for 45 seconds.
 notification-r2dirhouse-retouch-ready = The Retouch is ready.
 notification-r2dirhouse-retouch-launched = Retouch in progress.
 notification-r2dirhouse-retouch-incoming = Warning: enemy strike package inbound.

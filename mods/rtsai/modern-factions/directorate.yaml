@@ -110,6 +110,10 @@ gaspysat:
 	TimedConditionBar@tapped:
 		Condition: sensor-tapped
 		Color: 8A6F9E
+	# Exposed (balance pass, 14 Dec 2026): a tapped unit is laid bare, so everything hits it 25% harder.
+	DamageMultiplier@tapped:
+		Modifier: 125
+		RequiresCondition: sensor-tapped
 
 # Jamming reuses the orbital layer's GPS-jamming condition (orbital/rules.yaml, ^OrbitalJammable), so a jammed unit
 # is the same thing whoever jammed it. The orbital files load only in the isometric game; this copy (the same trait
@@ -131,13 +135,22 @@ gaspysat:
 		Condition: orbital-jammed
 		Color: 9C7BFF
 
+# Black budget (balance pass, 14 Dec 2026): Directorate infantry, vehicles and aircraft cost 80% to build. The
+# Directorate fields the shared Coalition kit, which trades badly against the modern factions per credit (Battle Tank
+# about 0.8, Orca about 0.4); the discount pays for that. Structures keep full price.
 ^Infantry:
 	Inherits@orbitaljam: ^OrbitalJammable
 	Inherits@dirtapped: ^R2DirectorateTappable
+	ProductionCostMultiplier@directorate:
+		Multiplier: 80
+		Prerequisites: faction.directorate
 
 ^Vehicle:
 	Inherits@orbitaljam: ^OrbitalJammable
 	Inherits@dirtapped: ^R2DirectorateTappable
+	ProductionCostMultiplier@directorate:
+		Multiplier: 80
+		Prerequisites: faction.directorate
 
 ^Ship:
 	Inherits@orbitaljam: ^OrbitalJammable
@@ -148,6 +161,9 @@ gaspysat:
 
 ^Aircraft:
 	Inherits@dirtapped: ^R2DirectorateTappable
+	ProductionCostMultiplier@directorate:
+		Multiplier: 80
+		Prerequisites: faction.directorate
 
 # The forge sheets' palette (index 0 transparent, 1 shadow, 16-31 player remap).
 ^Palettes:

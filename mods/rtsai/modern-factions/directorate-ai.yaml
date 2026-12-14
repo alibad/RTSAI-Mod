@@ -3,7 +3,8 @@
 # sensor-theft roles belong only to the Directorate's Phantom Tank, Glass Jammer and Glass Operative, so their shares
 # are inert for every other faction. The Picture House's two powers are fired like the other strategic powers
 # (superweapons.yaml): the Retouch over enemy structures with a force nearby, Sensor Tap over an enemy army.
-# First pass, not balanced with tools/balance-harness.py yet beyond a smoke match.
+# Balance pass (14 Dec 2026, tools/balance-harness.py, probes in tools/balance-campaigns-directorate.json): the bot
+# leans on cheap infantry and jammers, builds few strike aircraft (Orcas trade worst) and two Phantom Tanks at most.
 Player:
 	BotDoctrine@directorate:
 		Factions: directorate
@@ -14,20 +15,23 @@ Player:
 		RoleShareModifiers:
 			anti-air: 40
 			artillery: 80
-			strike-aircraft: 70
+			strike-aircraft: 20
 			transport: 50
+			line-infantry: 140
+			main-battle-tank: 80
+			anti-armor: 60
 	DoctrineUnitBuilderBotModule@normal:
 		RoleShares:
-			decoy: 10
-			electronic-warfare: 4
+			decoy: 3
+			electronic-warfare: 8
 			sensor-theft: 3
 		UnitsToBuild:
 			r2dirphantom: 10
 			r2dirjammer: 4
 			r2diroperative: 3
 		UnitLimits:
-			r2dirphantom: 6
-			r2dirjammer: 2
+			r2dirphantom: 2
+			r2dirjammer: 4
 			r2diroperative: 3
 	DoctrineBaseBuilderBotModule@normal:
 		BuildingFractions:
@@ -64,16 +68,16 @@ Player:
 					CheckRadius: 3c0
 	DoctrineUnitBuilderBotModule@medium:
 		RoleShares:
-			decoy: 10
-			electronic-warfare: 4
+			decoy: 3
+			electronic-warfare: 8
 			sensor-theft: 3
 		UnitsToBuild:
 			r2dirphantom: 10
 			r2dirjammer: 4
 			r2diroperative: 3
 		UnitLimits:
-			r2dirphantom: 6
-			r2dirjammer: 2
+			r2dirphantom: 2
+			r2dirjammer: 4
 			r2diroperative: 3
 	DoctrineBaseBuilderBotModule@medium:
 		BuildingFractions:
@@ -110,16 +114,16 @@ Player:
 					CheckRadius: 3c0
 	DoctrineUnitBuilderBotModule@rush:
 		RoleShares:
-			decoy: 10
-			electronic-warfare: 4
+			decoy: 3
+			electronic-warfare: 8
 			sensor-theft: 3
 		UnitsToBuild:
 			r2dirphantom: 10
 			r2dirjammer: 4
 			r2diroperative: 3
 		UnitLimits:
-			r2dirphantom: 6
-			r2dirjammer: 2
+			r2dirphantom: 2
+			r2dirjammer: 4
 			r2diroperative: 3
 	DoctrineBaseBuilderBotModule@rush:
 		BuildingFractions:
@@ -156,16 +160,16 @@ Player:
 					CheckRadius: 3c0
 	DoctrineUnitBuilderBotModule@turtle:
 		RoleShares:
-			decoy: 10
-			electronic-warfare: 4
+			decoy: 3
+			electronic-warfare: 8
 			sensor-theft: 3
 		UnitsToBuild:
 			r2dirphantom: 10
 			r2dirjammer: 4
 			r2diroperative: 3
 		UnitLimits:
-			r2dirphantom: 6
-			r2dirjammer: 2
+			r2dirphantom: 2
+			r2dirjammer: 4
 			r2diroperative: 3
 	DoctrineBaseBuilderBotModule@turtle:
 		BuildingFractions:
@@ -202,16 +206,16 @@ Player:
 					CheckRadius: 3c0
 	DoctrineUnitBuilderBotModule@naval:
 		RoleShares:
-			decoy: 10
-			electronic-warfare: 4
+			decoy: 3
+			electronic-warfare: 8
 			sensor-theft: 3
 		UnitsToBuild:
 			r2dirphantom: 10
 			r2dirjammer: 4
 			r2diroperative: 3
 		UnitLimits:
-			r2dirphantom: 6
-			r2dirjammer: 2
+			r2dirphantom: 2
+			r2dirjammer: 4
 			r2diroperative: 3
 	DoctrineBaseBuilderBotModule@naval:
 		BuildingFractions:

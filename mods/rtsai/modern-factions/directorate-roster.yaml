@@ -2,7 +2,7 @@
 # Art: the Concept Forge set (RTSAI-Art tools/forge/forge_directorate.py), approved by the owner on 14 Dec 2026 ("Put all
 # five in") and installed from the forge-v1 candidates (directorate-sequences.yaml, forge/, icons/):
 #   r2dirjammer     jammer truck with the open coil on its roof            cameo JAMMER
-#   r2diroperative  hooded operative with a suppressed SMG and a radio     cameo OPERATIVE
+#   r2diroperative  hooded operative with a suppressed SMG and a radio     cameo GLASS OP
 #   r2dirmast       black-glass sensor mast                                cameo MAST
 #   r2dirhouse      the Picture House: roof screen, glass face, two coils  cameo PIC HOUSE (3x3, rendered at size 3)
 #   r2dirghost      the Retouch phantom jet
@@ -54,7 +54,7 @@ r2dirjammer:
 		BuildPaletteOrder: 45
 		Description: directorate-r2dirjammer-description
 	Valued:
-		Cost: 900
+		Cost: 700
 	Health:
 		HP: 220
 	Armor:
@@ -68,6 +68,11 @@ r2dirjammer:
 		LocalOffset: 111,0,940
 	ProximityExternalCondition@jam:
 		Condition: orbital-jammed
+		Range: 6c0
+		ValidRelationships: Enemy
+	# Balance pass (14 Dec 2026): it also taps enemy units within six cells, so they are exposed (25% more damage).
+	ProximityExternalCondition@tap:
+		Condition: sensor-tapped
 		Range: 6c0
 		ValidRelationships: Enemy
 	WithRangeCircle@jam:
@@ -168,6 +173,12 @@ r2dirmast:
 	ProximityExternalCondition@tap:
 		Condition: sensor-tapped
 		Range: 9c0
+		ValidRelationships: Enemy
+		RequiresCondition: !lowpower && !build-incomplete
+	# Balance pass (14 Dec 2026): a powered mast also jams enemy units within six cells.
+	ProximityExternalCondition@jam:
+		Condition: orbital-jammed
+		Range: 6c0
 		ValidRelationships: Enemy
 		RequiresCondition: !lowpower && !build-incomplete
 	WithRangeCircle:

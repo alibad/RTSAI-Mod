@@ -3337,5 +3337,166 @@
     ]
    }
   ]
+ },
+ "directorate-final": {
+  "description": "Directorate balance pass, 14 Dec 2026: confirmation of the rules now in the mod (probe C's exposed and mast jamming, probe A's bot mix, units at 80%). No overlay. Four replicates (112 games) on a fresh seed.",
+  "seed": 20261230,
+  "wall_guard_seconds": 1800,
+  "suites": [
+   {
+    "id": "d-china",
+    "factions": [
+     "directorate",
+     "china"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 4,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-iran",
+    "factions": [
+     "directorate",
+     "iran"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 4,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-turkey",
+    "factions": [
+     "directorate",
+     "turkey"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 4,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-saudi",
+    "factions": [
+     "directorate",
+     "saudi"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 4,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-israel",
+    "factions": [
+     "directorate",
+     "israel"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 4,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-yemen",
+    "factions": [
+     "directorate",
+     "yemen"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 4,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-lebanon",
+    "factions": [
+     "directorate",
+     "lebanon"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 4,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   }
+  ]
  }
 }
