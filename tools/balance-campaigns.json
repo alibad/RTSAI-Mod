@@ -315,5 +315,166 @@
     ]
    }
   ]
+ },
+ "directorate": {
+  "description": "Directorate balance pass (14 Dec 2026): the Obsidian Directorate against each of the 7 balanced modern factions on the standalone base kit (run with --standalone), both spawn orientations, two maps, normal bot, 40-minute cap. 28 games per replicate; pass --seed for another independent replicate.",
+  "seed": 20261214,
+  "wall_guard_seconds": 1800,
+  "suites": [
+   {
+    "id": "d-china",
+    "factions": [
+     "directorate",
+     "china"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-iran",
+    "factions": [
+     "directorate",
+     "iran"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-turkey",
+    "factions": [
+     "directorate",
+     "turkey"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-saudi",
+    "factions": [
+     "directorate",
+     "saudi"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-israel",
+    "factions": [
+     "directorate",
+     "israel"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-yemen",
+    "factions": [
+     "directorate",
+     "yemen"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   },
+   {
+    "id": "d-lebanon",
+    "factions": [
+     "directorate",
+     "lebanon"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ]
+   }
+  ]
  }
 }
