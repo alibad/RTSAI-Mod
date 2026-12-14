@@ -1,0 +1,653 @@
+{
+ "directorate-probe-a": {
+  "description": "Directorate balance pass, 14 Dec 2026. Bot mix only: fewer jets, decoys and Chrono Legionnaires, more infantry and jammers (Directorate doctrine).",
+  "seed": 20261215,
+  "wall_guard_seconds": 1800,
+  "suites": [
+   {
+    "id": "d-china",
+    "factions": [
+     "directorate",
+     "china"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4"
+    ]
+   },
+   {
+    "id": "d-iran",
+    "factions": [
+     "directorate",
+     "iran"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4"
+    ]
+   },
+   {
+    "id": "d-turkey",
+    "factions": [
+     "directorate",
+     "turkey"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4"
+    ]
+   },
+   {
+    "id": "d-saudi",
+    "factions": [
+     "directorate",
+     "saudi"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4"
+    ]
+   },
+   {
+    "id": "d-israel",
+    "factions": [
+     "directorate",
+     "israel"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4"
+    ]
+   },
+   {
+    "id": "d-yemen",
+    "factions": [
+     "directorate",
+     "yemen"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4"
+    ]
+   },
+   {
+    "id": "d-lebanon",
+    "factions": [
+     "directorate",
+     "lebanon"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4"
+    ]
+   }
+  ]
+ },
+ "directorate-probe-b": {
+  "description": "Directorate balance pass, 14 Dec 2026. Probe A plus: the Sensor Mast also jams enemy units within six cells; the Glass Jammer costs 700 instead of 900.",
+  "seed": 20261216,
+  "wall_guard_seconds": 1800,
+  "suites": [
+   {
+    "id": "d-china",
+    "factions": [
+     "directorate",
+     "china"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4",
+     "r2dirmast:",
+     "\tProximityExternalCondition@jam:",
+     "\t\tCondition: orbital-jammed",
+     "\t\tRange: 6c0",
+     "\t\tValidRelationships: Enemy",
+     "\t\tRequiresCondition: !lowpower && !build-incomplete",
+     "r2dirjammer:",
+     "\tValued:",
+     "\t\tCost: 700"
+    ]
+   },
+   {
+    "id": "d-iran",
+    "factions": [
+     "directorate",
+     "iran"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4",
+     "r2dirmast:",
+     "\tProximityExternalCondition@jam:",
+     "\t\tCondition: orbital-jammed",
+     "\t\tRange: 6c0",
+     "\t\tValidRelationships: Enemy",
+     "\t\tRequiresCondition: !lowpower && !build-incomplete",
+     "r2dirjammer:",
+     "\tValued:",
+     "\t\tCost: 700"
+    ]
+   },
+   {
+    "id": "d-turkey",
+    "factions": [
+     "directorate",
+     "turkey"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4",
+     "r2dirmast:",
+     "\tProximityExternalCondition@jam:",
+     "\t\tCondition: orbital-jammed",
+     "\t\tRange: 6c0",
+     "\t\tValidRelationships: Enemy",
+     "\t\tRequiresCondition: !lowpower && !build-incomplete",
+     "r2dirjammer:",
+     "\tValued:",
+     "\t\tCost: 700"
+    ]
+   },
+   {
+    "id": "d-saudi",
+    "factions": [
+     "directorate",
+     "saudi"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4",
+     "r2dirmast:",
+     "\tProximityExternalCondition@jam:",
+     "\t\tCondition: orbital-jammed",
+     "\t\tRange: 6c0",
+     "\t\tValidRelationships: Enemy",
+     "\t\tRequiresCondition: !lowpower && !build-incomplete",
+     "r2dirjammer:",
+     "\tValued:",
+     "\t\tCost: 700"
+    ]
+   },
+   {
+    "id": "d-israel",
+    "factions": [
+     "directorate",
+     "israel"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4",
+     "r2dirmast:",
+     "\tProximityExternalCondition@jam:",
+     "\t\tCondition: orbital-jammed",
+     "\t\tRange: 6c0",
+     "\t\tValidRelationships: Enemy",
+     "\t\tRequiresCondition: !lowpower && !build-incomplete",
+     "r2dirjammer:",
+     "\tValued:",
+     "\t\tCost: 700"
+    ]
+   },
+   {
+    "id": "d-yemen",
+    "factions": [
+     "directorate",
+     "yemen"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4",
+     "r2dirmast:",
+     "\tProximityExternalCondition@jam:",
+     "\t\tCondition: orbital-jammed",
+     "\t\tRange: 6c0",
+     "\t\tValidRelationships: Enemy",
+     "\t\tRequiresCondition: !lowpower && !build-incomplete",
+     "r2dirjammer:",
+     "\tValued:",
+     "\t\tCost: 700"
+    ]
+   },
+   {
+    "id": "d-lebanon",
+    "factions": [
+     "directorate",
+     "lebanon"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 60000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tBotDoctrine@directorate:",
+     "\t\tRoleShareModifiers:",
+     "\t\t\tanti-air: 40",
+     "\t\t\tartillery: 80",
+     "\t\t\tstrike-aircraft: 20",
+     "\t\t\ttransport: 50",
+     "\t\t\tline-infantry: 140",
+     "\t\t\tmain-battle-tank: 80",
+     "\t\t\tanti-armor: 60",
+     "\tDoctrineUnitBuilderBotModule@normal:",
+     "\t\tRoleShares:",
+     "\t\t\tdecoy: 3",
+     "\t\t\telectronic-warfare: 8",
+     "\t\tUnitLimits:",
+     "\t\t\tr2dirphantom: 2",
+     "\t\t\tr2dirjammer: 4",
+     "r2dirmast:",
+     "\tProximityExternalCondition@jam:",
+     "\t\tCondition: orbital-jammed",
+     "\t\tRange: 6c0",
+     "\t\tValidRelationships: Enemy",
+     "\t\tRequiresCondition: !lowpower && !build-incomplete",
+     "r2dirjammer:",
+     "\tValued:",
+     "\t\tCost: 700"
+    ]
+   }
+  ]
+ }
+}
