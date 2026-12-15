@@ -3,13 +3,16 @@
 
 The scripts are docs/voice-scripts/<faction>.json (one persona per voice set; select, move, attack, feedback and
 flavour lines, each in English and the faction's language). This tool speaks them with the same licensed local
-engines as the shipped sets (companion/scripts/voice_engines.py: Kokoro for English, Chatterbox for Arabic, Hebrew,
-Turkish and Mandarin, MOSS for Persian, Whisper QA), and films one short clip per voice set for /admin/review.
+engines as the shipped sets (companion/scripts/voice_engines.py: Kokoro for English, Chatterbox for Mandarin, Whisper
+QA) plus OpenAI gpt-4o-mini-tts with a dialect and persona instruction for Arabic, Hebrew, Persian and Turkish (picked
+after the 14 Dec bake-off; `--engine local` brings back Chatterbox and MOSS there), and films one short clip per voice
+set for /admin/review. The OpenAI key comes from OPENAI_API_KEY or AI/betenshi-console/.env.
 
 Nothing here touches the game. Drafts stay outside git (default D:/Generated/RTSAI/voice-candidates-20261206) until
 the owner approves them; shipping approved lines is a later step through the usual voice YAML.
 
   python tools/voice-candidates.py generate [--faction yemen] [--set R2YemenghostVoice] [--device cuda]
+      [--reuse-from D:/Generated/RTSAI/voice-candidates-20261206] [--engine openai|local]
   python tools/voice-candidates.py films --cards <folder of card PNGs>
   python tools/voice-candidates.py list
 
@@ -26,12 +29,14 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.error
+import urllib.request
 import wave
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "docs" / "voice-scripts"
-DEFAULT_OUT = Path(os.environ.get("RTSAI_VOICE_CANDIDATES", "D:/Generated/RTSAI/voice-candidates-20261206"))
+DEFAULT_OUT = Path(os.environ.get("RTSAI_VOICE_CANDIDATES", "D:/Generated/RTSAI/voice-candidates-20261215-v2"))
 ICONS = ROOT / "mods" / "rtsai" / "modern-factions" / "icons"
 
 # A distinct synthetic speaker per voice set (Kokoro voicepacks or their mean; no real person), so each persona sounds
@@ -79,6 +84,36 @@ SET_SPEAKERS: dict[str, tuple[tuple[str, ...], str]] = {
     "R2YemenspotterVoice": (("bm_daniel", "am_puck"), "b"),
     "R2YemenghostVoice": (("bm_fable", "am_echo"), "b"),
 }
+
+# Native languages spoken by OpenAI gpt-4o-mini-tts with a dialect and persona instruction (owner chose OpenAI for
+# these after the 14 Dec bake-off, voice-bakeoff-*). Mandarin stays on Chatterbox and English on Kokoro.
+OPENAI_TTS_MODEL = "gpt-4o-mini-tts-2025-12-15"
+OPENAI_PRICE = {"text_in": 0.60, "audio_out": 12.00}  # USD per million tokens; audio ~1,250 tokens a minute (estimate)
+OPENAI_DIALECT: dict[str, str] = {
+    "ar-LB": "Lebanese Levantine Arabic (shami, as spoken in Mount Lebanon), not Modern Standard Arabic",
+    "ar-YE": "Yemeni Arabic (Sanaani dialect), not Modern Standard Arabic",
+    "ar-SA": "Saudi Arabic (Najdi dialect, as spoken in Riyadh), not Modern Standard Arabic",
+    "he-IL": "native modern Israeli Hebrew",
+    "fa-IR": "native Tehrani Persian (Farsi)",
+    "tr-TR": "native Istanbul Turkish",
+}
+# One fixed OpenAI voice per set, matched to its persona (age, warmth, pace); the observer is a woman.
+SET_OPENAI_VOICE: dict[str, str] = {
+    "R2IraninfantryVoice": "verse", "R2IranvehicleVoice": "onyx", "R2IrandroneVoice": "echo",
+    "R2IranairVoice": "ash", "R2IrannavalVoice": "ballad", "R2IranshadowVoice": "cedar",
+    "R2IsraelinfantryVoice": "verse", "R2IsraelvehicleVoice": "onyx", "R2IsraelairVoice": "ash",
+    "R2IsraelnavalVoice": "ballad", "R2IsraelobserverVoice": "marin", "R2IsraelreconVoice": "fable",
+    "R2LebanoninfantryVoice": "cedar", "R2LebanonvehicleVoice": "ash", "R2LebanonnavalVoice": "ballad",
+    "R2LebanonspotterVoice": "fable", "R2LebanonscoutVoice": "verse", "R2LebanonfpvVoice": "echo",
+    "R2LebanondroneVoice": "onyx",
+    "R2SaudiinfantryVoice": "cedar", "R2SaudijtacVoice": "ash", "R2SaudifalconVoice": "onyx",
+    "R2SaudivehicleVoice": "verse", "R2SaudiairVoice": "alloy", "R2SaudinavalVoice": "ballad",
+    "R2TurkeyairVoice": "verse", "R2TurkeygreywolfVoice": "cedar", "R2TurkeyinfantryVoice": "echo",
+    "R2TurkeynavalVoice": "onyx", "R2TurkeyvehicleVoice": "ash",
+    "R2YemeninfantryVoice": "onyx", "R2YemenvehicleVoice": "echo", "R2YemennavalVoice": "ballad",
+    "R2YemendroneVoice": "verse", "R2YemenspotterVoice": "ash", "R2YemenghostVoice": "cedar",
+}
+FEMALE_SETS = {"R2IsraelobserverVoice"}
 
 # Crews talk over radio; infantry and the single-unit specialists are heard in the field.
 RADIO_WORDS = ("vehicle", "air", "naval", "drone", "fpv")
@@ -151,6 +186,76 @@ def wav_seconds(path: Path) -> float:
         return f.getnframes() / f.getframerate()
 
 
+def openai_key() -> str:
+    if os.environ.get("OPENAI_API_KEY"):
+        return os.environ["OPENAI_API_KEY"]
+    env = ROOT.parents[2] / "AI" / "betenshi-console" / ".env"
+    for row in env.read_text(encoding="utf-8").splitlines() if env.exists() else []:
+        if row.startswith("OPENAI_API_KEY="):
+            return row.split("=", 1)[1].strip().strip('"')
+    sys.exit("no OPENAI_API_KEY (environment or AI/betenshi-console/.env)")
+
+
+def openai_direction(script: dict, s: dict, language: str) -> str:
+    p = s["persona"]
+    who = "The speaker is a woman. " if s["voiceSet"] in FEMALE_SETS else ""
+    return (f"Speak {OPENAI_DIALECT[language]}, with a native speaker's accent and rhythm. {who}You are {p['name']}: "
+            f"{p['who']} Faction voice: {script.get('voiceDirection', '')} This is a short unit voice line in a "
+            f"real-time strategy game, heard {'over a field radio' if is_radio(s['voiceSet']) else 'in the field'}; "
+            f"delivery: {p.get('delivery', 'natural')}. Say only the given words.")
+
+
+def openai_speech(key: str, text: str, voice: str, instructions: str):
+    """24 kHz mono float audio from the speech endpoint; waits and retries on rate limits and server errors."""
+    import numpy as np
+    body = json.dumps({"model": OPENAI_TTS_MODEL, "voice": voice, "input": text, "instructions": instructions,
+                       "response_format": "pcm"}).encode()
+    for attempt in range(12):
+        req = urllib.request.Request("https://api.openai.com/v1/audio/speech", data=body,
+                                     headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                pcm = r.read()
+            return np.frombuffer(pcm, dtype="<i2").astype("float32") / 32768.0, 24000
+        except urllib.error.HTTPError as error:
+            if error.code not in (429, 500, 502, 503, 504):
+                raise RuntimeError(f"OpenAI {error.code}: {error.read()[:300]!r}") from None
+            wait = min(120, float(error.headers.get("retry-after") or 0) or 2 ** attempt)
+        except (urllib.error.URLError, TimeoutError) as error:
+            wait = min(120, 2 ** attempt)
+            print(f"  network: {error}", flush=True)
+        print(f"  OpenAI busy; waiting {wait:.0f}s", flush=True)
+        time.sleep(wait)
+    raise RuntimeError("OpenAI kept refusing (rate limit) after 12 tries")
+
+
+def render_openai(synth, key: str, script: dict, s: dict, text: str, language: str, raw: Path,
+                  tries: int = 3) -> dict:
+    """Speak with gpt-4o-mini-tts, Whisper-check each take, keep the best of up to `tries` (stop at CER <= 0.05)."""
+    import soundfile as sf
+    import numpy as np
+    voice = SET_OPENAI_VOICE[s["voiceSet"]]
+    instructions = openai_direction(script, s, language)
+    lang = language.split("-")[0]
+    takes, usd = [], 0.0
+    for _ in range(tries):
+        audio, rate = openai_speech(key, text, voice, instructions)
+        usd += ((len(text) + len(instructions)) / 3 * OPENAI_PRICE["text_in"]
+                + len(audio) / rate * 1250 / 60 * OPENAI_PRICE["audio_out"]) / 1e6
+        takes.append(synth._take(audio, rate, None, text, lang))
+        if takes[-1].cer <= 0.05:
+            break
+    best = min(takes, key=lambda take: (round(take.cer / 0.05), take.duration))
+    peak = float(np.max(np.abs(best.audio))) or 1.0
+    raw.parent.mkdir(parents=True, exist_ok=True)
+    sf.write(raw, best.audio * (0.89 / peak), best.rate, subtype="FLOAT")
+    return {"engine": "OpenAI text-to-speech", "engine_id": "openai", "model": OPENAI_TTS_MODEL,
+            "license": "OpenAI API terms (output owned by the customer; disclose that the voice is AI)",
+            "voice": {"openai_voice": voice, "instructions": instructions}, "language": language, "text": text,
+            "takes": len(takes), "usd_estimate": round(usd, 6),
+            "qa": {"asr_transcript": best.transcript, "cer": round(best.cer, 3)}}
+
+
 def generate(args) -> int:
     sys.path.insert(0, str(ROOT / "companion" / "scripts"))
     import voice_engines as V  # noqa: E402
@@ -160,6 +265,8 @@ def generate(args) -> int:
     ffmpeg = shutil.which("ffmpeg") or sys.exit("ffmpeg is required")
     out: Path = args.out
     synth = V.Synthesizer(device=args.device, seeds=args.seeds)
+    api_key = openai_key() if args.engine == "openai" else None
+    reuse = load_manifest(args.reuse_from) if args.reuse_from else {}
     scripts = load_scripts(args.faction)
     if args.reverse:
         scripts.reverse()
@@ -201,10 +308,23 @@ def generate(args) -> int:
                             expressive = expressive_set or line["slot"] == "feedback"
                             raw = out / "raw" / (key + ".wav")
                             raw.parent.mkdir(parents=True, exist_ok=True)
+                            use_openai = bool(api_key) and language in OPENAI_DIALECT
+                            old = args.reuse_from / "wav" / (key + ".wav") if args.reuse_from else None
+                            if not use_openai and old and old.exists() and "error" not in reuse.get(key, {"error": 1}):
+                                # Same engine as before (English on Kokoro, Mandarin on Chatterbox): copy that take.
+                                dest.parent.mkdir(parents=True, exist_ok=True)
+                                shutil.copyfile(old, dest)
+                                manifest["lines"][key] = {**reuse[key], "reused_from": str(args.reuse_from)}
+                                write_json(manifest_path, manifest)
+                                continue
                             print(f"{key}: {script_text}", flush=True)
                             try:
-                                record = synth.render(tts_text, language, speaker_id(s["voiceSet"]), raw,
-                                                      expressive=expressive, script=script_text)
+                                if use_openai:
+                                    # The plain script, not native_tts: its pointing (niqqud) is for the local engines.
+                                    record = render_openai(synth, api_key, script, s, script_text, language, raw)
+                                else:
+                                    record = synth.render(tts_text, language, speaker_id(s["voiceSet"]), raw,
+                                                          expressive=expressive, script=script_text)
                             except Exception as error:  # keep going; the manifest says what failed
                                 print(f"  FAILED: {error}", flush=True)
                                 manifest["lines"][key] = {"error": str(error), "text": script_text}
@@ -228,8 +348,18 @@ def generate(args) -> int:
         synth.close()
     lines = {k: v for k, v in load_manifest(out).items() if k.split("/")[0] in {s["faction"] for s in scripts}}
     bad = {k: v for k, v in lines.items() if "error" in v or (v.get("qa") or {}).get("cer", 0) > 0.25}
-    print(f"done: {len(lines)} lines, {len(bad)} failed or doubtful (CER > 0.25)")
+    usd = sum(v.get("usd_estimate", 0) for v in lines.values() if not v.get("reused_from"))
+    print(f"done: {len(lines)} lines, {len(bad)} failed or doubtful (CER > 0.25); OpenAI about ${usd:.3f}")
     return 0
+
+
+def native_engine(manifest: dict, faction: str, voice_set: str, language: str) -> str:
+    for key, rec in manifest.items():
+        if key.startswith(f"{faction}/{voice_set}/") and key.endswith("-" + language):
+            if rec.get("engine_id") == "openai":
+                return f"OpenAI gpt-4o-mini-tts ({rec['voice']['openai_voice']})"
+            return str(rec.get("engine", "local"))
+    return "?"
 
 
 def films(args) -> int:
@@ -312,10 +442,11 @@ def films(args) -> int:
                 "facts": {"who": f"{factions.get(script['faction'], script['faction'])}: {', '.join(names.get(u, u) for u in s['units'])}", "what": p["who"],
                           "build": "candidate voices, not in the game"},
                 "chips": [{"label": "Lines", "value": str(len(s["lines"]))},
-                          {"label": "Languages", "value": f"English, then {native_lang}"}],
+                          {"label": "Languages", "value": f"English, then {native_lang}"},
+                          {"label": "Native voice", "value": native_engine(manifest, script["faction"], vs, native_lang)}],
                 "suspected": suspects,
             })
-    (review / "clips.json").write_text(json.dumps({"by": "voice personality thread, 6 Dec 2026", "clips": clips},
+    (review / "clips.json").write_text(json.dumps({"by": "voice personality thread, 6 Dec 2026 (v2 native voices 15 Dec)", "clips": clips},
                                                   ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(clips)} clips in {review}; next: node tools/review.mjs add {review}  (in RTSAI-Web)")
     return 0
@@ -342,6 +473,11 @@ def main() -> int:
     ap.add_argument("--device")
     ap.add_argument("--seeds", type=int, default=4)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--engine", choices=("openai", "local"), default="openai",
+                    help="generate: openai = gpt-4o-mini-tts for Arabic, Hebrew, Persian and Turkish (default); "
+                         "local = the shipped local engines for every language")
+    ap.add_argument("--reuse-from", type=Path,
+                    help="generate: copy takes whose engine is unchanged (English, Mandarin) from this earlier folder")
     args = ap.parse_args()
     return {"generate": generate, "films": films, "list": list_}[args.command](args)
 
