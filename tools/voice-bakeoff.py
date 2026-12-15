@@ -18,6 +18,7 @@ import argparse
 import base64
 import importlib.util
 import json
+import wave
 import os
 import re
 import shutil
@@ -55,6 +56,13 @@ AUDIO_MODEL = "gpt-audio-1.5"
 # USD per 1M tokens: an estimate for the report only (the bill is on platform.openai.com/usage). gpt-audio-1.5 reports its
 # usage; the speech endpoint does not, so its audio is counted at ~1,250 tokens a minute ($0.015/min).
 PRICES = {TTS_MODEL: {"text_in": 0.60, "audio_out": 12.00}, AUDIO_MODEL: {"text_in": 2.50, "audio_out": 80.00}}
+
+
+def stream_wav_seconds(path: Path) -> float:
+    """Length of a WAV the speech endpoint streamed: its header says 0xFFFFFFFF frames, so use the file size."""
+    with wave.open(str(path), "rb") as f:
+        rate, width, ch = f.getframerate(), f.getsampwidth(), f.getnchannels()
+    return max(0, path.stat().st_size - 44) / (rate * width * ch)
 
 
 def openai_key() -> str:
@@ -134,7 +142,7 @@ def generate(args) -> int:
             raw.write_bytes(audio)
             finish(raw, dest, chain_for(row))
             # The speech endpoint reports no usage; bill by input characters (~tokens) and audio length.
-            seconds = VC.wav_seconds(raw)
+            seconds = stream_wav_seconds(raw)
             usd = (len(text) + len(direction(row))) / 3 * PRICES[TTS_MODEL]["text_in"] / 1e6 \
                 + seconds * 1250 / 60 * PRICES[TTS_MODEL]["audio_out"] / 1e6
             manifest["takes"][f"{lang}/{line['id']}-B"] = {"model": TTS_MODEL, "voice": voice, "text": text,
