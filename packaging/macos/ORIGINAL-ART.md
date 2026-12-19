@@ -58,8 +58,10 @@ python3 packaging/macos/prepare-original-art.py --resources /path/to/Resources -
 ```
 
 The build also runs native `--check-original-art` against both isometric profiles.
-That loads all nine original-country image bindings, all preserved modern
-image bindings, voxel images and support-power icon sequences. The installed-DMG
+That loads all nine original-country image bindings, all thirteen preserved
+modern factions' image bindings, voxel images and support-power icon sequences.
+The three shared aircraft wrecks keep their native voxel models, which the
+installed utility verifies for both isometric profiles. The installed-DMG
 smoke repeats these checks and validates every sealed faction flag at three
 densities before exercising Library buttons and matches.
 

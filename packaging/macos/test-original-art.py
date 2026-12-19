@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Guard native art scope, fresh baselines and repeatable packaging transforms."""
+import json
 from pathlib import Path
 import runpy
 import subprocess
@@ -49,6 +50,12 @@ class OriginalArtScope(unittest.TestCase):
             record = {'soundOnly': True, 'clips': [{'name': path.name, 'sha256': 'wrong'}]}
             with self.assertRaisesRegex(ValueError, 'Clip hash differs'):
                 helper['verify_audio'](root, record, 'original')
+
+    def test_native_factions_match_every_non_random_lobby_flag(self):
+        flags = json.loads((HERE.parents[1] / 'tools/flag-sources/native-imports.json').read_text())
+        actual = E.COUNTRIES + E.NATIVE_MODERN
+        self.assertEqual(len(actual), len(set(actual)))
+        self.assertEqual(set(actual), {f for f in flags['regions'] if not f.startswith('random-')})
 
     def test_simulation_trait_is_rejected(self):
         baseline = E.merge([E.parse('tank:\n\tHealth:\n\t\tHP: 100\n')])

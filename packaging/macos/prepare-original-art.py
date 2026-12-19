@@ -213,7 +213,7 @@ def sound_rules(voices, E, rule_sources, weapon_sources, voice_sources):
             kind, where = E.trait_type(trait.key).removeprefix('-'), name + '.' + trait.key
             if kind == 'GrantConditionOnFaction':
                 require(CONDITION.fullmatch(trait.key) and trait.val('Condition') == trait.key.split('@')[1]
-                        and set(E.split_list(trait.val('Factions'))) <= set(E.COUNTRIES) | set(E.MODERN), 'Unexpected condition: ' + where)
+                        and set(E.split_list(trait.val('Factions'))) <= set(E.COUNTRIES) | set(E.NATIVE_MODERN), 'Unexpected condition: ' + where)
             elif kind == 'RTSAIVoiced':
                 # A twin behind ea-voice, or (the Attack Dog, every faction) the voice set alone.
                 condition = trait.get('RequiresCondition')
@@ -433,13 +433,14 @@ def main():
               'gateSha256': sha(Path(__file__).resolve()),
               'approvedManifestSha256': sha(args.art / 'EA-INPUTS.json'),
               'approvedPublicManifestSha256': approved.get('publicManifestSha256'),
-              'countries': list(E.COUNTRIES), 'modernFactionsPreserved': list(E.MODERN),
+              'countries': list(E.COUNTRIES), 'modernFactionsPreserved': list(E.NATIVE_MODERN),
               'actors': sorted(generator.actors), 'files': files,
               'expectedOriginalImages': {name: {f: 'ea-' + image for f, image in facts['images'].items()}
                                          for name, facts in generator.actors.items() if 'images' in facts},
-              'expectedModernImages': {name: {f: E.render_image(actor, f) for f in E.MODERN}
+              'expectedModernImages': {name: {f: E.render_image(actor, f) for f in E.NATIVE_MODERN}
                                        for name, actor in baseline.items()
                                        if not name.startswith('^') and actor.get('RenderSprites') is not None},
+              'expectedSharedHusks': E.NATIVE_SHARED_HUSKS,
               'expectedVoxelImages': {name: 'ea-' + facts['voxel'] for name, facts in generator.actors.items() if 'voxel' in facts},
               'gameplayDeltasRejected': True, 'droppedNonRenderDeltas': dropped,
               'renderCompatibility': generator.native_render_compatibility,

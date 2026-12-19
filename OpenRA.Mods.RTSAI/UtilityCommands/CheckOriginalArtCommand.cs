@@ -22,8 +22,8 @@ namespace OpenRA.Mods.RTSAI.UtilityCommands
 			using var document = JsonDocument.Parse(File.ReadAllText(Path.Combine(Platform.EngineDir, "native-original-art.json")));
 			var root = document.RootElement;
 			if (!root.GetProperty("renderOnly").GetBoolean() || root.GetProperty("countries").GetArrayLength() != 9 ||
-				root.GetProperty("modernFactionsPreserved").GetArrayLength() != 7)
-				throw new InvalidDataException("Original-art scope is not nine original and seven modern factions.");
+				root.GetProperty("modernFactionsPreserved").GetArrayLength() != 13)
+				throw new InvalidDataException("Original-art scope is not nine original and thirteen modern factions.");
 			var actors = utility.ModData.DefaultRules.Actors;
 			OriginalSupportPowersWidget.CheckCompatibility();
 			var powers = actors["player"].TraitInfoOrDefault<FactionSupportPowerIconsInfo>()
@@ -65,6 +65,12 @@ namespace OpenRA.Mods.RTSAI.UtilityCommands
 					throw new InvalidDataException(actor.Name + ": original voxel binding is inactive.");
 				voxelBindings++;
 			}
+			var sharedHusks = root.GetProperty("expectedSharedHusks");
+			if (sharedHusks.EnumerateObject().Count() != 3)
+				throw new InvalidDataException("Incomplete shared aircraft husk coverage.");
+			foreach (var husk in sharedHusks.EnumerateObject())
+				if (actors[husk.Name].TraitInfo<RenderVoxelsInfo>().Image != husk.Value.GetString())
+					throw new InvalidDataException(husk.Name + ": shared aircraft husk voxel binding was replaced.");
 			Console.WriteLine($"Native original art passed: {originalBindings} original-country image bindings, " +
 				$"{modernBindings} unchanged modern image bindings, {voxelBindings} original voxel bindings.");
 		}
