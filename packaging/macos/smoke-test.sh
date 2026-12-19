@@ -81,7 +81,7 @@ grep -Eq '^[0-9a-f]{40}$' "${RESOURCES}/VERSION" || fail "Resources/VERSION is n
 echo "engine: $(cat "${RESOURCES}/VERSION")"
 
 echo "== Approved original-country art"
-"${PYTHON}" "${ROOT}/packaging/macos/prepare-original-art.py" --resources "${RESOURCES}" --verify
+"${PYTHON}" "${ROOT}/packaging/macos/prepare-original-art.py" --audio "${RTSAI_MAC_AUDIO:-original}" --resources "${RESOURCES}" --verify
 "${PYTHON}" "${ROOT}/companion/scripts/build-levant-flags.py" --check --installed-app "${APP}" --receipt "${WORK}/faction-flags.json"
 
 echo "== Payload"

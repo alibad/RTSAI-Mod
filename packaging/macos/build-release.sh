@@ -229,7 +229,7 @@ done
 [ -f "${RESOURCES}/mods/${LAUNCHER_MOD}/mod.yaml" ] || { echo >&2 "No mods/${LAUNCHER_MOD} to package."; exit 1; }
 
 echo "== Approved original-country art (native render-only)"
-"${PYTHON}" "${PACKAGING_DIR}/prepare-original-art.py" --mod "${ROOT}" --webgame "${WEBGAME}" \
+"${PYTHON}" "${PACKAGING_DIR}/prepare-original-art.py" --audio "${RTSAI_MAC_AUDIO:-original}" --mod "${ROOT}" --webgame "${WEBGAME}" \
 	--art "${RTSAI_MAC_ORIGINAL_ART}" --resources "${RESOURCES}"
 HOST_ARCH="$(uname -m)"
 mkdir -p "${OUTPUTDIR}/verification-support"
@@ -302,7 +302,8 @@ data['originalCountryArt'] = {
     'generatorCommit': art['generatorCommit'], 'generatorSha256': art['generatorSha256'],
     'gateSha256': art['gateSha256'], 'approvedPublicManifestSha256': art['approvedPublicManifestSha256'],
     'gate': 'native-render-only-v1', 'gateRecordSha256': hashlib.sha256(original.read_bytes()).hexdigest(),
-    'renderOnly': True, 'notice': art['notice'], 'originalVoicesIncluded': False,
+    'renderOnly': True, 'notice': art['notice'], 'originalVoicesIncluded': bool(art['audio'].get('clips')),
+    'audioMode': art['audio'].get('mode', 'original'),
 }
 manifest.write_text(json.dumps(data, indent=2) + '\n')
 PY

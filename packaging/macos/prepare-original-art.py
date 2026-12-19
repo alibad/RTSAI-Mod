@@ -2,7 +2,7 @@
 """Package hash-approved loose original-country art with native render-only rules.
 
 Uses the web game's shared original-art generator, without its retail gameplay
-conversion. Inputs stay outside Git; no game archives, audio, music or videos are
+conversion. Inputs stay outside Git; no game archives, music or videos are
 copied. Only the two isometric playable profiles receive the generated overlays.
 """
 import argparse
@@ -294,7 +294,34 @@ def add_notice_text(resources):
         credits.write_text(text.rstrip('\r\n') + '\n' + CREDIT, encoding='utf-8')
 
 
-def verify(resources):
+def native_audio(mod):
+    """Seal the project's own audio tree, without the optional original sound overlay."""
+    directory = mod / 'mods/rtsai/standalone/audio'
+    files = {path.relative_to(directory).as_posix(): sha(path) for path in sorted(directory.rglob('*'))
+             if path.is_file()}
+    for category in ('voices', 'sfx', 'ui'):
+        require(any(name.startswith(category + '/') and name.endswith('.wav') for name in files),
+                'Missing native audio category: ' + category)
+    return {'mode': 'native', 'files': len(files),
+            'treeSha256': hashlib.sha256(json.dumps(files, sort_keys=True).encode()).hexdigest()}
+
+
+def verify_audio(resources, audio, mode):
+    directory = resources / 'mods/rtsai/web/ea/audio'
+    if mode == 'native':
+        require(audio == native_audio(resources), 'Native audio differs from source')
+        require(not directory.exists(), 'Original clips present in native audio build')
+        for overlay in ('native-ea-audio.yaml', 'native-ea-voices.yaml', 'native-ea-weapons.yaml'):
+            require(not (directory.parent.parent / 'content' / overlay).exists(),
+                    'Unexpected original sound overlay: ' + overlay)
+        return
+    require(isinstance(audio, dict) and audio.get('soundOnly') and audio['clips'], 'Missing the original voices and sounds')
+    for clip in audio['clips']:
+        require(AUDIO.fullmatch(clip['name']), 'Unsafe clip name: ' + clip['name'])
+        require(sha(directory / clip['name']) == clip['sha256'], 'Clip hash differs: ' + clip['name'])
+
+
+def verify(resources, audio_mode='original'):
     record = json.loads((resources / 'native-original-art.json').read_text())
     require(record['notice'] == NOTICE and record['renderOnly'], 'Missing notice or native render-only scope')
     directory = resources / 'mods/rtsai/web/ea'
@@ -309,11 +336,7 @@ def verify(resources):
         placeholder = resources / 'mods/rtsai/standalone/placeholders' / name
         require(not placeholder.exists() or sha(placeholder) != sha(directory / name), name + ' is a stand-in')
     require((resources / 'NOTICE-original-country-art.txt').read_text().startswith(NOTICE), 'Missing attribution')
-    audio = record.get('audio')
-    require(isinstance(audio, dict) and audio.get('soundOnly') and audio['clips'], 'Missing the original voices and sounds')
-    for clip in audio['clips']:
-        require(AUDIO.fullmatch(clip['name']), 'Unsafe clip name: ' + clip['name'])
-        require(sha(directory / 'audio' / clip['name']) == clip['sha256'], 'Clip hash differs: ' + clip['name'])
+    verify_audio(resources, record.get('audio'), audio_mode)
     # The notice in the game itself: the developer-preview prompt every start shows, and the Credits screen.
     prompt = (resources / 'mods/rtsai/chrome/mainmenu-prerelease-notification.yaml').read_text(encoding='utf-8')
     require('\t\t\tText: ' + NOTICE_KEY in prompt.splitlines(), 'The developer-preview prompt does not show the notice')
@@ -331,11 +354,13 @@ def main():
     parser.add_argument('--art', type=Path)
     parser.add_argument('--resources', required=True, type=Path)
     parser.add_argument('--verify', action='store_true')
+    parser.add_argument('--audio', choices=('original', 'native'), default='original',
+                        help='Require original clips by default. Use native for the project audio only.')
     parser.add_argument('--generator-commit', help='the RTSAI-WebGame commit to record when its checkout is ahead of '
                         'origin/main with commits that do not touch tools/ (the caller checks that)')
     args = parser.parse_args()
     if args.verify:
-        verify(args.resources)
+        verify(args.resources, args.audio)
         return
     if not all((args.mod, args.webgame, args.art)):
         parser.error('--mod, --webgame and --art are required when preparing')
@@ -358,7 +383,8 @@ def main():
     baseline = {key.lower(): value for key, value in E.merge(raw_sources).items()}
     generator = E.Generator(args.mod.resolve(), content, target='native-render-only').plan()
     # The voices plan reads the generator's planned state, as the web build does (prepare-content.py originals).
-    voices = importlib.import_module('ea_voices').VoiceGenerator(generator).plan()
+    if args.audio == 'original':
+        voices = importlib.import_module('ea_voices').VoiceGenerator(generator).plan()
     generator.generate()
     rules, dropped = render_rules(generator, E, baseline, raw_sources)
     art_out = args.resources / 'mods/rtsai/web/ea'
@@ -377,9 +403,14 @@ def main():
     for _, filename, nodes in overlays:
         (content / filename).write_text(header + E.dump(nodes) + '\n')
     (content / E.BLANK_FILE).write_bytes(E.blank_png())
-    sound_overlays, audio_summary = add_voices(voices, E, approved, args.art, args.resources, content,
-                                               (raw_sources + [rules], load('Weapons'), load('Voices')))
-    overlays += sound_overlays
+    if args.audio == 'original':
+        sound_overlays, audio_summary = add_voices(voices, E, approved, args.art, args.resources, content,
+                                                   (raw_sources + [rules], load('Weapons'), load('Voices')))
+        audio_summary['generatorSha256'] = sha(args.webgame / 'tools/ea_voices.py')
+        overlays += sound_overlays
+    else:
+        audio_summary = native_audio(args.mod)
+    print('Audio profile:', args.audio)
     for mod in ('rtsai', 'rtsai-ra2'):
         path = args.resources / 'mods' / mod / 'mod.yaml'
         text = path.read_text()
@@ -391,8 +422,9 @@ def main():
     add_notice_text(args.resources)
     powers = args.resources / 'mods/rtsai/chrome/ingame-player.yaml'
     powers.write_text(power_widget_chrome(powers.read_text()))
+    assets = 'art, unit voices and sounds' if args.audio == 'original' else 'art'
     (args.resources / 'NOTICE-original-country-art.txt').write_text(
-        NOTICE + '\nOriginal country art, unit voices and sounds reused from the hash-verified public game asset manifest.\n'
+        NOTICE + f'\nOriginal country {assets} reused from the hash-verified public game asset manifest.\n'
         'Free, non-commercial modding use; no C&C music, EVA, video or archives included.\n')
     commit = lambda repo: subprocess.check_output(['git', '-C', str(repo), 'rev-parse', 'HEAD'], text=True).strip()
     record = {'schema': 1, 'notice': NOTICE, 'renderOnly': True,
@@ -411,10 +443,10 @@ def main():
               'expectedVoxelImages': {name: 'ea-' + facts['voxel'] for name, facts in generator.actors.items() if 'voxel' in facts},
               'gameplayDeltasRejected': True, 'droppedNonRenderDeltas': dropped,
               'renderCompatibility': generator.native_render_compatibility,
-              'supportPowerIcons': 'Original9 native UI sprite/palette adapter; modern7 delegate to unchanged engine behavior.',
-              'audio': {**audio_summary, 'generatorSha256': sha(args.webgame / 'tools/ea_voices.py')}}
+              'supportPowerIcons': 'Native UI adapter for original countries. Modern factions use engine behavior.',
+              'audio': audio_summary}
     (args.resources / 'native-original-art.json').write_text(json.dumps(record, indent=2) + '\n')
-    verify(args.resources)
+    verify(args.resources, args.audio)
 
 
 if __name__ == '__main__':

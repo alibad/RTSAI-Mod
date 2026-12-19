@@ -4,6 +4,7 @@ from pathlib import Path
 import runpy
 import subprocess
 import sys
+import tempfile
 import types
 import unittest
 
@@ -15,6 +16,40 @@ import ea_originals as E
 
 
 class OriginalArtScope(unittest.TestCase):
+    def test_native_audio_requires_explicit_selection_and_exact_source(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            audio = root / 'mods/rtsai/standalone/audio'
+            for group in ('voices', 'ui', 'sfx'):
+                (audio / group).mkdir(parents=True)
+                (audio / group / 'test.wav').write_bytes(b'project')
+            record = helper['native_audio'](root)
+            helper['verify_audio'](root, record, 'native')
+            with self.assertRaisesRegex(ValueError, 'Missing the original'):
+                helper['verify_audio'](root, record, 'original')
+            overlay = root / 'mods/rtsai/web/content/native-ea-voices.yaml'
+            overlay.parent.mkdir(parents=True)
+            overlay.touch()
+            with self.assertRaisesRegex(ValueError, 'Unexpected original sound overlay'):
+                helper['verify_audio'](root, record, 'native')
+            overlay.unlink()
+            (audio / 'voices/test.wav').write_bytes(b'different')
+            with self.assertRaisesRegex(ValueError, 'differs from source'):
+                helper['verify_audio'](root, record, 'native')
+            (audio / 'voices/test.wav').unlink()
+            with self.assertRaisesRegex(ValueError, 'Missing native audio category'):
+                helper['native_audio'](root)
+
+    def test_original_clip_hash_still_required(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            path = root / 'mods/rtsai/web/ea/audio/test.wav'
+            path.parent.mkdir(parents=True)
+            path.write_bytes(b'changed')
+            record = {'soundOnly': True, 'clips': [{'name': path.name, 'sha256': 'wrong'}]}
+            with self.assertRaisesRegex(ValueError, 'Clip hash differs'):
+                helper['verify_audio'](root, record, 'original')
+
     def test_simulation_trait_is_rejected(self):
         baseline = E.merge([E.parse('tank:\n\tHealth:\n\t\tHP: 100\n')])
         generator = types.SimpleNamespace(rules_nodes=E.parse('tank:\n\tHealth:\n\t\tHP: 999\n'))

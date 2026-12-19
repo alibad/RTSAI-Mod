@@ -34,6 +34,14 @@ the overlays name, copied into `mods/rtsai/web/ea/audio`. `sound_rules` is a har
 - every actor's rules are unchanged once voices, sounds and the `ea-voice`/`ea-death`
   conditions are set aside.
 
+**Mac audio profiles.** The default requires approved original voice and effect clips.
+For a Mac release using the game's native audio, explicitly set
+`RTSAI_MAC_AUDIO=native` for both `build-release.sh` and `smoke-test.sh` (or
+`--audio native` for both generation and verification with `prepare-original-art.py`).
+This retains the original visual checks, verifies the native audio tree against the
+source, rejects original clip overlays, and records the profile in the build receipt.
+State the audio choice in the release notes. Missing clips never switch profiles.
+
 **EA's notice in the game.** The developer-preview prompt every start shows has
 "EA has not endorsed and does not support this product." on its fifth line, and the
 Credits screen credits Westwood/EA. `--verify` checks both.
@@ -50,7 +58,7 @@ python3 packaging/macos/prepare-original-art.py --resources /path/to/Resources -
 ```
 
 The build also runs native `--check-original-art` against both isometric profiles.
-That loads all nine original-country image bindings, all seven preserved modern
+That loads all nine original-country image bindings, all preserved modern
 image bindings, voxel images and support-power icon sequences. The installed-DMG
 smoke repeats these checks and validates every sealed faction flag at three
 densities before exercising Library buttons and matches.
