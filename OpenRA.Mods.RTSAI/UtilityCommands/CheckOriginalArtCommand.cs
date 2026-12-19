@@ -42,7 +42,14 @@ namespace OpenRA.Mods.RTSAI.UtilityCommands
 			var originalBindings = 0;
 			var modernBindings = 0;
 			foreach (var group in new[] { "expectedOriginalImages", "expectedModernImages" })
-				foreach (var actor in root.GetProperty(group).EnumerateObject())
+			{
+				var images = root.GetProperty(group);
+				if (group == "expectedModernImages")
+					images = images.GetProperty(utility.ModData.Manifest.Id);
+				if (!images.EnumerateObject().Any())
+					throw new InvalidDataException("Empty image gate: " + group);
+
+				foreach (var actor in images.EnumerateObject())
 				{
 					var info = actors[actor.Name];
 					var sprites = info.TraitInfo<RenderSpritesInfo>();
@@ -58,6 +65,8 @@ namespace OpenRA.Mods.RTSAI.UtilityCommands
 						if (group == "expectedOriginalImages") originalBindings++; else modernBindings++;
 					}
 				}
+			}
+
 			var voxelBindings = 0;
 			foreach (var actor in root.GetProperty("expectedVoxelImages").EnumerateObject())
 			{

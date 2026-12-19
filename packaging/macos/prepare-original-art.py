@@ -294,6 +294,12 @@ def add_notice_text(resources):
         credits.write_text(text.rstrip('\r\n') + '\n' + CREDIT, encoding='utf-8')
 
 
+def modern_images(E, baseline):
+    return {name.lower(): {f: E.render_image(actor, f) for f in E.NATIVE_MODERN}
+            for name, actor in baseline.items()
+            if not name.startswith('^') and actor.get('RenderSprites') is not None}
+
+
 def native_audio(mod):
     """Seal the project's own audio tree, without the optional original sound overlay."""
     directory = mod / 'mods/rtsai/standalone/audio'
@@ -381,6 +387,10 @@ def main():
     load = lambda section: [E.parse(native_files.path(path).read_text(encoding='utf-8')) for path in E._section(native_manifest, section)]
     raw_sources = load('Rules')
     baseline = {key.lower(): value for key, value in E.merge(raw_sources).items()}
+    # The RA2 mode omits some RTS-only actors and faction skins. Compare each
+    # mode to its own source rules, including fallback images for unused factions.
+    ra2_manifest = (args.mod / 'mods/rtsai-ra2/mod.yaml').read_text(encoding='utf-8')
+    ra2_baseline = native_files.load(E._section(ra2_manifest, 'Rules'))
     generator = E.Generator(args.mod.resolve(), content, target='native-render-only').plan()
     # The voices plan reads the generator's planned state, as the web build does (prepare-content.py originals).
     if args.audio == 'original':
@@ -437,9 +447,8 @@ def main():
               'actors': sorted(generator.actors), 'files': files,
               'expectedOriginalImages': {name: {f: 'ea-' + image for f, image in facts['images'].items()}
                                          for name, facts in generator.actors.items() if 'images' in facts},
-              'expectedModernImages': {name: {f: E.render_image(actor, f) for f in E.NATIVE_MODERN}
-                                       for name, actor in baseline.items()
-                                       if not name.startswith('^') and actor.get('RenderSprites') is not None},
+              'expectedModernImages': {'rtsai': modern_images(E, baseline),
+                                       'rtsai-ra2': modern_images(E, ra2_baseline)},
               'expectedSharedHusks': E.NATIVE_SHARED_HUSKS,
               'expectedVoxelImages': {name: 'ea-' + facts['voxel'] for name, facts in generator.actors.items() if 'voxel' in facts},
               'gameplayDeltasRejected': True, 'droppedNonRenderDeltas': dropped,

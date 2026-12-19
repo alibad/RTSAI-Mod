@@ -57,6 +57,15 @@ class OriginalArtScope(unittest.TestCase):
         self.assertEqual(len(actual), len(set(actual)))
         self.assertEqual(set(actual), {f for f in flags['regions'] if not f.startswith('random-')})
 
+    def test_image_baseline_uses_each_profile_and_its_own_fallbacks(self):
+        base = E.parse('unit:\n\tRenderSprites:\n\t\tImage: default-unit\n')
+        rts_only = E.parse('unit:\n\tRenderSprites:\n\t\tFactionImages:\n\t\t\tdirectorate: special-unit\n')
+        rts = helper['modern_images'](E, E.merge([base, rts_only]))
+        ra2 = helper['modern_images'](E, E.merge([base]))
+        self.assertEqual(rts['unit']['directorate'], 'special-unit')
+        self.assertEqual(ra2['unit']['directorate'], 'default-unit')
+        self.assertEqual(set(ra2['unit']), set(E.NATIVE_MODERN))
+
     def test_simulation_trait_is_rejected(self):
         baseline = E.merge([E.parse('tank:\n\tHealth:\n\t\tHP: 100\n')])
         generator = types.SimpleNamespace(rules_nodes=E.parse('tank:\n\tHealth:\n\t\tHP: 999\n'))
