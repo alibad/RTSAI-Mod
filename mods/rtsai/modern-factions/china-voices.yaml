@@ -1,49 +1,54 @@
 R2ChinainfantryVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Taking fire! Spread out!"; feedback-2 "Link's down! Cover us!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rcn-infantry-select-zh, ra2|modern-factions/audio/rcn-infantry-select-en
-		Move: ra2|modern-factions/audio/rcn-infantry-action-zh, ra2|modern-factions/audio/rcn-infantry-action-en
-		Attack: ra2|modern-factions/audio/rcn-infantry-action-zh, ra2|modern-factions/audio/rcn-infantry-action-en
-		Action: ra2|modern-factions/audio/rcn-infantry-action-zh, ra2|modern-factions/audio/rcn-infantry-action-en
+		Select: ra2|modern-factions/audio/v2-china-infantry-select-1-zh-cn, ra2|modern-factions/audio/v2-china-infantry-select-2-zh-cn, ra2|modern-factions/audio/v2-china-infantry-select-3-zh-cn, ra2|modern-factions/audio/v2-china-infantry-flavour-1-zh-cn, ra2|modern-factions/audio/v2-china-infantry-flavour-2-zh-cn
+		Move: ra2|modern-factions/audio/v2-china-infantry-move-1-zh-cn, ra2|modern-factions/audio/v2-china-infantry-move-2-zh-cn, ra2|modern-factions/audio/v2-china-infantry-move-3-zh-cn
+		Attack: ra2|modern-factions/audio/v2-china-infantry-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-infantry-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-infantry-attack-3-zh-cn
+		Action: ra2|modern-factions/audio/v2-china-infantry-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-infantry-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-infantry-attack-3-zh-cn
 		Die: igidia, igidib, igidic
 
 R2ChinaredspearVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Relay hit! Still online!"; feedback-2 "I need armor here, now!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rcn-redspear-select-zh, ra2|modern-factions/audio/rcn-redspear-select-en
-		Move: ra2|modern-factions/audio/rcn-redspear-action-zh, ra2|modern-factions/audio/rcn-redspear-action-en
-		Attack: ra2|modern-factions/audio/rcn-redspear-action-zh, ra2|modern-factions/audio/rcn-redspear-action-en
-		Action: ra2|modern-factions/audio/rcn-redspear-action-zh, ra2|modern-factions/audio/rcn-redspear-action-en
+		Select: ra2|modern-factions/audio/v2-china-redspear-select-1-zh-cn, ra2|modern-factions/audio/v2-china-redspear-select-2-zh-cn, ra2|modern-factions/audio/v2-china-redspear-select-3-zh-cn, ra2|modern-factions/audio/v2-china-redspear-select-4-zh-cn, ra2|modern-factions/audio/v2-china-redspear-flavour-1-zh-cn, ra2|modern-factions/audio/v2-china-redspear-flavour-2-zh-cn, ra2|modern-factions/audio/v2-china-redspear-flavour-3-zh-cn, ra2|modern-factions/audio/v2-china-redspear-flavour-4-zh-cn
+		Move: ra2|modern-factions/audio/v2-china-redspear-move-1-zh-cn, ra2|modern-factions/audio/v2-china-redspear-move-2-zh-cn, ra2|modern-factions/audio/v2-china-redspear-move-3-zh-cn
+		Attack: ra2|modern-factions/audio/v2-china-redspear-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-redspear-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-redspear-attack-3-zh-cn, ra2|modern-factions/audio/v2-china-redspear-attack-4-zh-cn
+		Action: ra2|modern-factions/audio/v2-china-redspear-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-redspear-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-redspear-attack-3-zh-cn, ra2|modern-factions/audio/v2-china-redspear-attack-4-zh-cn
 		Die: igidia, igidib, igidic
 
 R2ChinavehicleVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Armor hit. Still running."; feedback-2 "This was not in the plan!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rcn-vehicle-select-zh, ra2|modern-factions/audio/rcn-vehicle-select-en
-		Move: ra2|modern-factions/audio/rcn-vehicle-action-zh, ra2|modern-factions/audio/rcn-vehicle-action-en
-		Attack: ra2|modern-factions/audio/rcn-vehicle-action-zh, ra2|modern-factions/audio/rcn-vehicle-action-en
-		Action: ra2|modern-factions/audio/rcn-vehicle-action-zh, ra2|modern-factions/audio/rcn-vehicle-action-en
+		Select: ra2|modern-factions/audio/v2-china-vehicle-select-1-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-select-2-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-select-3-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-flavour-1-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-flavour-2-zh-cn
+		Move: ra2|modern-factions/audio/v2-china-vehicle-move-1-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-move-2-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-move-3-zh-cn
+		Attack: ra2|modern-factions/audio/v2-china-vehicle-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-attack-3-zh-cn
+		Action: ra2|modern-factions/audio/v2-china-vehicle-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-vehicle-attack-3-zh-cn
 		Die: igidia, igidib, igidic
 
 R2ChinaairVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Missile warning! Breaking left!"; feedback-2 "I'm hit. Still flying."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rcn-air-select-zh, ra2|modern-factions/audio/rcn-air-select-en
-		Move: ra2|modern-factions/audio/rcn-air-action-zh, ra2|modern-factions/audio/rcn-air-action-en
-		Attack: ra2|modern-factions/audio/rcn-air-action-zh, ra2|modern-factions/audio/rcn-air-action-en
-		Action: ra2|modern-factions/audio/rcn-air-action-zh, ra2|modern-factions/audio/rcn-air-action-en
+		Select: ra2|modern-factions/audio/v2-china-air-select-1-zh-cn, ra2|modern-factions/audio/v2-china-air-select-2-zh-cn, ra2|modern-factions/audio/v2-china-air-select-3-zh-cn, ra2|modern-factions/audio/v2-china-air-flavour-1-zh-cn, ra2|modern-factions/audio/v2-china-air-flavour-2-zh-cn
+		Move: ra2|modern-factions/audio/v2-china-air-move-1-zh-cn, ra2|modern-factions/audio/v2-china-air-move-2-zh-cn, ra2|modern-factions/audio/v2-china-air-move-3-zh-cn
+		Attack: ra2|modern-factions/audio/v2-china-air-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-air-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-air-attack-3-zh-cn
+		Action: ra2|modern-factions/audio/v2-china-air-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-air-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-air-attack-3-zh-cn
 		Die: igidia, igidib, igidic
 
 R2ChinanavalVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hull hit! Damage control!"; feedback-2 "Taking water. Holding course."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rcn-naval-select-zh, ra2|modern-factions/audio/rcn-naval-select-en
-		Move: ra2|modern-factions/audio/rcn-naval-action-zh, ra2|modern-factions/audio/rcn-naval-action-en
-		Attack: ra2|modern-factions/audio/rcn-naval-action-zh, ra2|modern-factions/audio/rcn-naval-action-en
-		Action: ra2|modern-factions/audio/rcn-naval-action-zh, ra2|modern-factions/audio/rcn-naval-action-en
+		Select: ra2|modern-factions/audio/v2-china-naval-select-1-zh-cn, ra2|modern-factions/audio/v2-china-naval-select-2-zh-cn, ra2|modern-factions/audio/v2-china-naval-select-3-zh-cn, ra2|modern-factions/audio/v2-china-naval-flavour-1-zh-cn, ra2|modern-factions/audio/v2-china-naval-flavour-2-zh-cn
+		Move: ra2|modern-factions/audio/v2-china-naval-move-1-zh-cn, ra2|modern-factions/audio/v2-china-naval-move-2-zh-cn, ra2|modern-factions/audio/v2-china-naval-move-3-zh-cn
+		Attack: ra2|modern-factions/audio/v2-china-naval-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-naval-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-naval-attack-3-zh-cn
+		Action: ra2|modern-factions/audio/v2-china-naval-attack-1-zh-cn, ra2|modern-factions/audio/v2-china-naval-attack-2-zh-cn, ra2|modern-factions/audio/v2-china-naval-attack-3-zh-cn
 		Die: igidia, igidib, igidic

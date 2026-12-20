@@ -1,59 +1,65 @@
 R2IraninfantryVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Heads down! Heavy fire!"; feedback-2 "We need cover, now!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/iran-inf-select-fa, ra2|modern-factions/audio/iran-inf-select-en
-		Move: ra2|modern-factions/audio/iran-inf-move-fa, ra2|modern-factions/audio/iran-inf-move-en
-		Attack: ra2|modern-factions/audio/iran-inf-attack-fa, ra2|modern-factions/audio/iran-inf-attack-en
-		Action: ra2|modern-factions/audio/iran-inf-action-fa, ra2|modern-factions/audio/iran-inf-action-en
+		Select: ra2|modern-factions/audio/v2-iran-infantry-select-1-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-select-2-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-select-3-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-flavour-1-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-flavour-2-fa-ir
+		Move: ra2|modern-factions/audio/v2-iran-infantry-move-1-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-move-2-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-move-3-fa-ir
+		Attack: ra2|modern-factions/audio/v2-iran-infantry-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-attack-3-fa-ir
+		Action: ra2|modern-factions/audio/v2-iran-infantry-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-infantry-attack-3-fa-ir
 		Die: igidia, igidib, igidic
 
 R2IrandroneVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Anti-air! Drop low!"; feedback-2 "Losing link! Picture's breaking!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/iran-drone-select-fa, ra2|modern-factions/audio/iran-drone-select-en
-		Move: ra2|modern-factions/audio/iran-drone-move-fa, ra2|modern-factions/audio/iran-drone-move-en
-		Attack: ra2|modern-factions/audio/iran-drone-attack-fa, ra2|modern-factions/audio/iran-drone-attack-en
-		Action: ra2|modern-factions/audio/iran-drone-action-fa, ra2|modern-factions/audio/iran-drone-action-en
+		Select: ra2|modern-factions/audio/v2-iran-drone-select-1-fa-ir, ra2|modern-factions/audio/v2-iran-drone-select-2-fa-ir, ra2|modern-factions/audio/v2-iran-drone-select-3-fa-ir, ra2|modern-factions/audio/v2-iran-drone-flavour-1-fa-ir, ra2|modern-factions/audio/v2-iran-drone-flavour-2-fa-ir
+		Move: ra2|modern-factions/audio/v2-iran-drone-move-1-fa-ir, ra2|modern-factions/audio/v2-iran-drone-move-2-fa-ir, ra2|modern-factions/audio/v2-iran-drone-move-3-fa-ir
+		Attack: ra2|modern-factions/audio/v2-iran-drone-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-drone-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-drone-attack-3-fa-ir
+		Action: ra2|modern-factions/audio/v2-iran-drone-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-drone-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-drone-attack-3-fa-ir
 		Die: igidia, igidib, igidic
 
 R2IranshadowVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Seen! Breaking away!"; feedback-2 "Wounded. Still a shadow."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/shadow-select-fa, ra2|modern-factions/audio/shadow-select-en
-		Move: ra2|modern-factions/audio/shadow-move-fa, ra2|modern-factions/audio/shadow-move-en
-		Attack: ra2|modern-factions/audio/shadow-attack-fa, ra2|modern-factions/audio/shadow-attack-en
-		Action: ra2|modern-factions/audio/shadow-action-fa, ra2|modern-factions/audio/shadow-action-en
+		Select: ra2|modern-factions/audio/v2-iran-shadow-select-1-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-select-2-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-select-3-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-select-4-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-flavour-1-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-flavour-2-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-flavour-3-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-flavour-4-fa-ir
+		Move: ra2|modern-factions/audio/v2-iran-shadow-move-1-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-move-2-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-move-3-fa-ir
+		Attack: ra2|modern-factions/audio/v2-iran-shadow-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-attack-3-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-attack-4-fa-ir
+		Action: ra2|modern-factions/audio/v2-iran-shadow-ability-1-fa-ir, ra2|modern-factions/audio/v2-iran-shadow-ability-2-fa-ir
 		Die: igidia, igidib, igidic
 
 R2IranvehicleVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Armour's holding. Barely."; feedback-2 "We're hit! Pull back!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/iran-veh-select-fa, ra2|modern-factions/audio/iran-veh-select-en
-		Move: ra2|modern-factions/audio/iran-veh-move-fa, ra2|modern-factions/audio/iran-veh-move-en
-		Attack: ra2|modern-factions/audio/iran-veh-attack-fa, ra2|modern-factions/audio/iran-veh-attack-en
-		Action: ra2|modern-factions/audio/iran-veh-action-fa, ra2|modern-factions/audio/iran-veh-action-en
+		Select: ra2|modern-factions/audio/v2-iran-vehicle-select-1-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-select-2-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-select-3-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-flavour-1-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-flavour-2-fa-ir
+		Move: ra2|modern-factions/audio/v2-iran-vehicle-move-1-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-move-2-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-move-3-fa-ir
+		Attack: ra2|modern-factions/audio/v2-iran-vehicle-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-attack-3-fa-ir
+		Action: ra2|modern-factions/audio/v2-iran-vehicle-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-vehicle-attack-3-fa-ir
 		Die: igidia, igidib, igidic
 
 R2IranairVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Missile on my tail!"; feedback-2 "Hit! Still flying!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/iran-air-select-fa, ra2|modern-factions/audio/iran-air-select-en
-		Move: ra2|modern-factions/audio/iran-air-move-fa, ra2|modern-factions/audio/iran-air-move-en
-		Attack: ra2|modern-factions/audio/iran-air-attack-fa, ra2|modern-factions/audio/iran-air-attack-en
-		Action: ra2|modern-factions/audio/iran-air-action-fa, ra2|modern-factions/audio/iran-air-action-en
+		Select: ra2|modern-factions/audio/v2-iran-air-select-1-fa-ir, ra2|modern-factions/audio/v2-iran-air-select-2-fa-ir, ra2|modern-factions/audio/v2-iran-air-select-3-fa-ir, ra2|modern-factions/audio/v2-iran-air-flavour-1-fa-ir, ra2|modern-factions/audio/v2-iran-air-flavour-2-fa-ir
+		Move: ra2|modern-factions/audio/v2-iran-air-move-1-fa-ir, ra2|modern-factions/audio/v2-iran-air-move-2-fa-ir, ra2|modern-factions/audio/v2-iran-air-move-3-fa-ir
+		Attack: ra2|modern-factions/audio/v2-iran-air-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-air-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-air-attack-3-fa-ir
+		Action: ra2|modern-factions/audio/v2-iran-air-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-air-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-air-attack-3-fa-ir
 		Die: igidia, igidib, igidic
 
 R2IrannavalVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Taking water! Hold on!"; feedback-2 "Hull's hit! Turn away!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/iran-naval-select-fa, ra2|modern-factions/audio/iran-naval-select-en
-		Move: ra2|modern-factions/audio/iran-naval-move-fa, ra2|modern-factions/audio/iran-naval-move-en
-		Attack: ra2|modern-factions/audio/iran-naval-attack-fa, ra2|modern-factions/audio/iran-naval-attack-en
-		Action: ra2|modern-factions/audio/iran-naval-action-fa, ra2|modern-factions/audio/iran-naval-action-en
+		Select: ra2|modern-factions/audio/v2-iran-naval-select-1-fa-ir, ra2|modern-factions/audio/v2-iran-naval-select-2-fa-ir, ra2|modern-factions/audio/v2-iran-naval-select-3-fa-ir, ra2|modern-factions/audio/v2-iran-naval-flavour-1-fa-ir, ra2|modern-factions/audio/v2-iran-naval-flavour-2-fa-ir
+		Move: ra2|modern-factions/audio/v2-iran-naval-move-1-fa-ir, ra2|modern-factions/audio/v2-iran-naval-move-2-fa-ir, ra2|modern-factions/audio/v2-iran-naval-move-3-fa-ir
+		Attack: ra2|modern-factions/audio/v2-iran-naval-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-naval-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-naval-attack-3-fa-ir
+		Action: ra2|modern-factions/audio/v2-iran-naval-attack-1-fa-ir, ra2|modern-factions/audio/v2-iran-naval-attack-2-fa-ir, ra2|modern-factions/audio/v2-iran-naval-attack-3-fa-ir
 		Die: igidia, igidib, igidic

@@ -1,61 +1,67 @@
 R2SaudiinfantryVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Taking fire! Dig in!"; feedback-2 "We bend. We don't break."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rsa-inf-select-ar, ra2|modern-factions/audio/rsa-inf-select-en
-		Move: ra2|modern-factions/audio/rsa-inf-action-ar, ra2|modern-factions/audio/rsa-inf-action-en
-		Attack: ra2|modern-factions/audio/rsa-inf-action-ar, ra2|modern-factions/audio/rsa-inf-action-en
-		Action: ra2|modern-factions/audio/rsa-inf-action-ar, ra2|modern-factions/audio/rsa-inf-action-en
+		Select: ra2|modern-factions/audio/v2-saudi-arabia-infantry-select-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-select-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-select-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-flavour-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-flavour-2-ar-sa
+		Move: ra2|modern-factions/audio/v2-saudi-arabia-infantry-move-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-move-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-move-3-ar-sa
+		Attack: ra2|modern-factions/audio/v2-saudi-arabia-infantry-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-attack-3-ar-sa
+		Action: ra2|modern-factions/audio/v2-saudi-arabia-infantry-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-infantry-attack-3-ar-sa
 		Die: igidia, igidib, igidic
 
 R2SaudijtacVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They found my position!"; feedback-2 "No gun here! Pull me out!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rsa-jtac-select-ar, ra2|modern-factions/audio/rsa-jtac-select-en
-		Move: ra2|modern-factions/audio/rsa-inf-action-ar, ra2|modern-factions/audio/rsa-inf-action-en
-		Attack: ra2|modern-factions/audio/rsa-jtac-action-ar, ra2|modern-factions/audio/rsa-jtac-action-en
-		Action: ra2|modern-factions/audio/rsa-jtac-action-ar, ra2|modern-factions/audio/rsa-jtac-action-en
+		Select: ra2|modern-factions/audio/v2-saudi-arabia-jtac-select-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-select-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-select-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-select-4-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-flavour-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-flavour-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-flavour-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-flavour-4-ar-sa
+		Move: ra2|modern-factions/audio/v2-saudi-arabia-jtac-move-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-move-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-move-3-ar-sa
+		Attack: ra2|modern-factions/audio/v2-saudi-arabia-jtac-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-attack-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-attack-4-ar-sa
+		Action: ra2|modern-factions/audio/v2-saudi-arabia-jtac-ability-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-jtac-ability-2-ar-sa
 		Die: igidia, igidib, igidic
 
 R2SaudifalconVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Feathers ruffled. Still flying."; feedback-2 "Too loud here! Pulling out!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rsa-falcon-select-ar, ra2|modern-factions/audio/rsa-falcon-select-en
-		Move: ra2|modern-factions/audio/rsa-falcon-move-ar, ra2|modern-factions/audio/rsa-falcon-move-en
-		Attack: ra2|modern-factions/audio/rsa-falcon-action-ar, ra2|modern-factions/audio/rsa-falcon-action-en
-		Action: ra2|modern-factions/audio/rsa-falcon-action-ar, ra2|modern-factions/audio/rsa-falcon-action-en
-		Demolish: ra2|modern-factions/audio/rsa-falcon-action-ar, ra2|modern-factions/audio/rsa-falcon-action-en
-		Build: ra2|modern-factions/audio/rsa-falcon-build-ar, ra2|modern-factions/audio/rsa-falcon-build-en
+		Select: ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-4-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-flavour-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-flavour-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-flavour-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-flavour-4-ar-sa
+		Move: ra2|modern-factions/audio/v2-saudi-arabia-falcon-move-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-move-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-move-3-ar-sa
+		Attack: ra2|modern-factions/audio/v2-saudi-arabia-falcon-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-attack-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-attack-4-ar-sa
+		Action: ra2|modern-factions/audio/v2-saudi-arabia-falcon-ability-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-ability-2-ar-sa
+		Demolish: ra2|modern-factions/audio/v2-saudi-arabia-falcon-ability-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-ability-2-ar-sa
+		Build: ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-falcon-select-4-ar-sa
 		Die: igidia, igidib, igidic
 
 R2SaudivehicleVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hit! Just a scratch!"; feedback-2 "Taking damage! Call the workshop!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rsa-veh-select-ar, ra2|modern-factions/audio/rsa-veh-select-en
-		Move: ra2|modern-factions/audio/rsa-veh-action-ar, ra2|modern-factions/audio/rsa-veh-action-en
-		Attack: ra2|modern-factions/audio/rsa-veh-action-ar, ra2|modern-factions/audio/rsa-veh-action-en
-		Action: ra2|modern-factions/audio/rsa-veh-action-ar, ra2|modern-factions/audio/rsa-veh-action-en
+		Select: ra2|modern-factions/audio/v2-saudi-arabia-vehicle-select-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-select-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-select-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-flavour-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-flavour-2-ar-sa
+		Move: ra2|modern-factions/audio/v2-saudi-arabia-vehicle-move-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-move-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-move-3-ar-sa
+		Attack: ra2|modern-factions/audio/v2-saudi-arabia-vehicle-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-attack-3-ar-sa
+		Action: ra2|modern-factions/audio/v2-saudi-arabia-vehicle-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-vehicle-attack-3-ar-sa
 		Die: igidia, igidib, igidic
 
 R2SaudiairVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Taking hits! Breaking off!"; feedback-2 "Warning lights. Coming home."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rsa-air-select-ar, ra2|modern-factions/audio/rsa-air-select-en
-		Move: ra2|modern-factions/audio/rsa-air-action-ar, ra2|modern-factions/audio/rsa-air-action-en
-		Attack: ra2|modern-factions/audio/rsa-air-action-ar, ra2|modern-factions/audio/rsa-air-action-en
-		Action: ra2|modern-factions/audio/rsa-air-action-ar, ra2|modern-factions/audio/rsa-air-action-en
+		Select: ra2|modern-factions/audio/v2-saudi-arabia-air-select-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-select-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-select-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-flavour-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-flavour-2-ar-sa
+		Move: ra2|modern-factions/audio/v2-saudi-arabia-air-move-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-move-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-move-3-ar-sa
+		Attack: ra2|modern-factions/audio/v2-saudi-arabia-air-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-attack-3-ar-sa
+		Action: ra2|modern-factions/audio/v2-saudi-arabia-air-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-air-attack-3-ar-sa
 		Die: igidia, igidib, igidic
 
 R2SaudinavalVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hull hit! Patch her up!"; feedback-2 "Taking water! Need support!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rsa-naval-select-ar, ra2|modern-factions/audio/rsa-naval-select-en
-		Move: ra2|modern-factions/audio/rsa-naval-action-ar, ra2|modern-factions/audio/rsa-naval-action-en
-		Attack: ra2|modern-factions/audio/rsa-naval-action-ar, ra2|modern-factions/audio/rsa-naval-action-en
-		Action: ra2|modern-factions/audio/rsa-naval-action-ar, ra2|modern-factions/audio/rsa-naval-action-en
+		Select: ra2|modern-factions/audio/v2-saudi-arabia-naval-select-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-select-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-select-3-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-flavour-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-flavour-2-ar-sa
+		Move: ra2|modern-factions/audio/v2-saudi-arabia-naval-move-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-move-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-move-3-ar-sa
+		Attack: ra2|modern-factions/audio/v2-saudi-arabia-naval-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-attack-3-ar-sa
+		Action: ra2|modern-factions/audio/v2-saudi-arabia-naval-attack-1-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-attack-2-ar-sa, ra2|modern-factions/audio/v2-saudi-arabia-naval-attack-3-ar-sa
 		Die: igidia, igidib, igidic

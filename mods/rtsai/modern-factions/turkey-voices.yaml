@@ -1,49 +1,54 @@
 R2TurkeyinfantryVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Under fire! Get down!"; feedback-2 "Medic! Medic!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/tr-infantry-select-tr, ra2|modern-factions/audio/tr-infantry-select-en
-		Move: ra2|modern-factions/audio/tr-infantry-move-tr, ra2|modern-factions/audio/tr-infantry-move-en
-		Attack: ra2|modern-factions/audio/tr-infantry-attack-tr, ra2|modern-factions/audio/tr-infantry-attack-en
-		Action: ra2|modern-factions/audio/tr-infantry-attack-tr, ra2|modern-factions/audio/tr-infantry-attack-en
+		Select: ra2|modern-factions/audio/v2-turkey-infantry-select-1-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-select-2-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-select-3-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-flavour-1-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-flavour-2-tr-tr
+		Move: ra2|modern-factions/audio/v2-turkey-infantry-move-1-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-move-2-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-move-3-tr-tr
+		Attack: ra2|modern-factions/audio/v2-turkey-infantry-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-attack-3-tr-tr
+		Action: ra2|modern-factions/audio/v2-turkey-infantry-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-infantry-attack-3-tr-tr
 		Die: igidia, igidib, igidic
 
 R2TurkeygreywolfVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They've seen me. Shifting."; feedback-2 "Only a graze. Keep firing."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/tr-greywolf-select-tr, ra2|modern-factions/audio/tr-greywolf-select-en
-		Move: ra2|modern-factions/audio/tr-greywolf-move-tr, ra2|modern-factions/audio/tr-greywolf-move-en
-		Attack: ra2|modern-factions/audio/tr-greywolf-attack-tr, ra2|modern-factions/audio/tr-greywolf-attack-en
-		Action: ra2|modern-factions/audio/tr-greywolf-attack-tr, ra2|modern-factions/audio/tr-greywolf-attack-en
+		Select: ra2|modern-factions/audio/v2-turkey-greywolf-select-1-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-select-2-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-select-3-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-select-4-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-flavour-1-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-flavour-2-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-flavour-3-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-flavour-4-tr-tr
+		Move: ra2|modern-factions/audio/v2-turkey-greywolf-move-1-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-move-2-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-move-3-tr-tr
+		Attack: ra2|modern-factions/audio/v2-turkey-greywolf-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-attack-3-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-attack-4-tr-tr
+		Action: ra2|modern-factions/audio/v2-turkey-greywolf-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-attack-3-tr-tr, ra2|modern-factions/audio/v2-turkey-greywolf-attack-4-tr-tr
 		Die: igidia, igidib, igidic
 
 R2TurkeyvehicleVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Armour's holding! Barely!"; feedback-2 "Hey, that's fresh paint!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/tr-vehicle-select-tr, ra2|modern-factions/audio/tr-vehicle-select-en
-		Move: ra2|modern-factions/audio/tr-vehicle-action-tr, ra2|modern-factions/audio/tr-vehicle-action-en
-		Attack: ra2|modern-factions/audio/tr-vehicle-action-tr, ra2|modern-factions/audio/tr-vehicle-action-en
-		Action: ra2|modern-factions/audio/tr-vehicle-action-tr, ra2|modern-factions/audio/tr-vehicle-action-en
+		Select: ra2|modern-factions/audio/v2-turkey-vehicle-select-1-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-select-2-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-select-3-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-flavour-1-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-flavour-2-tr-tr
+		Move: ra2|modern-factions/audio/v2-turkey-vehicle-move-1-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-move-2-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-move-3-tr-tr
+		Attack: ra2|modern-factions/audio/v2-turkey-vehicle-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-attack-3-tr-tr
+		Action: ra2|modern-factions/audio/v2-turkey-vehicle-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-vehicle-attack-3-tr-tr
 		Die: igidia, igidib, igidic
 
 R2TurkeyairVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Taking hits. Airframe holding."; feedback-2 "That wasn't in the brochure!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/tr-air-select-tr, ra2|modern-factions/audio/tr-air-select-en
-		Move: ra2|modern-factions/audio/tr-air-action-tr, ra2|modern-factions/audio/tr-air-action-en
-		Attack: ra2|modern-factions/audio/tr-air-action-tr, ra2|modern-factions/audio/tr-air-action-en
-		Action: ra2|modern-factions/audio/tr-air-action-tr, ra2|modern-factions/audio/tr-air-action-en
+		Select: ra2|modern-factions/audio/v2-turkey-air-select-1-tr-tr, ra2|modern-factions/audio/v2-turkey-air-select-2-tr-tr, ra2|modern-factions/audio/v2-turkey-air-select-3-tr-tr, ra2|modern-factions/audio/v2-turkey-air-flavour-1-tr-tr, ra2|modern-factions/audio/v2-turkey-air-flavour-2-tr-tr
+		Move: ra2|modern-factions/audio/v2-turkey-air-move-1-tr-tr, ra2|modern-factions/audio/v2-turkey-air-move-2-tr-tr, ra2|modern-factions/audio/v2-turkey-air-move-3-tr-tr
+		Attack: ra2|modern-factions/audio/v2-turkey-air-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-air-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-air-attack-3-tr-tr
+		Action: ra2|modern-factions/audio/v2-turkey-air-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-air-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-air-attack-3-tr-tr
 		Die: igidia, igidib, igidic
 
 R2TurkeynavalVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hit on the hull! Damage control!"; feedback-2 "Taking water. Hold steady."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/tr-naval-select-tr, ra2|modern-factions/audio/tr-naval-select-en
-		Move: ra2|modern-factions/audio/tr-naval-action-tr, ra2|modern-factions/audio/tr-naval-action-en
-		Attack: ra2|modern-factions/audio/tr-naval-action-tr, ra2|modern-factions/audio/tr-naval-action-en
-		Action: ra2|modern-factions/audio/tr-naval-action-tr, ra2|modern-factions/audio/tr-naval-action-en
+		Select: ra2|modern-factions/audio/v2-turkey-naval-select-1-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-select-2-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-select-3-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-flavour-1-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-flavour-2-tr-tr
+		Move: ra2|modern-factions/audio/v2-turkey-naval-move-1-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-move-2-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-move-3-tr-tr
+		Attack: ra2|modern-factions/audio/v2-turkey-naval-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-attack-3-tr-tr
+		Action: ra2|modern-factions/audio/v2-turkey-naval-attack-1-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-attack-2-tr-tr, ra2|modern-factions/audio/v2-turkey-naval-attack-3-tr-tr
 		Die: igidia, igidib, igidic

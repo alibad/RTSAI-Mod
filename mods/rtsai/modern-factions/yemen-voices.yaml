@@ -1,61 +1,67 @@
 R2YemeninfantryVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They found the rock!"; feedback-2 "Back up the hill!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rye-inf-select-ar, ra2|modern-factions/audio/rye-inf-select-en
-		Move: ra2|modern-factions/audio/rye-inf-action-ar, ra2|modern-factions/audio/rye-inf-action-en
-		Attack: ra2|modern-factions/audio/rye-inf-action-ar, ra2|modern-factions/audio/rye-inf-action-en
-		Action: ra2|modern-factions/audio/rye-inf-action-ar, ra2|modern-factions/audio/rye-inf-action-en
+		Select: ra2|modern-factions/audio/v2-yemen-infantry-select-1-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-select-2-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-select-3-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-flavour-1-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-flavour-2-ar-ye
+		Move: ra2|modern-factions/audio/v2-yemen-infantry-move-1-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-move-2-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-move-3-ar-ye
+		Attack: ra2|modern-factions/audio/v2-yemen-infantry-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-attack-3-ar-ye
+		Action: ra2|modern-factions/audio/v2-yemen-infantry-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-infantry-attack-3-ar-ye
 		Die: igidia, igidib, igidic
 
 R2YemenspotterVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They spotted the spotter!"; feedback-2 "Drone's down. I'm blind!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rye-spot-select-ar, ra2|modern-factions/audio/rye-spot-select-en
-		Move: ra2|modern-factions/audio/rye-inf-action-ar, ra2|modern-factions/audio/rye-inf-action-en
-		Attack: ra2|modern-factions/audio/rye-spot-action-ar, ra2|modern-factions/audio/rye-spot-action-en
-		Action: ra2|modern-factions/audio/rye-spot-action-ar, ra2|modern-factions/audio/rye-spot-action-en
+		Select: ra2|modern-factions/audio/v2-yemen-spotter-select-1-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-select-2-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-select-3-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-select-4-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-flavour-1-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-flavour-2-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-flavour-3-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-flavour-4-ar-ye
+		Move: ra2|modern-factions/audio/v2-yemen-spotter-move-1-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-move-2-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-move-3-ar-ye
+		Attack: ra2|modern-factions/audio/v2-yemen-spotter-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-attack-3-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-attack-4-ar-ye
+		Action: ra2|modern-factions/audio/v2-yemen-spotter-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-attack-3-ar-ye, ra2|modern-factions/audio/v2-yemen-spotter-attack-4-ar-ye
 		Die: igidia, igidib, igidic
 
 R2YemenghostVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "I'm seen! That never happens!"; feedback-2 "Losing them in the dust."
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rye-ghost-select-ar, ra2|modern-factions/audio/rye-ghost-select-en
-		Move: ra2|modern-factions/audio/rye-ghost-move-ar, ra2|modern-factions/audio/rye-ghost-move-en
-		Attack: ra2|modern-factions/audio/rye-ghost-action-ar, ra2|modern-factions/audio/rye-ghost-action-en
-		Action: ra2|modern-factions/audio/rye-ghost-action-ar, ra2|modern-factions/audio/rye-ghost-action-en
-		Demolish: ra2|modern-factions/audio/rye-ghost-action-ar, ra2|modern-factions/audio/rye-ghost-action-en
-		Build: ra2|modern-factions/audio/rye-ghost-build-ar, ra2|modern-factions/audio/rye-ghost-build-en
+		Select: ra2|modern-factions/audio/v2-yemen-ghost-select-1-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-select-2-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-select-3-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-select-4-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-flavour-1-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-flavour-2-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-flavour-3-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-flavour-4-ar-ye
+		Move: ra2|modern-factions/audio/v2-yemen-ghost-move-1-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-move-2-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-move-3-ar-ye
+		Attack: ra2|modern-factions/audio/v2-yemen-ghost-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-attack-3-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-attack-4-ar-ye
+		Action: ra2|modern-factions/audio/v2-yemen-ghost-ability-1-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-ability-2-ar-ye
+		Demolish: ra2|modern-factions/audio/v2-yemen-ghost-ability-1-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-ability-2-ar-ye
+		Build: ra2|modern-factions/audio/v2-yemen-ghost-select-1-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-select-2-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-select-3-ar-ye, ra2|modern-factions/audio/v2-yemen-ghost-select-4-ar-ye
 		Die: igidia, igidib, igidic
 
 R2YemenvehicleVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Truck's on fire. A bit."; feedback-2 "Floor it, floor it!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rye-veh-select-ar, ra2|modern-factions/audio/rye-veh-select-en
-		Move: ra2|modern-factions/audio/rye-veh-action-ar, ra2|modern-factions/audio/rye-veh-action-en
-		Attack: ra2|modern-factions/audio/rye-veh-action-ar, ra2|modern-factions/audio/rye-veh-action-en
-		Action: ra2|modern-factions/audio/rye-veh-action-ar, ra2|modern-factions/audio/rye-veh-action-en
+		Select: ra2|modern-factions/audio/v2-yemen-vehicle-select-1-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-select-2-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-select-3-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-flavour-1-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-flavour-2-ar-ye
+		Move: ra2|modern-factions/audio/v2-yemen-vehicle-move-1-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-move-2-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-move-3-ar-ye
+		Attack: ra2|modern-factions/audio/v2-yemen-vehicle-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-attack-3-ar-ye
+		Action: ra2|modern-factions/audio/v2-yemen-vehicle-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-vehicle-attack-3-ar-ye
 		Die: igidia, igidib, igidic
 
 R2YemendroneVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Signal's breaking up!"; feedback-2 "Someone's playing with the picture!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rye-drone-select-ar, ra2|modern-factions/audio/rye-drone-select-en
-		Move: ra2|modern-factions/audio/rye-drone-action-ar, ra2|modern-factions/audio/rye-drone-action-en
-		Attack: ra2|modern-factions/audio/rye-drone-action-ar, ra2|modern-factions/audio/rye-drone-action-en
-		Action: ra2|modern-factions/audio/rye-drone-action-ar, ra2|modern-factions/audio/rye-drone-action-en
+		Select: ra2|modern-factions/audio/v2-yemen-drone-select-1-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-select-2-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-select-3-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-flavour-1-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-flavour-2-ar-ye
+		Move: ra2|modern-factions/audio/v2-yemen-drone-move-1-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-move-2-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-move-3-ar-ye
+		Attack: ra2|modern-factions/audio/v2-yemen-drone-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-attack-3-ar-ye
+		Action: ra2|modern-factions/audio/v2-yemen-drone-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-drone-attack-3-ar-ye
 		Die: igidia, igidib, igidic
 
 R2YemennavalVoice:
+	# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Water in the boat!"; feedback-2 "They see us. Hard turn!"
 	Inherits: ^InfantryDeath
 	DefaultVariant: .wav
 	Voices:
-		Select: ra2|modern-factions/audio/rye-naval-select-ar, ra2|modern-factions/audio/rye-naval-select-en
-		Move: ra2|modern-factions/audio/rye-naval-action-ar, ra2|modern-factions/audio/rye-naval-action-en
-		Attack: ra2|modern-factions/audio/rye-naval-action-ar, ra2|modern-factions/audio/rye-naval-action-en
-		Action: ra2|modern-factions/audio/rye-naval-action-ar, ra2|modern-factions/audio/rye-naval-action-en
+		Select: ra2|modern-factions/audio/v2-yemen-naval-select-1-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-select-2-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-select-3-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-flavour-1-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-flavour-2-ar-ye
+		Move: ra2|modern-factions/audio/v2-yemen-naval-move-1-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-move-2-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-move-3-ar-ye
+		Attack: ra2|modern-factions/audio/v2-yemen-naval-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-attack-3-ar-ye
+		Action: ra2|modern-factions/audio/v2-yemen-naval-attack-1-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-attack-2-ar-ye, ra2|modern-factions/audio/v2-yemen-naval-attack-3-ar-ye
 		Die: igidia, igidib, igidic
