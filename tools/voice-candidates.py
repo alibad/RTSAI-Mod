@@ -434,7 +434,7 @@ def films(args) -> int:
             subprocess.run([ffmpeg, "-y", "-loglevel", "error", "-i", str(title), str(poster)], check=True)
             p = s["persona"]
             clips.append({
-                "id": f"voice-{script['faction']}-{vs.lower().removeprefix('r2').removesuffix('voice')}",
+                "id": f"{args.id_prefix}-{script['faction']}-{vs.lower().removeprefix('r2').removesuffix('voice')}",
                 "front": FRONT,
                 "title": f"{p['name']}: new voice lines",
                 "file": mp4.name, "poster": poster.name, "seconds": round(t, 1),
@@ -473,6 +473,7 @@ def main() -> int:
     ap.add_argument("--device")
     ap.add_argument("--seeds", type=int, default=4)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--id-prefix", default="voice", help="films: clip id prefix (voice2 for the v2 native voices)")
     ap.add_argument("--engine", choices=("openai", "local"), default="openai",
                     help="generate: openai = gpt-4o-mini-tts for Arabic, Hebrew, Persian and Turkish (default); "
                          "local = the shipped local engines for every language")
