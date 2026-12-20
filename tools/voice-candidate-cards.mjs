@@ -4,10 +4,13 @@ const { chromium } = createRequire(import.meta.url)('playwright');
 // Subtitle cards for tools/voice-candidates.py films. Usage: node tools/voice-candidate-cards.mjs <out folder>
 // Needs Playwright's Chromium (resolvable from this folder, e.g. NODE_PATH pointing at RTSAI-WebGame/node_modules).
 const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const SCRIPTS=`${ROOT}/docs/voice-scripts`, ICONS=`${ROOT}/mods/rtsai/modern-factions/icons`, MF=`${ROOT}/mods/rtsai/modern-factions`;
+// RTSAI_VOICE_SCRIPTS picks another script folder, e.g. docs/voice-scripts/classic for the classic countries.
+const SCRIPTS=process.env.RTSAI_VOICE_SCRIPTS?path.resolve(ROOT,process.env.RTSAI_VOICE_SCRIPTS):`${ROOT}/docs/voice-scripts`, ICONS=`${ROOT}/mods/rtsai/modern-factions/icons`, MF=`${ROOT}/mods/rtsai/modern-factions`;
 const OUT=process.argv[2]||'cards';
 const cat=JSON.parse(fs.readFileSync(`${ROOT}/catalog/factions.json`,'utf8'));
 const fac=Object.fromEntries(cat.factions.map(f=>[f.id,f]));
+// The classic RA2 countries are not in the catalog: their RA2 country name and a neutral accent.
+const facOf=id=>fac[id]||{name:id.charAt(0).toUpperCase()+id.slice(1),title:'Classic',accent:'#c9a227'};
 const css='';const _unused=['inter/400.css','inter/700.css','inter/800.css','noto-sans-arabic/400.css','noto-sans-arabic/700.css','noto-sans-hebrew/400.css','noto-sans-hebrew/700.css','noto-sans-sc/400.css','noto-sans-sc/700.css'];
 const names={};
 for(const x of fs.readdirSync(MF).filter(x=>x.endsWith('messages.ftl'))){
@@ -46,7 +49,7 @@ const JOBS=process.argv[3];
 if(JOBS){
   const scripts=Object.fromEntries(fs.readdirSync(SCRIPTS).filter(x=>x.endsWith('.json')).map(x=>{const d=JSON.parse(fs.readFileSync(`${SCRIPTS}/${x}`,'utf8'));return [d.faction,d];}));
   for(const j of JSON.parse(fs.readFileSync(JOBS,'utf8'))){
-    const d=scripts[j.faction], f=fac[j.faction], s=d.sets.find(x=>x.voiceSet===j.voiceSet);
+    const d=scripts[j.faction], f=facOf(j.faction), s=d.sets.find(x=>x.voiceSet===j.voiceSet);
     const dest=`${OUT}/${j.file}`; fs.mkdirSync(path.dirname(dest),{recursive:true});
     const model=`<div class="model">${esc(j.label)}</div>`;
     const body=j.title
@@ -58,7 +61,7 @@ if(JOBS){
   await b.close(); console.log(n,'cards'); process.exit(0);
 }
 for(const file of fs.readdirSync(SCRIPTS).filter(x=>x.endsWith('.json'))){
-  const d=JSON.parse(fs.readFileSync(`${SCRIPTS}/${file}`,'utf8')); const f=fac[d.faction];
+  const d=JSON.parse(fs.readFileSync(`${SCRIPTS}/${file}`,'utf8')); const f=facOf(d.faction);
   for(const s of d.sets){
     const dir=`${OUT}/${d.faction}/${s.voiceSet}`; fs.mkdirSync(dir,{recursive:true});
     const unitNames=s.units.map(u=>names[u]||u).join(' · ');

@@ -25,6 +25,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -96,6 +97,14 @@ OPENAI_DIALECT: dict[str, str] = {
     "he-IL": "native modern Israeli Hebrew",
     "fa-IR": "native Tehrani Persian (Farsi)",
     "tr-TR": "native Istanbul Turkish",
+    # The classic countries (docs/voice-scripts/classic, 20 Dec 2026).
+    "de-DE": "native standard German (Hochdeutsch)",
+    "fr-FR": "native standard metropolitan French",
+    "ko-KR": "native standard Seoul Korean",
+    "ru-RU": "native Moscow Russian",
+    "es-CU": "Cuban Spanish as spoken in Havana (soft, dropped s's), not Castilian or neutral Latin American Spanish",
+    "ar-IQ": "Baghdadi Iraqi Arabic (q said as g, k often as ch), not Modern Standard Arabic",
+    "ar-LY": "Tripoli Libyan Arabic (q said as g), not Modern Standard Arabic",
 }
 # One fixed OpenAI voice per set, matched to its persona (age, warmth, pace); the observer is a woman.
 SET_OPENAI_VOICE: dict[str, str] = {
@@ -113,7 +122,56 @@ SET_OPENAI_VOICE: dict[str, str] = {
     "R2YemeninfantryVoice": "onyx", "R2YemenvehicleVoice": "echo", "R2YemennavalVoice": "ballad",
     "R2YemendroneVoice": "verse", "R2YemenspotterVoice": "ash", "R2YemenghostVoice": "cedar",
 }
+# The classic countries share RA2's set names, so their voices are keyed <faction>/<set>. Iraq has nine sets for eight
+# male voices: the Flak Troopers share the conscripts' voice (both young Baghdadi men).
+CLASSIC_OPENAI_VOICE: dict[str, str] = {
+    "cuba/ConscriptVoice": "echo", "cuba/EngineerVoice": "ballad", "cuba/SovietVehicleVoice": "ash",
+    "cuba/SovietNavalVoice": "fable", "cuba/FlakTrooperVoice": "alloy", "cuba/TeslaTrooperVoice": "cedar",
+    "cuba/CrazyIvanVoice": "verse", "cuba/KirovVoice": "onyx",
+    "france/GIVoice": "echo", "france/EngineerVoice": "cedar", "france/AlliedVehicleVoice": "fable",
+    "france/AlliedNavalVoice": "ballad", "france/HarrierVoice": "ash", "france/RocketeerVoice": "verse",
+    "germany/GIVoice": "echo", "germany/EngineerVoice": "ballad", "germany/AlliedVehicleVoice": "cedar",
+    "germany/AlliedNavalVoice": "onyx", "germany/HarrierVoice": "ash", "germany/RocketeerVoice": "verse",
+    "iraq/ConscriptVoice": "echo", "iraq/EngineerVoice": "ballad", "iraq/SovietVehicleVoice": "cedar",
+    "iraq/SovietNavalVoice": "fable", "iraq/FlakTrooperVoice": "echo", "iraq/TeslaTrooperVoice": "ash",
+    "iraq/CrazyIvanVoice": "verse", "iraq/KirovVoice": "onyx", "iraq/DesolatorVoice": "alloy",
+    "korea/GIVoice": "echo", "korea/EngineerVoice": "verse", "korea/AlliedVehicleVoice": "ash",
+    "korea/AlliedNavalVoice": "ballad", "korea/HarrierVoice": "fable", "korea/RocketeerVoice": "alloy",
+    "korea/BlackEagleVoice": "cedar",
+    "libya/ConscriptVoice": "echo", "libya/EngineerVoice": "ballad", "libya/SovietVehicleVoice": "cedar",
+    "libya/SovietNavalVoice": "ash", "libya/FlakTrooperVoice": "alloy", "libya/TeslaTrooperVoice": "verse",
+    "libya/CrazyIvanVoice": "fable", "libya/KirovVoice": "onyx",
+    "russia/ConscriptVoice": "echo", "russia/EngineerVoice": "ballad", "russia/SovietVehicleVoice": "cedar",
+    "russia/SovietNavalVoice": "fable", "russia/FlakTrooperVoice": "alloy", "russia/TeslaTrooperVoice": "ash",
+    "russia/CrazyIvanVoice": "verse", "russia/KirovVoice": "onyx",
+}
 FEMALE_SETS = {"R2IsraelobserverVoice"}
+MALE_VOICES = ("ash", "fable", "cedar", "alloy", "verse", "onyx", "echo", "ballad")
+FEMALE_VOICES = ("marin", "coral", "shimmer", "nova", "sage")
+
+
+def openai_voice(script: dict, s: dict) -> str:
+    """The set's fixed voice; a set with none listed gets a fallback from the persona's age, one
+    not yet used by another set of the same faction where possible. Deterministic: same scripts, same voices."""
+    if s["voiceSet"] in SET_OPENAI_VOICE:
+        return SET_OPENAI_VOICE[s["voiceSet"]]
+    if f"{script['faction']}/{s['voiceSet']}" in CLASSIC_OPENAI_VOICE:
+        return CLASSIC_OPENAI_VOICE[f"{script['faction']}/{s['voiceSet']}"]
+    who = (s["persona"].get("who", "") + " " + s["persona"].get("name", "")).lower()
+    if s["voiceSet"] in FEMALE_SETS or any(w in who for w in (" she ", " her ", "woman", "female")):
+        order = FEMALE_VOICES
+    elif re.search(r"sixt|fift|grey|weathered|veteran|(?<!year-)\bold\b", who):
+        order = ("onyx", "ballad", "cedar", "fable", "ash", "alloy", "verse", "echo")
+    elif re.search(r"nineteen|twent|teen|young|\bboy", who):
+        order = ("echo", "verse", "ash", "alloy", "fable", "cedar", "onyx", "ballad")
+    else:
+        order = MALE_VOICES
+    taken = set()
+    for other in script["sets"]:
+        if other is s:
+            break
+        taken.add(openai_voice(script, other))
+    return next((v for v in order if v not in taken), order[0])
 
 # Crews talk over radio; infantry and the single-unit specialists are heard in the field.
 RADIO_WORDS = ("vehicle", "air", "naval", "drone", "fpv")
@@ -234,7 +292,7 @@ def render_openai(synth, key: str, script: dict, s: dict, text: str, language: s
     """Speak with gpt-4o-mini-tts, Whisper-check each take, keep the best of up to `tries` (stop at CER <= 0.05)."""
     import soundfile as sf
     import numpy as np
-    voice = SET_OPENAI_VOICE[s["voiceSet"]]
+    voice = openai_voice(script, s)
     instructions = openai_direction(script, s, language)
     lang = language.split("-")[0]
     takes, usd = [], 0.0
@@ -284,7 +342,7 @@ def generate(args) -> int:
                     continue
                 expressive_set = bool(s["persona"].get("expressive"))
                 for line in s["lines"]:
-                    for lang in ("en", "native"):
+                    for lang in (("native",) if args.native_only else ("en", "native")):
                         language = "en-US" if lang == "en" else native_lang
                         key = f"{script['faction']}/{s['voiceSet']}/{line['id']}-{'en' if lang == 'en' else language}"
                         dest = out / "wav" / (key + ".wav")
@@ -390,7 +448,7 @@ def films(args) -> int:
             lines = sorted(s["lines"], key=lambda l: (SLOT_ORDER.index(l["slot"]) if l["slot"] in SLOT_ORDER else 9, l["id"]))
             for line in lines:
                 card = cards / script["faction"] / vs / f"{line['id']}.jpg"
-                for lang in ("en", native_lang):
+                for lang in ((native_lang,) if args.native_only else ("en", native_lang)):
                     key = f"{script['faction']}/{vs}/{line['id']}-{lang}"
                     wav = out / "wav" / (key + ".wav")
                     rec = manifest.get(key, {})
@@ -436,13 +494,13 @@ def films(args) -> int:
             clips.append({
                 "id": f"{args.id_prefix}-{script['faction']}-{vs.lower().removeprefix('r2').removesuffix('voice')}",
                 "front": FRONT,
-                "title": f"{p['name']}: new voice lines",
+                "title": f"{p['name']}: {'native' if args.native_only else 'new'} voice lines",
                 "file": mp4.name, "poster": poster.name, "seconds": round(t, 1),
                 "shows": "Do these lines give this unit a personality you'd want to hear 50 times a match?",
-                "facts": {"who": f"{factions.get(script['faction'], script['faction'])}: {', '.join(names.get(u, u) for u in s['units'])}", "what": p["who"],
+                "facts": {"who": f"{factions.get(script['faction'], script['faction'].title())}: {', '.join(names.get(u, u) for u in s['units'])}", "what": p["who"],
                           "build": "candidate voices, not in the game"},
                 "chips": [{"label": "Lines", "value": str(len(s["lines"]))},
-                          {"label": "Languages", "value": f"English, then {native_lang}"},
+                          {"label": "Languages", "value": native_lang if args.native_only else f"English, then {native_lang}"},
                           {"label": "Native voice", "value": native_engine(manifest, script["faction"], vs, native_lang)}],
                 "suspected": suspects,
             })
@@ -473,6 +531,10 @@ def main() -> int:
     ap.add_argument("--device")
     ap.add_argument("--seeds", type=int, default=4)
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--scripts", type=Path, help="script folder (default docs/voice-scripts; docs/voice-scripts/classic "
+                                                  "for the classic countries)")
+    ap.add_argument("--native-only", action="store_true",
+                    help="generate/films: native lines only (the classic countries keep the RA2 originals as English)")
     ap.add_argument("--id-prefix", default="voice", help="films: clip id prefix (voice2 for the v2 native voices)")
     ap.add_argument("--engine", choices=("openai", "local"), default="openai",
                     help="generate: openai = gpt-4o-mini-tts for Arabic, Hebrew, Persian and Turkish (default); "
@@ -480,6 +542,9 @@ def main() -> int:
     ap.add_argument("--reuse-from", type=Path,
                     help="generate: copy takes whose engine is unchanged (English, Mandarin) from this earlier folder")
     args = ap.parse_args()
+    if args.scripts:
+        global SCRIPTS
+        SCRIPTS = args.scripts if args.scripts.is_absolute() else ROOT / args.scripts
     return {"generate": generate, "films": films, "list": list_}[args.command](args)
 
 
