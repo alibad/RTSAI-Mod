@@ -1,0 +1,765 @@
+{
+  "faction": "germany",
+  "nativeLanguage": "de-DE",
+  "voiceDirection": "Standard German with regional colour (northern coast for the navy): calm, exact and dry, where the humour comes from punctuality, workmanship, clean machines and the small irritations of a war that won't keep to schedule.",
+  "edge": "Pride in engineering and order: everything measured twice, done to standard and on time, and visibly put out when the battle isn't.",
+  "sets": [
+    {
+      "voiceSet": "GIVoice",
+      "units": [
+        "e1"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The early shift",
+        "who": "Young grenadiers in their twenties from the industrial towns: punctual, dry, mildly offended when the war runs late.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Germany's edge in this script: pride in order and schedules; the GI's sandbag deploy gives them something to keep tidy."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Squad here. On time, as always.",
+          "native": "Trupp da. Pünktlich, wie immer.",
+          "translit": "Trupp da. Pünktlich, wie immer.",
+          "literal": "Squad here. Punctual, as always."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Boots laced. Orders?",
+          "native": "Stiefel geschnürt. Befehl?",
+          "translit": "Stiefel geschnürt. Befehl?",
+          "literal": "Boots laced. Order?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "We're listening, boss.",
+          "native": "Wir hören, Chef.",
+          "translit": "Wir hören, Chef.",
+          "literal": "We hear, boss.",
+          "note": "Chef is the everyday word for boss; friendly, not formal."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Moving out. Keep your spacing.",
+          "native": "Abmarsch. Abstand halten.",
+          "translit": "Abmarsch. Abstand halten.",
+          "literal": "Departure. Keep distance."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Right away. Shortest route.",
+          "native": "Sofort. Kürzester Weg.",
+          "translit": "Sofort. Kürzester Weg.",
+          "literal": "Immediately. Shortest way."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "On our way. Rain or not.",
+          "native": "Unterwegs. Regen hin oder her.",
+          "translit": "Unterwegs. Regen hin oder her.",
+          "literal": "Underway. Rain here or there.",
+          "note": "Idiom 'X hin oder her' = whatever about X."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target spotted. Open fire.",
+          "native": "Ziel erkannt. Feuer frei.",
+          "translit": "Ziel erkannt. Feuer frei.",
+          "literal": "Target recognised. Fire free."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Engaging. Keep it clean.",
+          "native": "Greifen an. Sauber bleiben.",
+          "translit": "Greifen an. Sauber bleiben.",
+          "literal": "Attacking. Stay clean.",
+          "note": "'Sauber' = tidy, professional work."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Up there. Everyone on it!",
+          "native": "Da vorne. Alle drauf!",
+          "translit": "Da vorne. Alle drauf!",
+          "literal": "There ahead. Everyone onto it!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Under fire! Get down!",
+          "native": "Beschuss! Runter!",
+          "translit": "Beschuss! Runter!",
+          "literal": "Fire incoming! Down!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "That wasn't on the roster!",
+          "native": "Das stand nicht im Dienstplan!",
+          "translit": "Das stand nicht im Dienstplan!",
+          "literal": "That did not stand in the duty roster!",
+          "note": "The signature line: offended by an unscheduled attack."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Our sandbags? Dead straight.",
+          "native": "Unsere Sandsäcke? Schnurgerade.",
+          "translit": "Unsere Sandsäcke? Schnurgerade.",
+          "literal": "Our sandbags? String-straight."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "We knock off at five, right?",
+          "native": "Um fünf ist Feierabend, oder?",
+          "translit": "Um fünf ist Feierabend, oder?",
+          "literal": "At five is closing time, right?",
+          "note": "Feierabend: the sacred end of the working day."
+        }
+      ]
+    },
+    {
+      "voiceSet": "EngineerVoice",
+      "units": [
+        "engineer"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The master craftsman",
+        "who": "A fifty-something master electrician with his certificate framed at home: slow, thorough, grumbles at bad wiring and refuses to be rushed.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "The German master-craftsman tradition (Meister) and pride in doing work to standard; the engineer captures and repairs buildings."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Master on site. What's broken?",
+          "native": "Meister vor Ort. Was ist kaputt?",
+          "translit": "Meister vor Ort. Was ist kaputt?",
+          "literal": "Master on site. What is broken?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Toolbox is packed.",
+          "native": "Werkzeugkiste ist gepackt.",
+          "translit": "Werkzeugkiste ist gepackt.",
+          "literal": "Toolbox is packed."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Yes? I bill by the hour.",
+          "native": "Ja? Ich rechne stundenweise ab.",
+          "translit": "Ja? Ich rechne stundenweise ab.",
+          "literal": "Yes? I settle the account by the hour."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Coming. Don't rush me.",
+          "native": "Komme. Nicht hetzen.",
+          "translit": "Komme. Nicht hetzen.",
+          "literal": "Coming. Don't hurry."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Heading to the job site.",
+          "native": "Bin unterwegs zur Baustelle.",
+          "translit": "Bin unterwegs zur Baustelle.",
+          "literal": "Am underway to the building site."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Fine. Mind the cables.",
+          "native": "Gut. Auf die Kabel achten.",
+          "translit": "Gut. Auf die Kabel achten.",
+          "literal": "Good. Pay attention to the cables."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "That building? I'll sort it.",
+          "native": "Das Gebäude? Regle ich.",
+          "translit": "Das Gebäude? Regle ich.",
+          "literal": "The building? I'll regulate it.",
+          "note": "Used for capture and repair orders."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Show me the wiring.",
+          "native": "Zeig mal die Verkabelung.",
+          "translit": "Zeig mal die Verkabelung.",
+          "literal": "Show (me) the wiring."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Done properly. To standard.",
+          "native": "Wird ordentlich gemacht. Nach Norm.",
+          "translit": "Wird ordentlich gemacht. Nach Norm.",
+          "literal": "Will be properly done. According to the norm."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey! Somebody's working here!",
+          "native": "He! Hier wird gearbeitet!",
+          "translit": "He! Hier wird gearbeitet!",
+          "literal": "Hey! Here is being worked!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Not the toolbox!",
+          "native": "Nicht die Werkzeugkiste!",
+          "translit": "Nicht die Werkzeugkiste!",
+          "literal": "Not the toolbox!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Who wired this? Unbelievable.",
+          "native": "Wer hat das verkabelt? Unmöglich.",
+          "translit": "Wer hat das verkabelt? Unmöglich.",
+          "literal": "Who has wired that? Impossible."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "First, a coffee.",
+          "native": "Erst mal 'n Kaffee.",
+          "translit": "Erst mal 'n Kaffee.",
+          "literal": "First of all a coffee.",
+          "note": "TTS: 'n = ein (a); read as 'n'."
+        }
+      ]
+    },
+    {
+      "voiceSet": "AlliedVehicleVoice",
+      "units": [
+        "mtnk",
+        "tnkd",
+        "fv",
+        "sref",
+        "mgtk",
+        "cmin"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The test-bench crews",
+        "who": "Vehicle crews who talk like test engineers, proud of tolerances and clean engines; the Tank Destroyer gunners are the proudest, and the most precise.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "Prompt: the Tank Destroyer is Germany's pride. Shared by Grizzly, IFV, Prism, Mirage and harvester, so most lines fit any vehicle; three lean on the Tank Destroyer's anti-armour precision."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Engine warm. Where to?",
+          "native": "Motor warm. Wohin?",
+          "translit": "Motor warm. Wohin?",
+          "literal": "Engine warm. Whither?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Gun calibrated. Ready.",
+          "native": "Kanone kalibriert. Bereit.",
+          "translit": "Kanone kalibriert. Bereit.",
+          "literal": "Cannon calibrated. Ready.",
+          "note": "Tank Destroyer flavour; still fine for any armed vehicle."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Running smooth. Like clockwork.",
+          "native": "Läuft rund. Wie ein Uhrwerk.",
+          "translit": "Läuft rund. Wie ein Uhrwerk.",
+          "literal": "Runs round. Like a clockwork."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Rolling. Full throttle.",
+          "native": "Wir rollen. Vollgas.",
+          "translit": "Wir rollen. Vollgas.",
+          "literal": "We roll. Full gas."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Route set. Clear road.",
+          "native": "Route steht. Freie Fahrt.",
+          "translit": "Route steht. Freie Fahrt.",
+          "literal": "Route stands. Free drive."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Understood. Moving.",
+          "native": "Verstanden. Wir fahren.",
+          "translit": "Verstanden. Wir fahren.",
+          "literal": "Understood. We drive."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target locked. Firing.",
+          "native": "Ziel erfasst. Feuer.",
+          "translit": "Ziel erfasst. Feuer.",
+          "literal": "Target captured. Fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Armour? That's our specialty.",
+          "native": "Panzer? Unser Fachgebiet.",
+          "translit": "Panzer? Unser Fachgebiet.",
+          "literal": "Tanks? Our special field.",
+          "note": "Tank Destroyer line: the anti-armour specialist's pride."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Precision work, coming up.",
+          "native": "Präzisionsarbeit. Kommt sofort.",
+          "translit": "Präzisionsarbeit. Kommt sofort.",
+          "literal": "Precision work. Comes immediately."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hit! Armour's holding!",
+          "native": "Treffer! Panzerung hält!",
+          "translit": "Treffer! Panzerung hält!",
+          "literal": "Hit! Armour holds!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Warning light's on!",
+          "native": "Die Warnleuchte brennt!",
+          "translit": "Die Warnleuchte brennt!",
+          "literal": "The warning lamp burns!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Measure twice, shoot once.",
+          "native": "Zweimal messen, einmal schießen.",
+          "translit": "Zweimal messen, einmal schießen.",
+          "literal": "Measure twice, shoot once.",
+          "note": "Tank Destroyer line, a twist on the carpenter's proverb 'measure twice, cut once'."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Car wash after this, please.",
+          "native": "Danach bitte in die Waschanlage.",
+          "translit": "Danach bitte in die Waschanlage.",
+          "literal": "Afterwards please into the car wash.",
+          "note": "Pride in a clean machine."
+        }
+      ]
+    },
+    {
+      "voiceSet": "AlliedNavalVoice",
+      "units": [
+        "dest",
+        "aegis",
+        "lcrf",
+        "carrier"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The North Sea bridge",
+        "who": "A weathered chief boatswain from the northern coast: laconic, unhurried, says 'Moin' at any hour and has seen worse weather than any battle.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "Northern German coastal texture (Moin, Jo, fish rolls, drizzle); destroyer, Aegis cruiser and landing craft share the set."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Morning. Ship's ready.",
+          "native": "Moin. Schiff ist klar.",
+          "translit": "Moin. Schiff ist klar.",
+          "literal": "Moin. Ship is clear.",
+          "note": "'Moin' is the northern greeting used at any time of day; the joke is lost in English."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Bridge listening.",
+          "native": "Brücke hört.",
+          "translit": "Brücke hört.",
+          "literal": "Bridge hears."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Holding steady. Orders?",
+          "native": "Liegen ruhig. Befehle?",
+          "translit": "Liegen ruhig. Befehle?",
+          "literal": "Lying calm. Orders?"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Course is set.",
+          "native": "Kurs liegt an.",
+          "translit": "Kurs liegt an.",
+          "literal": "Course is applied.",
+          "note": "Nautical phrasing."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Half ahead. Easy does it.",
+          "native": "Halbe Fahrt voraus. Ruhig.",
+          "translit": "Halbe Fahrt voraus. Ruhig.",
+          "literal": "Half speed ahead. Calm."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Aye. Wind's with us.",
+          "native": "Jo. Der Wind ist mit uns.",
+          "translit": "Jo. Der Wind ist mit uns.",
+          "literal": "Yeah. The wind is with us.",
+          "note": "'Jo' = northern yes."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Guns ready. Fire.",
+          "native": "Geschütze klar. Feuer.",
+          "translit": "Geschütze klar. Feuer.",
+          "literal": "Guns clear. Fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Target on bearing. Engaging.",
+          "native": "Ziel in Peilung. Greifen an.",
+          "translit": "Ziel in Peilung. Greifen an.",
+          "literal": "Target in bearing. Attacking."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Full broadside!",
+          "native": "Volle Breitseite!",
+          "translit": "Volle Breitseite!",
+          "literal": "Full broadside!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hit amidships!",
+          "native": "Treffer mittschiffs!",
+          "translit": "Treffer mittschiffs!",
+          "literal": "Hit amidships!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "We're taking on water!",
+          "native": "Wir machen Wasser!",
+          "translit": "Wir machen Wasser!",
+          "literal": "We make water!",
+          "note": "Nautical idiom for leaking."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Drizzle again. Lovely.",
+          "native": "Wieder Schietwetter. Herrlich.",
+          "translit": "Wieder Schietwetter. Herrlich.",
+          "literal": "Again rotten weather. Splendid.",
+          "note": "'Schiet' is the mild northern form of a swear word; widely used, harmless."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Fish roll after this?",
+          "native": "Danach 'n Fischbrötchen?",
+          "translit": "Danach 'n Fischbrötchen?",
+          "literal": "Afterwards a fish roll?",
+          "note": "TTS: 'n = ein."
+        }
+      ]
+    },
+    {
+      "voiceSet": "HarrierVoice",
+      "units": [
+        "orca"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The fast-jet pilot",
+        "who": "A young, cool-headed jet pilot with a little too much pride in speed and a pair of sunglasses he is always losing.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "German pride in speed and engineering (the unlimited motorway joke), turned into a pilot's vanity."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Pilot here. Tanks full.",
+          "native": "Pilot hier. Tanks voll.",
+          "translit": "Pilot hier. Tanks voll.",
+          "literal": "Pilot here. Tanks full.",
+          "note": "Fuel tanks; a small pun next to the army's tanks."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Cleared for takeoff?",
+          "native": "Startfreigabe?",
+          "translit": "Startfreigabe?",
+          "literal": "Takeoff clearance?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Sky's clear. Waiting.",
+          "native": "Himmel ist frei. Ich warte.",
+          "translit": "Himmel ist frei. Ich warte.",
+          "literal": "Sky is free. I wait."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Climbing. Afterburner on.",
+          "native": "Steige. Nachbrenner an.",
+          "translit": "Steige. Nachbrenner an.",
+          "literal": "Climbing. Afterburner on."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Heading set. Fast, as always.",
+          "native": "Kurs gesetzt. Schnell wie immer.",
+          "translit": "Kurs gesetzt. Schnell wie immer.",
+          "literal": "Course set. Fast as always."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Up and away.",
+          "native": "Hoch und weg.",
+          "translit": "Hoch und weg.",
+          "literal": "High and away."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target in sight. Going in.",
+          "native": "Ziel in Sicht. Gehe rein.",
+          "translit": "Ziel in Sicht. Gehe rein.",
+          "literal": "Target in sight. Going in."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Missiles away!",
+          "native": "Raketen los!",
+          "translit": "Raketen los!",
+          "literal": "Rockets loose!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Low pass. Hold on.",
+          "native": "Tiefflug. Festhalten.",
+          "translit": "Tiefflug. Festhalten.",
+          "literal": "Low flight. Hold tight."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "I'm hit! Still flying!",
+          "native": "Getroffen! Fliege noch!",
+          "translit": "Getroffen! Fliege noch!",
+          "literal": "Hit! Fly still!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Losing pressure!",
+          "native": "Druckverlust!",
+          "translit": "Druckverlust!",
+          "literal": "Pressure loss!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "No speed limit up here either.",
+          "native": "Hier oben auch kein Tempolimit.",
+          "translit": "Hier oben auch kein Tempolimit.",
+          "literal": "Up here also no speed limit.",
+          "note": "Nod to the famous unlimited stretches of German motorway."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Has anyone seen my sunglasses?",
+          "native": "Hat wer meine Sonnenbrille gesehen?",
+          "translit": "Hat wer meine Sonnenbrille gesehen?",
+          "literal": "Has someone seen my sunglasses?"
+        }
+      ]
+    },
+    {
+      "voiceSet": "RocketeerVoice",
+      "units": [
+        "jumpjet"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The rooftop flyers",
+        "who": "Mid-twenties jetpack troopers who love the view far more than the paperwork, shouting cheerfully over the roar of the pack.",
+        "delivery": "warm",
+        "expressive": true,
+        "groundedIn": "The Rocketeer's jetpack, plus German landscape texture (rooftops, power lines, the Alps on the horizon) and a nod to the inspection sticker every machine must carry."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Jetpack's humming!",
+          "native": "Der Rucksack brummt!",
+          "translit": "Der Rucksack brummt!",
+          "literal": "The backpack hums!",
+          "note": "Rucksack used for the jetpack on purpose: soldier slang."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Up here! Look up!",
+          "native": "Hier oben! Guck hoch!",
+          "translit": "Hier oben! Guck hoch!",
+          "literal": "Here above! Look up!"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Fuel's good. Where to?",
+          "native": "Sprit reicht. Wohin?",
+          "translit": "Sprit reicht. Wohin?",
+          "literal": "Fuel suffices. Whither?"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Up we go!",
+          "native": "Und hoch!",
+          "translit": "Und hoch!",
+          "literal": "And up!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Over the rooftops!",
+          "native": "Über die Dächer!",
+          "translit": "Über die Dächer!",
+          "literal": "Over the roofs!"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Flying! Mind the power lines!",
+          "native": "Fliege! Achtung, Stromleitung!",
+          "translit": "Fliege! Achtung, Stromleitung!",
+          "literal": "Flying! Caution, power line!"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Diving in!",
+          "native": "Sturzflug!",
+          "translit": "Sturzflug!",
+          "literal": "Nosedive!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "From above! Surprise!",
+          "native": "Von oben! Überraschung!",
+          "translit": "Von oben! Überraschung!",
+          "literal": "From above! Surprise!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Got them in my sights!",
+          "native": "Hab sie im Visier!",
+          "translit": "Hab sie im Visier!",
+          "literal": "Have them in the sight!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hit! Losing height!",
+          "native": "Getroffen! Verliere Höhe!",
+          "translit": "Getroffen! Verliere Höhe!",
+          "literal": "Hit! Losing height!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Jetpack's sputtering!",
+          "native": "Der Rucksack stottert!",
+          "translit": "Der Rucksack stottert!",
+          "literal": "The backpack stutters!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My jetpack has an inspection sticker!",
+          "native": "Mein Rucksack hat 'ne Prüfplakette!",
+          "translit": "Mein Rucksack hat 'ne Prüfplakette!",
+          "literal": "My backpack has an inspection sticker!",
+          "note": "Germans' faith in certified machinery; TTS: 'ne = eine."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "You can see the Alps from here!",
+          "native": "Von hier sieht man die Alpen!",
+          "translit": "Von hier sieht man die Alpen!",
+          "literal": "From here one sees the Alps!"
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "Deliberately avoids words that echo the Second World War German military in English-speaking pop culture: no 'Jawohl', no shouted 'Achtung!' commands (only 'Achtung, Stromleitung' as an everyday warning), no 'Blitz', no 'Gleichschritt', no Tiger/Panther or other real tank names. 'Panzer' appears only as the everyday modern word for tank and armour.",
+    "Naval set uses northern words: 'Moin', 'Jo' and 'Schietwetter' ('Schiet' is a mild, common northern swear form). A native reviewer should confirm the tone suits a voice pack.",
+    "Colloquial contractions ''n' and ''ne' (ein, eine) in three lines; check the TTS reads them naturally, or expand to 'ein' / 'eine'.",
+    "translit equals native for German (Latin script); umlauts and ß are kept.",
+    "GIVoice is also the default voice for ^Infantry (civilians and other infantry in the rules); the lines stay generic enough for that.",
+    "No real organisations named (the jetpack line says 'inspection sticker', not the name of the real inspection body)."
+  ]
+}

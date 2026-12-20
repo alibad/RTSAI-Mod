@@ -1,0 +1,910 @@
+{
+  "faction": "korea",
+  "nativeLanguage": "ko-KR",
+  "voiceDirection": "Bright, quick Korean radio with a perfectionist's pride: polite to the commander, teasing among themselves, always a step ahead of the order. Each class speaks in its own register: drilled conscripts (formal da-na-kka), a service-polite repairman, a gruff driver, an old captain's plain speech, cocky pilots, and an immaculate ace.",
+  "edge": "Ppalli-ppalli perfectionism: everything is done faster and neater than asked, and they want you to notice (and rate it five stars).",
+  "sets": [
+    {
+      "voiceSet": "GIVoice",
+      "units": [
+        "e1"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The day-counting conscripts",
+        "who": "A rifle squad of twenty-somethings led by a corporal close to the end of his service: keen, loud, very polite to the commander, and quietly counting the days until he goes home.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Korea's near-universal conscription and the shared barracks joke of counting days to discharge (jeonyeok); formal military 'da-na-kka' speech register."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Rifle squad. Boots laced.",
+          "native": "소총 분대, 군화 끈 묶었습니다.",
+          "translit": "sochong bundae, gunhwa kkeun mukkeotseumnida.",
+          "literal": "Rifle squad, combat-boot laces tied."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Say the word, sir.",
+          "native": "말씀만 하십시오.",
+          "translit": "malsseumman hasipsio.",
+          "literal": "Just say (your) word."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Ready before you asked.",
+          "native": "벌써 준비됐습니다.",
+          "translit": "beolsseo junbidwaetseumnida.",
+          "literal": "Already ready.",
+          "note": "The faction edge: done before it was asked, and proud of it."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Moving. Double time!",
+          "native": "이동합니다, 뛰어갑니다!",
+          "translit": "idonghamnida, ttwieogamnida!",
+          "literal": "Moving, running there!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Quick, quick! Let's go!",
+          "native": "빨리빨리! 갑시다!",
+          "translit": "ppalli-ppalli! gapsida!",
+          "literal": "Quick-quick! Let's go!",
+          "note": "Ppalli-ppalli, the hurry habit everyone owns with a grin."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Map's in my head.",
+          "native": "지도는 머릿속에 있습니다.",
+          "translit": "jidoneun meoritsoge itseumnida.",
+          "literal": "The map is inside my head."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Squad, open fire!",
+          "native": "분대, 사격 개시!",
+          "translit": "bundae, sagyeok gaesi!",
+          "literal": "Squad, begin firing!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Target sighted. Engaging!",
+          "native": "목표 확인, 교전합니다!",
+          "translit": "mokpyo hwagin, gyojeonhamnida!",
+          "literal": "Target confirmed, engaging!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Just like on the range!",
+          "native": "사격장처럼만 하자!",
+          "translit": "sagyeokjangcheoreomman haja!",
+          "literal": "Let's do it just like at the firing range!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Taking fire! Heads down!",
+          "native": "총격이다! 엎드려!",
+          "translit": "chonggyeogida! eopdeuryeo!",
+          "literal": "It's gunfire! Get down!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Not now, I'm nearly discharged!",
+          "native": "전역 코앞인데 이러지 마!",
+          "translit": "jeonyeok koapinde ireoji ma!",
+          "literal": "Discharge is right under my nose, don't do this!",
+          "note": "Universal conscript humour, no politics."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Counting days. Don't ask.",
+          "native": "날짜 세는 중입니다. 묻지 마십시오.",
+          "translit": "naljja seneun jungimnida. mutji masipsio.",
+          "literal": "I am counting the dates. Please don't ask."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Mum sent kimchi. Hands off.",
+          "native": "어머니가 김치 보내셨습니다. 손대지 마십시오.",
+          "translit": "eomeoniga gimchi bonaesyeotseumnida. sondaeji masipsio.",
+          "literal": "Mother sent kimchi. Please don't touch it."
+        }
+      ]
+    },
+    {
+      "voiceSet": "EngineerVoice",
+      "units": [
+        "engineer"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The call-out repairman",
+        "who": "A chatty thirty-something electronics technician who treats every capture and repair like a home service visit: fast, friendly, and fishing for a good review.",
+        "delivery": "warm",
+        "expressive": false,
+        "groundedIn": "Korea's famously fast after-sales service (call-out repair, satisfaction surveys) and the hurry culture; uses the softer service-polite '-yo' register to sound unlike the soldiers."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Engineer. Toolbox is full.",
+          "native": "공병입니다. 공구함 꽉 찼습니다.",
+          "translit": "gongbyeongimnida. gongguham kkwak chatseumnida.",
+          "literal": "It's the engineer. Toolbox is packed full."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "What needs fixing?",
+          "native": "뭐 고쳐 드릴까요?",
+          "translit": "mwo gochyeo deurilkkayo?",
+          "literal": "Shall I fix something for you?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Repair call, at your door.",
+          "native": "출장 수리 왔습니다.",
+          "translit": "chuljang suri watseumnida.",
+          "literal": "Call-out repair has arrived."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "On my way. Ten minutes.",
+          "native": "가는 중이에요, 십 분이면 돼요.",
+          "translit": "ganeun jungieyo, sip bunimyeon dwaeyo.",
+          "literal": "I'm on the way, ten minutes is enough."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Heading over now.",
+          "native": "지금 출발합니다.",
+          "translit": "jigeum chulbalhamnida.",
+          "literal": "Departing now."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Keep the coffee warm.",
+          "native": "커피 식히지 마세요.",
+          "translit": "keopi sikiji maseyo.",
+          "literal": "Don't let the coffee cool."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Let me see the wiring.",
+          "native": "배선 좀 볼게요.",
+          "translit": "baeseon jom bolgeyo.",
+          "literal": "I'll take a look at the wiring.",
+          "note": "Plays on the Action slot (capture or repair order)."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Under new management now.",
+          "native": "이제 주인 바뀌었습니다.",
+          "translit": "ije juin bakkwieotseumnida.",
+          "literal": "Now the owner has changed.",
+          "note": "Action slot: capture."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Done. Faster than quoted.",
+          "native": "끝! 견적보다 빨랐죠?",
+          "translit": "kkeut! gyeonjeokboda ppallatjyo?",
+          "literal": "Finished! Faster than the estimate, right?",
+          "note": "Action slot; the edge again."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey! I only have tools!",
+          "native": "저기요! 저 공구밖에 없어요!",
+          "translit": "jeogiyo! jeo gonggubakke eopseoyo!",
+          "literal": "Excuse me! I have nothing but tools!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Not the toolbox!",
+          "native": "공구함은 안 돼!",
+          "translit": "gongguhameun an dwae!",
+          "literal": "Not the toolbox!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Five stars in the survey, please.",
+          "native": "설문에 별 다섯 개 부탁드려요.",
+          "translit": "seolmune byeol daseot gae butakdeuryeoyo.",
+          "literal": "Please (give) five stars in the survey.",
+          "note": "Service-survey culture; his vanity."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "It's not broken. It's dust.",
+          "native": "고장 아니에요, 먼지예요.",
+          "translit": "gojang anieyo, meonjiyeyo.",
+          "literal": "It's not a breakdown, it's dust."
+        }
+      ]
+    },
+    {
+      "voiceSet": "AlliedVehicleVoice",
+      "units": [
+        "fv",
+        "mtnk",
+        "sref",
+        "mgtk",
+        "cmin"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The crew who wax their armour",
+        "who": "A gruff thirty-something vehicle commander, part tank sergeant and part delivery driver, who washes his machine at dawn and takes every scratch personally.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Korea's quick-delivery culture (baedal) and car-care pride; lines kept generic so they fit IFV, Grizzly, Prism tank, Mirage and the harvester."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Crew aboard. Engine's warm.",
+          "native": "승무원 탑승, 엔진 예열 끝.",
+          "translit": "seungmuwon tapseung, enjin yeyeol kkeut.",
+          "literal": "Crew boarded, engine warm-up finished."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Freshly washed. Where to?",
+          "native": "방금 세차했습니다. 어디로?",
+          "translit": "banggeum sechahaetseumnida. eodiro?",
+          "literal": "Just washed the vehicle. To where?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Gauges green. Ready to roll.",
+          "native": "계기판 정상, 출동 준비.",
+          "translit": "gyegipan jeongsang, chuldong junbi.",
+          "literal": "Gauges normal, ready to sortie."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Shortcut. Hold on tight.",
+          "native": "지름길로 갑니다, 꽉 잡으십시오.",
+          "translit": "jireumgillo gamnida, kkwak jabeusipsio.",
+          "literal": "Going by the shortcut, hold on tight."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Rolling. Mind the paint.",
+          "native": "출발! 도장 긁지 마라.",
+          "translit": "chulbal! dojang geukji mara.",
+          "literal": "Departing! Don't scratch the paint.",
+          "note": "Said to his driver."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Arriving early, as usual.",
+          "native": "늘 그렇듯 일찍 도착합니다.",
+          "translit": "neul geureotdeut iljjik dochakamnida.",
+          "literal": "As always, arriving early."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Delivery's here!",
+          "native": "배달 왔습니다!",
+          "translit": "baedal watseumnida!",
+          "literal": "The delivery has arrived!",
+          "note": "The classic doorstep call, shouted over the gun."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Gunner, fire at will!",
+          "native": "포수, 자유 사격!",
+          "translit": "posu, jayu sagyeok!",
+          "literal": "Gunner, free fire!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "No returns accepted!",
+          "native": "반품 안 됩니다!",
+          "translit": "banpum an doemnida!",
+          "literal": "Returns are not possible!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "We're hit! Armour holding!",
+          "native": "피격! 장갑 버틴다!",
+          "translit": "pigyeok! janggap beotinda!",
+          "literal": "Hit! Armour holds!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "My paint job! Who did that?",
+          "native": "내 도장! 누구야?!",
+          "translit": "nae dojang! nuguya?!",
+          "literal": "My paintwork! Who is it?!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I polished this at dawn.",
+          "native": "새벽에 광냈습니다.",
+          "translit": "saebyeoge gwangnaetseumnida.",
+          "literal": "I polished (it) at dawn."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Engine heat boils ramen too.",
+          "native": "엔진 열로 라면도 끓입니다.",
+          "translit": "enjin yeollo ramyeondo kkeurimnida.",
+          "literal": "With engine heat we boil ramen too."
+        }
+      ]
+    },
+    {
+      "voiceSet": "AlliedNavalVoice",
+      "units": [
+        "dest",
+        "aegis",
+        "lcrf"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The shipyard captain",
+        "who": "A calm captain in his fifties from a fishing-port family who helped build his own ship and will tell you how fast; dry, fatherly, speaks in an older man's plain register.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "Korea's shipbuilding pride (ships built fast and well) and coastal fishing life: tides, grilled mackerel."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Bridge here. Seas are calm.",
+          "native": "함교입니다. 바다 잔잔합니다.",
+          "translit": "hamgyoimnida. bada janjanhamnida.",
+          "literal": "It's the bridge. The sea is calm."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Captain. I'm listening.",
+          "native": "함장이다. 듣고 있네.",
+          "translit": "hamjangida. deutgo inne.",
+          "literal": "(I) am the captain. (I) am listening.",
+          "note": "Older-man '-ne' ending sets him apart from the young crews."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Launched on time. Ready on time.",
+          "native": "제때 진수, 제때 준비.",
+          "translit": "jettae jinsu, jettae junbi.",
+          "literal": "Launched on time, ready on time."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Helm, set course.",
+          "native": "조타, 침로 잡아.",
+          "translit": "jota, chimno jaba.",
+          "literal": "Helm, take the course."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Full ahead. Gently now.",
+          "native": "전속 전진. 살살.",
+          "translit": "jeonsok jeonjin. salsal.",
+          "literal": "Full speed ahead. Gently.",
+          "note": "Deadpan contradiction."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Out with the tide.",
+          "native": "물때 맞춰 나간다.",
+          "translit": "multtae matchwo naganda.",
+          "literal": "Going out in time with the tide."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "All guns, fire!",
+          "native": "전포, 사격!",
+          "translit": "jeonpo, sagyeok!",
+          "literal": "All guns, fire!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Contact acquired. Engaging.",
+          "native": "표적 포착, 교전 개시.",
+          "translit": "pyojeok pochak, gyojeon gaesi.",
+          "literal": "Target acquired, engagement begins."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Show them good welding.",
+          "native": "용접 실력 보여 줘라.",
+          "translit": "yongjeop sillyeok boyeo jwora.",
+          "literal": "Show (them) our welding skill.",
+          "note": "Builder's pride: the ship can take it."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hull damage! Damage control!",
+          "native": "선체 손상! 손상 통제!",
+          "translit": "seonche sonsang! sonsang tongje!",
+          "literal": "Hull damage! Damage control!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Took a hit. Still floating.",
+          "native": "맞았다. 아직 뜬다.",
+          "translit": "majatda. ajik tteunda.",
+          "literal": "Got hit. Still floats."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Built her in nine months.",
+          "native": "아홉 달 만에 지었지.",
+          "translit": "ahop dal mane jieotji.",
+          "literal": "Built (her) in just nine months."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Grilled mackerel tonight, lads.",
+          "native": "얘들아, 오늘 저녁은 고등어구이다.",
+          "translit": "yaedeura, oneul jeonyeogeun godeungeo-guida.",
+          "literal": "Kids, tonight's dinner is grilled mackerel."
+        }
+      ]
+    },
+    {
+      "voiceSet": "HarrierVoice",
+      "units": [
+        "orca"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The hotshot squadron",
+        "who": "A late-twenties jet pilot, quick-talking and a bit of a show-off, polite on the radio but grinning the whole time.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Allied Korea's air-power identity in the Red Alert world; the hurry edge as raw speed and showmanship."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Harrier ready. Feeling great.",
+          "native": "해리어 대기, 컨디션 최고.",
+          "translit": "haerieo daegi, keondisyeon choego.",
+          "literal": "Harrier standing by, condition the best."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Canopy clean, tank full.",
+          "native": "캐노피 반짝, 연료 가득.",
+          "translit": "kaenopi banjjak, yeollyo gadeuk.",
+          "literal": "Canopy sparkling, fuel full."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Pick a target, any target.",
+          "native": "아무 데나 찍어 보세요.",
+          "translit": "amu dena jjigeo boseyo.",
+          "literal": "Point anywhere, go ahead."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Changing heading now.",
+          "native": "방향 전환 중.",
+          "translit": "banghyang jeonhwan jung.",
+          "literal": "Changing direction."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Low and fast. Here we go.",
+          "native": "낮게, 빠르게. 갑니다.",
+          "translit": "natge, ppareuge. gamnida.",
+          "literal": "Low, fast. Going."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Ten seconds. Maybe eight.",
+          "native": "십 초, 아니 팔 초.",
+          "translit": "sip cho, ani pal cho.",
+          "literal": "Ten seconds, no, eight seconds."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Weapons hot. Diving in!",
+          "native": "무장 준비, 강하합니다!",
+          "translit": "mujang junbi, ganghahamnida!",
+          "literal": "Weapons ready, diving!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Lined up. Missiles away!",
+          "native": "정렬 완료, 미사일 발사!",
+          "translit": "jeongnyeol wallyo, misail balsa!",
+          "literal": "Alignment complete, missile launch!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "That angle is perfect!",
+          "native": "각 나왔다!",
+          "translit": "gak nawatda!",
+          "literal": "The angle has come out!",
+          "note": "Slang for 'this is going to look perfect'."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Whoa! Someone's shooting!",
+          "native": "어이쿠! 누가 쏴요!",
+          "translit": "eoiku! nuga sswayo!",
+          "literal": "Whoa! Someone is shooting!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Ow! Hole in my wing!",
+          "native": "아야! 날개에 구멍!",
+          "translit": "aya! nalgaee gumeong!",
+          "literal": "Ouch! A hole in the wing!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Did you see that roll?",
+          "native": "방금 롤 보셨어요?",
+          "translit": "banggeum rol bosyeosseoyo?",
+          "literal": "Did you see the roll just now?"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Sunglasses are regulation.",
+          "native": "선글라스는 규정입니다.",
+          "translit": "seongeullaseuneun gyujeongimnida.",
+          "literal": "Sunglasses are regulation."
+        }
+      ]
+    },
+    {
+      "voiceSet": "RocketeerVoice",
+      "units": [
+        "jumpjet"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The flying delivery rider",
+        "who": "A breezy early-twenties ex-scooter courier who traded the bike for a jetpack: loves the view, hates the rain, hasn't told his mum.",
+        "delivery": "warm",
+        "expressive": false,
+        "groundedIn": "Korea's motorbike-courier culture and the summer monsoon (jangma); light, youthful texture distinct from the drilled riflemen."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Rocketeer up. Nice view.",
+          "native": "로케티어, 떴습니다. 경치 좋네요.",
+          "translit": "roketieo, tteotseumnida. gyeongchi jonneyo.",
+          "literal": "Rocketeer, (I'm) up. The scenery is nice."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Up here! Give me a wave!",
+          "native": "위에 있어요! 손 흔들어 주세요!",
+          "translit": "wie isseoyo! son heundeureo juseyo!",
+          "literal": "I'm up here! Please wave your hand!"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Faster than any scooter.",
+          "native": "오토바이보다 빨라요.",
+          "translit": "otobaiboda ppallayo.",
+          "literal": "Faster than a motorbike."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "No traffic up here.",
+          "native": "차 막힐 일 없죠.",
+          "translit": "cha makil il eopjyo.",
+          "literal": "No chance of a traffic jam, right?"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Up and over!",
+          "native": "위로 넘어갑니다!",
+          "translit": "wiro neomeogamnida!",
+          "literal": "Going over the top!"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Flying! Keep up!",
+          "native": "날아갑니다! 따라오세요!",
+          "translit": "naragamnida! ttaraoseyo!",
+          "literal": "Flying off! Follow me!"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Strafing run!",
+          "native": "기총 소사!",
+          "translit": "gichong sosa!",
+          "literal": "Machine-gun strafe!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Got them from above!",
+          "native": "위에서 잡았어요!",
+          "translit": "wieseo jabasseoyo!",
+          "literal": "Caught (them) from above!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Raining bullets, not water!",
+          "native": "비 대신 총알이요!",
+          "translit": "bi daesin chongariyo!",
+          "literal": "Bullets instead of rain!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Fuel leak! Fuel leak!",
+          "native": "연료 샌다! 연료!",
+          "translit": "yeollyo saenda! yeollyo!",
+          "literal": "Fuel is leaking! Fuel!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Not the jetpack!",
+          "native": "제트팩은 안 돼요!",
+          "translit": "jeteupaegeun an dwaeyo!",
+          "literal": "Not the jetpack!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Monsoon season is the worst.",
+          "native": "장마철엔 진짜 최악이에요.",
+          "translit": "jangmacheoren jinjja choeagieyo.",
+          "literal": "In monsoon season it's truly the worst."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Mum thinks I work in an office.",
+          "native": "엄마는 제가 사무직인 줄 알아요.",
+          "translit": "eommaneun jega samujigin jul arayo.",
+          "literal": "Mum thinks I'm an office worker."
+        }
+      ]
+    },
+    {
+      "voiceSet": "BlackEagleVoice",
+      "units": [
+        "beag"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The Black Eagle ace",
+        "who": "Korea's flight lead in his late thirties: immaculate, unhurried, and openly vain about precision, formation and landings that the cadets copy.",
+        "delivery": "calm",
+        "expressive": true,
+        "groundedIn": "The Black Eagle as Korea's signature special jet in the Red Alert world; the faction edge (faster and neater than asked, and wanting you to notice) taken to its peak; sunbae-hubae (senior-junior) texture."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Black Eagle. In position.",
+          "native": "블랙 이글, 정위치.",
+          "translit": "beullaek igeul, jeongwichi.",
+          "literal": "Black Eagle, exact position."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Eagle lead. Skies are clear.",
+          "native": "이글 리드, 하늘 깨끗하다.",
+          "translit": "igeul rideu, haneul kkaekkeutada.",
+          "literal": "Eagle lead, the sky is clean."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Precision is my name.",
+          "native": "정밀함, 그게 제 이름입니다.",
+          "translit": "jeongmilham, geuge je ireumimnida.",
+          "literal": "Precision, that is my name."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "You called the best. Wise.",
+          "native": "최고를 부르셨군요. 잘하셨습니다.",
+          "translit": "choegoreul bureusyeotgunyo. jalhasyeotseumnida.",
+          "literal": "You called the best. You did well."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Afterburner. Gone.",
+          "native": "애프터버너. 사라집니다.",
+          "translit": "aepeuteobeoneo. sarajimnida.",
+          "literal": "Afterburner. Disappearing."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Course set. Wheels up.",
+          "native": "항로 설정, 이륙.",
+          "translit": "hangno seoljeong, iryuk.",
+          "literal": "Route set, take-off."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Faster than the briefing.",
+          "native": "브리핑보다 빠르게.",
+          "translit": "beuripingboda ppareuge.",
+          "literal": "Faster than the briefing."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target locked. Fire.",
+          "native": "표적 고정, 발사.",
+          "translit": "pyojeok gojeong, balsa.",
+          "literal": "Target fixed, launch."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "One pass. Clean hit.",
+          "native": "단 한 번, 깔끔하게.",
+          "translit": "dan han beon, kkalkkeumhage.",
+          "literal": "Just one time, neatly."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Eagle diving. Watch this.",
+          "native": "이글 강하. 잘 보십시오.",
+          "translit": "igeul gangha. jal bosipsio.",
+          "literal": "Eagle diving. Watch closely."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Dead centre. Always.",
+          "native": "언제나 표적 정중앙.",
+          "translit": "eonjena pyojeok jeongjungang.",
+          "literal": "Always the exact centre of the target."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Flak close! Evading.",
+          "native": "대공포 근접! 회피 기동.",
+          "translit": "daegongpo geunjeop! hoepi gidong.",
+          "literal": "Anti-air fire close! Evasive manoeuvre."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "A scratch? On my jet?",
+          "native": "흠집이라니. 내 기체에?",
+          "translit": "heumjibirani. nae giche-e?",
+          "literal": "A scratch, of all things. On my airframe?",
+          "note": "Offended rather than frightened: the vanity."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My formation is never crooked.",
+          "native": "내 편대는 삐뚤어진 적 없다.",
+          "translit": "nae pyeondaeneun ppittureojin jeok eopda.",
+          "literal": "My formation has never been crooked."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "I press my flight suit nightly.",
+          "native": "비행복은 매일 밤 다립니다.",
+          "translit": "bihaengbogeun maeil bam darimnida.",
+          "literal": "I iron the flight suit every night."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "Second place is far below.",
+          "native": "이등은 한참 아래입니다.",
+          "translit": "ideungeun hancham araeimnida.",
+          "literal": "Second place is far below."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "The cadets copy my landings.",
+          "native": "후배들이 제 착륙을 따라 합니다.",
+          "translit": "hubaedeuri je changnyugeul ttara hamnida.",
+          "literal": "The juniors copy my landing."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No North/South politics anywhere: no border, demilitarized zone, division, unification, place names, or 'enemy north/south'. Enemies are never named.",
+    "Deliberately avoided the real military salute word 충성 (chungseong) and any unit motto; the ace is only 'Black Eagle'/'Eagle lead' from the catalog.",
+    "Conscription humour (counting days to discharge, 전역 jeonyeok) is meant as warm, universal barracks humour; check it reads affectionate, not mocking of service.",
+    "Registers are deliberate: infantry and ace use formal -mnida/-sipsio; engineer and Rocketeer use softer -yo; the naval captain uses an older man's -ne/-da plain speech to his crew. A native reviewer should confirm 함장이다. 듣고 있네 sounds natural for a captain answering his commander (alternative: 함장입니다, 듣고 있습니다).",
+    "Avoided the Japanese-origin slang 만땅 (full tank) in favour of 가득; 오토바이 (motorbike) is also Japanese-origin but is standard everyday Korean. Swap for 스쿠터 if the reviewer prefers.",
+    "Engineer 'attack' lines are written for the EngineerVoice Action slot (capture/repair orders), not combat.",
+    "TTS check: 정중앙 (jeongjungang), 착륙을 (changnyugeul, nasalised), 항로 (hangno), 정렬 (jeongnyeol), 침로 (chimno) and the English loanwords 애프터버너, 캐노피, 로케티어.",
+    "Translit uses Revised Romanization with sound changes applied (e.g. 했습니다 -> haetseumnida)."
+  ]
+}

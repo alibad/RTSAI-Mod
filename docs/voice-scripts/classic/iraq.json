@@ -1,0 +1,1238 @@
+{
+  "faction": "iraq",
+  "nativeLanguage": "ar-IQ",
+  "voiceDirection": "Baghdadi Arabic, warm and talkative, with a dry, stubborn pride: alley conscripts, a know-it-all usta, sweating oven crews, calm Tigris boatmen, rooftop pigeon men, buzzing generator men, a giggling bomb joker, a grand slow airship captain and one cold, quiet specialist. Real Iraqi markers throughout (hessa, aku/maku, shaku, bāwaʿ, k as ch, q as g), never Standard Arabic.",
+  "edge": "Stubborn pride: everyone is the best usta at his trade, has an opinion on how it should be done, and nobody will admit the heat, the dust or the weight bothers him.",
+  "sets": [
+    {
+      "voiceSet": "ConscriptVoice",
+      "units": [
+        "e2"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The alley call-up",
+        "who": "Young Baghdadi conscripts, nineteen to twenty-two, the whole lane drafted together; chatty, eager, a bit cheeky with the sergeant.",
+        "delivery": "warm",
+        "expressive": false,
+        "groundedIn": "Baghdadi neighbourhood life (the darbuna alley, home cooking); Iraqi pride in shrugging off the summer heat."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Here! Just off the bus.",
+          "native": "هنا! هسه نازلين من الباص.",
+          "translit": "hnā! hessa nāzlīn min il-pāṣ.",
+          "literal": "Here! Now getting off the bus.",
+          "note": "Hessa (now) is a core Baghdadi marker."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Yes, sir? Tell me.",
+          "native": "نعم سيدي؟ گلّي.",
+          "translit": "naʿam sīdī? gullī.",
+          "literal": "Yes my sir? Tell me.",
+          "note": "Q pronounced as g in gullī."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "The whole alley's here, sir.",
+          "native": "الدربونة كلها هنا سيدي.",
+          "translit": "id-darbūna kullha hnā, sīdī.",
+          "literal": "The whole alley is here, my sir.",
+          "note": "Darbuna: the narrow Baghdadi lane. The squad are all neighbours."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Going, going, don't push.",
+          "native": "ماشين، ماشين، لا تدفع.",
+          "translit": "māshīn, māshīn, lā tidfaʿ.",
+          "literal": "Walking, walking, don't push."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Through the dust? Fine.",
+          "native": "بالعجاج؟ ماشي.",
+          "translit": "bil-ʿajāj? māshi.",
+          "literal": "In the dust storm? Okay.",
+          "note": "ʿAjāj: Iraqi word for a dust storm."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Come on, lads, keep up.",
+          "native": "يلا شباب، الحگوا.",
+          "translit": "yalla shabāb, ilḥagū.",
+          "literal": "Come on youths, catch up."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Everybody shoot!",
+          "native": "كلكم ارموا!",
+          "translit": "kullkum irmū!",
+          "literal": "All of you throw (shoot)!",
+          "note": "Irmū: Iraqi everyday word for firing."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "There's more of us. Go!",
+          "native": "إحنا أكثر. يلا!",
+          "translit": "iḥna akthar. yalla!",
+          "literal": "We are more. Come on!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Aim first, talk later.",
+          "native": "نيشن أول، وبعدين احچي.",
+          "translit": "nayshin awwal, w baʿdēn iḥchī.",
+          "literal": "Aim first, and after that talk.",
+          "note": "Nayshin (aim) and iḥchī with ch for k are Iraqi."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Ow! Who threw that?",
+          "native": "آخ! منو ذبّها؟",
+          "translit": "ākh! minu dhabbha?",
+          "literal": "Ow! Who threw it?",
+          "note": "Dhabb: Iraqi for throw."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "We need cover, now!",
+          "native": "نريد ساتر، هسه!",
+          "translit": "nrīd sātir, hessa!",
+          "literal": "We want an earth berm, now!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My mother packed me dolma.",
+          "native": "أمي حطّتلي دولمة.",
+          "translit": "ummi ḥaṭṭatli dōlma.",
+          "literal": "My mother put dolma for me.",
+          "note": "Dolma: the stuffed-vegetable dish every Iraqi family argues about."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Hot? This is spring.",
+          "native": "حر؟ هذا ربيع.",
+          "translit": "ḥarr? hādha rabīʿ.",
+          "literal": "Heat? This is spring.",
+          "note": "The faction's edge: nobody admits the heat bothers them."
+        }
+      ]
+    },
+    {
+      "voiceSet": "EngineerVoice",
+      "units": [
+        "engineer"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The usta",
+        "who": "A fifties workshop master from a car-repair street, calls everyone 'uncle', slow, unbothered and sure he knows better than the manual.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "The Iraqi usta (master craftsman) and fitter culture; the edge that every Iraqi is the best at their trade."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "The usta's here. What's broken?",
+          "native": "الأسطة حاضر. شنو الخربان؟",
+          "translit": "il-usṭa ḥāḍir. shinu il-kharbān?",
+          "literal": "The master is present. What's the broken thing?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Patience, my boy.",
+          "native": "صبرك عمي.",
+          "translit": "ṣabrak ʿammi.",
+          "literal": "Your patience, my uncle.",
+          "note": "Older Iraqi men call young men 'ʿammi' (uncle) affectionately."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "The toolbag's with me.",
+          "native": "الجنطة وياي.",
+          "translit": "ij-junṭa wiyyāy.",
+          "literal": "The bag is with me.",
+          "note": "Wiyyāy (with me) is Iraqi."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Easy. My knees.",
+          "native": "على كيفي، ركبي.",
+          "translit": "ʿala kēfi, rukbi.",
+          "literal": "At my pace, my knees."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "I know a shortcut.",
+          "native": "أعرف طريق مختصر.",
+          "translit": "aʿruf ṭarīg mukhtaṣar.",
+          "literal": "I know a short road."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Coming. Hold my tea.",
+          "native": "جاي. الزملي الچاي.",
+          "translit": "jāy. ilzamli ich-chāy.",
+          "literal": "Coming. Hold the tea for me.",
+          "note": "Ilzam (hold) and chāy with ch are Iraqi."
+        },
+        {
+          "id": "ability-1",
+          "slot": "ability",
+          "en": "Give it here. I'll fix it.",
+          "native": "انطيني اياها، أصلحها.",
+          "translit": "inṭīni iyyāha, aṣalliḥha.",
+          "literal": "Give it to me, I fix it.",
+          "note": "Repair. Inṭi (give) is Iraqi."
+        },
+        {
+          "id": "ability-2",
+          "slot": "ability",
+          "en": "New owner. Me.",
+          "native": "صاحبها الجديد، آني.",
+          "translit": "ṣāḥibha ij-jidīd, āni.",
+          "literal": "Its new owner, me.",
+          "note": "Capture. Āni (I) is Iraqi."
+        },
+        {
+          "id": "ability-3",
+          "slot": "ability",
+          "en": "Who wired this? Shameful.",
+          "native": "منو سلّك هذا؟ عيب.",
+          "translit": "minu sallak hādha? ʿēb.",
+          "literal": "Who wired this? Shame.",
+          "note": "Capture or repair: the usta judges the other side's work."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey! I'm the fitter!",
+          "native": "يابه! آني الفيتر!",
+          "translit": "yābah! āni il-fītar!",
+          "literal": "Oh dad! I am the fitter!",
+          "note": "Fītar (from English 'fitter') is what Iraqis call a mechanic; yābah is a Baghdadi exclamation."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Not the tools!",
+          "native": "مو العدّة!",
+          "translit": "mū il-ʿidda!",
+          "literal": "Not the tool kit!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Thirty years, never a manual.",
+          "native": "ثلاثين سنة، ولا كتالوگ.",
+          "translit": "thalāthīn sana, wala katālōg.",
+          "literal": "Thirty years, and not a catalogue.",
+          "note": "Katālōg: Iraqi word for an instruction manual."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Tea first. Then the power plant.",
+          "native": "الچاي أول، بعدين المحطة.",
+          "translit": "ich-chāy awwal, baʿdēn il-maḥaṭṭa.",
+          "literal": "The tea first, after that the station.",
+          "note": "Deliberately 'power plant', not 'reactor'."
+        }
+      ]
+    },
+    {
+      "voiceSet": "SovietVehicleVoice",
+      "units": [
+        "htnk",
+        "apoc",
+        "htk",
+        "harv",
+        "smcv",
+        "ttnk"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The oven crews",
+        "who": "Gruff tank and truck crews in their thirties and forties, sweating inside steel in the summer, proud the machine never stops.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Iraqi summer (the gaydh, the scorching season), the tannour clay oven and samoon bread; river barges as the image of something heavy that keeps going."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Engine's warm. Always.",
+          "native": "المكينة حارة. دايماً.",
+          "translit": "il-makīna ḥārra. dāyman.",
+          "literal": "The engine is hot. Always."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Crew's set. Talk.",
+          "native": "الطاقم جاهز. احچي.",
+          "translit": "iṭ-ṭāgim jāhiz. iḥchi.",
+          "literal": "The crew is ready. Speak."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Heavy, and ready.",
+          "native": "ثگيل، وحاضر.",
+          "translit": "thagīl, w ḥāḍir.",
+          "literal": "Heavy, and present."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Rolling. Make room.",
+          "native": "ماشين. وسّعوا.",
+          "translit": "māshīn. wassʿū.",
+          "literal": "Going. Widen (make room)."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Like a barge on the river.",
+          "native": "مثل الدوبة بالنهر.",
+          "translit": "mithl id-dūba bin-nahar.",
+          "literal": "Like the barge in the river.",
+          "note": "Dūba: the flat river barge."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Tracks turning.",
+          "native": "الجنزير يدور.",
+          "translit": "ij-jinzīr ydūr.",
+          "literal": "The chain turns."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "The gun's talking.",
+          "native": "المدفع يحچي.",
+          "translit": "il-madfaʿ yiḥchi.",
+          "literal": "The cannon speaks."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Loaded. Send it.",
+          "native": "معبّى. ذبّه.",
+          "translit": "mʿabba. dhibbah.",
+          "literal": "Filled. Throw it."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Target's ours.",
+          "native": "الهدف إلنا.",
+          "translit": "il-hadaf ilna.",
+          "literal": "The target is ours."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Armour's holding. Barely.",
+          "native": "الدرع ماسك. بالكاد.",
+          "translit": "id-dirʿ māsik. bil-kād.",
+          "literal": "The armour is holding. Barely."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "They dented her!",
+          "native": "طعجوها!",
+          "translit": "ṭaʿjūha!",
+          "literal": "They dented her!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "In summer, she's a tannour.",
+          "native": "بالگيظ، هاي تنّور.",
+          "translit": "bil-gēdh, hāy tannūr.",
+          "literal": "In the scorching summer, this is a clay oven.",
+          "note": "Gēdh: Iraqi for the summer's worst heat. Tannour: the clay bread oven."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Who left samoon on the engine?",
+          "native": "منو خلّى صمون عالمكينة؟",
+          "translit": "minu khalla ṣammūn ʿal-makīna?",
+          "literal": "Who left samoon on the engine?",
+          "note": "Samoon: Iraqi diamond-shaped bread. A war miner or tank crew joke."
+        }
+      ]
+    },
+    {
+      "voiceSet": "SovietNavalVoice",
+      "units": [
+        "sub",
+        "hyd",
+        "sapc"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The Tigris boatmen",
+        "who": "Older river men, forties to sixties, who learned on the Tigris and took that calm to sea; they read water better than charts.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "Baghdad's river life: the Tigris, the round guffa boat, masgouf grilled fish on the riverbank."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Water's calm. Go on.",
+          "native": "المي هادية. گول.",
+          "translit": "il-mayy hādya. gūl.",
+          "literal": "The water is calm. Say."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Helm's in my hand.",
+          "native": "السكّان بإيدي.",
+          "translit": "is-sukkān b-īdi.",
+          "literal": "The rudder is in my hand."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "I was born on water.",
+          "native": "آني مولود عالمي.",
+          "translit": "āni mawlūd ʿal-mayy.",
+          "literal": "I am born on the water."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Turning with the current.",
+          "native": "ندور ويّه التيار.",
+          "translit": "ndūr wiyya it-tayyār.",
+          "literal": "We turn with the current."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Full ahead.",
+          "native": "گدّام، كامل.",
+          "translit": "guddām, kāmil.",
+          "literal": "Forward, full.",
+          "note": "Guddām (forward) is Iraqi."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Slow and sure, like the Tigris.",
+          "native": "على مهل، مثل دجلة.",
+          "translit": "ʿala mahal, mithl dijla.",
+          "literal": "Slowly, like the Tigris."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Bow guns, fire!",
+          "native": "مدافع المگدمة، ارموا!",
+          "translit": "madāfiʿ il-mugadma, irmū!",
+          "literal": "Cannons of the front, shoot!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Make them swim.",
+          "native": "خلّيهم يسبحون.",
+          "translit": "khallīhum yisbaḥūn.",
+          "literal": "Let them swim.",
+          "note": "Cocky, not cruel; reviewer may drop it if it reads as a taunt."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Target on the water.",
+          "native": "الهدف عالمي.",
+          "translit": "il-hadaf ʿal-mayy.",
+          "literal": "The target is on the water."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "We're taking water!",
+          "native": "دا نشرب مي!",
+          "translit": "da-nishrab mayy!",
+          "literal": "We are drinking water!",
+          "note": "Iraqi progressive da-; a sailor's joke for flooding."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Hull's hit! Patch it!",
+          "native": "البدن انضرب! رگّعوه!",
+          "translit": "il-badan inḍurab! raggʿūh!",
+          "literal": "The hull got hit! Patch it!",
+          "note": "Raggaʿ: Iraqi for patching cloth or metal."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Masgouf tonight. I promise.",
+          "native": "مسگوف الليلة. وعد.",
+          "translit": "masgūf il-lēla. waʿad.",
+          "literal": "Masgouf tonight. A promise.",
+          "note": "Masgouf: carp grilled on the Tigris bank, Baghdad's signature dish."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "My grandfather rowed a guffa.",
+          "native": "جدي چان يجذف بالگفّة.",
+          "translit": "jiddi chān yijdhif bil-guffa.",
+          "literal": "My grandfather used to row in the guffa.",
+          "note": "Guffa: the round reed-and-bitumen river boat."
+        }
+      ]
+    },
+    {
+      "voiceSet": "FlakTrooperVoice",
+      "units": [
+        "flakt"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The rooftop watchers",
+        "who": "Lean young men who kept pigeons on Baghdad rooftops before the war; sunburnt necks, sharp eyes, never stop looking up.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Baghdadi rooftop pigeon-flying, a beloved old hobby; 'bāwaʿ' (to look) as a signature Iraqi verb."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Sky's clear. For now.",
+          "native": "السما صافية. هسه.",
+          "translit": "is-sama ṣāfya. hessa.",
+          "literal": "The sky is clear. Now."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "I'm watching the sky.",
+          "native": "دا أراگب السما.",
+          "translit": "da-arāgib is-sama.",
+          "literal": "I am watching the sky."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Neck hurts. Still looking.",
+          "native": "رگبتي توجعني. بعدني أباوع.",
+          "translit": "ragubti tōjaʿni. baʿadni abāwiʿ.",
+          "literal": "My neck hurts me. I'm still looking.",
+          "note": "Bāwaʿ (look) and baʿadni (still I) are Iraqi."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "To the roof!",
+          "native": "عالسطح!",
+          "translit": "ʿas-saṭiḥ!",
+          "literal": "To the roof!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Moving, eyes on the sky.",
+          "native": "ماشي، عيني عالسما.",
+          "translit": "māshi, ʿēni ʿas-sama.",
+          "literal": "Walking, my eye on the sky."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "New rooftop, new view.",
+          "native": "سطح جديد، منظر جديد.",
+          "translit": "saṭiḥ jidīd, manḍhar jidīd.",
+          "literal": "New roof, new view."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Aircraft! Fill the sky!",
+          "native": "طيارة! املوا السما!",
+          "translit": "ṭayyāra! imlū is-sama!",
+          "literal": "Plane! Fill the sky!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Bring it down!",
+          "native": "نزّلوها!",
+          "translit": "nazzlūha!",
+          "literal": "Bring her down!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Too high? Not for me.",
+          "native": "عالية؟ مو عليّ.",
+          "translit": "ʿālya? mū ʿalayya.",
+          "literal": "High? Not on me."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "I look up, not down!",
+          "native": "آني أباوع فوگ، مو جوّه!",
+          "translit": "āni abāwiʿ fōg, mū jawwa!",
+          "literal": "I look above, not below!",
+          "note": "Jawwa means below in Iraqi."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Taking fire! Cover us!",
+          "native": "علينا رمي! غطّونا!",
+          "translit": "ʿalēna ramī! ghaṭṭūna!",
+          "literal": "On us shooting! Cover us!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Back home, I flew pigeons.",
+          "native": "بالبيت، چنت أطيّر طيور.",
+          "translit": "bil-bēt, chint aṭayyir ṭyūr.",
+          "literal": "At home, I used to fly birds.",
+          "note": "The Baghdadi muṭayyirchi, the rooftop pigeon fancier."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Planes are just loud pigeons.",
+          "native": "الطيارات حمام، بس صوتها عالي.",
+          "translit": "iṭ-ṭayyārāt ḥamām, bass ṣōtha ʿāli.",
+          "literal": "The planes are pigeons, only their voice is loud."
+        }
+      ]
+    },
+    {
+      "voiceSet": "TeslaTrooperVoice",
+      "units": [
+        "shk"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The generator men",
+        "who": "Big former power-line workers in buzzing suits, thirties, loud and pleased with themselves; the whole neighbourhood wants to be their friend.",
+        "delivery": "intense",
+        "expressive": true,
+        "groundedIn": "Iraqi everyday life with power cuts and the neighbourhood generator, where households buy 'amperes'; the shout 'the electricity's back!'."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Charged to the eyebrows.",
+          "native": "مشحون فُل.",
+          "translit": "mashḥūn ful.",
+          "literal": "Charged full.",
+          "note": "'Ful' from English, common in Iraqi speech."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Who ordered amperes?",
+          "native": "منو طلب أمبيرات؟",
+          "translit": "minu ṭilab ampērāt?",
+          "literal": "Who asked for amperes?",
+          "note": "Iraqi households buy 'amperes' from the neighbourhood generator. A local joke, not a complaint."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Suit's humming. Go on.",
+          "native": "البدلة تطنّ. گول.",
+          "translit": "il-badla tṭinn. gūl.",
+          "literal": "The suit buzzes. Say."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Moving. Don't touch me.",
+          "native": "ماشي. لا تلزمني.",
+          "translit": "māshi. lā tilzamni.",
+          "literal": "Walking. Don't hold me."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Current's flowing.",
+          "native": "الكهربا ماشية.",
+          "translit": "ik-kahraba māshya.",
+          "literal": "The electricity is going."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Heavy boots, bright hands.",
+          "native": "بسطال ثگيل، إيد تلمع.",
+          "translit": "bisṭāl thagīl, īd tilmaʿ.",
+          "literal": "Heavy army boot, a hand that shines.",
+          "note": "Bisṭāl: Iraqi for army boots."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "The power's back!",
+          "native": "إجت الكهربا!",
+          "translit": "ijat ik-kahraba!",
+          "literal": "The electricity came!",
+          "note": "What every Iraqi house shouts when the power returns; here it is the attack call. Shout it with joy."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Discharge!",
+          "native": "تفريغ!",
+          "translit": "tafrīgh!",
+          "literal": "Discharge!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Taste the volts.",
+          "native": "ذوگوا الفولتات.",
+          "translit": "dhūgū il-fōltāt.",
+          "literal": "Taste the volts."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Short circuit!",
+          "native": "صار شورت!",
+          "translit": "ṣār shōrt!",
+          "literal": "A short happened!",
+          "note": "'Shōrt' is how Iraqis say short circuit."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Charge is dropping!",
+          "native": "الشحن دا ينزل!",
+          "translit": "ish-shaḥin da-yinzil!",
+          "literal": "The charge is going down!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "No power cuts near me.",
+          "native": "يمّي ماكو گطع كهربا.",
+          "translit": "yammi māku gaṭiʿ kahraba.",
+          "literal": "Next to me there is no electricity cut.",
+          "note": "Yamm (next to) and māku (there isn't) are Iraqi."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "The whole street wants my number.",
+          "native": "المحلة كلها تريد رقمي.",
+          "translit": "il-maḥalla kullha trīd ragmi.",
+          "literal": "The whole neighbourhood wants my number."
+        }
+      ]
+    },
+    {
+      "voiceSet": "CrazyIvanVoice",
+      "units": [
+        "ivan"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The gift-wrapper",
+        "who": "A giggling demolition joker in his twenties who treats every charge like a wrapped present for a building, and is shaky on numbers.",
+        "delivery": "wry",
+        "expressive": true,
+        "groundedIn": "RA2's comic bomb-planter, given Baghdadi street humour; charges go on walls, roofs and buildings only."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Who wants a present?",
+          "native": "منو يريد هدية؟",
+          "translit": "minu yrīd hadiyya?",
+          "literal": "Who wants a gift?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "That ticking? Just my watch.",
+          "native": "هذا التك تك؟ ساعتي بس.",
+          "translit": "hādha it-tak tak? sāʿti bass.",
+          "literal": "This tick tick? Only my watch."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Huh? What's up? What's up?",
+          "native": "ها؟ شكو؟ شكو؟",
+          "translit": "hā? shaku? shaku?",
+          "literal": "Huh? What is there? What is there?",
+          "note": "Shaku: Baghdadi 'what's up'. Bouncy, excited."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Running! Careful, I'm loaded.",
+          "native": "راكض! دير بالك، آني محمّل.",
+          "translit": "rākiḍ! dīr bālak, āni mḥammal.",
+          "literal": "Running! Mind yourself, I am loaded."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Hop, hop, hop!",
+          "native": "نط، نط، نط!",
+          "translit": "naṭṭ, naṭṭ, naṭṭ!",
+          "literal": "Jump, jump, jump!"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Where's the building? I'm early!",
+          "native": "وين البناية؟ آني مبچّر!",
+          "translit": "wēn il-bināya? āni mbachchir!",
+          "literal": "Where's the building? I am early!",
+          "note": "Mbachchir: k becomes ch, very Baghdadi."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "A little gift for your wall.",
+          "native": "هدية صغيرة لحايطك.",
+          "translit": "hadiyya ṣghayyra l-ḥāyṭak.",
+          "literal": "A small gift for your wall.",
+          "note": "Structures only."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Stuck it on. Run!",
+          "native": "لزگتها! اركضوا!",
+          "translit": "lazagitha! urkuḍū!",
+          "literal": "I stuck it! Run!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "This roof is going up!",
+          "native": "هالسگف رح يطير!",
+          "translit": "has-sagif raḥ yṭīr!",
+          "literal": "This roof is going to fly!",
+          "note": "Raḥ: Iraqi future marker. Building only."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Don't shoot! I'm full of surprises!",
+          "native": "لا ترمون! آني مليان مفاجآت!",
+          "translit": "lā tirmūn! āni malyān mufājaʾāt!",
+          "literal": "Don't shoot! I am full of surprises!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Easy! I'm delicate!",
+          "native": "على كيفكم! آني حسّاس!",
+          "translit": "ʿala kēfkum! āni ḥassās!",
+          "literal": "At your pace! I am sensitive!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "The red wire? Or the blue?",
+          "native": "الواير الأحمر؟ لو الأزرگ؟",
+          "translit": "il-wāyar il-aḥmar? lō il-azrag?",
+          "literal": "The red wire? Or the blue?",
+          "note": "Wāyar (wire) and lō (or) are Iraqi."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "I count to ten... six, ten!",
+          "native": "أعدّ لعشرة... ستة، عشرة!",
+          "translit": "aʿidd l-ʿashra... sitta, ʿashra!",
+          "literal": "I count to ten... six, ten!",
+          "note": "Comic timing: pause, then rush."
+        }
+      ]
+    },
+    {
+      "voiceSet": "KirovVoice",
+      "units": [
+        "zep"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The sky guffa captain",
+        "who": "A booming, unhurried old airship captain who loves his enormous craft like a river guffa and thinks the sky should make way for it.",
+        "delivery": "intense",
+        "expressive": true,
+        "groundedIn": "The round guffa of the Tigris scaled up to the sky; the vanity of being the biggest, slowest, grandest thing around; shade as a gift in an Iraqi summer."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "The sky is crowded. With me.",
+          "native": "السما زحمة. بيّه.",
+          "translit": "is-sama zaḥma. biyya.",
+          "literal": "The sky is crowded. With me."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Biggest guffa in the sky.",
+          "native": "أكبر گفّة بالسما.",
+          "translit": "akbar guffa bis-sama.",
+          "literal": "The biggest guffa in the sky.",
+          "note": "Guffa: the round Tigris river boat."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Captain speaking. Slowly.",
+          "native": "القبطان يحچي. على مهل.",
+          "translit": "il-gubṭān yiḥchi. ʿala mahal.",
+          "literal": "The captain speaks. Slowly."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Shade for the whole city.",
+          "native": "ظل للمدينة كلها.",
+          "translit": "ḍhill lil-madīna kullha.",
+          "literal": "Shade for the whole city."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Turning... give me a minute.",
+          "native": "دا ندور... انطيني دگيگة.",
+          "translit": "da-ndūr... inṭīni dagīga.",
+          "literal": "We are turning... give me a minute."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Wind behind us. Lovely.",
+          "native": "الهوا ورانا. حلو.",
+          "translit": "il-hawa warāna. ḥilu.",
+          "literal": "The wind is behind us. Sweet."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Heavy is dignified.",
+          "native": "الثگل هيبة.",
+          "translit": "ith-thigil hēba.",
+          "literal": "Heaviness is prestige."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Doors open. Look out below.",
+          "native": "البيبان مفتوحة. دير بالكم جوّه.",
+          "translit": "il-bībān maftūḥa. dīr bālkum jawwa.",
+          "literal": "The doors are open. Mind yourselves below."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Something heavy is coming down.",
+          "native": "شي ثگيل دا ينزل.",
+          "translit": "shī thagīl da-yinzil.",
+          "literal": "A heavy thing is coming down."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Over the target. Let go.",
+          "native": "فوگ الهدف. فلّت.",
+          "translit": "fōg il-hadaf. fallit.",
+          "literal": "Above the target. Release.",
+          "note": "Fallit: Iraqi for 'let go'."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Patience. We always arrive.",
+          "native": "صبر. إحنا دايماً نوصل.",
+          "translit": "ṣabur. iḥna dāyman nwuṣal.",
+          "literal": "Patience. We always arrive."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Who's pecking my balloon?",
+          "native": "منو دا ينگر بالوني؟",
+          "translit": "minu da-yungur bālōni?",
+          "literal": "Who is pecking my balloon?",
+          "note": "Comic indignation."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "We're hit. Still flying.",
+          "native": "انضربنا. بعدنا طايرين.",
+          "translit": "inḍurabna. baʿadna ṭāyrīn.",
+          "literal": "We got hit. We're still flying."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Don't rush me. I'm enormous.",
+          "native": "لا تستعجلني. آني ضخم.",
+          "translit": "lā tistaʿjilni. āni ḍakhim.",
+          "literal": "Don't hurry me. I am huge."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "The birds have complained.",
+          "native": "الطيور مشتكية مني.",
+          "translit": "iṭ-ṭyūr mishtakya minni.",
+          "literal": "The birds are complaining about me."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "Up here, no summer heat.",
+          "native": "هنا فوگ، ماكو گيظ.",
+          "translit": "hnā fōg, māku gēdh.",
+          "literal": "Here above, there's no scorching heat."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "A cloud? No. Me.",
+          "native": "غيمة؟ لا. آني.",
+          "translit": "ghēma? lā. āni.",
+          "literal": "A cloud? No. I."
+        }
+      ]
+    },
+    {
+      "voiceSet": "DesolatorVoice",
+      "units": [
+        "deso"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The quiet counter",
+        "who": "A soft-spoken specialist sealed in a humming suit, thirties, speaks in short cold measurements and finds it funny that nobody sits with him at lunch.",
+        "delivery": "calm",
+        "expressive": true,
+        "groundedIn": "Pure alternate-history sci-fi: a sealed suit, a clicking counter, a green field that closes ground. Iraq's unique RA2 unit; deliberately no reference to any real weapon, war, leader or faith."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Suit sealed. Counter steady.",
+          "native": "البدلة محكمة. العدّاد ثابت.",
+          "translit": "il-badla muḥkama. il-ʿaddād thābit.",
+          "literal": "The suit is sealed. The counter is steady.",
+          "note": "Cold, near whisper."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Speak softly. I'm listening.",
+          "native": "احچي بهدوء. دا أسمع.",
+          "translit": "iḥchi b-hudūʾ. da-asmaʿ.",
+          "literal": "Speak calmly. I am listening."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "The counter clicks. I don't.",
+          "native": "العدّاد يطگطگ. آني لا.",
+          "translit": "il-ʿaddād yṭagṭig. āni lā.",
+          "literal": "The counter clicks. I, no."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "Green light. Cold heart.",
+          "native": "ضوّ أخضر. گلب بارد.",
+          "translit": "ḍaww akhḍar. galub bārid.",
+          "literal": "Green light. Cold heart."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Moving. Keep your distance.",
+          "native": "ماشي. ابتعدوا عني.",
+          "translit": "māshi. ibtiʿdū ʿanni.",
+          "literal": "Walking. Get away from me."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Every step, a little glow.",
+          "native": "كل خطوة، شويّة ضوّ.",
+          "translit": "kull khaṭwa, shwayya ḍaww.",
+          "literal": "Every step, a little light."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Silent steps.",
+          "native": "خطوات بلا صوت.",
+          "translit": "khaṭwāt bala ṣōt.",
+          "literal": "Steps without sound."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Opening the field.",
+          "native": "دا أفتح الحگل.",
+          "translit": "da-aftaḥ il-ḥagil.",
+          "literal": "I am opening the field.",
+          "note": "Sci-fi field, not any real agent."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Half-life is patient.",
+          "native": "نص العمر صبور.",
+          "translit": "nuṣṣ il-ʿumur ṣabūr.",
+          "literal": "Half the lifetime is patient.",
+          "note": "A cold play on 'half-life'; reviewer may prefer the standard term ʿumr an-niṣf."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Target painted green.",
+          "native": "الهدف صار أخضر.",
+          "translit": "il-hadaf ṣār akhḍar.",
+          "literal": "The target became green."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Counter's screaming. Good.",
+          "native": "العدّاد يصيح. زين.",
+          "translit": "il-ʿaddād yṣīḥ. zēn.",
+          "literal": "The counter is shouting. Good."
+        },
+        {
+          "id": "ability-1",
+          "slot": "ability",
+          "en": "Zone closed.",
+          "native": "المنطگة انسدّت.",
+          "translit": "il-manṭiga insaddat.",
+          "literal": "The area got closed.",
+          "note": "Deploy."
+        },
+        {
+          "id": "ability-2",
+          "slot": "ability",
+          "en": "Nothing crosses this line.",
+          "native": "ماكو شي يعبر هالخط.",
+          "translit": "māku shī yiʿbur hal-khaṭṭ.",
+          "literal": "Nothing crosses this line.",
+          "note": "Deploy."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Breach in the suit.",
+          "native": "شگ بالبدلة.",
+          "translit": "shagg bil-badla.",
+          "literal": "A crack in the suit.",
+          "note": "Even hurt, he stays flat and cold."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Do not puncture me.",
+          "native": "لا تثگبوني.",
+          "translit": "lā tthaggbūni.",
+          "literal": "Don't pierce me.",
+          "note": "Dry warning, not panic."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I measure everything in clicks.",
+          "native": "آني أگيس كلشي بالطگطگة.",
+          "translit": "āni agīs kullshi biṭ-ṭagṭaga.",
+          "literal": "I measure everything by the clicking."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "At lunch, they seat me alone.",
+          "native": "بالغدا، يگعّدوني وحدي.",
+          "translit": "bil-ghada, ygaʿʿdūni waḥdi.",
+          "literal": "At lunch, they sit me by myself.",
+          "note": "Deadpan humour."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "My shadow glows. Don't ask.",
+          "native": "ظلّي يضوّي. لا تسأل.",
+          "translit": "ḍhilli yḍawwi. lā tisʾal.",
+          "literal": "My shadow shines. Don't ask."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "Quiet has a colour. Green.",
+          "native": "للهدوء لون. أخضر.",
+          "translit": "lil-hudūʾ lōn. akhḍar.",
+          "literal": "For calm there is a colour. Green."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "Written in Baghdadi dialect with Iraqi spelling conventions: چ for k pronounced ch (chān, iḥchī, chāy, mbachchir) and گ for q pronounced g (gullī, thagīl, fōg, gēdh). If the TTS mispronounces چ or گ, the fallback is ك and ق with the dialect pronunciation in the voice instructions; a reviewer should confirm which reads better.",
+    "Dialect words a Baghdadi reviewer should confirm: darbūna (alley), ʿajāj (dust storm), gēdh (scorching summer), nayshin (aim), dhabb (throw), fītar (mechanic), katālōg (manual), junṭa (bag), wiyyāy (with me), ilzam (hold), jawwa (below), bāwaʿ (look), bisṭāl (army boots), raggaʿ (patch), fallit (let go), lō (or), wāyar (wire), yungur (pecks). jinzīr for tank tracks may be read as 'chain'; fine for a crew.",
+    "Deliberately avoided: any real leader, army formation, division or operation name, any real missile name (the V3 is never named as a real rocket), any ancient-king or Babylon imagery that was used in real propaganda, any reference to chemical or real weapons of mass destruction, any real war, and the word 'reactor' (the engineer says 'power plant'). No religious phrases (no inshallah, wallah, ya Allah), no Eid references (kleicha left out), no slogans.",
+    "Desolator: original, sci-fi and cold. It talks about a sealed suit, a clicking counter, a green field and closed ground, never about people being hurt. 'nuṣṣ il-ʿumur ṣabūr' is a deliberate play on 'half-life'; the plain term is ʿumr an-niṣf. In the deadpan flavour line 4, 'lil-hudūʾ lōn' was chosen over 'ilah lōn' so that ilah cannot be heard as 'god'.",
+    "Tesla Trooper: power cuts and buying 'amperes' from the neighbourhood generator are a real daily hardship in Iraq. The lines treat it as warm self-mocking humour Iraqis use themselves ('ijat ik-kahraba!' is a happy shout). A reviewer may soften it if it lands as mockery.",
+    "Naval attack-2 'Make them swim' is cocky, not cruel; drop it if it reads as a taunt. Crazy Ivan's attack lines name only walls, roofs and buildings.",
+    "SovietVehicleVoice units are taken from the rules (htnk Rhino, apoc Apocalypse, htk flak track, harv war miner, smcv, ttnk). No V3 actor exists in mods/rtsai/rules today, so none is listed; the lines suit a V3 crew too. SovietNavalVoice comes from ^Ship (sub, hyd, sapc). Kirov has a Build slot in voices.yaml; no build line was written (the brief's slots do not include it), and select-1 or select-2 can serve as the build line.",
+    "Engineer has no attack slot in voices.yaml (it uses Action), so it has ability ×3 (repair, capture) instead of attack ×3. CrazyIvanVoice has no Feedback slot in voices.yaml today; its two feedback lines are spare."
+  ]
+}

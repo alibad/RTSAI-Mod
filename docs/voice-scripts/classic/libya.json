@@ -1,0 +1,1077 @@
+{
+  "faction": "libya",
+  "nativeLanguage": "ar-LY",
+  "voiceDirection": "Tripoli Libyan Arabic, not Standard Arabic: quick, loud and warm, qaf said as g, with Libyan markers (shin, tawwa, bahi, hni, ya wuddi, miya miya) and Italian loanwords (blasa, baako, rigel); desert toughness is played as humour about heat, tea, the sea and the ghibli wind.",
+  "edge": "Big talk about heat and patience: vain about surviving fifty-degree summers and the ghibli, proud of slow-brewed tea and never being rushed, then everything at once.",
+  "sets": [
+    {
+      "voiceSet": "ConscriptVoice",
+      "units": [
+        "e2"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The old-town conscripts",
+        "who": "Nineteen-year-old conscripts from Tripoli's old lanes: loud, cheeky, quick to laugh, with half their mind on tonight's football and who makes the tea.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Cheap mass infantry of a Soviet-side country: the young, talkative neighbourhood lads; Tripoli street texture (tea, the match, mums)."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Yes, boss? Talk to me.",
+          "native": "ايه يا ريّس؟ قول.",
+          "translit": "eh ya rayyis? gool.",
+          "literal": "Yes, O boss? Say."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "What's up? We're ready.",
+          "native": "شن فيه؟ جاهزين.",
+          "translit": "shin fih? jaahziin.",
+          "literal": "What is there? Ready.",
+          "note": "شن = what, the Libyan marker."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "How's it going? All good here.",
+          "native": "شن الجو؟ كله ريقل هني.",
+          "translit": "shin el-jaw? kullah rigel hni.",
+          "literal": "What's the atmosphere? All of it regular here.",
+          "note": "ريقل (from Italian regolare) = fine, Libyan slang; هني = here."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Going, going.",
+          "native": "ماشيين، ماشيين.",
+          "translit": "mashyiin, mashyiin.",
+          "literal": "Walking, walking."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Hurry up, lads!",
+          "native": "ازربوا يا ولاد!",
+          "translit": "izirbu ya wlaad!",
+          "literal": "Hurry, O boys!",
+          "note": "زرب = hurry, Libyan."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Come on, moving now.",
+          "native": "هيا، نمشوا توا.",
+          "translit": "hayya, nimshu tawwa.",
+          "literal": "Come on, we walk now.",
+          "note": "توا = now; Libyan first person plural n-...-u."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Open fire, lads!",
+          "native": "اضربوا يا ولاد!",
+          "translit": "idirbu ya wlaad!",
+          "literal": "Strike, O boys!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Now we show them!",
+          "native": "توا نورّوهم!",
+          "translit": "tawwa nwarruuhum!",
+          "literal": "Now we show them!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "That one, all together!",
+          "native": "هذاك، كلنا مع بعض!",
+          "translit": "hadhaak, kullna m3a ba3d!",
+          "literal": "That one, all of us together!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey! They're shooting at us!",
+          "native": "يا ودّي! قاعدين يضربوا فينا!",
+          "translit": "ya wuddi! gaa3diin yidirbu fiina!",
+          "literal": "O man! They are hitting at us!",
+          "note": "يا ودّي: very Libyan interjection."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Ow! If my mum finds out!",
+          "native": "آي! لو تعرف أمي!",
+          "translit": "aay! law ta3raf ummi!",
+          "literal": "Ow! If my mother knew!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Is the match on tonight or not?",
+          "native": "الماتش الليلة ولا لا؟",
+          "translit": "el-maatsh el-leela walla la?",
+          "literal": "The match tonight or no?"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Who's making the tea? Not me!",
+          "native": "منو اللي يدير الشاهي؟ مش أنا!",
+          "translit": "minu illi ydiir esh-shaahi? mish ana!",
+          "literal": "Who is the one who makes the tea? Not me!",
+          "note": "شاهي = tea in Libya; tea-making duty is a classic barracks argument."
+        }
+      ]
+    },
+    {
+      "voiceSet": "EngineerVoice",
+      "units": [
+        "engineer"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The workshop mechanic",
+        "who": "A fifty-something mechanic from a Tripoli back-street workshop, grease to the elbows, calm and unhurried, certain that wire and patience fix any machine.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "The Engineer captures and repairs buildings; voiced as the neighbourhood workshop master (الورشة) with Libyan words for broken (خاسر) and machine (ماكينة). Its 'attack' lines play on the Action slot (capture or repair)."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Workshop's open.",
+          "native": "الورشة مفتوحة.",
+          "translit": "el-warsha maftuu7a.",
+          "literal": "The workshop is open."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Tell me what's broken.",
+          "native": "قوللي شن خاسر.",
+          "translit": "goolli shin khaasir.",
+          "literal": "Tell me what is broken.",
+          "note": "خاسر = broken, out of order, in Libyan."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Yes? Wrench in hand.",
+          "native": "نعم؟ المفتاح في يدي.",
+          "translit": "na3am? el-mufta7 fi yiddi.",
+          "literal": "Yes? The wrench is in my hand."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Coming. Bring the toolbox.",
+          "native": "جاي، هات الصندوق.",
+          "translit": "jaay, haat es-sanduug.",
+          "literal": "Coming, bring the box."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Slowly. The tools are heavy.",
+          "native": "بالشوية، العدة ثقيلة.",
+          "translit": "bish-shwayya, el-3idda thgiila.",
+          "literal": "Slowly, the tools are heavy."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "On my way.",
+          "native": "في الطريق.",
+          "translit": "fi et-triig.",
+          "literal": "On the road."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Leave it to me.",
+          "native": "خليها عليّ.",
+          "translit": "khalliiha 3alayya.",
+          "literal": "Leave it on me.",
+          "note": "Action slot: capture or repair."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Going in. Give me a minute.",
+          "native": "داخل. عطيني دقيقة.",
+          "translit": "daakhil. 3atiini dgiiga.",
+          "literal": "Entering. Give me a minute."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Every machine listens to me.",
+          "native": "كل ماكينة تسمع كلامي.",
+          "translit": "kull makiina tisma3 klaami.",
+          "literal": "Every machine hears my words."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Careful! I'm the only mechanic!",
+          "native": "ردّوا بالكم! أنا الميكانيكي الوحيد!",
+          "translit": "redduu baalkum! ana el-mekaaniki el-wa7iid!",
+          "literal": "Watch out! I am the only mechanic!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Hey! Not the hands!",
+          "native": "يا ودّي! إلا اليدين!",
+          "translit": "ya wuddi! illa el-yiddiin!",
+          "literal": "O man! Anything but the hands!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "A bit of wire fixes everything.",
+          "native": "شوية سلك، يتصلّح كل شي.",
+          "translit": "shwayya silk, yitsalla7 kull shi.",
+          "literal": "A little wire, everything gets fixed."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "My tea's gone cold, you know.",
+          "native": "الشاهي متاعي برد، تعرف؟",
+          "translit": "esh-shaahi mta3i bred, ta3raf?",
+          "literal": "My tea went cold, you know?",
+          "note": "متاعي = my, Libyan possessive."
+        }
+      ]
+    },
+    {
+      "voiceSet": "SovietVehicleVoice",
+      "units": [
+        "htnk",
+        "apoc",
+        "htk",
+        "ttnk",
+        "harv",
+        "smcv"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The desert tank crews",
+        "who": "A veteran armour commander with a sun-cured, gravelly voice, proud of his machine, at home on open sand and openly laughing at the heat.",
+        "delivery": "clipped",
+        "expressive": false,
+        "groundedIn": "Heavy Soviet-side armour (Rhino, Apocalypse, flak track, Tesla tank, war miner, MCV) crewed by men who know sand, the ghibli wind (القبلي) and fifty-degree summers; the country's edge is swagger about heat."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Engine warm. Crew ready.",
+          "native": "الماكينة سخونة، الطاقم جاهز.",
+          "translit": "el-makiina skhuuna, et-taagim jaahiz.",
+          "literal": "The engine is hot, the crew is ready."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Armour here. Speak.",
+          "native": "المدرعة هني. تكلم.",
+          "translit": "el-mudarra3a hni. tkallam.",
+          "literal": "The armour is here. Speak."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Sand in my teeth. Ready anyway.",
+          "native": "الرملة في سناني، وجاهزين.",
+          "translit": "er-ramla fi snaani, w jaahziin.",
+          "literal": "The sand is in my teeth, and ready."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Come on, we roll.",
+          "native": "هيا، نتحركوا.",
+          "translit": "hayya, nit7arrku.",
+          "literal": "Come on, we move."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Straight on. Give her fuel.",
+          "native": "دغري، عطيها بنزينة.",
+          "translit": "dughri, 3atiiha benziina.",
+          "literal": "Straight, give her petrol.",
+          "note": "دغري = straight ahead; بنزينة = petrol, everyday Libyan."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Sand or road, same to us.",
+          "native": "رملة ولا طريق، كيف كيف.",
+          "translit": "ramla walla triig, kiif kiif.",
+          "literal": "Sand or road, same same."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Gun on target.",
+          "native": "المدفع على الهدف.",
+          "translit": "el-madfa3 3la el-hadaf.",
+          "literal": "The cannon on the target."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Let her speak!",
+          "native": "خليها تتكلم!",
+          "translit": "khalliiha titkallam!",
+          "literal": "Let her speak!",
+          "note": "Pride in the big gun."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Big gun, big answer.",
+          "native": "مدفع كبير، جواب كبير.",
+          "translit": "madfa3 kbiir, jwaab kbiir.",
+          "literal": "Big cannon, big reply."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "We're hit! Still rolling!",
+          "native": "ضربونا! ومازلنا ماشيين!",
+          "translit": "dirbuuna! w maazilna mashyiin!",
+          "literal": "They hit us! And we are still going!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Hot in here, and getting hotter!",
+          "native": "سخانة جوّا، وتزيد!",
+          "translit": "skhaana juwwa, w tziid!",
+          "literal": "Heat inside, and it grows!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Ghibli's blowing. Good. It hides us.",
+          "native": "القبلي يهب. باهي، يغطينا.",
+          "translit": "el-gibli yhibb. baahi, yghattiina.",
+          "literal": "The ghibli blows. Good, it covers us.",
+          "note": "القبلي (el-gibli) = the hot dust-laden desert wind of Libya; باهي = good, OK."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Fifty degrees? Spring weather.",
+          "native": "خمسين درجة؟ جو ربيع.",
+          "translit": "khamsiin daraja? jaw rbii3.",
+          "literal": "Fifty degrees? Spring weather.",
+          "note": "Edge: vain about the heat."
+        }
+      ]
+    },
+    {
+      "voiceSet": "SovietNavalVoice",
+      "units": [
+        "sapc",
+        "sub",
+        "hyd",
+        "sqd"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The harbour sailors",
+        "who": "A thirty-year-old sailor raised among Tripoli's fishing boats: salty, easy-going, and measuring every job against a day's fishing.",
+        "delivery": "warm",
+        "expressive": false,
+        "groundedIn": "Soviet-side warships and submarines crewed from a Mediterranean port city; fishing culture, الرايس (the boat captain) and حوت (fish, in Libyan)."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Deck's ready, skipper.",
+          "native": "السطح جاهز يا رايس.",
+          "translit": "es-sat7 jaahiz ya rays.",
+          "literal": "The deck is ready, O captain.",
+          "note": "رايس = fishing-boat captain in Maghrebi and Libyan speech."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Sea's calm. Orders?",
+          "native": "البحر هادي. شن الأوامر؟",
+          "translit": "el-ba7ar haadi. shin el-awaamir?",
+          "literal": "The sea is calm. What are the orders?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Salt and wind. Speak.",
+          "native": "ملح وريح. قول.",
+          "translit": "mil7 w rii7. gool.",
+          "literal": "Salt and wind. Say."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Heading out to sea.",
+          "native": "طالعين للبحر.",
+          "translit": "taal3iin lil-ba7ar.",
+          "literal": "Going out to the sea."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Running like a tuna!",
+          "native": "نجروا كيف التن!",
+          "translit": "nijru kiif et-tunn!",
+          "literal": "We run like the tuna!",
+          "note": "Tuna fishing is old Libyan coastal work."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Through the waves.",
+          "native": "بين الموج.",
+          "translit": "been el-mooj.",
+          "literal": "Between the waves."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target on the water. Fire!",
+          "native": "الهدف في الماء. اضرب!",
+          "translit": "el-hadaf fil-ma. idrab!",
+          "literal": "The target is in the water. Strike!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Cast the net!",
+          "native": "ارمي الشبكة!",
+          "translit": "irmi esh-shabka!",
+          "literal": "Throw the net!",
+          "note": "Fishing metaphor for opening fire."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Big catch today.",
+          "native": "صيدة كبيرة اليوم.",
+          "translit": "siida kbiira el-yoom.",
+          "literal": "A big catch today.",
+          "note": "Fishing metaphor about a hostile ship, not people; reviewer check it reads as dry humour."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Water on deck! Hold on!",
+          "native": "الماء في السطح! شدّوا روحكم!",
+          "translit": "el-ma fis-sat7! shiddu roo7kum!",
+          "literal": "The water on the deck! Hold yourselves!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Hull's hit! Patch it!",
+          "native": "البدن انضرب! رقّعوه!",
+          "translit": "el-badan indrab! ragga3uuh!",
+          "literal": "The hull got hit! Patch it!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My grandfather fished these waters.",
+          "native": "جدي كان يصطاد هني.",
+          "translit": "jiddi kaan yistaad hni.",
+          "literal": "My grandfather used to fish here."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "After this, grilled fish. Promise.",
+          "native": "بعدها حوت مشوي، وعد.",
+          "translit": "ba3adha 7uut mashwi, wa3d.",
+          "literal": "After it, grilled fish, a promise.",
+          "note": "حوت = fish (any fish) in Libyan."
+        }
+      ]
+    },
+    {
+      "voiceSet": "FlakTrooperVoice",
+      "units": [
+        "flakt"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The sky watchers",
+        "who": "A lanky flak gunner in his twenties with a permanently sunburnt neck from staring at the clear desert sky: dry, a little bored, very sharp-eyed.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "Anti-air infantry under a cloudless North African sky; Libyan words بلاصة (place), الوطا (the ground), ديما (always), حتى شي (nothing)."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Eyes up. Always up.",
+          "native": "العين فوق. ديما فوق.",
+          "translit": "el-3een foog. diima foog.",
+          "literal": "The eye up. Always up."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Sky's clear. We'll see.",
+          "native": "السما صافية. نشوفوا.",
+          "translit": "es-sma saafya. nshuufu.",
+          "literal": "The sky is clear. We will see."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Anti-air ready.",
+          "native": "مضاد الطيران جاهز.",
+          "translit": "mudaad et-tayaraan jaahiz.",
+          "literal": "Anti-aircraft ready."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Walking. Eyes on the sky.",
+          "native": "ماشي، وعيني في السما.",
+          "translit": "maashi, w 3eeni fis-sma.",
+          "literal": "Walking, and my eye in the sky."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "New spot, better sky.",
+          "native": "بلاصة جديدة، سما أحسن.",
+          "translit": "blaasa jdiida, sma a7san.",
+          "literal": "A new place, a better sky.",
+          "note": "بلاصة = place (from Italian piazza), Libyan."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "On it.",
+          "native": "حاضر.",
+          "translit": "haadir.",
+          "literal": "Present (at your order)."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Bird up there! Fire high!",
+          "native": "طير في السما! اضرب لفوق!",
+          "translit": "teer fis-sma! idrab l-foog!",
+          "literal": "A bird in the sky! Strike upward!",
+          "note": "'Bird' = aircraft."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Nothing flies over me.",
+          "native": "حتى شي ما يطير فوقي.",
+          "translit": "7atta shi ma ytiir foogi.",
+          "literal": "Nothing flies above me."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Fill the sky!",
+          "native": "عبّوا السما!",
+          "translit": "3abbu es-sma!",
+          "literal": "Fill the sky!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They hit me from the ground!",
+          "native": "ضربوني من الوطا!",
+          "translit": "dirbuuni min el-wata!",
+          "literal": "They hit me from the ground!",
+          "note": "الوطا = the ground, Libyan."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Ow! I was looking up!",
+          "native": "آي! كنت نشوف لفوق!",
+          "translit": "aay! kunt nshuuf l-foog!",
+          "literal": "Ow! I was looking upward!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My neck aches. Always up.",
+          "native": "رقبتي وجعتني. ديما لفوق.",
+          "translit": "ragubti wja3atni. diima l-foog.",
+          "literal": "My neck hurt me. Always upward."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Clouds? Haven't seen one in a month.",
+          "native": "سحاب؟ ما شفتش من شهر.",
+          "translit": "sa7aab? ma shiftish min shahar.",
+          "literal": "Clouds? I haven't seen since a month."
+        }
+      ]
+    },
+    {
+      "voiceSet": "TeslaTrooperVoice",
+      "units": [
+        "shk"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The charged heavy",
+        "who": "A big, theatrical man in a heavy coil suit, sweating in the heat and loudly proud that he is the one power supply in the army that never cuts out.",
+        "delivery": "intense",
+        "expressive": true,
+        "groundedIn": "The Tesla Trooper's armoured electric suit; Libyan everyday electrical words (كهربا, كونتاكت, بوبينة) and the country's edge of swagger about enduring heat."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Charged, one hundred percent!",
+          "native": "مشحون مية مية!",
+          "translit": "mash7uun miya miya!",
+          "literal": "Charged, one hundred one hundred!",
+          "note": "مية مية = perfect, totally, a Libyan favourite."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Hear the buzz? That's me.",
+          "native": "تسمع الطنين؟ هذا أنا.",
+          "translit": "tisma3 et-taniin? hadha ana.",
+          "literal": "You hear the buzzing? This is me."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Current's flowing. Speak.",
+          "native": "الكهربا ماشية. قول.",
+          "translit": "el-kahraba maashya. gool.",
+          "literal": "The electricity is going. Say."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Heavy suit. Coming anyway.",
+          "native": "البدلة ثقيلة، وجاي.",
+          "translit": "el-badla thgiila, w jaay.",
+          "literal": "The suit is heavy, and coming."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Make way, I spark!",
+          "native": "وسّعوا الطريق، نطلّع شرار!",
+          "translit": "wassa3u et-triig, ntalla3 sharaar!",
+          "literal": "Widen the road, I give off sparks!"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Moving. Don't touch me.",
+          "native": "ماشي. ما تلمسنيش.",
+          "translit": "maashi. ma tlamisniish.",
+          "literal": "Walking. Do not touch me."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Have a little shock!",
+          "native": "خوذ شوية كهربا!",
+          "translit": "khoodh shwayya kahraba!",
+          "literal": "Take a little electricity!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Feel the current!",
+          "native": "حس بالتيار!",
+          "translit": "7iss bit-tayyaar!",
+          "literal": "Feel the current!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Full voltage!",
+          "native": "الفولط كله!",
+          "translit": "el-volt kullah!",
+          "literal": "All the volts!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey! My coils!",
+          "native": "يا ودّي! البوبينات!",
+          "translit": "ya wuddi! el-bobinaat!",
+          "literal": "O man! The coils!",
+          "note": "بوبينة = coil (from French bobine)."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Short circuit! Hang on!",
+          "native": "فيه كونتاكت! استنى!",
+          "translit": "fih kontakt! stanna!",
+          "literal": "There is a contact! Wait!",
+          "note": "كونتاكت = everyday word for a short circuit."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I'm the only power that never cuts.",
+          "native": "أنا الكهربا الوحيدة اللي ما تقطعش.",
+          "translit": "ana el-kahraba el-wa7iida illi ma tigta3sh.",
+          "literal": "I am the only electricity that does not cut.",
+          "note": "Power-cut humour; see sensitivity notes."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "This heat, in this suit? Respect.",
+          "native": "في السخانة هذي، بالبدلة هذي؟ احترام.",
+          "translit": "fis-skhaana hadhi, bil-badla hadhi? i7tiraam.",
+          "literal": "In this heat, with this suit? Respect.",
+          "note": "Edge: vain about the heat."
+        }
+      ]
+    },
+    {
+      "voiceSet": "CrazyIvanVoice",
+      "units": [
+        "ivan"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The giggling demolition man",
+        "who": "A cheerful, scatterbrained demolitions man who treats every charge as a birthday present for a building: always forgetting which wire is which, never interested in anything but walls, doors and roofs.",
+        "delivery": "shouted",
+        "expressive": true,
+        "groundedIn": "RA2's comic bomb-planting infantry, kept strictly to buildings; Libyan words باكو (package, from Italian pacco), حيط (wall), على بالها (she thinks)."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Who ordered a surprise?",
+          "native": "منو طلب مفاجأة؟",
+          "translit": "minu tlab mufaaja'a?",
+          "literal": "Who ordered a surprise?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Yes yes yes! Me!",
+          "native": "ايه ايه ايه! أنا!",
+          "translit": "eh eh eh! ana!",
+          "literal": "Yes yes yes! Me!"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Got a package for you.",
+          "native": "عندي باكو ليك.",
+          "translit": "3indi baako liik.",
+          "literal": "I have a package for you.",
+          "note": "باكو = parcel, from Italian pacco."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Running! Don't shake me!",
+          "native": "نجري! ما تهزنيش!",
+          "translit": "nijri! ma thizzniish!",
+          "literal": "I run! Do not shake me!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Tick tock, coming!",
+          "native": "تك تك، جاي!",
+          "translit": "tik tik, jaay!",
+          "literal": "Tick tick, coming!"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Which way? Same thing!",
+          "native": "من وين؟ كيف كيف!",
+          "translit": "min ween? kiif kiif!",
+          "literal": "From where? Same same!"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "That wall needs a present.",
+          "native": "الحيط هذا يبّيله هدية.",
+          "translit": "el-7eet hadha yibbiilah hadiyya.",
+          "literal": "This wall wants a gift.",
+          "note": "Buildings only."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Sticking it on the door!",
+          "native": "نلصقها في الباب!",
+          "translit": "nilsigha fil-baab!",
+          "literal": "I stick it on the door!",
+          "note": "Buildings only."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Bye bye, roof!",
+          "native": "باي باي يا سقف!",
+          "translit": "baay baay ya sagf!",
+          "literal": "Bye bye, O roof!",
+          "note": "Buildings only."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Careful! The goods are on me!",
+          "native": "ردّوا بالكم! البضاعة معاي!",
+          "translit": "redduu baalkum! el-bidaa3a m3aay!",
+          "literal": "Watch out! The merchandise is with me!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "No no! Away from the fuse!",
+          "native": "لا لا! بعيد عالفتيلة!",
+          "translit": "la la! b3iid 3al-ftiila!",
+          "literal": "No no! Far from the fuse!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Red wire or blue? I forget.",
+          "native": "السلك الأحمر ولا الأزرق؟ نسيت.",
+          "translit": "es-silk el-a7mar walla el-azrag? nsiit.",
+          "literal": "The red wire or the blue? I forgot.",
+          "note": "Green deliberately avoided; see sensitivity notes."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "My mum thinks I sell fireworks.",
+          "native": "أمي على بالها نبيع ألعاب نارية.",
+          "translit": "ummi 3la baalha nbii3 al3aab naariyya.",
+          "literal": "My mother has it in her mind that I sell fireworks."
+        }
+      ]
+    },
+    {
+      "voiceSet": "KirovVoice",
+      "units": [
+        "zep"
+      ],
+      "hero": true,
+      "persona": {
+        "name": "The airship grandee",
+        "who": "The Kirov's old captain: deep, slow and grand, delighted to be the biggest and slowest thing in the sky, patient as a pot of Libyan tea brewing on coals.",
+        "delivery": "calm",
+        "expressive": true,
+        "groundedIn": "RA2's slow, unstoppable Kirov airship, voiced through Libyan texture: the ghibli wind, slow-brewed tea, حوش (the family house) and the old idiom 'ship of the desert'. The country's edge is swagger and never being rushed."
+      },
+      "lines": [
+        {
+          "id": "ability-1",
+          "slot": "ability",
+          "en": "The giant of the sky is ready.",
+          "native": "عملاق السما جاهز.",
+          "translit": "3imlaag es-sma jaahiz.",
+          "literal": "The giant of the sky is ready.",
+          "note": "Build slot: airship completed."
+        },
+        {
+          "id": "ability-2",
+          "slot": "ability",
+          "en": "Inflated, proud, and right on time.",
+          "native": "منفوخ، فخور، وفي وقته.",
+          "translit": "manfuukh, fakhuur, w fi wagtah.",
+          "literal": "Inflated, proud, and in its time.",
+          "note": "Build slot. منفوخ also means 'full of himself': a deliberate self-mocking pun."
+        },
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "The sky is ours. Speak slowly.",
+          "native": "السما متاعنا. تكلم بالشوية.",
+          "translit": "es-sma mta3na. tkallam bish-shwayya.",
+          "literal": "The sky is ours. Speak slowly."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Big ship, big patience.",
+          "native": "سفينة كبيرة، صبر كبير.",
+          "translit": "safiina kbiira, sabr kbiir.",
+          "literal": "Big ship, big patience."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Yes. We are... arriving.",
+          "native": "ايه. احنا... واصلين.",
+          "translit": "eh. i7na... waasliin.",
+          "literal": "Yes. We are... arriving.",
+          "note": "Long pause on the dots: the airship is slow."
+        },
+        {
+          "id": "select-4",
+          "slot": "select",
+          "en": "The real ship of the desert.",
+          "native": "سفينة الصحراء الحقيقية.",
+          "translit": "safiinat es-sa7ra el-7agiigiyya.",
+          "literal": "The true ship of the desert.",
+          "note": "Plays on the old Arabic idiom for the camel."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Slowly. Like good tea.",
+          "native": "بالشوية، كيف الشاهي الباهي.",
+          "translit": "bish-shwayya, kiif esh-shaahi el-baahi.",
+          "literal": "Slowly, like the good tea.",
+          "note": "Libyan tea is brewed long and poured slowly."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Turning. Give us a minute.",
+          "native": "ندوّروا... عطينا دقيقة.",
+          "translit": "ndawwru... 3atiina dgiiga.",
+          "literal": "We turn... give us a minute."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Engines humming. Onward.",
+          "native": "المحركات تدندن. لقدّام.",
+          "translit": "el-mu7arrikaat tdandin. l-giddaam.",
+          "literal": "The engines hum. To the front."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Bomb bay open.",
+          "native": "باب القنابل مفتوح.",
+          "translit": "baab el-ganaabil maftuu7.",
+          "literal": "The door of the bombs is open."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Our shadow gets there first.",
+          "native": "الظل متاعنا يوصل قبلنا.",
+          "translit": "edh-dhill mta3na yuusil gablna.",
+          "literal": "Our shadow arrives before us."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Target below. Release.",
+          "native": "الهدف تحت. طلّقوا.",
+          "translit": "el-hadaf ta7t. tallgu.",
+          "literal": "The target is below. Let go.",
+          "note": "طلّق = let go, release, in Libyan."
+        },
+        {
+          "id": "attack-4",
+          "slot": "attack",
+          "en": "Patience over. Drop!",
+          "native": "خلص الصبر. طيّحوا!",
+          "translit": "khlas es-sabr. tayy7u!",
+          "literal": "The patience is finished. Drop!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "A scratch on the balloon? How rude.",
+          "native": "خدش في البالون؟ قلة ذوق.",
+          "translit": "khadsh fil-baaloon? gillat dhoog.",
+          "literal": "A scratch on the balloon? Lack of taste."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Losing air! Head still high!",
+          "native": "الهوا يطلع! والراس مرفوع!",
+          "translit": "el-hawa yitla3! w er-raas marfuu3!",
+          "literal": "The air goes out! And the head raised!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Down there they're drinking tea. Lucky.",
+          "native": "تحت قاعدين يشربوا في الشاهي. محظوظين.",
+          "translit": "ta7t gaa3diin yishirbu fi esh-shaahi. ma7dhuudhiin.",
+          "literal": "Below they are sitting drinking the tea. Lucky."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "The ghibli? Now I am the ghibli.",
+          "native": "القبلي؟ توا أنا القبلي.",
+          "translit": "el-gibli? tawwa ana el-gibli.",
+          "literal": "The ghibli? Now I am the ghibli.",
+          "note": "القبلي = the hot desert wind."
+        },
+        {
+          "id": "flavour-3",
+          "slot": "flavour",
+          "en": "Nobody hurries the airship.",
+          "native": "حتى حد ما يزرّب المنطاد.",
+          "translit": "7atta 7add ma yzarrib el-mintaad.",
+          "literal": "Not even one person hurries the airship.",
+          "note": "حتى حد = nobody, Libyan."
+        },
+        {
+          "id": "flavour-4",
+          "slot": "flavour",
+          "en": "I can see my house from here.",
+          "native": "نشوف حوشنا من هني.",
+          "translit": "nshuuf 7oushna min hni.",
+          "literal": "I see our house from here.",
+          "note": "حوش = the family house, Libyan."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No green anywhere (the colour is strongly tied to the former regime's flag and book); Crazy Ivan's wire joke is red or blue on purpose.",
+    "Avoided all words with political charge in Libya: revolution (ثورة), the masses (الجماهير), jamahiriya, February or September dates, 'free' or 'liberation', and every well-known phrase or meme from the 2011 speeches. No tribes, regions or towns are named.",
+    "The Demolition Truck has no lines on purpose (a suicide vehicle gets no native Arabic lines). Crazy Ivan's attack lines name only walls, doors and roofs; reviewer check none can be heard as aimed at people.",
+    "Tesla Trooper 'the only power that never cuts' jokes about Libya's real, chronic power cuts; check it reads as warm everyday humour, not a jab.",
+    "Naval 'Big catch today' and 'Cast the net' are fishing metaphors for opening fire on ships; check they read as dry humour.",
+    "Kirov 'The real ship of the desert' plays on the old Arabic idiom for the camel; meant as gentle self-mockery. 'منفوخ' (inflated) also means 'full of himself': intended pun.",
+    "Loanwords to confirm as current in Tripoli speech and pronounced well by TTS: ريقل (rigel, fine), باكو (parcel), بلاصة (place), بوبينة (coil), كونتاكت (short circuit), بنزينة (petrol), ماتش (match).",
+    "Check Libyan verb forms by ear: توا نورّوهم (now we show them), يبّيله (it needs), ازربوا (hurry), طلّقوا (release), طيّحوا (drop), يزرّب (hurry someone).",
+    "Qaf is said as g in Tripoli (gool, gibli, triig, dgiiga, taagim); a TTS reading the Arabic script may give Standard q. Prompt the TTS for a Tripoli Libyan accent, and fall back to the translit if needed.",
+    "SovietVehicleVoice units in the rules today are htnk (Rhino), apoc, htk (flak track), ttnk (Tesla tank), harv (war miner) and smcv; there is no V3 actor in mods/rtsai/rules, so none is listed. The lines are general enough to fit a V3 if one is added.",
+    "Engineer's 'attack' lines are written for its Action slot (capture or repair a building); the set has no Attack slot in voices.yaml."
+  ]
+}

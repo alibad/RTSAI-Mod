@@ -1,0 +1,1034 @@
+{
+ "faction": "russia",
+ "nativeLanguage": "ru-RU",
+ "voiceDirection": "Low, unhurried Russian voices with big chests and dry humour: the alternate-history Soviet side of Red Alert, heavy and stubborn, every unit a different working man (homesick conscript, grumbling foreman, Siberian driver, old bosun, birdwatcher, physicist, fireworks fanatic, grand airship captain). Warm and comic, never grim, never political.",
+ "edge": "Everything is bigger, slower and heavier than it needs to be, and proud of it: units own being slow, cold-hardened and patched together with tape, and joke about it with a straight face.",
+ "sets": [
+  {
+   "voiceSet": "ConscriptVoice",
+   "units": [
+    "e2"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The homesick conscripts",
+    "who": "Nineteen-year-old draftees from a provincial town: eager, a little scared, loud about it, always thinking of mum's kitchen.",
+    "delivery": "warm",
+    "expressive": false,
+    "groundedIn": "Alternate-history Soviet mass army: young draftees doing their two years; national texture from foot wraps, dumplings and the family dacha."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Private here. Ready!",
+     "native": "Рядовой на месте. Готов!",
+     "translit": "Ryadovoy na meste. Gotov!",
+     "literal": "Private in place. Ready!"
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Foot wraps on. Give the order!",
+     "native": "Портянки намотал. Приказывайте!",
+     "translit": "Portyanki namotal. Prikazyvayte!",
+     "literal": "I wound my foot wraps. Give orders!",
+     "note": "Foot wraps (portyanki) are the classic army detail every Russian conscript knows."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Yes, comrade commander!",
+     "native": "Слушаю, товарищ командир!",
+     "translit": "Slushayu, tovarishch komandir!",
+     "literal": "I'm listening, comrade commander!",
+     "note": "Standard reply to a superior, not a slogan."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Yes sir! Running!",
+     "native": "Есть! Бегу!",
+     "translit": "Yest'! Begu!",
+     "literal": "Yes sir! I'm running!"
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Through the mud? Done it before.",
+     "native": "По грязи? Не впервой.",
+     "translit": "Po gryazi? Ne vpervoy.",
+     "literal": "Through mud? Not the first time."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Yes sir, moving up!",
+     "native": "Есть, выдвигаюсь!",
+     "translit": "Yest', vydvigayus'!",
+     "literal": "Yes sir, I'm advancing!"
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Shooting! Cover me!",
+     "native": "Стреляю! Прикройте!",
+     "translit": "Strelyayu! Prikroyte!",
+     "literal": "I'm shooting! Cover me!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "All together, fire!",
+     "native": "Все разом — огонь!",
+     "translit": "Vse razom — ogon'!",
+     "literal": "All at once — fire!"
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Got it in my sights!",
+     "native": "Вижу цель! Бью!",
+     "translit": "Vizhu tsel'! B'yu!",
+     "literal": "I see the target! Hitting!"
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Ow! They're shooting at us!",
+     "native": "Ай! По нам стреляют!",
+     "translit": "Ay! Po nam strelyayut!",
+     "literal": "Ow! They're shooting at us!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Medic! Over here!",
+     "native": "Санитара сюда!",
+     "translit": "Sanitara syuda!",
+     "literal": "Medic, here!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Mum's dumplings beat the mess hall.",
+     "native": "У мамы пельмени лучше, чем в столовой.",
+     "translit": "U mamy pel'meni luchshe, chem v stolovoy.",
+     "literal": "Mum's pelmeni are better than in the canteen.",
+     "note": "Homesick humour; read warmly."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Two years, then home to the dacha.",
+     "native": "Два года — и домой, на дачу.",
+     "translit": "Dva goda — i domoy, na dachu.",
+     "literal": "Two years — and home, to the dacha.",
+     "note": "Counting the days of service; wistful, not bitter."
+    }
+   ]
+  },
+  {
+   "voiceSet": "EngineerVoice",
+   "units": [
+    "engineer"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The tractor-plant foreman",
+    "who": "A man in his fifties pulled from a tractor factory floor: unhurried, grumbling, proud of doing things properly, bad knees.",
+    "delivery": "wry",
+    "expressive": false,
+    "groundedIn": "Soviet engineer who captures and repairs buildings; texture from factory work, blueprints, insulating tape and the lunch break."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Who broke what?",
+     "native": "Кто что сломал?",
+     "translit": "Kto chto slomal?",
+     "literal": "Who broke what?"
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Wrench is with me.",
+     "native": "Ключ при мне.",
+     "translit": "Klyuch pri mne.",
+     "literal": "The wrench is on me."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Show me the drawings.",
+     "native": "Чертежи покажите.",
+     "translit": "Chertezhi pokazhite.",
+     "literal": "Show the drawings."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Going, going. My knees...",
+     "native": "Иду, иду. Колени мои...",
+     "translit": "Idu, idu. Koleni moi...",
+     "literal": "I'm going, going. My knees..."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Slow, but done right.",
+     "native": "Медленно, зато на совесть.",
+     "translit": "Medlenno, zato na sovest'.",
+     "literal": "Slowly, but conscientiously."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Off to the site.",
+     "native": "Иду на объект.",
+     "translit": "Idu na ob\"yekt.",
+     "literal": "I'm going to the site."
+    },
+    {
+     "id": "ability-1",
+     "slot": "ability",
+     "en": "Taking over. Sign here.",
+     "native": "Принимаю объект. Распишитесь.",
+     "translit": "Prinimayu ob\"yekt. Raspishites'.",
+     "literal": "I accept the site. Sign, please.",
+     "note": "Action slot (capture / repair): treats a capture like paperwork at a factory handover."
+    },
+    {
+     "id": "ability-2",
+     "slot": "ability",
+     "en": "Two bolts, and it's ours.",
+     "native": "Два болта — и наше.",
+     "translit": "Dva bolta — i nashe.",
+     "literal": "Two bolts — and it's ours.",
+     "note": "Action slot (capture / repair)."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Hey! I'm the engineer!",
+     "native": "Эй! Я же инженер!",
+     "translit": "Ey! Ya zhe inzhener!",
+     "literal": "Hey! I'm the engineer, you know!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Not my tools!",
+     "native": "Только не мой инструмент!",
+     "translit": "Tol'ko ne moy instrument!",
+     "literal": "Only not my tools!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "It all runs on tape and promises.",
+     "native": "Всё держится на изоленте и честном слове.",
+     "translit": "Vsyo derzhitsya na izolente i chestnom slove.",
+     "literal": "Everything holds on insulating tape and a word of honour.",
+     "note": "Everyday Russian idiom for makeshift repairs."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Nothing blows up before lunch.",
+     "native": "До обеда ничего не взорвётся.",
+     "translit": "Do obeda nichego ne vzorvyotsya.",
+     "literal": "Before lunch nothing will explode.",
+     "note": "Dry foreman joke about his workday; not a threat."
+    }
+   ]
+  },
+  {
+   "voiceSet": "SovietVehicleVoice",
+   "units": [
+    "htnk",
+    "apoc",
+    "ttnk",
+    "htk",
+    "harv",
+    "smcv"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The Siberian tank driver",
+    "who": "A big-voiced senior sergeant from Siberia in his forties who has driven every heavy machine in the yard and talks to his vehicle like a horse.",
+    "delivery": "clipped",
+    "expressive": false,
+    "groundedIn": "Soviet heavy armour (Rhino, Apocalypse, Tesla Tank, V3, flak track, war miner): thick steel, cold starts, mud; the side's edge of being heavy and stubborn."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Engine's warm. Orders?",
+     "native": "Мотор прогрет. Приказ?",
+     "translit": "Motor progret. Prikaz?",
+     "literal": "The engine is warmed up. Order?"
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Crew in, hatches shut.",
+     "native": "Экипаж на месте, люки задраены.",
+     "translit": "Ekipazh na meste, lyuki zadrayeny.",
+     "literal": "Crew in place, hatches battened."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Thick steel, good mood.",
+     "native": "Сталь толстая, настроение бодрое.",
+     "translit": "Stal' tolstaya, nastroyeniye bodroye.",
+     "literal": "The steel is thick, the mood is lively."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Let's go!",
+     "native": "Поехали!",
+     "translit": "Poyekhali!",
+     "literal": "Let's go! (by vehicle)",
+     "note": "The everyday Russian 'off we go'."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Mud? Big deal.",
+     "native": "Грязь? Подумаешь.",
+     "translit": "Gryaz'? Podumayesh'.",
+     "literal": "Mud? You'd think."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Full throttle!",
+     "native": "Полный газ!",
+     "translit": "Polnyy gaz!",
+     "literal": "Full gas!"
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Loaded. Firing!",
+     "native": "Заряжено. Выстрел!",
+     "translit": "Zaryazheno. Vystrel!",
+     "literal": "Loaded. Shot!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Hit it hard!",
+     "native": "Влепи ему!",
+     "translit": "Vlepi yemu!",
+     "literal": "Slap it on him!",
+     "note": "Driver to gunner, colloquial; works for any weapon on this set."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Big target. Can't miss.",
+     "native": "Цель крупная, не промажем.",
+     "translit": "Tsel' krupnaya, ne promazhem.",
+     "literal": "The target is large, we won't miss."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Armour's holding... mostly.",
+     "native": "Броня держит... почти.",
+     "translit": "Bronya derzhit... pochti.",
+     "literal": "The armour holds... almost."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "We're smoking! Need repairs!",
+     "native": "Дымим! Нужен ремонт!",
+     "translit": "Dymim! Nuzhen remont!",
+     "literal": "We're smoking! Repair needed!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "She starts fine at minus forty.",
+     "native": "Этот мотор заводится и в минус сорок.",
+     "translit": "Etot motor zavoditsya i v minus sorok.",
+     "literal": "This engine starts even at minus forty."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "I talk to her. She listens.",
+     "native": "Я с машиной разговариваю. Она слушается.",
+     "translit": "Ya s mashinoy razgovarivayu. Ona slushayetsya.",
+     "literal": "I talk with the machine. She obeys."
+    }
+   ]
+  },
+  {
+   "voiceSet": "SovietNavalVoice",
+   "units": [
+    "sub",
+    "sqd",
+    "hyd",
+    "sapc"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The northern bosun",
+    "who": "A weathered old boatswain of the northern fleet, sixty, slow-spoken and salty, who has seen thirty grey winters and trusts tea more than radar.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "Soviet navy (typhoon sub, dreadnought, sea scorpion, hovercraft); texture from the cold northern sea, fog and tea with lemon."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Bridge listening. Grey sea today.",
+     "native": "Мостик слушает. Море серое.",
+     "translit": "Mostik slushayet. More seroye.",
+     "literal": "The bridge is listening. The sea is grey."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Watch is on.",
+     "native": "Вахта заступила.",
+     "translit": "Vakhta zastupila.",
+     "literal": "The watch has taken post."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Ready, if the fog allows.",
+     "native": "Готовы, если туман пустит.",
+     "translit": "Gotovy, yesli tuman pustit.",
+     "literal": "Ready, if the fog lets us."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Ahead slow.",
+     "native": "Малый вперёд.",
+     "translit": "Malyy vperyod.",
+     "literal": "Small ahead.",
+     "note": "Real Russian helm order."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Hard to starboard.",
+     "native": "Право руля.",
+     "translit": "Pravo rulya.",
+     "literal": "Right rudder."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Riding the waves.",
+     "native": "Идём по волне.",
+     "translit": "Idyom po volne.",
+     "literal": "We go along the wave."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Tubes ready. Launch!",
+     "native": "Аппараты готовы. Пуск!",
+     "translit": "Apparaty gotovy. Pusk!",
+     "literal": "The tubes are ready. Launch!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Salvo!",
+     "native": "Залп!",
+     "translit": "Zalp!",
+     "literal": "Salvo!"
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Bearing taken. Fire!",
+     "native": "Пеленг взят. Огонь!",
+     "translit": "Peleng vzyat. Ogon'!",
+     "literal": "Bearing taken. Fire!"
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Breach! Start pumping!",
+     "native": "Пробоина! Откачивай!",
+     "translit": "Proboina! Otkachivay!",
+     "literal": "A hole! Pump it out!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Taking water. Stay calm!",
+     "native": "Принимаем воду. Спокойно!",
+     "translit": "Prinimayem vodu. Spokoyno!",
+     "literal": "We are taking water. Calmly!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Thirty winters on the Barents.",
+     "native": "Тридцать зим на Баренцевом.",
+     "translit": "Tridtsat' zim na Barentsevom.",
+     "literal": "Thirty winters on the Barents (Sea)."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Tea with lemon first. Then work.",
+     "native": "Сначала чай с лимоном. Потом работа.",
+     "translit": "Snachala chay s limonom. Potom rabota.",
+     "literal": "First tea with lemon, then work.",
+     "note": "Dry old-sailor priorities."
+    }
+   ]
+  },
+  {
+   "voiceSet": "FlakTrooperVoice",
+   "units": [
+    "flakt"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The birdwatcher gunner",
+    "who": "A lanky twenty-five-year-old from the city who was a keen birdwatcher before the war: nerdy, quick, always looking up, slightly jumpy.",
+    "delivery": "clipped",
+    "expressive": false,
+    "groundedIn": "Flak trooper as the anti-air specialist: the job is watching the sky; personality from an amateur naturalist's habits."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "The sky is my sector.",
+     "native": "Небо — мой участок.",
+     "translit": "Nebo — moy uchastok.",
+     "literal": "The sky is my sector."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Counting clouds. Orders?",
+     "native": "Считаю облака. Приказ?",
+     "translit": "Schitayu oblaka. Prikaz?",
+     "literal": "I'm counting clouds. Order?"
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Flak gunner, on the line.",
+     "native": "Зенитчик на связи.",
+     "translit": "Zenitchik na svyazi.",
+     "literal": "Anti-aircraft gunner on comms."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Moving. Looking up.",
+     "native": "Иду, смотрю вверх.",
+     "translit": "Idu, smotryu vverkh.",
+     "literal": "I'm walking, looking up."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Changing position.",
+     "native": "Меняю позицию.",
+     "translit": "Menyayu pozitsiyu.",
+     "literal": "I change position."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "I need open sky.",
+     "native": "Мне нужно открытое небо.",
+     "translit": "Mne nuzhno otkrytoye nebo.",
+     "literal": "I need open sky."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Something's buzzing. Fire!",
+     "native": "Что-то жужжит. Огонь!",
+     "translit": "Chto-to zhuzhzhit. Ogon'!",
+     "literal": "Something is buzzing. Fire!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Fill the sky with shrapnel!",
+     "native": "Засыплем небо осколками!",
+     "translit": "Zasyplem nebo oskolkami!",
+     "literal": "We'll strew the sky with fragments!"
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Up there. Got it.",
+     "native": "Там, наверху. Вижу.",
+     "translit": "Tam, naverkhu. Vizhu.",
+     "literal": "There, up top. I see it."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "From the ground? Not fair!",
+     "native": "С земли бьют? Нечестно!",
+     "translit": "S zemli b'yut? Nechestno!",
+     "literal": "They hit from the ground? Unfair!",
+     "note": "He is built for aircraft and sulks at ground fire."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hit! Still standing.",
+     "native": "Задело! Стою.",
+     "translit": "Zadelo! Stoyu.",
+     "literal": "Grazed! I'm standing."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "I know any bird by its wings.",
+     "native": "Любую птицу узнаю по крыльям.",
+     "translit": "Lyubuyu ptitsu uznayu po kryl'yam.",
+     "literal": "Any bird I recognise by its wings."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "I hate party balloons.",
+     "native": "На праздниках шарики не люблю.",
+     "translit": "Na prazdnikakh shariki ne lyublyu.",
+     "literal": "At parties I don't like balloons.",
+     "note": "Occupational twitch; comic."
+    }
+   ]
+  },
+  {
+   "voiceSet": "TeslaTrooperVoice",
+   "units": [
+    "shk"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The science-town physicist",
+    "who": "A thirty-year-old physics graduate from a closed research town, sealed in a humming suit: precise, proud of his kit, a little too charged and very aware of puddles.",
+    "delivery": "intense",
+    "expressive": false,
+    "groundedIn": "Red Alert's Tesla technology (coils, Tesla troopers); texture from Soviet closed science towns and everyday electrical mishaps."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Suit's humming. Beautiful.",
+     "native": "Костюм гудит. Красота.",
+     "translit": "Kostyum gudit. Krasota.",
+     "literal": "The suit hums. Beauty."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Fully charged. Slightly itchy.",
+     "native": "Заряжен полностью. Немного чешется.",
+     "translit": "Zaryazhen polnost'yu. Nemnogo cheshetsya.",
+     "literal": "Charged fully. It itches a little."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Don't touch me. Seriously.",
+     "native": "Не трогайте меня. Серьёзно.",
+     "translit": "Ne trogayte menya. Ser'yozno.",
+     "literal": "Don't touch me. Seriously."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Walking. Crackling a bit.",
+     "native": "Иду. Потрескиваю.",
+     "translit": "Idu. Potreskivayu.",
+     "literal": "I'm walking. I'm crackling slightly."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Every step is a ground.",
+     "native": "Каждый шаг — заземление.",
+     "translit": "Kazhdyy shag — zazemleniye.",
+     "literal": "Every step is grounding."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Careful, puddles.",
+     "native": "Осторожно, лужи.",
+     "translit": "Ostorozhno, luzhi.",
+     "literal": "Careful, puddles.",
+     "note": "Water and high voltage: he means it."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Discharge!",
+     "native": "Разряд!",
+     "translit": "Razryad!",
+     "literal": "Discharge!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Give it the arc!",
+     "native": "Дугой его!",
+     "translit": "Dugoy yego!",
+     "literal": "With an arc, him!"
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Short circuit, coming up.",
+     "native": "Сейчас будет короткое замыкание.",
+     "translit": "Seychas budet korotkoye zamykaniye.",
+     "literal": "Now there will be a short circuit."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "My fuses!",
+     "native": "Мои предохранители!",
+     "translit": "Moi predokhraniteli!",
+     "literal": "My fuses!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Losing charge!",
+     "native": "Теряю заряд!",
+     "translit": "Teryayu zaryad!",
+     "literal": "I'm losing charge!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "My hair hasn't lain flat in years.",
+     "native": "Волосы не ложатся уже три года.",
+     "translit": "Volosy ne lozhatsya uzhe tri goda.",
+     "literal": "My hair hasn't lain down for three years already."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "I boil the kettle by hand.",
+     "native": "Чайник кипячу руками.",
+     "translit": "Chaynik kipyachu rukami.",
+     "literal": "I boil the kettle with my hands."
+    }
+   ]
+  },
+  {
+   "voiceSet": "CrazyIvanVoice",
+   "units": [
+    "ivan"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The fireworks fanatic",
+    "who": "A giggly demolitions man who treats every charge as a New Year's present for a building: harmless to talk to, dangerous to stand next to, fuses in every pocket.",
+    "delivery": "wry",
+    "expressive": true,
+    "groundedIn": "Crazy Ivan plants bombs on buildings; personality from the Russian New Year's fireworks tradition (salyut) and a childhood of hidden matches. Comic, buildings only."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Who ordered fireworks?",
+     "native": "Кто заказывал салют?",
+     "translit": "Kto zakazyval salyut?",
+     "literal": "Who ordered the salute?",
+     "note": "'Salyut' is the everyday word for festive fireworks."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Fuses in every pocket!",
+     "native": "Фитили во всех карманах!",
+     "translit": "Fitili vo vsekh karmanakh!",
+     "literal": "Fuses in all pockets!"
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "What are we knocking down?",
+     "native": "Что снести?",
+     "translit": "Chto snesti?",
+     "literal": "What to demolish?"
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Running! Don't jostle me!",
+     "native": "Бегу! Не трясите меня!",
+     "translit": "Begu! Ne tryasite menya!",
+     "literal": "I'm running! Don't shake me!"
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Ticking along.",
+     "native": "Тикаю потихоньку.",
+     "translit": "Tikayu potikhon'ku.",
+     "literal": "I'm ticking, quietly."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Gently, gently...",
+     "native": "Аккуратно, аккуратно...",
+     "translit": "Akkuratno, akkuratno...",
+     "literal": "Carefully, carefully..."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Bow on top. Done!",
+     "native": "Бантик сверху — готово!",
+     "translit": "Bantik sverkhu — gotovo!",
+     "literal": "A little bow on top — ready!",
+     "note": "Planting a charge on a building, wrapped like a gift."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "New Year comes early!",
+     "native": "Новый год наступает досрочно!",
+     "translit": "Novyy god nastupayet dosrochno!",
+     "literal": "The New Year arrives ahead of schedule!",
+     "note": "Said to a building, never to people."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "This wall needs a surprise.",
+     "native": "Этой стене нужен сюрприз.",
+     "translit": "Etoy stene nuzhen syurpriz.",
+     "literal": "This wall needs a surprise."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Not at me! Bad idea!",
+     "native": "Не в меня! Мне нельзя!",
+     "translit": "Ne v menya! Mne nel'zya!",
+     "literal": "Not into me! I'm not allowed!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Careful, I'm explosive!",
+     "native": "Осторожно, я взрывоопасный!",
+     "translit": "Ostorozhno, ya vzryvoopasnyy!",
+     "literal": "Careful, I'm explosion-hazardous!",
+     "note": "Warning-label joke, like a sticker on a crate."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Grandma used to hide the matches.",
+     "native": "Бабушка прятала от меня спички.",
+     "translit": "Babushka pryatala ot menya spichki.",
+     "literal": "Grandma hid matches from me."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Every day is New Year's Eve!",
+     "native": "У меня каждый день — Новый год!",
+     "translit": "U menya kazhdyy den' — Novyy god!",
+     "literal": "For me every day is New Year!"
+    }
+   ]
+  },
+  {
+   "voiceSet": "KirovVoice",
+   "units": [
+    "zep"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The airship's grand captain",
+    "who": "A stately, unhurried airship captain with an opera-house baritone, who has made slowness into an art and treats his ship like a floating Bolshoi.",
+    "delivery": "calm",
+    "expressive": true,
+    "groundedIn": "The Kirov airship: huge, slow, unstoppable; the side's edge of size and patience, owned with grandeur and self-mockery."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "The great ship is listening.",
+     "native": "Великий корабль слушает.",
+     "translit": "Velikiy korabl' slushayet.",
+     "literal": "The great ship listens.",
+     "note": "Also fits the set's Build slot (vkirsea), read as the ship's first word."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Gondola crew aboard.",
+     "native": "Экипаж гондолы на борту.",
+     "translit": "Ekipazh gondoly na bortu.",
+     "literal": "The gondola crew is on board."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Slow? No. Majestic.",
+     "native": "Медленно? Нет. Величественно.",
+     "translit": "Medlenno? Net. Velichestvenno.",
+     "literal": "Slowly? No. Majestically.",
+     "note": "The persona's thesis; deliver with a pause."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "The whole sky is our road.",
+     "native": "Всё небо — наш путь.",
+     "translit": "Vsyo nebo — nash put'.",
+     "literal": "All the sky is our way."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Engines purring. Patience.",
+     "native": "Моторы урчат. Терпение.",
+     "translit": "Motory urchat. Terpeniye.",
+     "literal": "The motors purr. Patience."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "We'll get there. In time.",
+     "native": "Прибудем. Со временем.",
+     "translit": "Pribudem. So vremenem.",
+     "literal": "We will arrive. With time."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Sailing where you point.",
+     "native": "Плывём, куда укажете.",
+     "translit": "Plyvyom, kuda ukazhete.",
+     "literal": "We float wherever you indicate."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Doors open!",
+     "native": "Створки открыть!",
+     "translit": "Stvorki otkryt'!",
+     "literal": "Open the doors!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "The target is beneath us.",
+     "native": "Под нами цель.",
+     "translit": "Pod nami tsel'.",
+     "literal": "Under us, the target."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Let our shadow fall.",
+     "native": "Пусть падёт наша тень.",
+     "translit": "Pust' padyot nasha ten'.",
+     "literal": "Let our shadow fall.",
+     "note": "Grand, not bloodthirsty: the airship's shadow over a target."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Patience paid off. Release!",
+     "native": "Терпение окупилось. Сброс!",
+     "translit": "Terpeniye okupilos'. Sbros!",
+     "literal": "The patience paid for itself. Drop!"
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Envelope hit! Patch it!",
+     "native": "Пробит баллон! Латать!",
+     "translit": "Probit ballon! Latat'!",
+     "literal": "The gas envelope is pierced! Patch!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Steady... still aloft.",
+     "native": "Спокойно... ещё держимся в воздухе.",
+     "translit": "Spokoyno... yeshchyo derzhimsya v vozdukhe.",
+     "literal": "Calmly... we still hold in the air."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "I was on time once. Wrong day.",
+     "native": "Однажды я прибыл вовремя. Не в тот день.",
+     "translit": "Odnazhdy ya pribyl vovremya. Ne v tot den'.",
+     "literal": "Once I arrived on time. Not on that day.",
+     "note": "Self-mockery about being slow."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "From up here, the steppe looks small.",
+     "native": "Отсюда степь кажется маленькой.",
+     "translit": "Otsyuda step' kazhetsya malen'koy.",
+     "literal": "From here the steppe seems small."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "Someone's humming opera. It's me.",
+     "native": "Кто-то напевает оперу. Это я.",
+     "translit": "Kto-to napevayet operu. Eto ya.",
+     "literal": "Someone hums an opera. It's me."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "Fighters? Mosquitoes at the dacha.",
+     "native": "Истребители? Как комары на даче.",
+     "translit": "Istrebiteli? Kak komary na dache.",
+     "literal": "Fighters? Like mosquitoes at the dacha."
+    }
+   ]
+  }
+ ],
+ "sensitivityNotes": [
+  "Alternate-history Red Alert Soviet Russia only: no modern Russia, no real war, no places tied to current fighting, no leaders, no party, no slogans, no 'ura' cheer. The only place names are the Barents Sea and 'the steppe', both neutral.",
+  "No RA2/YR line translated or paraphrased. Deliberately avoided RA2 staples: unit name + 'reporting', 'for the Union/homeland', 'shocking', 'boom', 'eyes on the skies', 'silent and deep', 'bombardiers to your stations', 'new course', 'losing altitude', and Crazy Ivan's gift/ball lines. Kirov lines never say 'Kirov'. A reviewer should still spot-check for accidental echoes.",
+  "'Tovarishch komandir' (conscript select-3) is the ordinary military form of address, not a slogan.",
+  "Crazy Ivan is kept comic and building-only: New Year fireworks and gift-wrapping, no harm to people, no self-destruction jokes (lines about being 'explosive' are warning-label humour). Confirm a reviewer reads 'Новый год наступает досрочно' as festive, not menacing.",
+  "Naval flavour-2 'Tea with lemon first. Then war.' is dry sailor humour; drop it if 'war' reads too bluntly.",
+  "Avoided the vodka/bear stereotypes; texture comes from pelmeni, the dacha, foot wraps, frost at minus forty, tea with lemon, insulating tape, New Year salyut.",
+  "EngineerVoice has no Attack slot in voices.yaml; its capture/repair lines use slot 'ability' and map to the set's Action slot. The set is also shared by Cuba, Libya and Iraq through the 'iens' prefix.",
+  "Kirov select-1 can double as the set's Build line. Russian stresses that TTS may misplace: 'zaryazheno' (заряжЕно), 'portyanki' (портЯнки), 'pelmeni' (пельмЕни), 'stvorki' (створки), 'zadrayeny' (задрАены); a native reviewer should listen for these.",
+  "Unit ids checked against mods/rtsai/rules: SovietVehicleVoice is set on htnk, apoc, ttnk, htk, harv and smcv (the MCV, also covered); there is no V3 actor in the rules today, so the V3 is not listed. SovietNavalVoice comes from ^Ship (sub, sqd dreadnought, hyd sea scorpion, sapc hovercraft). EngineerVoice is on the shared engineer actor."
+ ]
+}

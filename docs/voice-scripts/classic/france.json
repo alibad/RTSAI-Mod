@@ -1,0 +1,757 @@
+{
+  "faction": "france",
+  "nativeLanguage": "fr-FR",
+  "voiceDirection": "Standard metropolitan French in a relaxed military register: crisp naval and radio brevity ('paré', 'reçu', 'en avant toute') broken by sighs, dry understatement and a smile; nobody shouts unless hit, except the Rocketeer.",
+  "edge": "Panache and the grumble: France's soldiers complain about everything and are vain about style, their kit and the Grand Cannon, yet always deliver, and they know it.",
+  "sets": [
+    {
+      "voiceSet": "GIVoice",
+      "units": [
+        "e1"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The grumbling riflemen",
+        "who": "A section of young French riflemen in their twenties: they complain about the rain, the food and the orders, then do the job perfectly.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "France's self-mocking national habit of 'râler' (grumbling) as the faction's owned flaw; everyday texture of bread, mud and wet boots."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Yes? We were eating.",
+          "native": "Oui ? On mangeait, là.",
+          "translit": "Oui ? On mangeait, là.",
+          "literal": "Yes? We were eating, there.",
+          "note": "Mid-chew annoyance, not hostility."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Infantry here. What now?",
+          "native": "L'infanterie, présente. Quoi encore ?",
+          "translit": "L'infanterie, présente. Quoi encore ?",
+          "literal": "The infantry, present. What again?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Rifles clean. Boots soaked.",
+          "native": "Fusils propres, bottes trempées.",
+          "translit": "Fusils propres, bottes trempées.",
+          "literal": "Rifles clean, boots drenched."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Fine, we're walking.",
+          "native": "Bon, d'accord, on marche.",
+          "translit": "Bon, d'accord, on marche.",
+          "literal": "Good, agreed, we walk.",
+          "note": "Sigh before 'Bon'."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Forward. Mind the mud.",
+          "native": "En avant. Attention à la boue.",
+          "translit": "En avant. Attention à la boue.",
+          "literal": "Forward. Careful of the mud."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Again? Alright, let's go.",
+          "native": "Encore ? Allez, on y va.",
+          "translit": "Encore ? Allez, on y va.",
+          "literal": "Again? Come on, we go there."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "There! Fire at will!",
+          "native": "Là-bas ! Feu à volonté !",
+          "translit": "Là-bas ! Feu à volonté !",
+          "literal": "Over there! Fire at will!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Finally, some real work.",
+          "native": "Enfin du vrai boulot.",
+          "translit": "Enfin du vrai boulot.",
+          "literal": "Finally some real work."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Shoot! Aim properly!",
+          "native": "Allez, tirez ! Visez bien !",
+          "translit": "Allez, tirez ! Visez bien !",
+          "literal": "Come on, shoot! Aim well!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Down! Everyone down!",
+          "native": "À terre ! Tout le monde à terre !",
+          "translit": "À terre ! Tout le monde à terre !",
+          "literal": "To ground! Everyone to ground!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Fire from everywhere!",
+          "native": "Ça tire de partout !",
+          "translit": "Ça tire de partout !",
+          "literal": "It's shooting from everywhere!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Complaining is part of the job.",
+          "native": "Râler, ça fait partie du service.",
+          "translit": "Râler, ça fait partie du service.",
+          "literal": "Grumbling, that's part of the service.",
+          "note": "The faction's edge, owned with a grin."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Someone sat on my bread.",
+          "native": "Quelqu'un s'est assis sur mon pain.",
+          "translit": "Quelqu'un s'est assis sur mon pain.",
+          "literal": "Someone sat himself on my bread."
+        }
+      ]
+    },
+    {
+      "voiceSet": "EngineerVoice",
+      "units": [
+        "engineer"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The fussy engineer",
+        "who": "A meticulous engineer in his forties, ex-railway technician, who judges everyone else's wiring and refuses to rush.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "The engineer's capture/repair role; French pride in 'le travail bien fait' (work done properly) and the vanity of the expert."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Toolbox open. I'm listening.",
+          "native": "Caisse à outils ouverte. Je vous écoute.",
+          "translit": "Caisse à outils ouverte. Je vous écoute.",
+          "literal": "Tool crate open. I listen to you."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Show me the plans.",
+          "native": "Montrez-moi les plans.",
+          "translit": "Montrez-moi les plans.",
+          "literal": "Show me the plans."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Patience. This is precision work.",
+          "native": "Patience. C'est de la précision.",
+          "translit": "Patience. C'est de la précision.",
+          "literal": "Patience. It's precision."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Going. Gently with the kit.",
+          "native": "J'y vais. Doucement avec le matériel.",
+          "translit": "J'y vais. Doucement avec le matériel.",
+          "literal": "I go there. Gently with the equipment."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Coming, toolbox and all.",
+          "native": "J'arrive, avec la caisse.",
+          "translit": "J'arrive, avec la caisse.",
+          "literal": "I arrive, with the crate."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Taking the safe route.",
+          "native": "Je passe par le chemin sûr.",
+          "translit": "Je passe par le chemin sûr.",
+          "literal": "I pass by the safe path."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Let me rewire this.",
+          "native": "Je vais recâbler tout ça.",
+          "translit": "Je vais recâbler tout ça.",
+          "literal": "I'm going to rewire all that.",
+          "note": "Action slot: capture or repair."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Two minutes. Maybe three.",
+          "native": "Deux minutes. Peut-être trois.",
+          "translit": "Deux minutes. Peut-être trois.",
+          "literal": "Two minutes. Maybe three."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Nice wiring. Mine now.",
+          "native": "Joli câblage. C'est à moi, maintenant.",
+          "translit": "Joli câblage. C'est à moi, maintenant.",
+          "literal": "Pretty wiring. It's mine, now.",
+          "note": "For capturing a building."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "I'm an engineer, not a soldier!",
+          "native": "Je suis ingénieur, pas soldat !",
+          "translit": "Je suis ingénieur, pas soldat !",
+          "literal": "I am engineer, not soldier!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Careful! My instruments!",
+          "native": "Attention ! Mes instruments !",
+          "translit": "Attention ! Mes instruments !",
+          "literal": "Attention! My instruments!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Who drew these plans? Shameful.",
+          "native": "Qui a dessiné ces plans ? Une honte.",
+          "translit": "Qui a dessiné ces plans ? Une honte.",
+          "literal": "Who drew these plans? A shame."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Good work starts with coffee.",
+          "native": "Le travail bien fait commence par un café.",
+          "translit": "Le travail bien fait commence par un café.",
+          "literal": "Work well done begins with a coffee."
+        }
+      ]
+    },
+    {
+      "voiceSet": "AlliedVehicleVoice",
+      "units": [
+        "fv",
+        "mtnk",
+        "sref",
+        "mgtk",
+        "tnkd"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The vain tank commanders",
+        "who": "Thirty-something vehicle commanders who polish their armour, talk like connoisseurs and are openly proud of the Grand Cannon back home.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "France's special, the Grand Cannon, as a point of national vanity; 'panache' as the faction's style. Lines stay generic so they fit IFV, Grizzly, Prism tank, Mirage and harvester crews."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Armour polished. Your orders?",
+          "native": "Blindage astiqué. Vos ordres ?",
+          "translit": "Blindage astiqué. Vos ordres ?",
+          "literal": "Armour polished. Your orders?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Commander here. Listening.",
+          "native": "Chef de char, j'écoute.",
+          "translit": "Chef de char, j'écoute.",
+          "literal": "Tank chief, I listen."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Elegant and armoured. Yes?",
+          "native": "Élégant et blindé. Oui ?",
+          "translit": "Élégant et blindé. Oui ?",
+          "literal": "Elegant and armoured. Yes?"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Rolling. Hold your coffee.",
+          "native": "On roule. Tenez bien votre café.",
+          "translit": "On roule. Tenez bien votre café.",
+          "literal": "We roll. Hold your coffee well."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Route noted. Full throttle.",
+          "native": "Itinéraire noté. Plein gaz.",
+          "translit": "Itinéraire noté. Plein gaz.",
+          "literal": "Itinerary noted. Full gas."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Moving, with panache.",
+          "native": "En route, avec panache.",
+          "translit": "En route, avec panache.",
+          "literal": "On the way, with panache."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target acquired. Firing.",
+          "native": "Cible acquise. Feu.",
+          "translit": "Cible acquise. Feu.",
+          "literal": "Target acquired. Fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Allow me to insist.",
+          "native": "Permettez-moi d'insister.",
+          "translit": "Permettez-moi d'insister.",
+          "literal": "Permit me to insist.",
+          "note": "Polite, dry; said as the gun fires."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Gunner, impress me.",
+          "native": "Tireur, épatez-moi.",
+          "translit": "Tireur, épatez-moi.",
+          "literal": "Gunner, amaze me."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Armour hit! Still rolling!",
+          "native": "Blindage touché ! On roule encore !",
+          "translit": "Blindage touché ! On roule encore !",
+          "literal": "Armour touched! We roll still!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Hey! Mind the paintwork!",
+          "native": "Hé ! Attention à la peinture !",
+          "translit": "Hé ! Attention à la peinture !",
+          "literal": "Hey! Attention to the paint!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "The Grand Cannon? Gorgeous, but loud.",
+          "native": "Le Grand Canon ? Superbe, mais bruyant.",
+          "translit": "Le Grand Canon ? Superbe, mais bruyant.",
+          "literal": "The Grand Cannon? Superb, but noisy.",
+          "note": "French spelling of the structure: 'Canon' (one n)."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Our cannon's bigger. Just saying.",
+          "native": "Notre canon est plus gros. Je dis ça, je dis rien.",
+          "translit": "Notre canon est plus gros. Je dis ça, je dis rien.",
+          "literal": "Our cannon is bigger. I say that, I say nothing.",
+          "note": "'Je dis ça, je dis rien' is a cheeky everyday idiom."
+        }
+      ]
+    },
+    {
+      "voiceSet": "AlliedNavalVoice",
+      "units": [
+        "dest",
+        "aegis",
+        "lcrf",
+        "carrier"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The Atlantic sailors",
+        "who": "Weathered sailors from the Breton coast, unhurried and salty, for whom a storm is just weather.",
+        "delivery": "calm",
+        "expressive": false,
+        "groundedIn": "France's Atlantic naval ports and Brittany's famously rainy weather as local texture; naval brevity ('paré', 'cap', 'en avant toute')."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Bridge here. Calm sea.",
+          "native": "Passerelle. Mer calme.",
+          "translit": "Passerelle. Mer calme.",
+          "literal": "Bridge. Calm sea."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Ship ready. Westerly wind.",
+          "native": "Navire paré. Vent d'ouest.",
+          "translit": "Navire paré. Vent d'ouest.",
+          "literal": "Ship ready. Wind from the west."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Sound hull, ready crew.",
+          "native": "Coque saine, équipage paré.",
+          "translit": "Coque saine, équipage paré.",
+          "literal": "Hull healthy, crew ready."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Heading set. Full ahead.",
+          "native": "Cap fixé. En avant toute.",
+          "translit": "Cap fixé. En avant toute.",
+          "literal": "Heading fixed. Forward all."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Changing course. Hold on.",
+          "native": "On change de cap. Accrochez-vous.",
+          "translit": "On change de cap. Accrochez-vous.",
+          "literal": "We change heading. Hang on."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Through the swell we go.",
+          "native": "On passe la houle.",
+          "translit": "On passe la houle.",
+          "literal": "We pass the swell."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Guns ready. Fire!",
+          "native": "Pièces parées. Feu !",
+          "translit": "Pièces parées. Feu !",
+          "literal": "Pieces ready. Fire!",
+          "note": "'Pièces' = naval guns."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Broadside on the target!",
+          "native": "Bordée sur la cible !",
+          "translit": "Bordée sur la cible !",
+          "literal": "Broadside on the target!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Contact plotted. Engaging.",
+          "native": "Contact relevé. On engage.",
+          "translit": "Contact relevé. On engage.",
+          "literal": "Contact taken. We engage."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hit below the waterline!",
+          "native": "Touché sous la ligne de flottaison !",
+          "translit": "Touché sous la ligne de flottaison !",
+          "literal": "Touched under the floating line!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Pumps! Get the pumps going!",
+          "native": "Les pompes ! Vite, les pompes !",
+          "translit": "Les pompes ! Vite, les pompes !",
+          "literal": "The pumps! Quick, the pumps!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "In Brittany, this counts as sunny.",
+          "native": "En Bretagne, ça, c'est du soleil.",
+          "translit": "En Bretagne, ça, c'est du soleil.",
+          "literal": "In Brittany, that, that's sunshine.",
+          "note": "Affectionate self-mockery about Breton rain."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Salt and diesel. Perfect.",
+          "native": "Ça sent le sel et le gasoil. Parfait.",
+          "translit": "Ça sent le sel et le gasoil. Parfait.",
+          "literal": "It smells of salt and diesel. Perfect."
+        }
+      ]
+    },
+    {
+      "voiceSet": "HarrierVoice",
+      "units": [
+        "orca"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The show-off pilot",
+        "who": "A smooth, unflappable fighter pilot in his thirties who flies beautifully and wants you to notice.",
+        "delivery": "wry",
+        "expressive": false,
+        "groundedIn": "French aerobatic flair and the faction's panache vanity; the Harrier's quick strike runs."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Cockpit. Sky's clear.",
+          "native": "Cockpit. Ciel dégagé.",
+          "translit": "Cockpit. Ciel dégagé.",
+          "literal": "Cockpit. Sky cleared."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Ready to show off.",
+          "native": "Prêt à faire le beau.",
+          "translit": "Prêt à faire le beau.",
+          "literal": "Ready to do the handsome.",
+          "note": "Idiom for showing off; smile in the voice."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Engine hot. Where to?",
+          "native": "Réacteur chaud. On va où ?",
+          "translit": "Réacteur chaud. On va où ?",
+          "literal": "Jet engine hot. We go where?"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Heading noted. Climbing.",
+          "native": "Cap noté. Je monte.",
+          "translit": "Cap noté. Je monte.",
+          "literal": "Heading noted. I climb."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "On my way. Quick.",
+          "native": "J'y vais. Vite fait.",
+          "translit": "J'y vais. Vite fait.",
+          "literal": "I go there. Quickly done."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Low pass. Enjoy the view.",
+          "native": "Passage bas. Profitez du spectacle.",
+          "translit": "Passage bas. Profitez du spectacle.",
+          "literal": "Low pass. Enjoy the show."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Target in sight. Diving.",
+          "native": "Cible en vue. Je pique.",
+          "translit": "Cible en vue. Je pique.",
+          "literal": "Target in view. I dive."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Weapons away. Elegantly.",
+          "native": "Armement largué. Avec élégance.",
+          "translit": "Armement largué. Avec élégance.",
+          "literal": "Armament dropped. With elegance."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "One pass. That's enough.",
+          "native": "Un seul passage. Ça suffit.",
+          "translit": "Un seul passage. Ça suffit.",
+          "literal": "One single pass. That suffices."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Ground fire! I'm hit!",
+          "native": "Ça tire ! Je suis touché !",
+          "translit": "Ça tire ! Je suis touché !",
+          "literal": "It's shooting! I am touched!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "My beautiful plane!",
+          "native": "Mon bel avion !",
+          "translit": "Mon bel avion !",
+          "literal": "My beautiful plane!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Did you see that roll?",
+          "native": "Vous avez vu ce tonneau ?",
+          "translit": "Vous avez vu ce tonneau ?",
+          "literal": "You have seen this barrel roll?",
+          "note": "'Tonneau' is the aerobatic roll."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Paris to Marseille before lunch.",
+          "native": "Paris-Marseille avant le déjeuner.",
+          "translit": "Paris-Marseille avant le déjeuner.",
+          "literal": "Paris-Marseille before lunch."
+        }
+      ]
+    },
+    {
+      "voiceSet": "RocketeerVoice",
+      "units": [
+        "jumpjet"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The giddy Rocketeer",
+        "who": "A twenty-year-old jetpack trooper who cannot believe they pay him to fly over rooftops, chatty and delighted.",
+        "delivery": "warm",
+        "expressive": true,
+        "groundedIn": "The Rocketeer's flight over the battlefield; texture of French rooftops, pigeons and family pride."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Tank full! When do I fly?",
+          "native": "Plein fait ! Je décolle quand ?",
+          "translit": "Plein fait ! Je décolle quand ?",
+          "literal": "Full done! I take off when?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Feet dangling, all good!",
+          "native": "Les pieds dans le vide, tout va bien !",
+          "translit": "Les pieds dans le vide, tout va bien !",
+          "literal": "Feet in the void, all goes well!"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Hello from up here!",
+          "native": "Coucou, de là-haut !",
+          "translit": "Coucou, de là-haut !",
+          "literal": "Peekaboo, from up there!",
+          "note": "'Coucou' is a playful hello."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Over the rooftops!",
+          "native": "Par-dessus les toits !",
+          "translit": "Par-dessus les toits !",
+          "literal": "Over the roofs!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Wind's with me. Going!",
+          "native": "J'ai le vent avec moi, j'y vais !",
+          "translit": "J'ai le vent avec moi, j'y vais !",
+          "literal": "I have the wind with me, I go there!"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Watch out, pigeons!",
+          "native": "Attention, les pigeons !",
+          "translit": "Attention, les pigeons !",
+          "literal": "Attention, the pigeons!"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "From above! Surprise!",
+          "native": "Par le haut ! Surprise !",
+          "translit": "Par le haut ! Surprise !",
+          "literal": "By the top! Surprise!"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Strafing, coming in!",
+          "native": "Je mitraille, j'arrive !",
+          "translit": "Je mitraille, j'arrive !",
+          "literal": "I strafe, I arrive!"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Look up, down there!",
+          "native": "Regardez en l'air, là-dessous !",
+          "translit": "Regardez en l'air, là-dessous !",
+          "literal": "Look in the air, down there!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hit! Losing altitude!",
+          "native": "Touché ! Je perds de l'altitude !",
+          "translit": "Touché ! Je perds de l'altitude !",
+          "literal": "Touched! I lose altitude!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "My jetpack's smoking!",
+          "native": "Mon réacteur fume !",
+          "translit": "Mon réacteur fume !",
+          "literal": "My jet engine smokes!"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I can see Mum's house!",
+          "native": "Je vois la maison de ma mère !",
+          "translit": "Je vois la maison de ma mère !",
+          "literal": "I see the house of my mother!"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Vertigo? Never heard of it.",
+          "native": "Le vertige ? Connais pas.",
+          "translit": "Le vertige ? Connais pas.",
+          "literal": "Vertigo? Know not."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No surrender or cowardice jokes anywhere: the grumbling is always followed by doing the job, by design.",
+    "Bread and coffee lines are light national texture; a native reviewer should confirm they read as affectionate, not cliché (GI flavour-2, Engineer flavour-2).",
+    "'Grand Canon' is the French spelling of the Grand Cannon structure (one n); confirm against any French localisation of the catalog.",
+    "Personas are written as men (grammatical 'touché', 'prêt'); if a set is voiced by a woman, switch to 'touchée', 'prête'.",
+    "Units list for AlliedVehicleVoice comes from rules (fv, mtnk, sref, mgtk, tnkd); the Allied harvester (cmin) uses ChronoMinerVoice in voices.yaml, so these lines reach it only if the rules are changed. AlliedNavalVoice is also used by the carrier.",
+    "The Engineer's 'attack' lines are written for its Action slot (capture/repair).",
+    "Translit equals native: French is already Latin script."
+  ]
+}

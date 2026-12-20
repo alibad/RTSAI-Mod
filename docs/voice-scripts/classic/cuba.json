@@ -1,0 +1,1057 @@
+{
+ "faction": "cuba",
+ "nativeLanguage": "es-CU",
+ "voiceDirection": "Warm, fast, musical Cuban Spanish: soft dropped s's, 'asere', 'caballero' and 'mi hermano', jokes under fire and a smile in the voice. The opposite of a cold Soviet radio: these soldiers sound like the neighbourhood went to war and brought the radio.",
+ "edge": "Vain about style and sure of their own resourcefulness: never in a hurry, convinced they can fix anything with a wire and a spoon, and certain they will arrive anyway, just a little late.",
+ "sets": [
+  {
+   "voiceSet": "ConscriptVoice",
+   "units": [
+    "e2"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The neighbourhood conscripts",
+    "who": "A nineteen-year-old from a sugar town who talks to everyone like an old friend: quick, cheeky, warm, always joking, never quiet.",
+    "delivery": "warm",
+    "expressive": false,
+    "groundedIn": "Owner's ask for a warm Cuban touch instead of a Russian sound; Cuban street speech (asere, qué bolá, fajarse, jama) and cane-country texture."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "What's up? We're here.",
+     "native": "¿Qué bolá? Aquí estamos.",
+     "translit": "ke bolá? akí 'tamo.",
+     "literal": "What ball? Here we are.",
+     "note": "'¿Qué bolá?' is the signature Cuban greeting."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Tell me, pal. What's the job?",
+     "native": "Dime, asere, ¿qué hay que hacer?",
+     "translit": "dime, asere, ké ay ke asé?",
+     "literal": "Tell me, buddy, what must be done?",
+     "note": "asere: Cuban for mate/pal."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Ready, partner. You call it.",
+     "native": "Listo, mi socio. Usted manda.",
+     "translit": "lito, mi sosio. uté manda.",
+     "literal": "Ready, my partner. You command."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Come on, forward!",
+     "native": "¡Dale, pa'lante!",
+     "translit": "dale, palante!",
+     "literal": "Go on, to the front!"
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "I'm off.",
+     "native": "Voy echando.",
+     "translit": "boy echando.",
+     "literal": "I go throwing (off).",
+     "note": "'Echar' for leaving in a hurry is Cuban."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Coming, coming. No fuss.",
+     "native": "Ya voy, ya voy. Sin lío.",
+     "translit": "ya boy, ya boy. sin lío.",
+     "literal": "Already I go, already I go. Without mess."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Let's get stuck in!",
+     "native": "¡Vamos a fajarnos!",
+     "translit": "bamo a fajarno!",
+     "literal": "Let's brawl!",
+     "note": "fajarse: Cuban for getting into a fight."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Shoot, shoot, it's getting away!",
+     "native": "¡Tírale, tírale, que se va!",
+     "translit": "tírale, tírale, ke se ba!",
+     "literal": "Shoot it, shoot it, it's leaving!"
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Right there, man!",
+     "native": "¡Ahí mismo, caballero!",
+     "translit": "aí mimo, kabayero!",
+     "literal": "Right there, gentleman!",
+     "note": "'Caballero' as an exclamation is everyday Cuban."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Hey, it's getting hot here!",
+     "native": "¡Oye, esto está en candela!",
+     "translit": "oye, eto 'tá en kandela!",
+     "literal": "Hey, this is in flame!",
+     "note": "'Estar en candela': to be in big trouble."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Get down, pal, get down!",
+     "native": "¡Agáchate, asere, agáchate!",
+     "translit": "agáchate, asere, agáchate!",
+     "literal": "Crouch, buddy, crouch!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "After this, you owe me a meal.",
+     "native": "Cuando acabe esto, me debes una jama.",
+     "translit": "kuando akabe eto, me debe una jama.",
+     "literal": "When this ends, you owe me a food.",
+     "note": "jama: Cuban slang for food."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "My grandma cuts more cane than this battalion.",
+     "native": "Mi abuela corta más caña que este batallón.",
+     "translit": "mi abuela korta má kaña ke ete batayón.",
+     "literal": "My grandmother cuts more cane than this battalion.",
+     "note": "Sugar-cane country pride; grandma humour."
+    }
+   ]
+  },
+  {
+   "voiceSet": "EngineerVoice",
+   "units": [
+    "engineer"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The fix-it man",
+    "who": "A fifty-something mechanic who has kept everything running with wire, patience and a spoon: unhurried, wry, quietly proud of his tricks.",
+    "delivery": "wry",
+    "expressive": false,
+    "groundedIn": "Cuban 'resolver' and 'inventar' (making do and improvising fixes), and the famous decades-old engines still running."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Tell me. I'll sort it out.",
+     "native": "Dígame, que yo lo resuelvo.",
+     "translit": "dígame, ke yo lo resuelbo.",
+     "literal": "Tell me, for I resolve it.",
+     "note": "'Resolver': the Cuban art of getting it done."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Here, with my bit of wire.",
+     "native": "Aquí, con mi alambrito.",
+     "translit": "akí, kon mi alambrito.",
+     "literal": "Here, with my little wire."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "What broke this time?",
+     "native": "¿Qué se rompió ahora?",
+     "translit": "ké se rompió aora?",
+     "literal": "What broke now?"
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "On my way with the toolbox.",
+     "native": "Allá voy con la caja de herramientas.",
+     "translit": "ayá boy kon la kaja de erramienta.",
+     "literal": "There I go with the box of tools."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Easy, I'm carrying delicate stuff.",
+     "native": "Despacio, que llevo cosas finas.",
+     "translit": "despasio, ke yebo kosa fina.",
+     "literal": "Slowly, for I carry fine things."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Almost there. Don't sweat it.",
+     "native": "Ya llego, no cojas lucha.",
+     "translit": "ya yego, no koha lucha.",
+     "literal": "Already I arrive, don't take struggle.",
+     "note": "'No cojas lucha': Cuban for 'don't stress'."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Let's see what's inside this.",
+     "native": "Déjame ver qué tiene esto por dentro.",
+     "translit": "déjame bé ké tiene eto po dentro.",
+     "literal": "Let me see what this has inside.",
+     "note": "Action slot: entering, capturing or repairing a building."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "One screw and some patience.",
+     "native": "Con un tornillo y paciencia.",
+     "translit": "kon un tornío y pasiensia.",
+     "literal": "With a screw and patience.",
+     "note": "Action slot."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "I'll rig this in a minute.",
+     "native": "Esto lo invento yo en un minuto.",
+     "translit": "eto lo inbento yo en un minuto.",
+     "literal": "This I invent in a minute.",
+     "note": "Action slot. 'Inventar' in the Cuban sense: improvise a fix."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Hey, I'm the mechanic here!",
+     "native": "¡Oigan, que yo soy el mecánico!",
+     "translit": "oigan, ke yo soy el mekániko!",
+     "literal": "Listen, I am the mechanic!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Mind my tools!",
+     "native": "¡Cuidado con las herramientas!",
+     "translit": "kuidao kon la erramienta!",
+     "literal": "Careful with the tools!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Seventy-year-old engine. Still starts.",
+     "native": "Motor de setenta años. Todavía arranca.",
+     "translit": "motó de setenta año. todabía arranka.",
+     "literal": "Engine of seventy years. Still starts.",
+     "note": "Nod to the old cars kept alive for decades; no brand named."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "No fix? Then you invent one.",
+     "native": "Si no tiene arreglo, se le inventa.",
+     "translit": "si no tiene arreglo, se le inbenta.",
+     "literal": "If it has no repair, one invents it for it."
+    }
+   ]
+  },
+  {
+   "voiceSet": "SovietVehicleVoice",
+   "units": [
+    "htnk",
+    "apoc",
+    "htk",
+    "harv",
+    "ttnk",
+    "smcv"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The old-car tank crews",
+    "who": "A crew of thirty-something drivers who treat their heavy machines like a beloved old car: boastful, sweaty, music always on in the cab.",
+    "delivery": "warm",
+    "expressive": false,
+    "groundedIn": "Cuban car culture (decades-old engines kept running by hand), the heat, and music everywhere; 'caminar' for a machine that works."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Engine's warm, brother.",
+     "native": "Motor caliente, mi hermano.",
+     "translit": "motó kaliente, mi ermano.",
+     "literal": "Hot engine, my brother."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "The beast here. Go ahead.",
+     "native": "Aquí la bestia. Diga.",
+     "translit": "akí la bestia. diga.",
+     "literal": "Here the beast. Say."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Talk to me, the engine won't wait.",
+     "native": "Diga, que el motor no espera.",
+     "translit": "diga, ke el motó no espera.",
+     "literal": "Say, for the engine doesn't wait."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Starting up. Hold on.",
+     "native": "Arrancando. Agárrense.",
+     "translit": "arrankando. agárrense.",
+     "literal": "Starting. Hold on (all of you)."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Rolling. Slow but sure.",
+     "native": "Rodando, despacito pero seguro.",
+     "translit": "rodando, despasito pero seguro.",
+     "literal": "Rolling, slowly but sure."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Make way, here I come.",
+     "native": "Abran paso, que aquí voy yo.",
+     "translit": "abran paso, ke akí boy yo.",
+     "literal": "Open way, for here go I."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Give it everything!",
+     "native": "¡Dale con todo!",
+     "translit": "dale kon todo!",
+     "literal": "Hit it with everything!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Got it in my sights, man.",
+     "native": "Lo tengo en la mira, caballero.",
+     "translit": "lo tengo en la mira, kabayero.",
+     "literal": "I have it in the sight, gentleman."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Let that gun sing.",
+     "native": "Que suene ese cañón.",
+     "translit": "ke suene ese kañón.",
+     "literal": "Let that cannon sound.",
+     "note": "Music in everything, even the gun."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "They're denting my bodywork!",
+     "native": "¡Me están abollando la carrocería!",
+     "translit": "me 'tán aboyando la karrosería!",
+     "literal": "They are denting the car body on me!",
+     "note": "Car pride: hurt vanity, not fear."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Hold on, old girl, hold on!",
+     "native": "¡Aguanta, mi vieja, aguanta!",
+     "translit": "aguanta, mi bieha, aguanta!",
+     "literal": "Hold, my old woman, hold!",
+     "note": "'Mi vieja' is affectionate in Cuba; here said to the machine."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "I fixed this tank with a spoon.",
+     "native": "Este tanque lo arreglé con una cuchara.",
+     "translit": "ete tanke lo arreglé kon una kuchara.",
+     "literal": "This tank I fixed with a spoon."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Radio on. She won't run without music.",
+     "native": "Pon la radio, que sin música no camina.",
+     "translit": "pon la radio, ke sin músika no kamina.",
+     "literal": "Put the radio, for without music it doesn't walk.",
+     "note": "'No camina': Cuban for a machine that doesn't work."
+    }
+   ]
+  },
+  {
+   "voiceSet": "SovietNavalVoice",
+   "units": [
+    "sub",
+    "sqd",
+    "hyd",
+    "sapc"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The seawall sailors",
+    "who": "A weathered fifty-year-old former fisherman who reads the sea like a newspaper: calm, salty, unimpressed, fond of his grandfather's stories.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "An island nation of fishermen and seawall evenings; hurricane season and choppy Caribbean water as everyday texture."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Bridge here. Calm sea.",
+     "native": "Puente. Mar tranquilo.",
+     "translit": "puente. mar trankilo.",
+     "literal": "Bridge. Calm sea."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Speak. The sea is listening.",
+     "native": "Diga, que el mar escucha.",
+     "translit": "diga, ke el mar eskucha.",
+     "literal": "Say, for the sea listens."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Smells like salt. We're ready.",
+     "native": "Huele a sal. Estamos listos.",
+     "translit": "uele a sal. 'tamo lito.",
+     "literal": "Smells of salt. We are ready."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Course set. Underway.",
+     "native": "Rumbo fijado. Navegando.",
+     "translit": "rumbo fijao. nabegando.",
+     "literal": "Course fixed. Sailing."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Cutting through the waves.",
+     "native": "Cortando ola.",
+     "translit": "kortando ola.",
+     "literal": "Cutting wave."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Hugging the coast.",
+     "native": "Pegaditos a la costa.",
+     "translit": "pegaítos a la kosta.",
+     "literal": "Stuck close to the coast."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Target marked. Fire.",
+     "native": "Blanco marcado. Fuego.",
+     "translit": "blanko markao. fuego.",
+     "literal": "Target marked. Fire."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Like fishing in a bucket.",
+     "native": "Como pescar en un cubo.",
+     "translit": "komo peskar en un kubo.",
+     "literal": "Like fishing in a bucket.",
+     "note": "Cocky fisherman's joke about an easy target."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Cast the net!",
+     "native": "¡Echen la red!",
+     "translit": "echen la red!",
+     "literal": "Throw the net!"
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Water on the deck!",
+     "native": "¡Tenemos agua en la cubierta!",
+     "translit": "tenemo agua en la kubierta!",
+     "literal": "We have water on the deck!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "It's getting choppy.",
+     "native": "Esto se está poniendo picao.",
+     "translit": "eto se 'tá poniendo pikao.",
+     "literal": "This is getting choppy.",
+     "note": "'Picao' is the Cuban spoken form of 'picado' (choppy sea)."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "My grandpa fished right here.",
+     "native": "Mi abuelo pescaba aquí mismo.",
+     "translit": "mi abuelo peskaba akí mimo.",
+     "literal": "My grandfather fished right here."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "No hurricane. No problem either.",
+     "native": "Ciclón no hay. Problema tampoco.",
+     "translit": "siklón no ay. problema tampoko.",
+     "literal": "Hurricane there isn't. Problem neither.",
+     "note": "Cubans call a hurricane 'ciclón'."
+    }
+   ]
+  },
+  {
+   "voiceSet": "FlakTrooperVoice",
+   "units": [
+    "flakt"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The outfielder",
+    "who": "A lanky twenty-two-year-old who played ball in the street every day of his life and treats every aircraft as a fly ball: confident, playful, loud in a happy way.",
+    "delivery": "wry",
+    "expressive": false,
+    "groundedIn": "Baseball ('la pelota') as Cuba's national passion; shooting down aircraft read as catching fly balls."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Glove on. Eyes on the sky.",
+     "native": "Guante listo. Mirando al cielo.",
+     "translit": "guante lito. mirando al sielo.",
+     "literal": "Glove ready. Looking at the sky."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Centre field, at your service.",
+     "native": "Jardín central, a la orden.",
+     "translit": "jardín sentral, a la orden.",
+     "literal": "Central garden, at the order.",
+     "note": "'Jardín' is the outfield in Cuban baseball talk."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Anything flying up there?",
+     "native": "¿Algo volando por ahí?",
+     "translit": "algo bolando po aí?",
+     "literal": "Something flying around there?"
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Running for second.",
+     "native": "Corriendo pa' segunda.",
+     "translit": "korriendo pa segunda.",
+     "literal": "Running to second (base)."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Moving. That fly ball's mine.",
+     "native": "Me muevo, que ese fly es mío.",
+     "translit": "me muebo, ke ese flai e mío.",
+     "literal": "I move, for that fly is mine.",
+     "note": "'Fly' is the Cuban baseball word, said 'flai'. Check the TTS says it that way."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Covering the outfield.",
+     "native": "Voy cubriendo el jardín.",
+     "translit": "boy kubriendo el jardín.",
+     "literal": "I go covering the garden (outfield)."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "That's an easy fly ball!",
+     "native": "¡Ese es un fly fácil!",
+     "translit": "ese e un flai fásil!",
+     "literal": "That is an easy fly!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Into the stands!",
+     "native": "¡Pa' las gradas!",
+     "translit": "pa la grada!",
+     "literal": "To the stands!",
+     "note": "A home run call."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Struck out. Next!",
+     "native": "Ponchado. ¡Siguiente!",
+     "translit": "ponchao. siguiente!",
+     "literal": "Struck out. Next!"
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "I took a beanball!",
+     "native": "¡Me dieron un pelotazo!",
+     "translit": "me dieron un pelotaso!",
+     "literal": "They gave me a ball-blow!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Call time, call time!",
+     "native": "¡Pidan tiempo, pidan tiempo!",
+     "translit": "pidan tiempo, pidan tiempo!",
+     "literal": "Ask for time, ask for time!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Back home I caught flies barefoot.",
+     "native": "En mi barrio cogía flies descalzo.",
+     "translit": "en mi barrio kogía flai deskalso.",
+     "literal": "In my neighbourhood I caught flies barefoot.",
+     "note": "Deliberate double meaning: fly balls or insects."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Someday you'll see me in the stadium.",
+     "native": "Algún día me ven en el estadio.",
+     "translit": "algún día me ben en el estadio.",
+     "literal": "Some day they see me in the stadium."
+    }
+   ]
+  },
+  {
+   "voiceSet": "TeslaTrooperVoice",
+   "units": [
+    "shk"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The big guy with the jolt",
+    "who": "A huge, slow, deep-voiced man of thirty sweating inside a heavy electric suit: a gentle giant, proud, teasing, a little vain about his spark.",
+    "delivery": "calm",
+    "expressive": false,
+    "groundedIn": "Caribbean heat against a heavy armoured suit; Cuban 'corrientazo' (an electric shock) and 'chispa' (spark, also wit)."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Fully charged. And in this heat...",
+     "native": "Cargado. Y con este calor...",
+     "translit": "kargao. y kon ete kalor...",
+     "literal": "Charged. And with this heat..."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Here's your jolt.",
+     "native": "Aquí está el corrientazo.",
+     "translit": "akí 'tá el korrientaso.",
+     "literal": "Here is the big electric shock.",
+     "note": "corrientazo: Caribbean word for an electric shock."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Speak up. I've got spark.",
+     "native": "Hable, que tengo chispa.",
+     "translit": "able, ke tengo chispa.",
+     "literal": "Speak, for I have spark.",
+     "note": "'Tener chispa' also means being quick and witty."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Step by step. This thing's heavy.",
+     "native": "Paso a paso, que esto pesa.",
+     "translit": "paso a paso, ke eto pesa.",
+     "literal": "Step by step, for this weighs."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Here comes the big guy.",
+     "native": "Allá va el grandulón.",
+     "translit": "ayá ba el grandulón.",
+     "literal": "There goes the big one."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Moving. Nobody touch me.",
+     "native": "Moviéndome. Que nadie me toque.",
+     "translit": "mobiéndome. ke nadie me toke.",
+     "literal": "Moving myself. Let nobody touch me."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Have a jolt!",
+     "native": "¡Toma corrientazo!",
+     "translit": "toma korrientaso!",
+     "literal": "Take electric shock!"
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Let the sparks fly!",
+     "native": "¡Que salten las chispas!",
+     "translit": "ke salten la chispa!",
+     "literal": "Let the sparks jump!"
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "High voltage, my friend.",
+     "native": "Alto voltaje, caballero.",
+     "translit": "alto boltahe, kabayero.",
+     "literal": "High voltage, gentleman."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Ow, I'm leaking current!",
+     "native": "¡Ay, que se me sale la corriente!",
+     "translit": "ay, ke se me sale la korriente!",
+     "literal": "Ay, the current is getting out of me!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "They're heating me up. It was hot already.",
+     "native": "Me están calentando, y ya hacía calor.",
+     "translit": "me 'tán kalentando, y ya asía kalor.",
+     "literal": "They are heating me, and it was already hot."
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Can't fit on the bus in this suit.",
+     "native": "Con este traje no quepo en la guagua.",
+     "translit": "kon ete trahe no kepo en la guagua.",
+     "literal": "With this suit I don't fit in the bus.",
+     "note": "guagua: Cuban word for bus."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "Touch me, get a free perm.",
+     "native": "Tócame y te rizo el pelo gratis.",
+     "translit": "tókame y te riso el pelo gratis.",
+     "literal": "Touch me and I curl your hair for free."
+    }
+   ]
+  },
+  {
+   "voiceSet": "CrazyIvanVoice",
+   "units": [
+    "ivan"
+   ],
+   "hero": false,
+   "persona": {
+    "name": "The fireworks fanatic",
+    "who": "A giggly, bouncy guy from a small town where the fireworks festival is the only thing anyone talks about all year; he plants charges on buildings like he is setting up a street party.",
+    "delivery": "intense",
+    "expressive": true,
+    "groundedIn": "Cuban town festivals with huge fireworks rivalries (parrandas) and the street conga ('arrollar'); comic energy, aimed only at buildings and walls."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "Party? Where's the party?",
+     "native": "¿Fiesta? ¿Dónde es la fiesta?",
+     "translit": "fiesta? dónde e la fiesta?",
+     "literal": "Party? Where is the party?"
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "I brought little presents.",
+     "native": "Traigo regalitos.",
+     "translit": "traigo regalito.",
+     "literal": "I bring little gifts."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Hey, hey, who wants fireworks?",
+     "native": "Oye, oye, ¿quién quiere fuegos?",
+     "translit": "oye, oye, kién kiere fuego?",
+     "literal": "Hey, hey, who wants fires?"
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Dancing my way there!",
+     "native": "¡Voy arrollando!",
+     "translit": "boy arroyando!",
+     "literal": "I go conga-dancing!",
+     "note": "'Arrollar': to dance along behind a street conga."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Carefully, this has a fuse.",
+     "native": "Con cuidadito, que esto tiene mecha.",
+     "translit": "kon kuidaíto, ke eto tiene mecha.",
+     "literal": "With great care, for this has a fuse."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Bringing the party with me.",
+     "native": "Llevo la parranda conmigo.",
+     "translit": "yebo la parranda konmigo.",
+     "literal": "I carry the festival with me.",
+     "note": "parranda: a Cuban town fireworks festival or party."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "That building's way too serious.",
+     "native": "Ese edificio está muy serio.",
+     "translit": "ese edifisio 'tá muy serio.",
+     "literal": "That building is very serious.",
+     "note": "Charges go on buildings only."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "A little gift for the wall.",
+     "native": "Un regalito pa' la pared.",
+     "translit": "un regalito pa la pared.",
+     "literal": "A little gift for the wall."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Light the fuse and run!",
+     "native": "¡Prendan la mecha y a correr!",
+     "translit": "prendan la mecha y a korré!",
+     "literal": "Light the fuse and to run!"
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "Careful, delicate goods here!",
+     "native": "¡Cuidado, que llevo mercancía delicada!",
+     "translit": "kuidao, ke yebo merkansía delikada!",
+     "literal": "Careful, for I carry delicate merchandise!"
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Don't shove me, I'll drop it!",
+     "native": "¡No me empujen, que se me cae!",
+     "translit": "no me empujen, ke se me kae!",
+     "literal": "Don't push me, it falls from me!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "Back home, fireworks last all night.",
+     "native": "En mi pueblo los fuegos duran toda la noche.",
+     "translit": "en mi pueblo lo fuego duran toda la noche.",
+     "literal": "In my town the fires last the whole night."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "My mom banned me from matches.",
+     "native": "Mi mamá me prohibió los fósforos.",
+     "translit": "mi mamá me proibió lo fósforo.",
+     "literal": "My mom forbade me the matches."
+    }
+   ]
+  },
+  {
+   "voiceSet": "KirovVoice",
+   "units": [
+    "zep"
+   ],
+   "hero": true,
+   "persona": {
+    "name": "The airship captain",
+    "who": "A grand, grey-haired captain in his sixties who steers the slowest thing in the sky and considers that a style: unhurried, gallant, deeply amused, calls everyone 'caballeros'.",
+    "delivery": "calm",
+    "expressive": true,
+    "groundedIn": "Cuban unhurried rhythm and gallant 'caballero' address; the famously late city bus (guagua), dominoes in the street, cigars, sea breeze; faction edge (vanity about style, sure to arrive anyway)."
+   },
+   "lines": [
+    {
+     "id": "select-1",
+     "slot": "select",
+     "en": "The airship is listening, gentlemen.",
+     "native": "El dirigible escucha, caballeros.",
+     "translit": "el dirigible eskucha, kabayero.",
+     "literal": "The airship listens, gentlemen."
+    },
+    {
+     "id": "select-2",
+     "slot": "select",
+     "en": "Up here. No rush.",
+     "native": "Aquí arriba. Sin apuro.",
+     "translit": "akí arriba. sin apuro.",
+     "literal": "Here above. Without hurry."
+    },
+    {
+     "id": "select-3",
+     "slot": "select",
+     "en": "Speak. I see it all from here.",
+     "native": "Diga, que desde aquí se ve todo.",
+     "translit": "diga, ke dede akí se be todo.",
+     "literal": "Say, for from here everything is seen."
+    },
+    {
+     "id": "select-4",
+     "slot": "select",
+     "en": "Fully inflated, and in a good mood.",
+     "native": "Inflado y de buen humor.",
+     "translit": "inflao y de buen umor.",
+     "literal": "Inflated and of good humour."
+    },
+    {
+     "id": "move-1",
+     "slot": "move",
+     "en": "Slowly, but we get far.",
+     "native": "Despacio se llega lejos.",
+     "translit": "despasio se yega leho.",
+     "literal": "Slowly one arrives far."
+    },
+    {
+     "id": "move-2",
+     "slot": "move",
+     "en": "Course set. We'll get there when we get there.",
+     "native": "Rumbo fijado. Llegamos cuando lleguemos.",
+     "translit": "rumbo fijao. yegamo kuando yeguemo.",
+     "literal": "Course fixed. We arrive when we arrive."
+    },
+    {
+     "id": "move-3",
+     "slot": "move",
+     "en": "Like the bus: late, but it comes.",
+     "native": "Como la guagua: tarde, pero llega.",
+     "translit": "komo la guagua: tarde, pero yega.",
+     "literal": "Like the bus: late, but it arrives.",
+     "note": "Everyday humour about the city bus."
+    },
+    {
+     "id": "attack-1",
+     "slot": "attack",
+     "en": "Open the bay doors.",
+     "native": "Abran las compuertas.",
+     "translit": "abran la kompuerta.",
+     "literal": "Open the hatches."
+    },
+    {
+     "id": "attack-2",
+     "slot": "attack",
+     "en": "Target below. Releasing the load.",
+     "native": "Objetivo debajo. Soltando carga.",
+     "translit": "objetibo debajo. soltando karga.",
+     "literal": "Objective below. Releasing load."
+    },
+    {
+     "id": "attack-3",
+     "slot": "attack",
+     "en": "Here comes a downpour.",
+     "native": "Ahí va un aguacero.",
+     "translit": "aí ba un aguasero.",
+     "literal": "There goes a downpour.",
+     "note": "aguacero: a sudden tropical downpour."
+    },
+    {
+     "id": "attack-4",
+     "slot": "attack",
+     "en": "Patience. I'm right over it.",
+     "native": "Paciencia. Ya estoy encima.",
+     "translit": "pasiensia. ya 'toy ensima.",
+     "literal": "Patience. Already I am on top."
+    },
+    {
+     "id": "feedback-1",
+     "slot": "feedback",
+     "en": "They're giving my balloon a flat!",
+     "native": "¡Me están ponchando el globo!",
+     "translit": "me 'tán ponchando el globo!",
+     "literal": "They are puncturing the balloon on me!",
+     "note": "'Ponchar' is Cuban for a flat tyre (and a baseball strikeout)."
+    },
+    {
+     "id": "feedback-2",
+     "slot": "feedback",
+     "en": "Patch that hole, gentlemen!",
+     "native": "¡Tapen ese hueco, caballeros!",
+     "translit": "tapen ese ueko, kabayero!",
+     "literal": "Cover that hole, gentlemen!"
+    },
+    {
+     "id": "flavour-1",
+     "slot": "flavour",
+     "en": "No smoking on board. Yes, you.",
+     "native": "Prohibido fumar a bordo. Sí, usted.",
+     "translit": "proibío fumar a bordo. sí, uté.",
+     "literal": "Forbidden to smoke on board. Yes, you.",
+     "note": "A cigar joke on a ship full of gas."
+    },
+    {
+     "id": "flavour-2",
+     "slot": "flavour",
+     "en": "They're playing dominoes down there, and I'm up here.",
+     "native": "Allá abajo jugando dominó, y yo aquí arriba.",
+     "translit": "ayá abajo jugando dominó, y yo akí arriba.",
+     "literal": "Down there playing dominoes, and I up here."
+    },
+    {
+     "id": "flavour-3",
+     "slot": "flavour",
+     "en": "They call me slow. I say elegant.",
+     "native": "Me dicen lento. Yo digo elegante.",
+     "translit": "me disen lento. yo digo elegante.",
+     "literal": "They call me slow. I say elegant.",
+     "note": "The faction's edge: vanity about style."
+    },
+    {
+     "id": "flavour-4",
+     "slot": "flavour",
+     "en": "What a lovely breeze up here.",
+     "native": "Qué brisa más rica aquí arriba.",
+     "translit": "ké brisa má rika akí arriba.",
+     "literal": "What a more delicious breeze here above.",
+     "note": "'Rico' for anything pleasant is very Cuban."
+    }
+   ]
+  }
+ ],
+ "sensitivityNotes": [
+  "No politics: no 'compañero', no 'revolución', no 'patria', no 'venceremos' or any slogan, no leaders, no flags. Daily-life humour only.",
+  "Topics deliberately avoided because they read as jabs at real hardship in Cuba: blackouts ('apagón'), ration books, emigration or ballplayers leaving, shortages. Reviewer: check that 'fixed it with a spoon', the seventy-year-old engine and the late bus ('guagua') read as warm, proud everyday humour, not mockery.",
+  "'My grandma cuts more cane than this battalion': sugar-cane country texture. Check it does not read as a nod to the forced harvest campaigns.",
+  "No real league or team names in the outfielder's lines ('Serie Nacional' was avoided on purpose). 'Fly' is said 'flai' in Cuban baseball; make sure the TTS does not say 'fli'.",
+  "'Coger' (cogía, no cojas lucha, que lo cojo) is neutral in Cuba but vulgar in much of Latin America; it is kept on purpose as Cuban texture.",
+  "Fireworks unit: 'parranda' festivals began around Christmas Eve; the Christmas reference was removed to keep religion out. Its lines aim only at buildings and walls, and none suggest the unit blows itself up. Cuba's Terrorist unit has no lines, on purpose.",
+  "'Mi vieja' (vehicle feedback) is affectionate (it usually means 'mum' or 'my wife'); here it is said to the machine.",
+  "Spelling is standard with a few spoken Cuban forms (pa', pa'lante, picao). The 'translit' column gives Cuban pronunciation: aspirated or dropped s and d, ll/y said as 'y'. Tell the TTS 'Cuban Spanish, Havana accent' or it will drift to Mexican or Castilian.",
+  "Units: V3 is not in mods/rtsai/rules; SovietVehicleVoice there covers htnk (Rhino), apoc, htk (flak track), harv (war miner), ttnk and smcv. Lines are written generic enough for all of them.",
+  "Cigar joke on the Kirov ('No smoking on board') is light national texture; the reviewer may judge it a cliché and drop it."
+ ]
+}
