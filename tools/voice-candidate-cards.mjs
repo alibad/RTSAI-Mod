@@ -16,6 +16,8 @@ const names={};
 for(const x of fs.readdirSync(MF).filter(x=>x.endsWith('messages.ftl'))){
   for(const m of fs.readFileSync(`${MF}/`+x,'utf8').matchAll(/^[a-z0-9]+-(r2[a-z0-9]+)-name = (.+)$/gm)) names[m[1]]=m[2].trim();
 }
+// The classic sets list RA2 actor ids (e1, zep): their RA2 names from the rules' English messages.
+for(const m of fs.readFileSync(`${ROOT}/mods/rtsai/languages/rules/en.ftl`,'utf8').matchAll(/^actor-([a-z0-9]+)-name = (.+)$/gm)) names[m[1]]??=m[2].trim();
 const uri=u=>'data:image/png;base64,'+fs.readFileSync(`${ICONS}/${u}.png`).toString('base64');
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const SLOT={select:'Select',move:'Move',attack:'Attack',ability:'Ability',feedback:'Under fire',flavour:'Keeps clicking'};
