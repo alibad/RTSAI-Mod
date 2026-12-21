@@ -46,6 +46,44 @@ namespace OpenRA.Mods.RTSAI.UtilityCommands
 			foreach (var voice in rules.Voices.Keys.Where(x => !x.Contains("__") && !rules.Voices.ContainsKey(x + "__faction")))
 				if (RTSAIVoiced.Resolve(voice, rules, "en") != voice)
 					throw new InvalidOperationException("Unfiltered animal/shared family changed: " + voice);
+			// Per-country native sets (<set>__<country>, e.g. givoice__germany): the faction preference picks them for
+			// that country only, English keeps the shared set, inherited events stay, RA2's per-side file prefixes
+			// never touch the native clips, and every clip of a generated voice (v2-*, v2c-*) is in the mod.
+			var countries = 0;
+			foreach (var key in rules.Voices.Keys.Where(x => x.Contains("__") && !x.EndsWith("__faction") && !x.EndsWith("__en")))
+			{
+				var split = key.LastIndexOf("__", StringComparison.Ordinal);
+				var shared = key[..split];
+				var country = key[(split + 2)..];
+				if (!rules.Voices.TryGetValue(shared, out var sharedInfo))
+					continue;
+				if (RTSAIVoiced.Resolve(shared, rules, "faction", country) != key)
+					throw new InvalidOperationException("Country voice not selected: " + key);
+				if (RTSAIVoiced.Resolve(shared, rules, "en", country) != RTSAIVoiced.Resolve(shared, rules, "en"))
+					throw new InvalidOperationException("English changed for a country voice: " + key);
+				if (RTSAIVoiced.Resolve(shared, rules, "faction", "no-such-country") == key)
+					throw new InvalidOperationException("Country voice leaks to other countries: " + key);
+				var info = rules.Voices[key];
+				foreach (var evt in sharedInfo.Voices)
+				{
+					if (!info.Voices.TryGetValue(evt.Key, out var pool))
+						throw new InvalidOperationException($"Event lost: {key}/{evt.Key}");
+					var changed = !pool.SequenceEqual(evt.Value);
+					if (changed && info.Prefixes.Count > 0 && !info.DisablePrefixes.Contains(evt.Key))
+						throw new InvalidOperationException($"Prefixed native event: {key}/{evt.Key}");
+				}
+				countries++;
+			}
+			var clips = 0;
+			foreach (var voice in rules.Voices)
+				foreach (var pool in voice.Value.Voices.Values)
+					foreach (var clip in pool.Where(c => c.Contains("/v2-", StringComparison.Ordinal) || c.Contains("/v2c-", StringComparison.Ordinal)))
+					{
+						if (!utility.ModData.DefaultFileSystem.Exists(clip + voice.Value.DefaultVariant))
+							throw new InvalidOperationException($"Missing clip: {voice.Key} {clip}");
+						clips++;
+					}
+			Console.WriteLine($"COUNTRY VOICES PASS: {countries} per-country sets selected only for their country; {clips} generated clip references found.");
 			if (RTSAISettings.Normalize(null) != "faction" || RTSAISettings.Normalize("EN") != "faction")
 				throw new InvalidOperationException("Invalid setting fallback");
 			if (CompanionHost.ArchitectureSupported("arm64", Architecture.X64) || !CompanionHost.ArchitectureSupported("arm64", Architecture.Arm64))
