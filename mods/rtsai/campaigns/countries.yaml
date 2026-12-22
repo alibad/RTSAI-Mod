@@ -935,6 +935,9 @@ gapill:
 		Image: web-gapill
 		PlayerPalette: r2bldsaguardplayer
 	WithSpriteTurret:
+	WithTurretAttackAnimation:
+		Sequence: fire
+		DelayRelativeTo: Attack
 nasam:
 	RenderSprites:
 		Image: web-nasam
@@ -944,6 +947,9 @@ nasam:
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithSpriteTurret:
+	WithTurretAttackAnimation:
+		Sequence: fire
+		DelayRelativeTo: Attack
 naflak:
 	RenderSprites:
 		Image: web-naflak
@@ -953,6 +959,9 @@ naflak:
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithSpriteTurret:
+	WithTurretAttackAnimation:
+		Sequence: fire
+		DelayRelativeTo: Attack
 tesla:
 	RenderSprites:
 		Image: web-tesla
@@ -970,6 +979,9 @@ nalasr:
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithSpriteTurret:
+	WithTurretAttackAnimation:
+		Sequence: fire
+		DelayRelativeTo: Attack
 gtgcan:
 	RenderSprites:
 		Image: web-gtgcan
@@ -981,6 +993,9 @@ gtgcan:
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithSpriteTurret:
+	WithTurretAttackAnimation:
+		Sequence: fire
+		DelayRelativeTo: Attack
 
 mgtk:
 	WithMirageSpriteBody:

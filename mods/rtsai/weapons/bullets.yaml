@@ -160,6 +160,8 @@ MirageGunE:
 			Concrete: 60
 			Drone: 60
 			Rocket: 100
+	Warhead@2Eff: CreateEffect
+		Explosions: small_clsn
 
 105mmE:
 	Inherits: 105mm
@@ -203,6 +205,8 @@ MirageGunE:
 			Concrete: 60
 			Drone: 60
 			Rocket: 100
+	Warhead@2Eff: CreateEffect
+		Explosions: small_clsn
 
 120mmE:
 	Inherits: 120mm
@@ -286,6 +290,8 @@ MirageGunE:
 			Concrete: 60
 			Drone: 100
 			Rocket: 100
+	Warhead@2Eff: CreateEffect
+		Explosions: small_explosion
 
 155mmE:
 	Inherits: 155mm
