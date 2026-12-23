@@ -6,7 +6,7 @@ Authenticode-sign RTS AI Windows executables when signing is configured; otherwi
 Two configurations are supported. Credentials are only ever read from the environment or the
 Windows certificate store; nothing is written to disk except Azure's non-secret metadata file.
 
-1. Azure Artifact Signing, formerly Trusted Signing (recommended)
+1. Azure Artifact Signing, formerly Trusted Signing (not used: owner decision, 23 December 2026)
      AZURE_TRUSTED_SIGNING_ENDPOINT   e.g. https://eus.codesigning.azure.net/
      AZURE_TRUSTED_SIGNING_ACCOUNT    the Trusted Signing account name
      AZURE_TRUSTED_SIGNING_PROFILE    the certificate profile name

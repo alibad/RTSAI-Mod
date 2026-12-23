@@ -142,38 +142,10 @@ setup, then checks each signature and timestamp. Without configuration it prints
 is unsigned; `RTSAI_REQUIRE_SIGNING=1` (or `-RequireSignatures`) turns that into a failure.
 Credentials are read only from the environment or the Windows certificate store; nothing is embedded.
 
-**Option A: Azure Artifact Signing (recommended; called Trusted Signing until 2026)**
+Decision, 23 December 2026: the owner does not want Azure, so its signing service is not an option here. Windows builds
+ship unsigned until that changes; the download page explains the SmartScreen warning and lists the checksum.
 
-Checked 23 December 2026 against Microsoft's
-[quickstart](https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart),
-[FAQ](https://learn.microsoft.com/en-us/azure/artifact-signing/faq) and
-[pricing](https://azure.microsoft.com/en-us/pricing/details/artifact-signing/): Basic is $9.99 a month for up to
-5,000 signatures. It needs a paid Azure subscription (free, trial and sponsored ones are refused). Organizations must be in
-the US, Canada, EU, UK, Australia, New Zealand, Japan, South Korea, Singapore, Switzerland, Norway or Israel; individuals
-in the US or Canada. Identity validation takes 1 to 30 business days and can only be done in the Azure portal.
-
-A signature shows the publisher's name; it does not switch SmartScreen off at once. Microsoft says reputation builds up
-with downloads, so the first players of a signed build can still see a prompt.
-
-1. In the Azure portal, register the `Microsoft.CodeSigning` provider, create an Artifact Signing account, give yourself the
-   **Artifact Signing Identity Verifier** role, pass identity validation and create a **Public Trust** certificate profile.
-2. Give whoever signs (an app registration, or yourself with `az login`) the role
-   **Artifact Signing Certificate Profile Signer** on the account.
-3. Install the Windows SDK signtool (`winget install Microsoft.WindowsSDK.10.0.26100`) and download the
-   NuGet package `Microsoft.ArtifactSigning.Client`; note the path of `bin\x64\Azure.CodeSigning.Dlib.dll`.
-4. Before running `build-release.ps1`, set:
-
-| Variable | Value |
-|---|---|
-| `AZURE_TRUSTED_SIGNING_ENDPOINT` | the account's region endpoint, e.g. `https://eus.codesigning.azure.net/` |
-| `AZURE_TRUSTED_SIGNING_ACCOUNT` | Trusted Signing account name |
-| `AZURE_TRUSTED_SIGNING_PROFILE` | certificate profile name |
-| `AZURE_TRUSTED_SIGNING_DLIB` | full path to `Azure.CodeSigning.Dlib.dll` |
-| `AZURE_TENANT_ID`, `AZURE_CLIENT_ID`, `AZURE_CLIENT_SECRET` | the service principal (or run `az login` instead) |
-
-Timestamps default to `http://timestamp.acs.microsoft.com`.
-
-**Option B: an OV/EV code-signing certificate**
+**If a code-signing certificate (OV/EV) is ever bought**
 
 | Variable | Value |
 |---|---|
@@ -181,8 +153,8 @@ Timestamps default to `http://timestamp.acs.microsoft.com`.
 | `WINDOWS_SIGNING_CERTIFICATE_STORE` | `CurrentUser` (default) or `LocalMachine` |
 | or `WINDOWS_SIGNING_PFX` + `WINDOWS_SIGNING_PFX_PASSWORD` | a `.pfx` file and its password |
 
-Optional for both: `WINDOWS_SIGNTOOL_PATH`, `WINDOWS_SIGNING_TIMESTAMP_URL` (default DigiCert).
-Hardware-token EV certificates appear in the certificate store, so option B with the thumbprint works.
+Optional: `WINDOWS_SIGNTOOL_PATH`, `WINDOWS_SIGNING_TIMESTAMP_URL` (default DigiCert).
+Hardware-token EV certificates appear in the certificate store, so the thumbprint works.
 
 ## Clean Windows install test
 
