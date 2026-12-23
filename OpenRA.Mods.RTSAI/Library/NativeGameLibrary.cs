@@ -23,6 +23,8 @@ namespace OpenRA.Mods.RTSAI.Library
 			new("rtsai", "RTS", "New ideas. A separate playground.", "rts")
 		];
 		public const string Hub = "rtsai-library";
+		// The Microsoft Store package ships the modern game alone: no Library, and no community downloads.
+		public static bool HubInstalled => Game.Mods.ContainsKey(Hub);
 		public static string Root => Environment.GetEnvironmentVariable("RTSAI_LIBRARY_SUPPORT") ?? Platform.SupportDir;
 		public static string GameDirectory(string id) => Path.Combine(Root, "Games", id);
 		public static string Name(string id) => Games.FirstOrDefault(g => g.Id == id)?.Name ?? "Library";

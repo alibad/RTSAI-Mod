@@ -25,6 +25,7 @@ namespace OpenRA.Mods.RTSAI.Widgets.Logic
 			var button = widget.Get<ButtonWidget>("GAME_MODES_BUTTON");
 			button.GetText = () => Game.ModData.Manifest.Id == "rtsai-classic-core" ? "Game mode: Classic" : "Game mode: RA2";
 			button.OnClick = () => Ui.OpenWindow("RTSAI_GAME_MODES", new WidgetArgs { { "world", world } });
+			button.IsVisible = () => Library.NativeGameLibrary.HubInstalled;
 			// Local acceptance harness: exercise the real dialog and reload, once per process.
 			var target = Environment.GetEnvironmentVariable("RTSAI_VERIFY_MODE_SWITCH");
 			if (target == "rtsai" || target == "rtsai-topdown")

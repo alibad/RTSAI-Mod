@@ -37,6 +37,7 @@ namespace OpenRA.Mods.RTSAI.Widgets.Logic
 			classic.OnClick = () => { };
 			ra2.GetText = () => "LIBRARY";
 			ra2.OnClick = () => NativeGameLibrary.Open(NativeGameLibrary.Hub);
+			ra2.IsVisible = () => NativeGameLibrary.HubInstalled;
 			classic.IsHighlighted = () => true;
 			ra2.IsHighlighted = () => false;
 
@@ -64,6 +65,7 @@ namespace OpenRA.Mods.RTSAI.Widgets.Logic
 			widget.Get<ButtonWidget>("EXPANSIONS").GetText = () => "Customize " + NativeGameLibrary.Name(Game.ModData.Manifest.Id);
 			widget.Get<ButtonWidget>("PACKS").GetText = () => "Community";
 			widget.Get<ButtonWidget>("PACKS").OnClick = () => NativeGameLibrary.Open(NativeGameLibrary.Hub, "community");
+			widget.Get<ButtonWidget>("PACKS").IsVisible = () => NativeGameLibrary.HubInstalled;
 			widget.Get<ButtonWidget>("QUIT").OnClick = Game.Exit;
 
 			var tools = mainMenu.Get("EXTRAS_MENU");

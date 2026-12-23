@@ -26,6 +26,10 @@ add-ons) and leaves out every Red Alert 2 reference in the installer and version
 chrome and MIX filename database ship only when a shipped mod uses them (Classic downloads the freeware Red Alert
 content on first start). RTSAI.exe opens PACKAGING_LAUNCHER_MOD_ID (the Library).
 
+-StoreEdition prepares the Microsoft Store package instead of the zip and installer: the modern game alone (rtsai), with
+no Library, community downloads, Classic, RA2 mode, original EA art or AI companion, turned into an MSIX folder by
+store\build-msix.py and packed when makeappx.exe (Windows SDK) is found. Nothing is uploaded. See docs/microsoft-store.md.
+
 The engine is the canonical sibling checkout ..\OpenRA (or -EngineSource), like tools/build-desktop-recovery.ps1:
 both repositories are fast-forwarded to their owner main and must be clean, so the release is built from committed
 main only. BUILD-INPUTS.json in the output records the mod and engine commits, and the companion's from its SOURCE.json.
@@ -56,6 +60,10 @@ param(
     [string]$RcEdit = $env:RCEDIT_PATH,
     [string]$MakeNsis,
     [switch]$SkipInstaller,
+    [switch]$StoreEdition,
+    # What Partner Center shows for the reserved name (store\build-msix.py), kept outside the repository.
+    [string]$StoreIdentity,
+    [string]$MakeAppx,
     [switch]$RequireSignatures
 )
 
@@ -96,6 +104,15 @@ $engine = if ($EngineSource) { $EngineSource } else { Join-Path (Split-Path $roo
 $engine = [IO.Path]::GetFullPath($engine)
 $installerName = $config["PACKAGING_INSTALLER_NAME"]
 $standalone = $config["PACKAGING_STANDALONE"] -eq "True"
+if ($StoreEdition) {
+    if ($OriginalArt -or $CompanionDirectory -or $HostedAI -or $VoicePack) {
+        throw "-StoreEdition ships without original EA art and without the AI companion."
+    }
+    $launcherMod = $modId
+    $config["PACKAGING_STANDALONE_MODS"] = $modId
+    $standalone = $true
+    $SkipInstaller = $true
+}
 if (-not (Test-Path -LiteralPath (Join-Path $engine "OpenRA.Game\OpenRA.Game.csproj"))) {
     throw "No engine checkout in $engine (the canonical OpenRA checkout, or pass -EngineSource)."
 }
@@ -324,6 +341,22 @@ Write-Host "== Signing"
 $executables = @(Get-ChildItem -LiteralPath $stage -Recurse -File -Filter *.exe | Select-Object -ExpandProperty FullName)
 $signing = & (Join-Path $packagingDirectory "sign-windows.ps1") -Paths $executables -RequireSignatures:$RequireSignatures
 Write-Host "Executables: $($executables.Count), signing: $signing"
+
+if ($StoreEdition) {
+    Write-Host "== Microsoft Store package"
+    $layout = Join-Path $WorkDirectory "store-package"
+    if (Test-Path -LiteralPath $layout) { Remove-Item -LiteralPath $layout -Recurse -Force }
+    if (-not $MakeAppx) {
+        $MakeAppx = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin\10.*\x64\makeappx.exe" -ErrorAction SilentlyContinue |
+            Sort-Object { [version]$_.Directory.Parent.Name } | Select-Object -Last 1 -ExpandProperty FullName
+    }
+    $storeArguments = @((Join-Path $packagingDirectory "store\build-msix.py"), "--stage", $stage, "--layout", $layout,
+        "--version", $Version, "--mod-commit", $modCommit)
+    if ($StoreIdentity) { $storeArguments += @("--identity", (Resolve-Path -LiteralPath $StoreIdentity).Path) }
+    if ($MakeAppx) { $storeArguments += @("--makeappx", $MakeAppx, "--output", (Join-Path $OutputDirectory "$releaseName-store.msix")) }
+    Invoke-Native $Python $storeArguments "The Store package step failed"
+    return
+}
 
 Write-Host "== Portable zip"
 $portable = Join-Path $OutputDirectory "$releaseName-portable.zip"
