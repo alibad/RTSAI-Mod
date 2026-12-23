@@ -2,9 +2,9 @@ MapFormat: 12
 
 RequiresMod: ra
 
-Title: 02: Hodeidah Lifeline
+Title: 02: Lifeline Road
 
-Author: OpenRA AI
+Author: RTS AI
 
 Tileset: DESERT
 
@@ -19,8 +19,8 @@ Categories: Campaign
 LockPreview: True
 
 Players:
-	PlayerReference@Yemen:
-		Name: Yemen
+	PlayerReference@Tidebreakers:
+		Name: Tidebreakers
 		AllowBots: False
 		Playable: True
 		Required: True
@@ -31,20 +31,19 @@ Players:
 		LockSpawn: True
 		LockTeam: True
 		Allies: Civilians
-		Enemies: Saudi Arabia
-	PlayerReference@Saudi:
-		Name: Saudi Arabia
+		Enemies: Orion Group
+	PlayerReference@Orion:
+		Name: Orion Group
 		Bot: campaign
-		Faction: saudi
-		Color: D6B566
-		Enemies: Yemen, Civilians
+		Faction: russia
+		Color: 545D66
+		Enemies: Tidebreakers
 	PlayerReference@Civilians:
 		Name: Civilians
-		Bot: campaign
+		NonCombatant: True
 		Faction: allies
 		Color: 76AFC4
-		Allies: Yemen
-		Enemies: Saudi Arabia
+		Allies: Tidebreakers
 	PlayerReference@Neutral:
 		Name: Neutral
 		OwnsWorld: True
@@ -52,140 +51,201 @@ Players:
 		Faction: allies
 
 Actors:
-	YemenConyard: fact
+	TideConyard: fact
 		Location: 22,76
-		Owner: Yemen
-	YemenRefinery: proc
-		Location: 40,77
-		Owner: Yemen
-	YemenPower1: apwr
+		Owner: Tidebreakers
+	TideRefinery: proc
+		Location: 40,75
+		Owner: Tidebreakers
+	TidePower1: apwr
 		Location: 28,75
-		Owner: Yemen
-	YemenPower2: powr
+		Owner: Tidebreakers
+	TidePower2: powr
 		Location: 31,75
-		Owner: Yemen
-	YemenBarracks: barr
+		Owner: Tidebreakers
+	TideBarracks: barr
 		Location: 28,79
-		Owner: Yemen
-	YemenWarFactory: weap
+		Owner: Tidebreakers
+	TideWarFactory: weap
 		Location: 35,76
-		Owner: Yemen
-	YemenAirfield: afld
-		Location: 42,73
-		Owner: Yemen
-	YemenRadar: dome
+		Owner: Tidebreakers
+	TideAirfield: afld
+		Location: 35,81
+		Owner: Tidebreakers
+	CoastRadar: dome
 		Location: 33,67
-		Owner: Yemen
-	YemenTechCenter: stek
+		Owner: Tidebreakers
+	TideTechCenter: stek
 		Location: 20,69
-		Owner: Yemen
+		Owner: Tidebreakers
 	PortControl: fcom
 		Location: 15,82
-		Owner: Yemen
+		Owner: Tidebreakers
+	RadarGunWest: gun
+		Location: 27,60
+		Owner: Tidebreakers
+	RadarGunNorth: gun
+		Location: 34,59
+		Owner: Tidebreakers
+	RadarPillbox: pbox
+		Location: 30,59
+		Owner: Tidebreakers
 	FisheriesDepot: hosp
 		Location: 19,82
-		Owner: Yemen
+		Owner: Civilians
 	CoastalClinic: hosp
 		Location: 23,84
 		Owner: Civilians
-	InlandDistribution: fcom
-		Location: 79,15
+	AidDepot: fcom
+		Location: 78,14
 		Owner: Civilians
 	LauncherOne: ymlr
-		Location: 27,70
-		Owner: Yemen
+		Location: 28,66
+		Owner: Tidebreakers
 		Facing: 128
 	LauncherTwo: ymlr
-		Location: 29,69
-		Owner: Yemen
+		Location: 30,68
+		Owner: Tidebreakers
 		Facing: 128
 	TechnicalOne: tech
-		Location: 31,70
-		Owner: Yemen
+		Location: 29,64
+		Owner: Tidebreakers
 		Facing: 128
 	TechnicalTwo: tech
-		Location: 33,69
-		Owner: Yemen
+		Location: 31,64
+		Owner: Tidebreakers
+		Facing: 128
+	TechnicalThree: tech
+		Location: 33,64
+		Owner: Tidebreakers
 		Facing: 128
 	DroneOne: samad
-		Location: 40,70
-		Owner: Yemen
+		Location: 36,82
+		Owner: Tidebreakers
 		Facing: 128
 	DroneTwo: samad
-		Location: 42,69
-		Owner: Yemen
+		Location: 38,80
+		Owner: Tidebreakers
 		Facing: 128
-	YemenRifle1: ymr
-		Location: 25,73
-		Owner: Yemen
-		SubCell: 0
-	YemenRifle2: ymr
-		Location: 25,73
-		Owner: Yemen
-		SubCell: 2
-	YemenRocket1: yrpg
-		Location: 27,73
-		Owner: Yemen
-		SubCell: 1
-	YemenDroneSpotter: yspot
-		Location: 26,72
-		Owner: Yemen
-		SubCell: 3
-	SaudiRadar: dome
-		Location: 76,20
-		Owner: Saudi Arabia
-	SaudiAirDefense: sads
-		Location: 73,22
-		Owner: Saudi Arabia
-		Facing: 640
-	SaudiTank: m1a2s
-		Location: 80,23
-		Owner: Saudi Arabia
-		Facing: 640
+	Haidar0: ymr
+		Location: 26,62
+		Owner: Tidebreakers
+	Haidar1: ymr
+		Location: 27,62
+		Owner: Tidebreakers
+	Haidar2: ymr
+		Location: 28,62
+		Owner: Tidebreakers
+	Haidar3: ymr
+		Location: 29,62
+		Owner: Tidebreakers
+	Haidar4: ymr
+		Location: 30,62
+		Owner: Tidebreakers
+	Haidar5: ymr
+		Location: 31,62
+		Owner: Tidebreakers
+	Haidar6: yrpg
+		Location: 32,62
+		Owner: Tidebreakers
+	Haidar7: yrpg
+		Location: 33,62
+		Owner: Tidebreakers
+	Haidar8: yrpg
+		Location: 34,62
+		Owner: Tidebreakers
+	Haidar9: yrpg
+		Location: 35,62
+		Owner: Tidebreakers
+	Haidar10: yspot
+		Location: 36,62
+		Owner: Tidebreakers
+	FordGun: gun
+		Location: 58,69
+		Owner: Orion Group
+		Facing: 384
+	FordGunGuard0: e1
+		Location: 56,67
+		Owner: Orion Group
+	FordGunGuard1: e1
+		Location: 60,71
+		Owner: Orion Group
+	FordGunGuard2: e3
+		Location: 58,66
+		Owner: Orion Group
+	PassGun: gun
+		Location: 74,42
+		Owner: Orion Group
+		Facing: 384
+	PassGunGuard0: e1
+		Location: 72,39
+		Owner: Orion Group
+	PassGunGuard1: e1
+		Location: 75,45
+		Owner: Orion Group
+	PassGunGuard2: e3
+		Location: 76,40
+		Owner: Orion Group
+	PassGunGuard3: 3tnk
+		Location: 71,45
+		Owner: Orion Group
+	GateGun: gun
+		Location: 78,27
+		Owner: Orion Group
+		Facing: 384
+	GateGunGuard0: e1
+		Location: 76,24
+		Owner: Orion Group
+	GateGunGuard1: e1
+		Location: 80,30
+		Owner: Orion Group
+	GateGunGuard2: e3
+		Location: 75,29
+		Owner: Orion Group
+	GateGunGuard3: 3tnk
+		Location: 80,24
+		Owner: Orion Group
+	GateGunGuard4: e3
+		Location: 78,32
+		Owner: Orion Group
 	PortEntry: waypoint
-		Location: 13,86
+		Location: 6,88
 		Owner: Neutral
-	PortRally: waypoint
-		Location: 27,74
+	PortGate: waypoint
+		Location: 28,87
 		Owner: Neutral
-	ReliefOne: waypoint
-		Location: 40,61
+	ShoreRoad: waypoint
+		Location: 45,81
 		Owner: Neutral
-	ReliefTwo: waypoint
-		Location: 52,49
+	FordRoad: waypoint
+		Location: 56,71
 		Owner: Neutral
-	ReliefThree: waypoint
-		Location: 63,37
+	HillRoad: waypoint
+		Location: 69,61
 		Owner: Neutral
-	DistributionGate: waypoint
-		Location: 72,25
+	PassRoad: waypoint
+		Location: 71,45
 		Owner: Neutral
-	ReliefExit: waypoint
-		Location: 84,12
+	GateRoad: waypoint
+		Location: 76,28
 		Owner: Neutral
-	EvacEntry: waypoint
-		Location: 84,12
+	AidPoint: waypoint
+		Location: 82,14
 		Owner: Neutral
-	EvacExit: waypoint
-		Location: 13,86
+	SweepCentre: waypoint
+		Location: 31,65
 		Owner: Neutral
 	NorthEntry: waypoint
-		Location: 52,2
+		Location: 55,2
 		Owner: Neutral
 	EastEntry: waypoint
-		Location: 93,47
+		Location: 93,65
 		Owner: Neutral
 	WestEntry: waypoint
 		Location: 2,48
 		Owner: Neutral
-	SweepCameraOne: waypoint
-		Location: 27,68
-		Owner: Neutral
-	SweepCameraTwo: waypoint
-		Location: 36,74
-		Owner: Neutral
 	PortCamera: waypoint
-		Location: 23,76
+		Location: 29,73
 		Owner: Neutral
 
 Rules: ra|rules/campaign-rules.yaml, ra|rules/campaign-tooltips.yaml, ra|rules/campaign-palettes.yaml, ra|experiences/components/faction-doctrine-contract.yaml, ra|rules/red-sea.yaml, ra|rules/naval-systems.yaml, ra|experiences/factions/saudi-arabia.yaml, ra|experiences/factions/yemen.yaml, rules.yaml

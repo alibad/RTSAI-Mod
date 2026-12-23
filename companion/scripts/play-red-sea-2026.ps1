@@ -2,7 +2,7 @@
 param(
     [switch]$Regenerate,
     [switch]$Headless,
-    [ValidateSet("jizan-corridor-2026", "hodeidah-lifeline-2026", "bab-al-mandab-passage-2026")]
+    [ValidateSet("jizan-corridor-2026", "bab-al-mandab-passage-2026")]
     [string]$Mission = "jizan-corridor-2026"
 )
 

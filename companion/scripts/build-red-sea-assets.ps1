@@ -90,7 +90,6 @@ Push-Location $engineRoot
 try {
     foreach ($missionName in @(
         "jizan-corridor-2026.oramap",
-        "hodeidah-lifeline-2026.oramap",
         "bab-al-mandab-passage-2026.oramap"
     )) {
         $mission = Join-Path $repositoryRoot "generated\missions\$missionName"

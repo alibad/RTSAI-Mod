@@ -17,7 +17,7 @@ World:
 			hard: options-difficulty.hard
 		Default: normal
 
-# Focus the Yemen production queues on the authored roster while preserving
+# Focus the Tidebreakers production queues on the authored roster while preserving
 # harvesters, MCVs, infantry, engineers, and support construction.
 3TNK:
 	Buildable:
@@ -58,29 +58,49 @@ SPY:
 	Buildable:
 		Prerequisites: ~disabled
 
-E1:
-	Tooltip:
-		Name: actor-yemen-rifle.name
-
-E3:
-	Tooltip:
-		Name: actor-yemen-at-team.name
-
-E6:
-	Tooltip:
-		Name: actor-yemen-engineer.name
-
+# The trucks belong to the relief agency: nothing can hurt them, and nobody else can build them.
 TRUK:
 	RejectsOrders:
 	Tooltip:
 		Name: actor-lifeline-convoy.name
-	Health:
-		HP: 19000
+	Buildable:
+		Prerequisites: ~disabled
+	Mobile:
+		Speed: 72
+	DamageMultiplier@sheltered:
+		Modifier: 0
 
+# The script shelters the clinic, the fisheries depot and the aid depot; Port Control is the same building and is not.
 FCOM:
-	Tooltip:
-		Name: actor-aid-distribution.name
+	ExternalCondition@sheltered:
+		Condition: sheltered
+	DamageMultiplier@sheltered:
+		Modifier: 0
+		RequiresCondition: sheltered
 
 HOSP:
 	Tooltip:
 		Name: actor-civilian-infrastructure.name
+	ExternalCondition@sheltered:
+		Condition: sheltered
+	DamageMultiplier@sheltered:
+		Modifier: 0
+		RequiresCondition: sheltered
+
+# The radar stands long enough for a commander at the far end of the road to turn back for it.
+DOME:
+	Health:
+		HP: 250000
+
+waypoint:
+	ExternalCondition@sweep:
+		Condition: sweep
+	WithRangeCircle@sweep:
+		Range: 9c0
+		Visible: Always
+		ValidRelationships: Ally, Neutral, Enemy
+		Color: FF3A2AF0
+		Width: 3
+		BorderColor: 00000080
+		BorderWidth: 5
+		RequiresCondition: sweep
