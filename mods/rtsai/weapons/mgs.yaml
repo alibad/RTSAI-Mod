@@ -75,6 +75,12 @@ MP5E:
 DoublePistols:
 	Inherits: MP5
 	Report: itanatta.wav, itanattb.wav
+	# RA2's HollowPoint does 1% to armour: next to nothing against a tank, but not nothing (picked 23 Dec 2026; the owner left the call to the project).
+	Warhead@1Dam: SpreadDamage
+		Versus:
+			Light: 1
+			Medium: 1
+			Heavy: 1
 
 DoublePistolsE:
 	Inherits: DoublePistols
