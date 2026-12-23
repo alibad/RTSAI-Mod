@@ -142,13 +142,25 @@ setup, then checks each signature and timestamp. Without configuration it prints
 is unsigned; `RTSAI_REQUIRE_SIGNING=1` (or `-RequireSignatures`) turns that into a failure.
 Credentials are read only from the environment or the Windows certificate store; nothing is embedded.
 
-**Option A: Azure Trusted Signing (recommended)**
+**Option A: Azure Artifact Signing (recommended; called Trusted Signing until 2026)**
 
-1. In Azure, create a Trusted Signing account and an identity-validated certificate profile (public trust).
-2. Create an app registration (service principal) and give it the role
-   **Trusted Signing Certificate Profile Signer** on the account.
+Checked 23 December 2026 against Microsoft's
+[quickstart](https://learn.microsoft.com/en-us/azure/artifact-signing/quickstart),
+[FAQ](https://learn.microsoft.com/en-us/azure/artifact-signing/faq) and
+[pricing](https://azure.microsoft.com/en-us/pricing/details/artifact-signing/): Basic is $9.99 a month for up to
+5,000 signatures. It needs a paid Azure subscription (free, trial and sponsored ones are refused). Organizations must be in
+the US, Canada, EU, UK, Australia, New Zealand, Japan, South Korea, Singapore, Switzerland, Norway or Israel; individuals
+in the US or Canada. Identity validation takes 1 to 30 business days and can only be done in the Azure portal.
+
+A signature shows the publisher's name; it does not switch SmartScreen off at once. Microsoft says reputation builds up
+with downloads, so the first players of a signed build can still see a prompt.
+
+1. In the Azure portal, register the `Microsoft.CodeSigning` provider, create an Artifact Signing account, give yourself the
+   **Artifact Signing Identity Verifier** role, pass identity validation and create a **Public Trust** certificate profile.
+2. Give whoever signs (an app registration, or yourself with `az login`) the role
+   **Artifact Signing Certificate Profile Signer** on the account.
 3. Install the Windows SDK signtool (`winget install Microsoft.WindowsSDK.10.0.26100`) and download the
-   NuGet package `Microsoft.Trusted.Signing.Client`; note the path of `bin\x64\Azure.CodeSigning.Dlib.dll`.
+   NuGet package `Microsoft.ArtifactSigning.Client`; note the path of `bin\x64\Azure.CodeSigning.Dlib.dll`.
 4. Before running `build-release.ps1`, set:
 
 | Variable | Value |
@@ -171,6 +183,18 @@ Timestamps default to `http://timestamp.acs.microsoft.com`.
 
 Optional for both: `WINDOWS_SIGNTOOL_PATH`, `WINDOWS_SIGNING_TIMESTAMP_URL` (default DigiCert).
 Hardware-token EV certificates appear in the certificate store, so option B with the thumbprint works.
+
+## Clean Windows install test
+
+`packaging/windows/test-clean-install.ps1` opens a fresh Windows Sandbox (no .NET, no developer tools, no network), installs
+the setup EXE as a player would, checks its signature, shortcuts and first launch (with a screenshot), plays bot matches and
+uninstalls. It writes `RESULT.json`. `test-installed-release.ps1` stays the fuller test on the build machine.
+
+## Mac signing and notarization
+
+`packaging/macos/build-release.sh` signs with the Developer ID identity in the keychain and, with `RTSAI_NOTARY_KEY`,
+`RTSAI_NOTARY_KEY_ID` and `RTSAI_NOTARY_ISSUER` (an App Store Connect API key), has Apple notarize the app and the disk image
+and staples both. `RTSAI_REQUIRE_NOTARIZATION=1` makes the build and `smoke-test.sh` fail without it.
 
 ## Acceptance evidence (2 October 2026, this machine)
 

@@ -6,14 +6,14 @@ Authenticode-sign RTS AI Windows executables when signing is configured; otherwi
 Two configurations are supported. Credentials are only ever read from the environment or the
 Windows certificate store; nothing is written to disk except Azure's non-secret metadata file.
 
-1. Azure Trusted Signing (recommended)
+1. Azure Artifact Signing, formerly Trusted Signing (recommended)
      AZURE_TRUSTED_SIGNING_ENDPOINT   e.g. https://eus.codesigning.azure.net/
      AZURE_TRUSTED_SIGNING_ACCOUNT    the Trusted Signing account name
      AZURE_TRUSTED_SIGNING_PROFILE    the certificate profile name
-     AZURE_TRUSTED_SIGNING_DLIB       path to Azure.CodeSigning.Dlib.dll (NuGet: Microsoft.Trusted.Signing.Client, bin\x64)
+     AZURE_TRUSTED_SIGNING_DLIB       path to Azure.CodeSigning.Dlib.dll (NuGet: Microsoft.ArtifactSigning.Client, bin\x64)
    Authentication uses DefaultAzureCredential inside the dlib: either AZURE_TENANT_ID,
    AZURE_CLIENT_ID and AZURE_CLIENT_SECRET for a service principal with the
-   "Trusted Signing Certificate Profile Signer" role, or an interactive `az login`.
+   "Artifact Signing Certificate Profile Signer" role, or an interactive `az login`.
 
 2. A code-signing certificate with signtool
      WINDOWS_SIGNING_CERTIFICATE_THUMBPRINT   SHA-1 thumbprint of a certificate in Cert:\<store>\My
