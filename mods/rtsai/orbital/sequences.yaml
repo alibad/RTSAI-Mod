@@ -9,3 +9,42 @@ orbital-icon:
 		Filename: orbital-glide.png
 	hotline:
 		Filename: orbital-hotline.png
+
+# The uplink and the launch pad in their own art: Concept Forge models (RTSAI-Art tools/forge/forge_orbital.py) on one
+# space-agency palette for every faction, the owner's colour on the bands. Offset z lifts them in front of their ground.
+orbuplink:
+	idle:
+		Filename: ra2|orbital/art/orbuplink/base.png
+		Length: 8
+		Facings: 1
+		Tick: 350
+		Offset: 0, -16.5, 32
+	make:
+		Filename: ra2|orbital/art/orbuplink/build.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0, -15.5, 32
+	active:
+		Filename: ra2|orbital/art/orbuplink/base.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0, -16.5, 32
+	icon:
+		Filename: ra2|orbital/art/orbuplink/icon.png
+		Offset: 0, 0
+
+orbpad:
+	idle:
+		Filename: ra2|orbital/art/orbpad/base.png
+		Length: 8
+		Facings: 1
+		Tick: 200
+		Offset: 0.5, -32, 56
+	make:
+		Filename: ra2|orbital/art/orbpad/build.png
+		Length: 8
+		Facings: 1
+		Tick: 110
+		Offset: 0.5, -32.5, 56

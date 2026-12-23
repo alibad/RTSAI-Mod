@@ -9,6 +9,7 @@
  */
 #endregion
 
+using System;
 using System.Linq;
 using OpenRA.Graphics;
 using OpenRA.Mods.Common.Traits;
@@ -33,14 +34,18 @@ namespace OpenRA.Mods.RTSAI.Traits
 		[Desc("Escalation at which the match ends in a mutual loss.")]
 		public readonly int MaxEscalation = 100;
 
+		[Desc("A bot's acts never raise the meter above this, so only a human player can end the match in a mutual loss.")]
+		public readonly int BotCeiling = 90;
+
 		[Desc("Lower bounds of the named escalation states after the first. The last state is the brink.")]
 		public readonly int[] StateThresholds = [20, 40, 60, 80];
 
 		[Desc("Names of the escalation states, one more than StateThresholds.")]
 		public readonly string[] StateNames = ["CALM", "WATCH", "ALERT", "CRISIS", "BRINK"];
 
-		[Desc("Ticks for escalation to fall by one point when nobody escalates.")]
-		public readonly int EscalationDecayInterval = 60;
+		[Desc("Ticks for escalation to fall by one point in a two-player match. More players act more often, so it falls",
+			"faster in step with the number of players still fighting: four players halve it.")]
+		public readonly int EscalationDecayInterval = 200;
 
 		[Desc("Most debris orbit can hold.")]
 		public readonly int MaxDebris = 100;
@@ -117,9 +122,11 @@ namespace OpenRA.Mods.RTSAI.Traits
 
 			var wasClosed = SkyClosed;
 			var oldState = State;
-			Escalation = (Escalation + escalation).Clamp(0, Info.MaxEscalation);
+			var ceiling = by != null && by.IsBot ? Math.Max(Escalation, Info.BotCeiling) : Info.MaxEscalation;
+			Escalation = (Escalation + escalation).Clamp(0, ceiling);
 			Debris = (Debris + debris).Clamp(0, Info.MaxDebris);
-			escalationTicks = 0;
+			if (by != null)
+				DoctrineLog.Write(by, $"orbital: {label}; escalation {Escalation} {StateName}, debris {Debris}{(SkyClosed ? " closed" : "")}");
 
 			if (!string.IsNullOrEmpty(label))
 			{
@@ -167,15 +174,30 @@ namespace OpenRA.Mods.RTSAI.Traits
 			}
 		}
 
+		int PlayersStillFighting()
+		{
+			var count = 0;
+			foreach (var p in world.Players)
+				if (p.Playable && !p.NonCombatant && !p.Spectating && p.WinState == WinState.Undefined)
+					count++;
+
+			return count;
+		}
+
 		void ITick.Tick(Actor self)
 		{
 			if (!Enabled || MatchEnded)
 				return;
 
-			if (Escalation > 0 && ++escalationTicks >= Info.EscalationDecayInterval)
+			if (Escalation > 0)
 			{
-				escalationTicks = 0;
-				Escalation--;
+				// Counted in player-ticks, so the meter means the same in a duel and in an eight-player match.
+				escalationTicks += Math.Max(2, PlayersStillFighting());
+				if (escalationTicks >= 2 * Info.EscalationDecayInterval)
+				{
+					escalationTicks = 0;
+					Escalation--;
+				}
 			}
 
 			if (Debris > 0 && ++debrisTicks >= Info.DebrisDecayInterval)

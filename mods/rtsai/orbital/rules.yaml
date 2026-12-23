@@ -1,8 +1,8 @@
-# The orbital layer prototype (design: "The Orbital Layer", RTS AI research, 6 December 2026).
+# The orbital layer (design: "The Orbital Layer", RTS AI research, 6 December 2026).
 # Faction-agnostic and off by default: the lobby checkbox "Orbital layer" turns it on for every player.
-# Space is support, not a second army. One building (the Orbital Uplink, after any radar) gives five powers:
-#   Satellite pass  reveals a strip of the map along a chosen direction          (escalation +2)
-#   GPS jamming     enemy units in the area lose range and accuracy for 20 s     (escalation +6)
+# Space is support, not a second army. One building (the Orbital Uplink, after a war factory) gives five powers:
+#   Satellite pass  reveals a strip of the map along a chosen direction          (escalation +3)
+#   GPS jamming     enemy units in the area lose range and accuracy for 15 s     (escalation +8)
 #   ASAT strike     empties every enemy's orbital charges, but leaves debris     (escalation +30, debris +55)
 #   Glide strike    a conventional strategic strike, only at ALERT or above      (escalation +25)
 #   Hotline         costs $1500 and talks everyone down                          (escalation -30)
@@ -11,7 +11,7 @@
 
 # The AI uses the targeted orbital powers it is given (satellite pass, jamming, glide strike).
 # It never fires the ASAT strike or calls the hotline: restraint is the default, and those are the player's call.
-# It holds its glide strike once the meter is at CRISIS (orbital-bot-restraint below).
+# It stops all three once the meter is at CRISIS (orbital-bot-restraint below).
 # Bots build the Orbital Uplink once its prerequisites are met (only when the layer is on: it needs global-orbital).
 Player:
 	LobbyPrerequisiteCheckbox@ORBITAL:
@@ -21,31 +21,45 @@ Player:
 		Enabled: False
 		DisplayOrder: 20
 		Prerequisites: global-orbital
+	# AI squads leave the launch pads alone (LaunchPad below); engineers are for that.
+	# Bots send their first engineer to a launch pad, and once they own an uplink train more to take it back.
+	OrbitalPadBotModule:
+		RequiresCondition: enable-normal-ai || enable-medium-ai || enable-rush-ai || enable-turtle-ai || enable-naval-ai
+		EngineerTypes: engineer
+		PadTypes: orbpad
+		RequestAfterTypes: orbuplink
 	DoctrineBaseBuilderBotModule@normal:
+		AfterInitialBuildOrder: orbuplink
 		BuildingFractions:
 			orbuplink: 1
 		BuildingLimits:
 			orbuplink: 1
 	DoctrineBaseBuilderBotModule@medium:
+		AfterInitialBuildOrder: orbuplink
 		BuildingFractions:
 			orbuplink: 1
 		BuildingLimits:
 			orbuplink: 1
 	DoctrineBaseBuilderBotModule@rush:
+		AfterInitialBuildOrder: orbuplink
 		BuildingFractions:
 			orbuplink: 1
 		BuildingLimits:
 			orbuplink: 1
 	DoctrineBaseBuilderBotModule@turtle:
+		AfterInitialBuildOrder: orbuplink
 		BuildingFractions:
 			orbuplink: 1
 		BuildingLimits:
 			orbuplink: 1
 	DoctrineBaseBuilderBotModule@naval:
+		AfterInitialBuildOrder: orbuplink
 		BuildingFractions:
 			orbuplink: 1
 		BuildingLimits:
 			orbuplink: 1
+	DoctrineSquadManagerBotModule@normal:
+		IgnoredEnemyTargetTypes: LaunchPad
 	SupportPowerBotModule@normal:
 		Decisions:
 			orbitalpass:
@@ -68,7 +82,7 @@ Player:
 					CheckRadius: 6c0
 			orbitaljam:
 				OrderName: OrbitalJam
-				MinimumAttractiveness: 3
+				MinimumAttractiveness: 2
 				Consideration@1:
 					Against: Enemy
 					Types: Vehicle, Infantry
@@ -90,6 +104,8 @@ Player:
 					Attractiveness: -10
 					TargetMetric: Value
 					CheckRadius: 4c0
+	DoctrineSquadManagerBotModule@medium:
+		IgnoredEnemyTargetTypes: LaunchPad
 	SupportPowerBotModule@medium:
 		Decisions:
 			orbitalpass:
@@ -112,7 +128,7 @@ Player:
 					CheckRadius: 6c0
 			orbitaljam:
 				OrderName: OrbitalJam
-				MinimumAttractiveness: 3
+				MinimumAttractiveness: 2
 				Consideration@1:
 					Against: Enemy
 					Types: Vehicle, Infantry
@@ -134,6 +150,8 @@ Player:
 					Attractiveness: -10
 					TargetMetric: Value
 					CheckRadius: 4c0
+	DoctrineSquadManagerBotModule@rush:
+		IgnoredEnemyTargetTypes: LaunchPad
 	SupportPowerBotModule@rush:
 		Decisions:
 			orbitalpass:
@@ -156,7 +174,7 @@ Player:
 					CheckRadius: 6c0
 			orbitaljam:
 				OrderName: OrbitalJam
-				MinimumAttractiveness: 3
+				MinimumAttractiveness: 2
 				Consideration@1:
 					Against: Enemy
 					Types: Vehicle, Infantry
@@ -178,6 +196,8 @@ Player:
 					Attractiveness: -10
 					TargetMetric: Value
 					CheckRadius: 4c0
+	DoctrineSquadManagerBotModule@turtle:
+		IgnoredEnemyTargetTypes: LaunchPad
 	SupportPowerBotModule@turtle:
 		Decisions:
 			orbitalpass:
@@ -200,7 +220,7 @@ Player:
 					CheckRadius: 6c0
 			orbitaljam:
 				OrderName: OrbitalJam
-				MinimumAttractiveness: 3
+				MinimumAttractiveness: 2
 				Consideration@1:
 					Against: Enemy
 					Types: Vehicle, Infantry
@@ -222,6 +242,8 @@ Player:
 					Attractiveness: -10
 					TargetMetric: Value
 					CheckRadius: 4c0
+	DoctrineSquadManagerBotModule@naval:
+		IgnoredEnemyTargetTypes: LaunchPad
 	SupportPowerBotModule@naval:
 		Decisions:
 			orbitalpass:
@@ -244,7 +266,7 @@ Player:
 					CheckRadius: 6c0
 			orbitaljam:
 				OrderName: OrbitalJam
-				MinimumAttractiveness: 3
+				MinimumAttractiveness: 2
 				Consideration@1:
 					Against: Enemy
 					Types: Vehicle, Infantry
@@ -269,18 +291,31 @@ Player:
 
 World:
 	OrbitalLayer:
-		EscalationDecayInterval: 60
+		EscalationDecayInterval: 200
 		DebrisDecayInterval: 100
 		ClosedThreshold: 40
+	# Maps need no launch pad of their own: one is placed between the armies (two from four players up).
+	SpawnOrbitalPads:
+
+# The uplink's and the launch pad's palette (index 0 transparent, 1 shadow, 16-31 player remap).
+^Palettes:
+	PaletteFromFile@forge-orbital:
+		Name: forge-orbital
+		Filename: ra2|orbital/art/orbital.pal
+		ShadowIndex: 1
+	PlayerColorPalette@forge-orbital:
+		BasePalette: forge-orbital
+		BaseName: forge-orbitalplayer
+		RemapIndex: 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31
 
 ^OrbitalJammable:
 	ExternalCondition@orbitaljam:
 		Condition: orbital-jammed
 	RangeMultiplier@orbitaljam:
-		Modifier: 70
+		Modifier: 80
 		RequiresCondition: orbital-jammed
 	InaccuracyMultiplier@orbitaljam:
-		Modifier: 300
+		Modifier: 200
 		RequiresCondition: orbital-jammed
 	WithColoredOverlay@orbitaljam:
 		Color: 6A3FD080
@@ -301,26 +336,38 @@ World:
 ^Plane:
 	Inherits@orbitaljam: ^OrbitalJammable
 
+# The uplink is its own ground station: it needs a war factory, not a radar, so orbit opens in the middle game.
+gaweap:
+	ProvidesPrerequisite@warfactory:
+		Prerequisite: warfactory
+
+naweap:
+	ProvidesPrerequisite@warfactory:
+		Prerequisite: warfactory
+
 orbuplink:
 	Inherits: ^BaseBuilding
 	Inherits@shape: ^2x2Shape
 	Buildable:
 		Queue: Building
 		BuildPaletteOrder: 65
-		Prerequisites: radar, global-orbital
+		Prerequisites: warfactory, global-orbital
 		BuildLimit: 1
 		Description: actor-orbuplink-description
 	Valued:
-		Cost: 1500
+		Cost: 1200
 	Tooltip:
 		Name: actor-orbuplink-name
 	RenderSprites:
-		Image: naradr
+		Image: orbuplink
+		PlayerPalette: forge-orbitalplayer
+	WithSpriteBody:
+		PauseOnCondition: lowpower
 	Building:
 		Footprint: xx xx
 		Dimensions: 2,2
 	IsometricSelectable:
-		Height: 90
+		Height: 60
 	Health:
 		HP: 900
 	Armor:
@@ -328,14 +375,10 @@ orbuplink:
 	RevealsShroud:
 		Range: 6c0
 	Power:
-		Amount: -100
+		Amount: -75
 	GrantConditionOnPowerState@LOWPOWER:
 		Condition: lowpower
 		ValidPowerStates: Low, Critical
-	WithIdleOverlay@dish:
-		Sequence: idle-dish
-		PauseOnCondition: lowpower
-		RequiresCondition: !build-incomplete
 	Targetable:
 		TargetTypes: Ground, C4, DetonateAttack, Structure, SpyInfiltrate
 	InfiltrateForSupportPowerReset:
@@ -347,7 +390,7 @@ orbuplink:
 	GrantConditionOnOrbitalState@alert:
 		Condition: orbital-alert
 		MinEscalationState: 2
-	# AI restraint: a bot holds its glide strike once the meter is at CRISIS, so bots alone never end the match.
+	# AI restraint: a bot stops every escalating act once the meter is at CRISIS, so bots alone never end the match.
 	GrantConditionOnOrbitalState@botrestraint:
 		Condition: orbital-bot-restraint
 		MinEscalationState: 3
@@ -367,24 +410,24 @@ orbuplink:
 		CameraActor: camera
 		CameraRemoveDelay: 100
 		DisplayBeacon: false
-		PauseOnCondition: lowpower || orbital-sky-closed
+		PauseOnCondition: lowpower || orbital-sky-closed || orbital-bot-restraint
 		SupportPowerPaletteOrder: 40
 	GrantExternalConditionPower@jam:
 		OrderName: OrbitalJam
 		IconImage: orbital-icon
 		Icon: jam
-		ChargeInterval: 1125
+		ChargeInterval: 1875
 		StartFullyCharged: true
 		Name: orbital-jam-name
 		Description: orbital-jam-description
 		Condition: orbital-jammed
-		Duration: 500
-		Sequence: idle-dish
+		Duration: 375
+		Sequence: active
 		ValidRelationships: Enemy
 		Dimensions: 7, 7
 		Footprint: _xxxxx_ xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx _xxxxx_
 		DisplayRadarPing: True
-		PauseOnCondition: lowpower
+		PauseOnCondition: lowpower || orbital-bot-restraint
 		BlockedCursor: move-blocked
 		SupportPowerPaletteOrder: 41
 	OrbitalStrikePower@asat:
@@ -438,8 +481,8 @@ orbuplink:
 		SupportPowerPaletteOrder: 44
 	OrbitalTensionOnSupportPower:
 		Escalation:
-			OrbitalPass: 2
-			OrbitalJam: 6
+			OrbitalPass: 3
+			OrbitalJam: 8
 			OrbitalAsat: 30
 			OrbitalGlide: 25
 			OrbitalHotline: -30
@@ -451,6 +494,7 @@ orbuplink:
 			OrbitalAsat: ASAT strike
 			OrbitalGlide: glide strike
 			OrbitalHotline: hotline call
+	ProvidesPrerequisite@buildingname:
 	SpawnSurvivors:
 		DeathTypes: ExplosionDeath, BulletDeath
 		Actors: e1, e1
@@ -480,7 +524,7 @@ orbsat:
 		ValidRelationships: Ally
 
 # The orbital launch pad: a neutral tech building placed on maps, captured with an engineer.
-# Whoever holds it gets interceptors that can stop an enemy glide strike, and a second satellite pass.
+# Whoever holds it gets interceptors that can stop an enemy glide strike and, with an uplink, a second satellite pass.
 # Offline while the sky is closed. An enemy ASAT strike empties its interceptors.
 orbpad:
 	Inherits: ^TechBuilding
@@ -490,27 +534,42 @@ orbpad:
 	TooltipDescription:
 		Description: actor-orbpad-description
 	RenderSprites:
-		Image: gacsph
+		Image: orbpad
+		PlayerPalette: forge-orbitalplayer
 	Building:
 		Footprint: xxx xxx xxx xxx
 		Dimensions: 4,3
 	IsometricSelectable:
-		Height: 60
+		Height: 80
 	Health:
 		HP: 1500
 	Armor:
 		Type: Concrete
+	# A prize to take, not a target: units do not fire on it unless ordered to, and AI squads do not march on it. Before
+	# this, the side without the pad threw its first squads at it instead of at the enemy base.
+	Targetable:
+		TargetTypes: Ground, C4, DetonateAttack, Structure, NoAutoTarget, LaunchPad
+	# It sees only itself and anchors no buildings: with a 5-cell view of the middle, the side that took it first saw the
+	# enemy coming, struck first and won most bot matches within minutes.
 	RevealsShroud:
-		Range: 5c0
+		Range: 1c0
+	-GivesBuildableArea:
 	GrantConditionOnOrbitalState@closed:
 		Condition: orbital-sky-closed
 		WhileSkyClosed: true
+	GrantConditionOnOrbitalState@botrestraint:
+		Condition: orbital-bot-restraint
+		MinEscalationState: 3
+		BotsOnly: true
 	OrbitalInterceptor:
 		MaxCharges: 2
 		ChargeDelay: 1500
 		InterceptChance: 75
 		RequiresCondition: !orbital-sky-closed
+	# Launched through the owner's uplink: with a pass of its own from the start, whoever took the pad first scouted the
+	# enemy base two minutes in and won 18 of 20 bot matches (docs/orbital-layer.md).
 	AirstrikePower@padpass:
+		Prerequisites: orbuplink
 		OrderName: OrbitalPassPad
 		IconImage: orbital-icon
 		Icon: pass
@@ -524,12 +583,12 @@ orbpad:
 		CameraActor: camera
 		CameraRemoveDelay: 100
 		DisplayBeacon: false
-		PauseOnCondition: orbital-sky-closed
+		PauseOnCondition: orbital-sky-closed || orbital-bot-restraint
 		SupportPowerPaletteOrder: 45
 	SupportPowerChargeBar:
 	OrbitalTensionOnSupportPower:
 		Escalation:
-			OrbitalPassPad: 2
+			OrbitalPassPad: 3
 		Labels:
 			OrbitalPassPad: satellite pass
 	MapEditorData:

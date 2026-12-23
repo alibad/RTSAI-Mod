@@ -146,6 +146,10 @@ namespace OpenRA.Mods.RTSAI.Traits
 			"A BotDoctrine with its own InitialBuildOrder replaces this for its factions.")]
 		public readonly ImmutableArray<string> InitialBuildOrder = [];
 
+		[Desc("Buildings wanted straight after the opening, whichever opening is used (the profile's or the doctrine's).",
+			"For optional rules that add a building every faction wants. Unavailable entries are skipped.")]
+		public readonly ImmutableArray<string> AfterInitialBuildOrder = [];
+
 		[Desc("What buildings should the AI have a maximum limit to build.")]
 		public readonly FrozenDictionary<string, int> BuildingLimits = null;
 
@@ -262,7 +266,8 @@ namespace OpenRA.Mods.RTSAI.Traits
 			world = self.World;
 			player = self.Owner;
 			var doctrine = BotDoctrineInfo.For(self);
-			InitialBuildOrder = doctrine != null && doctrine.InitialBuildOrder.Length > 0 ? doctrine.InitialBuildOrder : info.InitialBuildOrder;
+			var opening = doctrine != null && doctrine.InitialBuildOrder.Length > 0 ? doctrine.InitialBuildOrder : info.InitialBuildOrder;
+			InitialBuildOrder = opening.AddRange(info.AfterInitialBuildOrder);
 			builders = new DoctrineBaseBuilderQueueManager[info.BuildingQueues.Count + info.DefenseQueues.Count];
 			RefineryBuildings = new ActorIndex.OwnerAndNamesAndTrait<BuildingInfo>(world, info.RefineryTypes, player);
 			powerBuildings = new ActorIndex.OwnerAndNamesAndTrait<BuildingInfo>(world, info.PowerTypes, player);

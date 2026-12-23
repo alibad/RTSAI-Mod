@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Draws the orbital layer prototype's five support power icons (60x48, code-drawn placeholders).
+"""Draws the orbital layer's five support power icons (60x48, code-drawn placeholders).
 
 One role glyph per power, per the design's readable-silhouette rule: eye (satellite pass), wave (jamming),
 hook-burst (ASAT), descending arc (glide strike), handset (hotline). Run from the repository root:

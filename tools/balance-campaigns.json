@@ -476,5 +476,65 @@
     ]
    }
   ]
+ },
+ "orbital": {
+  "description": "The orbital layer (docs/orbital-layer.md): the same 12 bot matches with the layer on and off, run with --standalone --bot-log --suite on|off. The log's 'orbital' lines give every act, the meter and who holds the launch pad.",
+  "seed": 1,
+  "wall_guard_seconds": 900,
+  "suites": [
+   {
+    "id": "on",
+    "factions": [
+     "china",
+     "turkey",
+     "usa"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 45000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": [
+     "Player:",
+     "\tLobbyPrerequisiteCheckbox@ORBITAL:",
+     "\t\tEnabled: True",
+     "\t\tLocked: True"
+    ]
+   },
+   {
+    "id": "off",
+    "factions": [
+     "china",
+     "turkey",
+     "usa"
+    ],
+    "bots": [
+     "normal"
+    ],
+    "replicates": 1,
+    "tick_cap": 45000,
+    "maps": [
+     {
+      "map": "twin-fords",
+      "title": "Twin Fords"
+     },
+     {
+      "map": "harbor-line",
+      "title": "Harbor Line"
+     }
+    ],
+    "rules": []
+   }
+  ]
  }
 }
