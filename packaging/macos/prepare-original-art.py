@@ -22,7 +22,7 @@ PALETTES = {'PaletteFromFile', 'PlayerColorPalette', 'PaletteFromPaletteWithAlph
 RENDER = {'RenderSprites', 'RenderVoxels', 'WithFactionPalettes',
           'WithBuildingPlacedAnimation', 'WithDeathAnimation', 'WithFacingSpriteBody',
           'WithIdleOverlay', 'WithOriginalVoxelUnloadBody', 'WithSpriteTurret',
-          'WithSupportPowerActivationAnimation', 'WithVoxelBarrel', 'WithVoxelBody',
+          'WithSupportPowerActivationAnimation', 'WithTurretAttackAnimation', 'WithVoxelBarrel', 'WithVoxelBody',
           'WithVoxelHelicopterBody', 'WithVoxelTurret', 'FactionSupportPowerIcons'}
 SKIP = {'Building', 'Exit', 'HitShape', 'IsometricSelectable', 'RallyPoint',
         'ProvidesPrerequisite', 'SpriteGroupFactions'}
