@@ -170,6 +170,19 @@ FACTIONS = {
     "lebanon": ("lebanon-eva", "VHF field radio with a short slap",
                   "highpass=f=240,lowpass=f=5200,acompressor=threshold=-23dB:ratio=3.5:attack=4:release=60,"
                   "aecho=0.8:0.35:22:0.1," + LOUDNESS),
+    "usa": ("usa-eva", "calm wide-band satellite link",
+            "highpass=f=100,lowpass=f=10000,acompressor=threshold=-20dB:ratio=2.5:attack=5:release=70,"
+            "aecho=0.8:0.4:18:0.1," + LOUDNESS),
+    "poland": ("poland-eva", "stern bunker loudspeaker",
+               "highpass=f=170,lowpass=f=6800,acompressor=threshold=-21dB:ratio=3.2:attack=4:release=70,"
+               "aecho=0.8:0.4:45:0.14," + LOUDNESS),
+    "orchid": ("orchid-eva", "soft tunnel intercom",
+               "highpass=f=160,lowpass=f=8400,acompressor=threshold=-21dB:ratio=2.8:attack=5:release=70,"
+               "aecho=0.8:0.35:28:0.1," + LOUDNESS),
+    "rusfed": ("rusfed-eva", "deep old command wire",
+               "highpass=f=130,lowpass=f=4800,acompressor=threshold=-22dB:ratio=3.5:attack=5:release=80," + LOUDNESS),
+    "ukr": ("ukr-eva", "headset over a home-built radio",
+            "highpass=f=220,lowpass=f=6200,acompressor=threshold=-22dB:ratio=3.2:attack=4:release=60," + LOUDNESS),
 }
 SAMPLE_RATE = 22050
 

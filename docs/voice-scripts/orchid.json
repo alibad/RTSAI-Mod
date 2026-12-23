@@ -1,0 +1,547 @@
+{
+  "faction": "orchid",
+  "nativeLanguage": "zh-TW",
+  "voiceDirection": "Taiwanese Mandarin as spoken in Taipei, soft and quick with sentence-end particles: neighbours called up from day jobs, polite, funny and quietly unmovable.",
+  "edge": "Polite and prickly: it offers you tea, asks you to leave, and has already mined the beach.",
+  "sets": [
+    {
+      "voiceSet": "R2OrchidinfantryVoice",
+      "units": [
+        "r2orreserve"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The reservist",
+        "who": "A thirty-year-old office worker called up this morning, a bit out of breath, polite to everyone and braver than they expected.",
+        "delivery": "friendly, slightly rushed",
+        "expressive": true,
+        "groundedIn": "Tidewatch Reservists muster in minutes and harden while they stand still."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Here! I came straight from work.",
+          "native": "到！我剛下班。",
+          "translit": "dào ！ wǒ gāng xià bān 。",
+          "literal": "Present! I just got off work.",
+          "simplified": "到！我刚下班。"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Yes, what do you need?",
+          "native": "是，需要什麼？",
+          "translit": "shì ， xū yào shén me ？",
+          "literal": "Yes, what is needed?",
+          "simplified": "是，需要什么？"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Rifle, water, lunch box. Ready.",
+          "native": "槍、水、便當，好了。",
+          "translit": "qiāng 、 shuǐ 、 biàn dāng ， hǎo le 。",
+          "literal": "Gun, water, lunch box, done.",
+          "simplified": "枪、水、便当，好了。"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Coming, coming!",
+          "native": "來了來了！",
+          "translit": "lái le lái le ！",
+          "literal": "Coming, coming!",
+          "simplified": "来了来了！"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "I know a shortcut.",
+          "native": "我知道一條小路。",
+          "translit": "wǒ zhī dào yī tiáo xiǎo lù 。",
+          "literal": "I know a small road.",
+          "simplified": "我知道一条小路。"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Okay, let's go together.",
+          "native": "好，一起走吧。",
+          "translit": "hǎo ， yì qǐ zǒu ba 。",
+          "literal": "Good, let's go together.",
+          "simplified": "好，一起走吧。"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Sorry! Please go home!",
+          "native": "不好意思，請回去！",
+          "translit": "bù hǎo yì sī ， qǐng huí qù ！",
+          "literal": "Excuse me, please go back!",
+          "simplified": "不好意思，请回去！"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Aim first. Then fire.",
+          "native": "先瞄準，再開槍。",
+          "translit": "xiān miáo zhǔn ， zài kāi qiāng 。",
+          "literal": "Aim first, then shoot.",
+          "simplified": "先瞄准，再开枪。"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "This beach is closed.",
+          "native": "這片沙灘不開放。",
+          "translit": "zhè piàn shā tān bù kāi fàng 。",
+          "literal": "This beach is not open.",
+          "simplified": "这片沙滩不开放。"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They're shooting! For real!",
+          "native": "他們開槍了！真的！",
+          "translit": "tā mén kāi qiāng le ！ zhēn de ！",
+          "literal": "They opened fire! Really!",
+          "simplified": "他们开枪了！真的！"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "I'm fine. My bag isn't.",
+          "native": "我沒事，包包有事。",
+          "translit": "wǒ méi shì ， bāo bāo yǒu shì 。",
+          "literal": "I'm fine, the bag is not.",
+          "simplified": "我没事，包包有事。"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My boss thinks I'm at the dentist.",
+          "native": "老闆以為我去看牙醫。",
+          "translit": "lǎo bǎn yǐ wèi wǒ qù kàn yá yī 。",
+          "literal": "The boss thinks I went to the dentist.",
+          "simplified": "老板以为我去看牙医。"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Typhoons are worse than this.",
+          "native": "颱風比這個可怕。",
+          "translit": "tái fēng bǐ zhè gè kě pà 。",
+          "literal": "Typhoons are scarier than this.",
+          "simplified": "台风比这个可怕。"
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2OrchidvehicleVoice",
+      "units": [
+        "r2orquill"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The hillside crew",
+        "who": "A launcher driver in their fifties who drove tour buses on the mountain road and knows every tunnel and tea stall on it.",
+        "delivery": "relaxed, teasing, low voice",
+        "expressive": false,
+        "groundedIn": "Quill Launchers hide in the hills and show themselves only to fire."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Shh. We're a bush.",
+          "native": "噓，我們是樹叢。",
+          "translit": "xū ， wǒ mén shì shù cóng 。",
+          "literal": "Shh, we are a bush.",
+          "simplified": "嘘，我们是树丛。"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Parked. Nobody saw us.",
+          "native": "停好了，沒人看到。",
+          "translit": "tíng hǎo le ， méi rén kàn dào 。",
+          "literal": "Parked, nobody saw.",
+          "simplified": "停好了，没人看到。"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Tea's ready. So are we.",
+          "native": "茶泡好了，我們也好了。",
+          "translit": "chá pào hǎo le ， wǒ mén yě hǎo le 。",
+          "literal": "The tea is brewed, we are ready too.",
+          "simplified": "茶泡好了，我们也好了。"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Next stop, another tunnel.",
+          "native": "下一站，另一個隧道。",
+          "translit": "xià yī zhàn ， lìng yī gè suì dào 。",
+          "literal": "Next stop, another tunnel.",
+          "simplified": "下一站，另一个隧道。"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Please fasten your seat belts.",
+          "native": "請繫好安全帶。",
+          "translit": "qǐng xì hǎo ān quán dài 。",
+          "literal": "Please fasten seat belts.",
+          "simplified": "请系好安全带。"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "I drove buses here for years.",
+          "native": "這條路我開了好多年。",
+          "translit": "zhè tiáo lù wǒ kāi le hǎo duō nián 。",
+          "literal": "I have driven this road for many years.",
+          "simplified": "这条路我开了好多年。"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Four quills, one ship.",
+          "native": "四根刺，一艘船。",
+          "translit": "sì gēn cì ， yì sōu chuán 。",
+          "literal": "Four spines, one ship.",
+          "simplified": "四根刺，一艘船。"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Fire, then hide!",
+          "native": "打完就躲！",
+          "translit": "dǎ wán jiù duǒ ！",
+          "literal": "Hide as soon as we have fired!",
+          "simplified": "打完就躲！"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Don't touch the porcupine.",
+          "native": "別碰豪豬。",
+          "translit": "bié pèng háo zhū 。",
+          "literal": "Don't touch the porcupine.",
+          "simplified": "别碰豪猪。"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They found our bush!",
+          "native": "他們找到我們了！",
+          "translit": "tā mén zhǎo dào wǒ mén le ！",
+          "literal": "They found us!",
+          "simplified": "他们找到我们了！"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Only the branches fell off.",
+          "native": "只是樹枝掉了。",
+          "translit": "zhǐ shì shù zhī diào le 。",
+          "literal": "Only the branches fell.",
+          "simplified": "只是树枝掉了。"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "On your left, a lovely view.",
+          "native": "左手邊，風景很美。",
+          "translit": "zuǒ shǒu biān ， fēng jǐng hěn měi 。",
+          "literal": "On the left-hand side, the scenery is beautiful.",
+          "simplified": "左手边，风景很美。"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Small island, many hills.",
+          "native": "島很小，山很多。",
+          "translit": "dǎo hěn xiǎo ， shān hěn duō 。",
+          "literal": "The island is small, the hills are many.",
+          "simplified": "岛很小，山很多。"
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2OrchiddroneVoice",
+      "units": [
+        "r2orfirefly"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The night class",
+        "who": "A quick-talking student in their early twenties who builds drones for a night-school project and flies ten at once with a snack in one hand.",
+        "delivery": "bright, quick, playful",
+        "expressive": true,
+        "groundedIn": "Fireflies hit harder in groups of three and five."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Lights on!",
+          "native": "亮燈囉！",
+          "translit": "liàng dēng luō ！",
+          "literal": "Lights on!",
+          "simplified": "亮灯啰！"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "How many? The more the better.",
+          "native": "幾隻？越多越好。",
+          "translit": "jǐ zhī ？ yuè duō yuè hǎo 。",
+          "literal": "How many? The more the better.",
+          "simplified": "几只？越多越好。"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Battery full, me too.",
+          "native": "電滿了，我也飽了。",
+          "translit": "diàn mǎn le ， wǒ yě bǎo le 。",
+          "literal": "The battery is full, I am full too.",
+          "simplified": "电满了，我也饱了。"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Flying, flying!",
+          "native": "飛囉飛囉！",
+          "translit": "fēi luō fēi luō ！",
+          "literal": "Flying, flying!",
+          "simplified": "飞啰飞啰！"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Stay together, little ones.",
+          "native": "小傢伙，跟好喔。",
+          "translit": "xiǎo jiā huǒ ， gēn hǎo ō 。",
+          "literal": "Little ones, follow closely.",
+          "simplified": "小家伙，跟好喔。"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Follow the light.",
+          "native": "跟著光走。",
+          "translit": "gēn zhù guāng zǒu 。",
+          "literal": "Go along with the light.",
+          "simplified": "跟著光走。"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "All together, now!",
+          "native": "一起上！",
+          "translit": "yì qǐ shàng ！",
+          "literal": "Up together!",
+          "simplified": "一起上！"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Bye-bye, little light.",
+          "native": "小光點，掰掰。",
+          "translit": "xiǎo guāng diǎn ， bāi bāi 。",
+          "literal": "Little light, bye-bye.",
+          "simplified": "小光点，掰掰。"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "One is cute. Five is a problem.",
+          "native": "一隻可愛，五隻麻煩。",
+          "translit": "yī zhī kě ài ， wǔ zhī má fán 。",
+          "literal": "One is cute, five are trouble.",
+          "simplified": "一只可爱，五只麻烦。"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey, I soldered that!",
+          "native": "喂，那是我焊的！",
+          "translit": "wèi ， nà shì wǒ hàn de ！",
+          "literal": "Hey, I soldered that!",
+          "simplified": "喂，那是我焊的！"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Signal's weak, still flying.",
+          "native": "訊號很弱，還在飛。",
+          "translit": "xùn hào hěn ruò ， hái zài fēi 。",
+          "literal": "The signal is weak, still flying.",
+          "simplified": "讯号很弱，还在飞。"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My teacher gave me a B for this.",
+          "native": "老師只給我八十分。",
+          "translit": "lǎo shī zhǐ gěi wǒ bā shí fēn 。",
+          "literal": "The teacher gave me only eighty points.",
+          "simplified": "老师只给我八十分。"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Summer nights need fireflies.",
+          "native": "夏天就是要有螢火蟲。",
+          "translit": "xià tiān jiù shì yào yǒu yíng huǒ chóng 。",
+          "literal": "Summer needs to have fireflies.",
+          "simplified": "夏天就是要有萤火虫。"
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2OrchidnavalVoice",
+      "units": [
+        "r2orthorn"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The harbour pilot",
+        "who": "A retired fishing captain in their sixties, slow and hoarse, who speaks to the drone boat as if it were a lazy fish.",
+        "delivery": "slow, hoarse, patient",
+        "expressive": false,
+        "groundedIn": "Sea Thorns lie still in the channels until a ship passes."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Lying low. Very low.",
+          "native": "躲好了，躲很低。",
+          "translit": "duǒ hǎo le ， duǒ hěn dī 。",
+          "literal": "Hidden well, hidden very low.",
+          "simplified": "躲好了，躲很低。"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "The tide is with us.",
+          "native": "潮水幫我們。",
+          "translit": "cháo shuǐ bāng wǒ mén 。",
+          "literal": "The tide helps us.",
+          "simplified": "潮水帮我们。"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Quiet. You'll scare the fish.",
+          "native": "小聲點，魚會跑。",
+          "translit": "xiǎo shēng diǎn ， yú huì pǎo 。",
+          "literal": "Quieter, the fish will run.",
+          "simplified": "小声点，鱼会跑。"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Drifting out, slowly.",
+          "native": "慢慢漂出去。",
+          "translit": "màn màn piāo chū qù 。",
+          "literal": "Drift out slowly.",
+          "simplified": "慢慢漂出去。"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "I know every rock here.",
+          "native": "每顆石頭我都認識。",
+          "translit": "měi kē shí tóu wǒ dōu rèn shí 。",
+          "literal": "I know every stone.",
+          "simplified": "每颗石头我都认识。"
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "With the current.",
+          "native": "順著水流走。",
+          "translit": "shùn zhù shuǐ liú zǒu 。",
+          "literal": "Go along with the current.",
+          "simplified": "顺著水流走。"
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Now. Bite.",
+          "native": "現在，咬。",
+          "translit": "xiàn zài ， yǎo 。",
+          "literal": "Now, bite.",
+          "simplified": "现在，咬。"
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "The channel has thorns.",
+          "native": "水道有刺。",
+          "translit": "shuǐ dào yǒu cì 。",
+          "literal": "The channel has thorns.",
+          "simplified": "水道有刺。"
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Big ship, small thorn.",
+          "native": "大船，小刺。",
+          "translit": "dà chuán ， xiǎo cì 。",
+          "literal": "Big ship, small thorn.",
+          "simplified": "大船，小刺。"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Something's pinging us!",
+          "native": "有人在找我們！",
+          "translit": "yǒu rén zài zhǎo wǒ mén ！",
+          "literal": "Someone is looking for us!",
+          "simplified": "有人在找我们！"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Scratched. Still floating.",
+          "native": "刮到而已，還浮著。",
+          "translit": "guā dào ér yǐ ， hái fú zhù 。",
+          "literal": "Only scraped, still floating.",
+          "simplified": "刮到而已，还浮著。"
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Forty years fishing. Never this big.",
+          "native": "捕魚四十年，沒抓過這麼大的。",
+          "translit": "bǔ yú sì shí nián ， méi zhuā guò zhè me dà de 。",
+          "literal": "Forty years fishing, never caught one so big.",
+          "simplified": "捕鱼四十年，没抓过这么大的。"
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Patience catches everything.",
+          "native": "有耐心，什麼都抓得到。",
+          "translit": "yǒu nài xīn ， shén me dōu zhuā dé dào 。",
+          "literal": "With patience, anything can be caught.",
+          "simplified": "有耐心，什么都抓得到。"
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No real person, unit, battle, town or politician is named or imitated; stock synthetic voices only.",
+    "No slogans, no religious phrases, no insults about any people. Targets are 'it', 'the target' or 'the column', never a nation.",
+    "Orchid Shield is a fictional chain of islands: no real place, party, strait or neighbour is ever named, and no line is about identity or status.",
+    "Written in Traditional characters. Speech recognition often answers in Simplified ones, so the check must compare after converting.",
+    "Everyday Taiwanese usage (上班, 便當, 颱風) keeps it local and light; a native speaker should still read it."
+  ]
+}
