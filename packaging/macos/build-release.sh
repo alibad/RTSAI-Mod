@@ -23,7 +23,13 @@
 #
 # Signing: with MACOS_DEVELOPER_IDENTITY (a Developer ID Application identity in the keychain) the app is signed
 # with the hardened runtime; otherwise it is ad-hoc signed (codesign -s -), which Gatekeeper treats as an
-# unidentified developer: the player approves it once. Notarization is not done here.
+# unidentified developer: the player approves it once.
+#
+# Notarization: with a Developer ID identity and an App Store Connect API key in the environment
+#     RTSAI_NOTARY_KEY (path to AuthKey_<id>.p8), RTSAI_NOTARY_KEY_ID, RTSAI_NOTARY_ISSUER
+# the app and then the disk image are submitted to Apple's notary service and the tickets are stapled to both, so
+# a downloaded copy opens on a Mac that has never seen it, online or offline. RTSAI_REQUIRE_NOTARIZATION=1 fails
+# the build instead of leaving it out. The key is only read by notarytool; nothing is copied or logged.
 #
 # Requirements: macOS, git, .NET 10 SDK, Xcode command line tools (clang, lipo, codesign, iconutil, hdiutil).
 #
@@ -46,6 +52,16 @@ done
 
 if [ $# -ne 2 ]; then
 	echo "usage: $(basename "$0") <version> <outputdir>"
+	exit 1
+fi
+
+NOTARIZE="False"
+if [ -n "${MACOS_DEVELOPER_IDENTITY}" ] && [ -n "${RTSAI_NOTARY_KEY}" ] && [ -n "${RTSAI_NOTARY_KEY_ID}" ] && [ -n "${RTSAI_NOTARY_ISSUER}" ]; then
+	[ -f "${RTSAI_NOTARY_KEY}" ] || { echo >&2 "RTSAI_NOTARY_KEY is not a file."; exit 1; }
+	xcrun --find notarytool >/dev/null && xcrun --find stapler >/dev/null || { echo >&2 "Notarization requires Xcode."; exit 1; }
+	NOTARIZE="True"
+elif [ "${RTSAI_REQUIRE_NOTARIZATION:-0}" = "1" ]; then
+	echo >&2 "Notarization is required: set MACOS_DEVELOPER_IDENTITY, RTSAI_NOTARY_KEY, RTSAI_NOTARY_KEY_ID and RTSAI_NOTARY_ISSUER."
 	exit 1
 fi
 
@@ -82,7 +98,7 @@ update_to_main() {
 	[ "$(git -C "$1" rev-parse --abbrev-ref HEAD)" = "main" ] || { echo >&2 "$1 is not on main."; exit 1; }
 	git -C "$1" fetch "${remote}" main
 	git -C "$1" merge --ff-only "${remote}/main" || { echo >&2 "$1 cannot fast-forward to ${remote}/main."; exit 1; }
-	rtsai_source_status_allowed "$(git -C "$1" status --porcelain)" || { echo >&2 "Commit source changes before building: $1 (only preserved, unstaged workflow removals may remain)"; exit 1; }
+	rtsai_source_status_allowed "$(git -C "$1" status --porcelain -- "${3:-.}")" || { echo >&2 "Commit source changes before building: $1 (only preserved, unstaged workflow removals may remain)"; exit 1; }
 }
 update_to_main "${ROOT}" RTSAI-Mod
 update_to_main "${ENGINE}" OpenRA
@@ -93,7 +109,8 @@ if [ -z "${RTSAI_MAC_ORIGINAL_ART}" ] || [ ! -f "${RTSAI_MAC_ORIGINAL_ART}/EA-IN
 	echo >&2 'Set RTSAI_MAC_ORIGINAL_ART to the approved loose-art cache containing EA-INPUTS.json. No archives/music/video are packaged.'
 	exit 1
 fi
-update_to_main "${WEBGAME}" RTSAI-WebGame
+# Only its tools/ (the art and sound generators) feed this build; local edits to the web page do not.
+update_to_main "${WEBGAME}" RTSAI-WebGame tools
 MOD_COMMIT="$(git -C "${ROOT}" rev-parse HEAD)"
 ENGINE_COMMIT="$(git -C "${ENGINE}" rev-parse HEAD)"
 MOD_WORKFLOW_DELETIONS="$(rtsai_workflow_deletions_json "${ROOT}")"
@@ -283,15 +300,48 @@ else
 fi
 codesign --verify --deep --strict --verbose=2 "${APP}"
 
+# notarize <file to upload> <name>: waits for Apple's verdict and keeps it (and Apple's log) next to the release.
+notarize() {
+	local receipt="${OUTPUTDIR}/notarization-$2.json" id status
+	xcrun notarytool submit "$1" --key "${RTSAI_NOTARY_KEY}" --key-id "${RTSAI_NOTARY_KEY_ID}" --issuer "${RTSAI_NOTARY_ISSUER}" \
+		--wait --timeout 60m --output-format json > "${receipt}" || true
+	id="$(plutil -extract id raw "${receipt}" 2>/dev/null || true)"
+	status="$(plutil -extract status raw "${receipt}" 2>/dev/null || true)"
+	if [ -n "${id}" ]; then
+		xcrun notarytool log "${id}" --key "${RTSAI_NOTARY_KEY}" --key-id "${RTSAI_NOTARY_KEY_ID}" --issuer "${RTSAI_NOTARY_ISSUER}" \
+			"${OUTPUTDIR}/notarization-$2-log.json" || true
+	fi
+	[ "${status}" = "Accepted" ] || { echo >&2 "Apple did not accept the $2 (${status:-no answer}); see ${receipt}"; exit 1; }
+	echo "Notarized the $2: ${id}"
+}
+
+if [ "${NOTARIZE}" = "True" ]; then
+	echo "== Notarizing the app"
+	ditto -c -k --keepParent "${APP}" "${BUILT}/notarize.zip"
+	notarize "${BUILT}/notarize.zip" app
+	rm "${BUILT}/notarize.zip"
+	# Stapled before the image is made, so the copy dragged to Applications carries its own ticket.
+	xcrun stapler staple "${APP}"
+fi
+
 echo "== Disk image"
 ln -s /Applications "${BUILT}/Applications"
 rm -f "${DMG}"
 hdiutil create "${DMG}" -volname "${PACKAGING_DISPLAY_NAME}" -fs HFS+ -format UDZO -imagekey zlib-level=9 -srcfolder "${BUILT}"
+if [ -n "${MACOS_DEVELOPER_IDENTITY}" ]; then
+	codesign --sign "${MACOS_DEVELOPER_IDENTITY}" --timestamp "${DMG}"
+fi
+if [ "${NOTARIZE}" = "True" ]; then
+	echo "== Notarizing the disk image"
+	notarize "${DMG}" image
+	xcrun stapler staple "${DMG}"
+	xcrun stapler validate "${DMG}"
+fi
 (cd "${OUTPUTDIR}" && shasum -a 256 "$(basename "${DMG}")" > "$(basename "${DMG}").sha256")
 MODS_JSON="$(printf '"%s", ' ${MODS})"
-printf '{"version": "%s", "modCommit": "%s", "engineCommit": "%s", "launcherMod": "%s", "mods": [%s], "companion": %s, "signing": "%s", "artifacts": ["%s"], "excludedWorkflowDeletions": {"mod": %s, "engine": %s}}\n' \
+printf '{"version": "%s", "modCommit": "%s", "engineCommit": "%s", "launcherMod": "%s", "mods": [%s], "companion": %s, "signing": "%s", "notarized": %s, "artifacts": ["%s"], "excludedWorkflowDeletions": {"mod": %s, "engine": %s}}\n' \
 	"${VERSION}" "${MOD_COMMIT}" "${ENGINE_COMMIT}" "${LAUNCHER_MOD}" "${MODS_JSON%, }" "$([ "${AI_MODE}" = "local" ] && echo true || echo false)" \
-	"${SIGNING}" "$(cat "${DMG}.sha256")" "${MOD_WORKFLOW_DELETIONS}" "${ENGINE_WORKFLOW_DELETIONS}" > "${OUTPUTDIR}/BUILD-INPUTS-macos.json"
+	"${SIGNING}" "$([ "${NOTARIZE}" = "True" ] && echo true || echo false)" "$(cat "${DMG}.sha256")" "${MOD_WORKFLOW_DELETIONS}" "${ENGINE_WORKFLOW_DELETIONS}" > "${OUTPUTDIR}/BUILD-INPUTS-macos.json"
 "${PYTHON}" - "${OUTPUTDIR}/BUILD-INPUTS-macos.json" "${RESOURCES}/native-original-art.json" <<'PY'
 import hashlib, json, sys
 from pathlib import Path

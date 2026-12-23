@@ -16,6 +16,9 @@
 #  6. actual Library card callbacks open the selected native menu/Classic installer and each desktop returns to Library.
 #     This step opens test windows, uses isolated support folders and cleans up only its own processes.
 #
+# The checks of steps 4-5 are independent: they run side by side (RTSAI_MAC_SMOKE_JOBS at a time, default 6), each with
+# its own engine copy or support folder, and every one is run and reported even when another fails.
+#
 # Steps 4-5 run natively, and again for the Intel slice when Rosetta 2 is available (otherwise it says so).
 #
 # usage: packaging/macos/smoke-test.sh <dmg> <version> [seconds]
@@ -76,6 +79,23 @@ for binary in Launcher Utility; do
 	[[ "${archs}" == *x86_64* && "${archs}" == *arm64* ]] || fail "${binary} is not universal (${archs})"
 done
 [ -f "${RESOURCES}/${MOD_ID}.icns" ] || fail "no icon"
+
+# As a player gets it: quarantined by the browser, on a Mac that has never seen it. The stapled ticket makes the
+# verdict independent of the network. RTSAI_REQUIRE_NOTARIZATION=1 makes a build without one fail here.
+echo "== Gatekeeper"
+if xcrun stapler validate "${APP}" >/dev/null 2>&1; then
+	xcrun stapler validate "${DMG}" || fail "the app is stapled but the disk image is not"
+	xattr -w com.apple.quarantine "0081;$(printf '%x' "$(date +%s)");Safari;$(uuidgen)" "${APP}"
+	verdict="$(spctl --assess --type execute --verbose=2 "${APP}" 2>&1)" || fail "Gatekeeper rejects the app: ${verdict}"
+	echo "${verdict}"
+	[[ "${verdict}" == *"Notarized Developer ID"* ]] || fail "Gatekeeper does not see a notarized app"
+	spctl --assess --type open --context context:primary-signature --verbose=2 "${DMG}" || fail "Gatekeeper rejects the disk image"
+	xattr -d com.apple.quarantine "${APP}"
+elif [ "${RTSAI_REQUIRE_NOTARIZATION:-0}" = "1" ]; then
+	fail "the app has no notarization ticket"
+else
+	echo "NOT NOTARIZED: a player has to approve this app by hand"
+fi
 grep -q "Version: ${VERSION}" "${RESOURCES}/mods/${LAUNCHER_MOD}/mod.yaml" || fail "mod.yaml version"
 grep -Eq '^[0-9a-f]{40}$' "${RESOURCES}/VERSION" || fail "Resources/VERSION is not an engine commit"
 echo "engine: $(cat "${RESOURCES}/VERSION")"
@@ -113,12 +133,18 @@ archives="$(find "${APP}" -type f \( -iname '*.mix' -o -iname '*.bag' -o -iname 
 du -sh "${APP}"
 
 utility() {
-	local arch="$1" mode="$2" prefix=()
+	local arch="$1" mode="$2" prefix=() engine
 	shift 2
 	[ "${arch}" = "x86_64" ] && prefix=(arch -x86_64)
 	echo "== Utility (${arch}): ${mode} $*"
-	ENGINE_DIR="${WORK}/utility-engine" "${prefix[@]}" "${CONTENTS}/MacOS/apphost-${arch}" "${CONTENTS}/MacOS/${arch}/libhostfxr.dylib" \
+	# Its own copy (an APFS clone): the Utility writes logs and caches below its engine folder.
+	engine="${WORK}/utility-engine-${arch}-${mode}${1}"
+	rm -rf "${engine}"
+	cp -cR "${RESOURCES}" "${engine}"
+	mkdir -p "${engine}/Support"
+	ENGINE_DIR="${engine}" "${prefix[@]}" "${CONTENTS}/MacOS/apphost-${arch}" "${CONTENTS}/MacOS/${arch}/libhostfxr.dylib" \
 		"${CONTENTS}/MacOS/${arch}/OpenRA.Utility.dll" "${mode}" "$@" | tee "${WORK}/utility-${arch}-${mode}${1}.log"
+	rm -rf "${engine}"
 }
 
 # What Contents/MacOS/Launcher runs, with the no-op platform instead of a window. Fails if the game exits within
@@ -132,6 +158,20 @@ run_game() {
 		Game.Platform=Null Game.FetchNews=false Sound.Mute=true "$@") > "${log}" 2>&1 &
 	local pid=$!
 	local waited=0
+	# A skirmish is timed from the moment its replay is being written, however long loading takes on a busy Mac.
+	if [ "${mode}" != "${LAUNCHER_MOD}" ]; then
+		while kill -0 "${pid}" 2>/dev/null && [ "${waited}" -lt 300 ] &&
+			! grep -q "ReplayRecorder: saving to" "${support}/Logs/debug.log" 2>/dev/null; do
+			sleep 1
+			waited=$((waited + 1))
+		done
+		if ! grep -q "ReplayRecorder: saving to" "${support}/Logs/debug.log" 2>/dev/null; then
+			kill "${pid}" 2>/dev/null || true
+			tail -n 20 "${log}"
+			fail "${mode} (${arch}) did not start its match"
+		fi
+		waited=0
+	fi
 	while kill -0 "${pid}" 2>/dev/null && [ "${waited}" -lt "${seconds}" ]; do
 		sleep 1
 		waited=$((waited + 1))
@@ -179,38 +219,68 @@ skirmish() {
 	echo "${mode} skirmish ran (${arch}), replay $(basename "${replay}") $(stat -f %z "${replay}") bytes"
 }
 
-run_checks() {
-	local arch="$1" mode
-	utility "${arch}" rtsai-ra2 --check-original-art
-	utility "${arch}" rtsai --check-original-art
-	for mode in $(cd "${RESOURCES}/mods" && ls); do
-		[ "${mode}" != "common" ] && [ "${mode}" != "common-content" ] || continue
-		utility "${arch}" "${mode}" --check-yaml
-	done
-	if [ "${STANDALONE}" = "True" ]; then
-		for mode in rtsai-ra2 rtsai rtsai-topdown; do
-			utility "${arch}" "${mode}" --check-standalone --strict
-		done
-	fi
-	for mode in rtsai rtsai-topdown; do
-		utility "${arch}" "${mode}" --check-voice-language
-	done
-
+library() {
+	local arch="$1"
 	echo "== Headless Library (${arch}): ${LAUNCHER_MOD} stays open 20s"
 	local support="${WORK}/support-${arch}-${LAUNCHER_MOD}"
 	rm -rf "${support}"
 	mkdir -p "${support}"
 	run_game "${arch}" "${LAUNCHER_MOD}" "${support}" 20 "${WORK}/game-${arch}-${LAUNCHER_MOD}.log"
-
-	# The maps and factions packaging/windows/test-installed-release.ps1 plays, and the top-down mode's own map.
-	skirmish "${arch}" rtsai-classic-core a-nuclear-winter Multi0:normal:england,Multi1:normal:russia
-	skirmish "${arch}" rtsai-ra2 ra2-defcon-6 Multi0:normal:america,Multi1:normal:russia
-	skirmish "${arch}" rtsai ra2-defcon-6 Multi0:normal:china,Multi1:normal:iran
-	skirmish "${arch}" rtsai-topdown classic-frontier Multi0:normal:china,Multi1:normal:iran
 }
 
-ditto "${RESOURCES}" "${WORK}/utility-engine"
-mkdir -p "${WORK}/utility-engine/Support"
+JOBS="${RTSAI_MAC_SMOKE_JOBS:-6}"
+JOB_PIDS=()
+JOB_LOGS=()
+mkdir -p "${WORK}/checks"
+# job <command...>: runs it in the background, at most JOBS at a time, with its output in its own file.
+job() {
+	while [ "$(jobs -rp | wc -l)" -ge "${JOBS}" ]; do sleep 0.5; done
+	local log="${WORK}/checks/$(printf '%s-' "$@" | tr -c 'A-Za-z0-9.\n-' _).log"
+	( trap - EXIT; "$@" ) > "${log}" 2>&1 &
+	JOB_PIDS+=("$!")
+	JOB_LOGS+=("${log}")
+}
+
+finish_jobs() {
+	local i failed=0
+	for i in "${!JOB_PIDS[@]}"; do
+		if wait "${JOB_PIDS[$i]}"; then
+			cat "${JOB_LOGS[$i]}"
+		else
+			failed=$((failed + 1))
+			tail -n 40 "${JOB_LOGS[$i]}"
+			echo "FAILED CHECK: ${JOB_LOGS[$i]}" >&2
+		fi
+	done
+	[ "${failed}" -eq 0 ] || fail "${failed} of ${#JOB_PIDS[@]} checks failed"
+	echo "${#JOB_PIDS[@]} checks passed"
+}
+
+run_checks() {
+	local arch="$1" mode
+	job utility "${arch}" rtsai-ra2 --check-original-art
+	job utility "${arch}" rtsai --check-original-art
+	for mode in $(cd "${RESOURCES}/mods" && ls); do
+		[ "${mode}" != "common" ] && [ "${mode}" != "common-content" ] || continue
+		job utility "${arch}" "${mode}" --check-yaml
+	done
+	if [ "${STANDALONE}" = "True" ]; then
+		for mode in rtsai-ra2 rtsai rtsai-topdown; do
+			job utility "${arch}" "${mode}" --check-standalone --strict
+		done
+	fi
+	for mode in rtsai rtsai-topdown; do
+		job utility "${arch}" "${mode}" --check-voice-language
+	done
+	job library "${arch}"
+
+	# The maps and factions packaging/windows/test-installed-release.ps1 plays, and the top-down mode's own map.
+	job skirmish "${arch}" rtsai-classic-core a-nuclear-winter Multi0:normal:england,Multi1:normal:russia
+	job skirmish "${arch}" rtsai-ra2 ra2-defcon-6 Multi0:normal:america,Multi1:normal:russia
+	job skirmish "${arch}" rtsai ra2-defcon-6 Multi0:normal:china,Multi1:normal:iran
+	job skirmish "${arch}" rtsai-topdown classic-frontier Multi0:normal:china,Multi1:normal:iran
+}
+
 native="$(uname -m)"
 run_checks "${native}"
 if [ "${native}" = "arm64" ]; then
@@ -220,6 +290,8 @@ if [ "${native}" = "arm64" ]; then
 		echo "== Rosetta 2 is not installed on this host: the Intel slice was built but not run here"
 	fi
 fi
+
+finish_jobs
 
 echo "== Native Library button handoffs"
 handoff_args=()
