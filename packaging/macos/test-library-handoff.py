@@ -151,6 +151,11 @@ def run_case(args, name, source, target, hook, installed=False):
     return receipt
 
 
+def screen_locked():
+    state = subprocess.run(["ioreg", "-n", "Root", "-d1", "-a"], capture_output=True, text=True).stdout
+    return re.search(r"CGSSessionScreenIsLocked</key>\s*<true/>", state) is not None
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("app", type=Path, help="Installed RTS AI.app from the exact release DMG")
@@ -168,6 +173,9 @@ def main():
         args.classic_content = args.classic_content.resolve()
         if not (args.classic_content / "ra/v2").is_dir():
             parser.error("classic-content must hold ra/v2")
+    if screen_locked():
+        # Behind the lock screen the windows never reach the next menu, and every case would time out.
+        parser.exit(3, "The screen is locked: unlock this Mac, then run the window checks again.\n")
     if args.output:
         args.output = args.output.resolve()
         args.output.mkdir(parents=True, exist_ok=False)
