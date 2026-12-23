@@ -291,6 +291,9 @@ done
 
 echo "== Signing"
 if [ -n "${MACOS_DEVELOPER_IDENTITY}" ]; then
+	if [ -d "${RESOURCES}/companion" ]; then
+		bash "${PACKAGING_DIR}/sign-nested.sh" sign "${RESOURCES}/companion" "${MACOS_DEVELOPER_IDENTITY}" "${ENGINE_MACOS}/entitlements.plist"
+	fi
 	codesign --sign "${MACOS_DEVELOPER_IDENTITY}" --timestamp --options runtime --force \
 		--entitlements "${ENGINE_MACOS}/entitlements.plist" --deep "${APP}"
 	SIGNING="Developer ID"
@@ -299,6 +302,9 @@ else
 	SIGNING="ad-hoc"
 fi
 codesign --verify --deep --strict --verbose=2 "${APP}"
+if [ -n "${MACOS_DEVELOPER_IDENTITY}" ]; then
+	bash "${PACKAGING_DIR}/sign-nested.sh" check "${APP}"
+fi
 
 # notarize <file to upload> <name>: waits for Apple's verdict and keeps it (and Apple's log) next to the release.
 notarize() {
