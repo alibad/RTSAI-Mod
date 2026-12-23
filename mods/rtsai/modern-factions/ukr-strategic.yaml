@@ -12,24 +12,24 @@ r2swturkey:
 #   provides the r2-spiderweb-awake prerequisite), uncloaks and releases its drones at whatever military target is in
 #   range, then is spent and gone.
 # So the power hits one chosen point, and as many others as the player has prepared. With the orbital layer on it
-# raises escalation by 10 (no missile, no satellite: a drone strike). The building reuses the Swarm family's battery
-# sprite, the Cedar Guard's Ridge Battery (sw1-lebanon), because the Turkiye kit's two superweapon sprites are both
-# taken (Strategic Uplink, Hive Storm); replace it with bespoke art.
+# raises escalation by 10 (no missile, no satellite: a drone strike). The building is the
+# faction's own forge model: a hangar with a radio mast (r2swukr, ukr-sequences.yaml).
 r2swukr:
-	Inherits: ^R2StrategicSw1
+	Inherits: ^R2StrategicSw2
 	Tooltip:
 		Name: ra2-r2swukr-name
 	Buildable:
 		Prerequisites: ~faction.ukr, gatech, ~techlevel.unrestricted
 		Description: ra2-r2swukr-description
 	RenderSprites:
-		Image: sw1-lebanon
+		Image: r2swukr
+		PlayerPalette: forge-ukrplayer
 	# The Spiderweb Truck's prerequisite.
 	ProvidesPrerequisite@relay:
 	SpawnActorPower@spiderweb:
 		OrderName: R2Spiderweb
-		IconImage: sw1-lebanon
-		Icon: icon
+		IconImage: r2swukr
+		Icon: power-icon
 		Cursor: ability
 		BlockedCursor: move-blocked
 		ChargeInterval: 9000
@@ -95,7 +95,7 @@ r2ukweb:
 # A launcher truck that looks like nothing: cloaked from the moment it leaves the factory, even while it drives
 # (cloak detectors still see it), unarmed until the Spiderweb fires. Then it uncloaks, releases its drones at
 # military targets within 8 cells for 20 seconds and is spent. Up to six at a time; needs the Spiderweb Relay.
-# Art: the Tidebreakers' SSM Truck (r2ymlr), whose erector shows empty while it reloads.
+# Awake, its roof is open and the drones show.
 r2ukcache:
 	Inherits: ^R2ModernVehicle
 	StrategicRole:
@@ -124,8 +124,7 @@ r2ukcache:
 		PauseOnCondition: !r2-uk-awake
 	Armament:
 		Weapon: R2UkWebDrone
-		LocalOffset: 168,0,1163
-		ReloadingCondition: reloading
+		LocalOffset: -300,0,1000
 		PauseOnCondition: !r2-uk-awake
 	GrantConditionOnPrerequisite@wake:
 		Condition: r2-uk-awake
@@ -154,16 +153,18 @@ r2ukcache:
 		VoiceSet: R2UkrvehicleVoice
 	-RenderVoxels:
 	RenderSprites:
-		Image: r2ymlr
-		PlayerPalette: r2prerender-yemenplayer
+		Image: r2ukcache
+		PlayerPalette: forge-ukrplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithFacingSpriteBody:
-		RequiresCondition: !reloading
+		RequiresCondition: !r2-uk-awake
+	WithMoveAnimation:
+		MoveSequence: move
 	WithFacingSpriteBody@empty:
 		Name: empty
 		Sequence: empty
-		RequiresCondition: reloading
+		RequiresCondition: r2-uk-awake
 
 # Bots build the Spiderweb Relay with a tech centre and fire the power. They do not hide launcher trucks.
 Player:

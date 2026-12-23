@@ -5,7 +5,7 @@
  "sources": {
   "RTSAI-Art (local)": {
    "repo": "RTSAI-Art",
-   "head": "89e6756d4ccc4844ed4e20024fe0db6240f1643b"
+   "head": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0"
   }
  },
  "generators": {
@@ -20,11 +20,6 @@
     "cameo-v3-render": "tools/cameo_render.py: a perspective render of the installed model, 60x48 post, name bar"
    }
   },
-  "procedural-flag": {
-   "kind": "flag atlases drawn with PIL primitives (rectangles, lines, ellipses, polygons)",
-   "license": "GPL-3.0-or-later (project code); national flags are public symbols; the korea/cuba/libya/iraq regions are flag-icons national flags (MIT; docs/art-provenance.md)",
-   "inputs": "Drawn by OpenRA-AI scripts/build-levant-flags.py. The korea/cuba/libya/iraq regions import approved flag-icons SVGs from tools/flag-sources with companion/scripts/build-levant-flags.py. The tiles decided on 6 Dec 2026 are drawn by tools/identity-flags.py: original emblems for Cedar Guard (lebanon), Tidebreakers (yemen), Orchid Shield and the Directorate, the usa/poland/rusfed/ukr national flags and the doctrine-family random tiles. The EA chrome is never copied."
-  },
   "concept-forge": {
    "kind": "renders of the project's own procedural models, made on the CPU by RTSAI-Art tools/forge",
    "license": "GPL-3.0-or-later (project code and its output)",
@@ -32,17 +27,22 @@
    "routes": {
     "forge-v1": "forge_build.py / forge_infantry.py (render) -> forge_export.py (indexed sheets, palette) -> forge_install.py (OpenRA sheets); cameos from forge_views.py hero renders with a name bar"
    }
+  },
+  "procedural-flag": {
+   "kind": "flag atlases drawn with PIL primitives (rectangles, lines, ellipses, polygons)",
+   "license": "GPL-3.0-or-later (project code); national flags are public symbols; the korea/cuba/libya/iraq regions are flag-icons national flags (MIT; docs/art-provenance.md)",
+   "inputs": "Drawn by OpenRA-AI scripts/build-levant-flags.py. The korea/cuba/libya/iraq regions import approved flag-icons SVGs from tools/flag-sources with companion/scripts/build-levant-flags.py. The tiles decided on 6 Dec 2026 are drawn by tools/identity-flags.py: original emblems for Cedar Guard (lebanon), Tidebreakers (yemen), Orchid Shield and the Directorate, the usa/poland/rusfed/ukr national flags and the doctrine-family random tiles. The EA chrome is never copied."
   }
  },
  "commercialRa2Data": "None found. Every unit sprite and cameo is a render of the project's own 3D model (a GLB generated locally from the project's concept picture, or a Concept Forge model authored in code), installed from a committed RTSAI-Art candidate with the same bytes; original RA2 files were read only locally to measure target statistics, never as input pixels; the flags are drawn from code. See docs/art-provenance.md.",
  "removed": "2026-10-06: the pre-promotion placeholder art left the mod (procedural voxels and infantry/defense SHPs, faction palettes, Qwen-Image cameos, Levant previews). RTSAI-Art history/ keeps every superseded file with a manifest (what it was, which release used it, its generator) and the old record (history/_records/ART-PROVENANCE.json).",
  "summary": {
-  "files": 327,
+  "files": 390,
   "byOrigin": {
-   "procedural/concept-forge": 1,
+   "procedural/concept-forge": 6,
    "procedural/procedural-flag": 3,
    "procedural/project-geometry": 61,
-   "rendered-from-procedural-model/concept-forge": 13,
+   "rendered-from-procedural-model/concept-forge": 71,
    "rendered-from-project-geometry/project-geometry": 249
   },
   "flags": {}
@@ -1497,6 +1497,52 @@
    },
    "runtime": "referenced by rules/sequences"
   },
+  "forge/orchid.pal": {
+   "sha256": "7ac7419d9924d2ac623e1fa6882b0d1d8c810dd11900e836559058aa9b0c1195",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orfirefly/candidates/forge-v1/orchid-shield.pal",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "palette (index 0 transparent, 1 shadow, 16-31 player remap)",
+   "origin": "procedural",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "script": "computed by the route from the project's material classes and faction colours",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-firefly",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/poland.pal": {
+   "sha256": "21d9c6e2f383cd906c8cb8d44dbbd16cdd84a65b90cc922ff7f18e984878619c",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plhomar/candidates/forge-v1/poland.pal",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "palette (index 0 transparent, 1 shadow, 16-31 player remap)",
+   "origin": "procedural",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "script": "computed by the route from the project's material classes and faction colours",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-homar",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
   "forge/r2dirghost/hull.png": {
    "sha256": "40e1cf15b083129ed691e1a9f987a8eee88fb4f09bb1f3ab1223391b94ed7b7a",
    "source": {
@@ -1692,6 +1738,823 @@
    "geometry": {
     "model": "RTSAI-Art tools/forge concept dir-operative",
     "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2orfirefly/hull.png": {
+   "sha256": "3eaac5489dc39750491a93375d1e25441506d119a7cb7b8ed2e47dbb6a3ef2fc",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orfirefly/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-firefly",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2orquill/hull.png": {
+   "sha256": "b022ab3db39c3a2a40df2f4c4878f449258c31a13b4c50aedefa3ba8b589b9da",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orquill/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-quill",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2orquill/turret.png": {
+   "sha256": "45f86b10f6a5daa32bd4986cfd96dc4347150c6a5b5f71f0e7d5a1563f82f8ff",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orquill/candidates/forge-v1/turret.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-quill",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2orreserve/body.png": {
+   "sha256": "7f98163c3d3357c92dc4506fd983cfa79d9935ccd746854418cae39324ce5ac6",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orreserve/candidates/forge-v1/body.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-reserve",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2orthorn/hull.png": {
+   "sha256": "77bfe9b64ca5adca027e529582e6a94760c9ab62ba24e3f18feb19f764a79759",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orthorn/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-thorn",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2plhomar/alt.png": {
+   "sha256": "92928e35adb7d4596c7c0d092ef27de0927b77b3c04c9ccefbe36edf4881ceef",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plhomar/candidates/forge-v1/alt.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-homar",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2plhomar/hull.png": {
+   "sha256": "e3e0c0a78cde973d89759c21c924aa26df2fa1ca8f7fefeb005d3fbaa82761ff",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plhomar/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-homar",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2plk2/hull.png": {
+   "sha256": "c06b2961f329ec60eda95ba324b5e5360725129076511c7c97463d4974cc4a3e",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plk2/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-k2",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2plk2/turret.png": {
+   "sha256": "0a74bbcd619db67a08c8e819ef912e9ffa178ce45af017c3f5b2a7fb7016706c",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plk2/candidates/forge-v1/turret.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-k2",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2plsan/hull.png": {
+   "sha256": "b7f8440780808067cd2f2990c3ec250c1379917e94e90b89b49f433a959ae0c8",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plsan/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-san",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2plsan/turret.png": {
+   "sha256": "f85388d4fadc2e679114def1e4fbd6ea06b9507960a7bfb624be6686a55e0fc3",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plsan/candidates/forge-v1/turret.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-san",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2plstrikejet/hull.png": {
+   "sha256": "6d8cf63856487be7002bed48278299d396b18d02927f4e647a8c02492c5b5b34",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plstrikejet/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-jet",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2rfassault/body.png": {
+   "sha256": "b7edd9f3ed51d7f1977a3240f6d0021210deff1116a9bd425d9e5c1b63f3bec7",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2rfassault/candidates/forge-v1/body.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-assault",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2rfhowitzer/hull.png": {
+   "sha256": "e51abadcb5ec24780f3c0beb31686fa56f664a7f9c62c22e1eaace708b6ed64a",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2rfhowitzer/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-howitzer",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2rfmoth/hull.png": {
+   "sha256": "058d15be3b3ecfd1969e26afd59febcdca927dfea61cd661616efeac230d59e2",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2rfmoth/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-moth",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2swrusfed/base.png": {
+   "sha256": "f3e81ccd402b0342738198cbe49ad9d6d7ef4c3ed651868affacf8c6063982f7",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swrusfed/candidates/forge-v1/base.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-hammer",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2swrusfed/build.png": {
+   "sha256": "85ae278038715d4a66b8625463982ccc0551bcd0b3040cff20361804c8f9f254",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swrusfed/candidates/forge-v1/build.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-hammer",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2swrusfed/cameo-nolabel.png": {
+   "sha256": "62de30470b6cdc695fd285465000a78c8f53db94ae3fb7d1f82635bf73f99e00",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swrusfed/candidates/forge-v1/cameo-nolabel.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-hammer",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2swukr/base.png": {
+   "sha256": "87863cd77433af21a82f5fcaff4154512899a3476ca95f930b6845fd221b2fe7",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swukr/candidates/forge-v1/base.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-relay",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2swukr/build.png": {
+   "sha256": "e1f94f68aa9ca2709f3652b99465a1ff3062d62197522aa487eb1e0d9df9fa23",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swukr/candidates/forge-v1/build.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-relay",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2swukr/cameo-nolabel.png": {
+   "sha256": "06f4f20bb248d9eebb3986ea1197834014f938b3e378c8ff0dbba3df32664430",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swukr/candidates/forge-v1/cameo-nolabel.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-relay",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukcache/alt.png": {
+   "sha256": "de053bb68a9e3104ab97a7514ede7aeeef82e6dddbfbcd730f2f32bfb1669c7b",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukcache/candidates/forge-v1/alt.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-cache",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukcache/hull.png": {
+   "sha256": "714fc1d09dd8dd047790927ac671d7beb69111fbf1e7f9f623295b804d4718d6",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukcache/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-cache",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukfpv/body.png": {
+   "sha256": "4ede5ba9eddd7cf34a0cdb884aa10cd86a26d91a1fedf2d63583c48b7bbffed8",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukfpv/candidates/forge-v1/body.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-fpv",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukhornet/hull.png": {
+   "sha256": "d8d00702453b60ef2aeab2544d21ae583fcdf724b7fbf203b388af41f6661321",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukhornet/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-hornet",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukmule/hull.png": {
+   "sha256": "d1d186524a8b2874da30cc41b6d845562a3ffc302da58a140e8711466318e33c",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukmule/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-mule",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukmule/turret.png": {
+   "sha256": "8caad7b28e1bf5308c1e7840822df862361e2227f0d4de38a9a00a215c9019e3",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukmule/candidates/forge-v1/turret.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-mule",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukquad/hull.png": {
+   "sha256": "279802eccb38532d4a12cc9e140f03380386f4a855ca6f276fa4b9de57d1e852",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukquad/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-quad",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ukseadrone/hull.png": {
+   "sha256": "7abcdac3d6a429a208f42c037d5d79266bb88aeebbd57ce99864190396936a28",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukseadrone/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-seadrone",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2uscca/hull.png": {
+   "sha256": "ed478f196fc67764cea915ec7433a9903f7619675bc7c26829b5ce143a6316c9",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2uscca/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-cca",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2usf47/hull.png": {
+   "sha256": "51e0363dce7e5f5a5bb8574c5d6d394e6782ea454663585d9128479e7136334b",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2usf47/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-f47",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2uslucas/hull.png": {
+   "sha256": "db297599c501f05059bbb4c1e37a5560ad2c9fba825084e4bbbd64de45baff0b",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2uslucas/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-lucas",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ustyphon/alt.png": {
+   "sha256": "be6e7099738bb24adacc477ad32a41ca33dea2059737bfcdb97c0b99e6fa450a",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ustyphon/candidates/forge-v1/alt.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-typhon",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2ustyphon/hull.png": {
+   "sha256": "d17e6da63d9107f6277674d6f375ef0827ee00cce7967ad58dbd7c058965beb3",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ustyphon/candidates/forge-v1/hull.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-typhon",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/rusfed.pal": {
+   "sha256": "84ac21faaece9ddbbf0a261e37576a55beef4152efd7f728e4f1443b0100a243",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2rfassault/candidates/forge-v1/russian-federation.pal",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "palette (index 0 transparent, 1 shadow, 16-31 player remap)",
+   "origin": "procedural",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "script": "computed by the route from the project's material classes and faction colours",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-assault",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/ukr.pal": {
+   "sha256": "f2ced406d2e4f4e1b59a80c66dc2d80a3ace3af37ac7ebb258d893e9a5f04c32",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swukr/candidates/forge-v1/ukraine.pal",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "palette (index 0 transparent, 1 shadow, 16-31 player remap)",
+   "origin": "procedural",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "script": "computed by the route from the project's material classes and faction colours",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-relay",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/usa.pal": {
+   "sha256": "313f328be8cf45de642c8dc1beac717f4fbcccd4de4fd299835049700ab53fc7",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2uscca/candidates/forge-v1/united-states.pal",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "palette (index 0 transparent, 1 shadow, 16-31 player remap)",
+   "origin": "procedural",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "script": "computed by the route from the project's material classes and faction colours",
+   "approved": null,
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-cca",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
    },
    "runtime": "referenced by rules/sequences"
   },
@@ -5049,6 +5912,191 @@
    },
    "runtime": "referenced by rules/sequences"
   },
+  "icons/r2orfirefly.png": {
+   "sha256": "e55da5790c0f587061833d55c230dbc8e406ab6e54d7cbb4942745d11f460976",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orfirefly/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2orfirefly/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-firefly",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2orhellscape.png": {
+   "sha256": "df505b2ef7790799dc14c1463649ddeb53982d127a294841462c115fd8213ef1",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orhellscape/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge_newfive_cameos.py",
+   "tool": "Concept Forge models (RTSAI-Art tools/forge/forge_newfive.py) or drawn shapes, composed by forge_newfive_cameos.py",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "nameBar": {
+    "text": "HELLSCAPE",
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2orhellscape/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept support power icon",
+    "forgeCommit": null
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2orquill.png": {
+   "sha256": "f69bd6716db8f95d2615243c58b31d92d796315c0fbf88e34ac02d98fcdb530f",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orquill/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2orquill/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-quill",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2orreserve.png": {
+   "sha256": "2a5089afa170080a2965a230d3250f284531d578b966003384c73899aa021056",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orreserve/candidates/forge-v1/cameo.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "nameBar": {
+    "text": "RESERVIST",
+    "fluentKey": "ra2-r2orreserve-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2orreserve/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-reserve",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2orthorn.png": {
+   "sha256": "d75f9eaf89cdda3c151d394eb7467f1fcb569a9d1a4cad875caea28a30d99073",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2orthorn/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2orthorn/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-or-thorn",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
   "icons/r2peykaap.png": {
    "sha256": "e5b4edc2da971ff737cf89dfb1d278ca73d1eef662216d45f54e11f9963993fd",
    "source": {
@@ -5134,6 +6182,154 @@
      "model": "built-in image generation tool (model ID unavailable)",
      "costUsd": null
     }
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2plhomar.png": {
+   "sha256": "334cbe081507b91c05db0a80a19cb71c04761dff293d5abd76949274869cca52",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plhomar/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2plhomar/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-homar",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2plk2.png": {
+   "sha256": "f813f438167f7c3f5d77cfea752848f7b0d57cb59875aef06e96039781253b70",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plk2/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2plk2/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-k2",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2plradio.png": {
+   "sha256": "187842798defea8df0dfb69998682f53f1a68f560f74e8c7f3cbed042d51a08b",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plradio/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge_newfive_cameos.py",
+   "tool": "Concept Forge models (RTSAI-Art tools/forge/forge_newfive.py) or drawn shapes, composed by forge_newfive_cameos.py",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "nameBar": {
+    "text": "ALLIED AIR",
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2plradio/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept support power icon",
+    "forgeCommit": null
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2plsan.png": {
+   "sha256": "a8ac90e59d338d2a25638e0d042ff769698f2c629f56d0a3d836332825b525ec",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2plsan/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2plsan/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-pl-san",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
    },
    "runtime": "referenced by rules/sequences"
   },
@@ -5299,6 +6495,117 @@
      "note": "only the rendered cameos are in the mod"
     },
     "unlabelled": "units/r2redspear/candidates/cameo-v3-render/cameo-nolabel.png"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2rfassault.png": {
+   "sha256": "ebbba68fb68502024b22040712f29f6dc6740adecb9050a149185a876fe376e5",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2rfassault/candidates/forge-v1/cameo.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "nameBar": {
+    "text": "ASSAULT",
+    "fluentKey": "ra2-r2rfassault-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2rfassault/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-assault",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2rfhowitzer.png": {
+   "sha256": "4003fcadfa555432558bce47e9999bd1071f8f58bfeb683b040b8a745a60db98",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2rfhowitzer/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2rfhowitzer/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-howitzer",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2rfmoth.png": {
+   "sha256": "c720963c894f78b0c20ca40fe1049b4f2560d5160914f1b37c5a2b870a4b56ff",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2rfmoth/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2rfmoth/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-moth",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
    },
    "runtime": "referenced by rules/sequences"
   },
@@ -5984,6 +7291,80 @@
    },
    "runtime": "referenced by rules/sequences"
   },
+  "icons/r2swrusfed.png": {
+   "sha256": "bbe90657e0cd4da9756ddc65fcb56660c8757ca6aba351f15ccba1c3d3960fe2",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swrusfed/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2swrusfed/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-ru-hammer",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2swukr.png": {
+   "sha256": "93c2f7b4b71ef0ccb7f556260fe388f63dae4322a1f7dea3387381e3a0ab7cf6",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2swukr/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2swukr/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-relay",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
   "icons/r2technical.png": {
    "sha256": "144d272394ec2490284bb3b5b3a694f2d5113769dc871b4bfc6097e62028daf9",
    "source": {
@@ -6245,6 +7626,376 @@
      "model": "built-in image generation tool (model ID unavailable)",
      "costUsd": null
     }
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2ukcache.png": {
+   "sha256": "8a65897d0c6b9419b452e9828cce2249e0f08642af481d23d0355d4ded9092c4",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukcache/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2ukcache/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-cache",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2ukfpv.png": {
+   "sha256": "a15012df567806de761e78a9da8ec1d98ccf55d4273adc34236ecb0bea8c1bff",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukfpv/candidates/forge-v1/cameo.png",
+    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "nameBar": {
+    "text": "GARAGE FPV",
+    "fluentKey": "ra2-r2ukfpv-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2ukfpv/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-fpv",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2ukhornet.png": {
+   "sha256": "784e80bc1bde88abf1e0b53e95a30f4db9c51301002cd9c4ab206da4fc714cdd",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukhornet/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2ukhornet/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-hornet",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2ukmule.png": {
+   "sha256": "7294b4b58ee1f60e83480bbbb224529af41ae772c0743189f07dac01e301793c",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukmule/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2ukmule/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-mule",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2ukseadrone.png": {
+   "sha256": "db8c49a0e1ef3ff62dcddbd85c10bc99360bf5aadd0e20baf12c399f8e5f28a1",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ukseadrone/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2ukseadrone/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-uk-seadrone",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2uscca.png": {
+   "sha256": "b7c8f17287f78017ff5a59f63efd6616581fd41f9d7a6d2cb54d3bd358c992e8",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2uscca/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2uscca/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-cca",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2usf47.png": {
+   "sha256": "7ff4974a76bd39e524dd83bb26414d3c77dcb1077b8cbc0c85cc2664afba7e98",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2usf47/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2usf47/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-f47",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2uskillchain.png": {
+   "sha256": "cb78360a1b231a838fcef7364b14cbb2a985f1d6e2c819ea13e023a466766a32",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2uskillchain/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge_newfive_cameos.py",
+   "tool": "Concept Forge models (RTSAI-Art tools/forge/forge_newfive.py) or drawn shapes, composed by forge_newfive_cameos.py",
+   "date": "2026-12-23",
+   "approved": "not reviewed by the owner yet: installed on 23 Dec 2026 on their request to finish the work with few questions; reversible",
+   "nameBar": {
+    "text": "DARK EAGLE",
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2uskillchain/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept support power icon",
+    "forgeCommit": null
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2uslucas.png": {
+   "sha256": "3202751f0d5d6b3875b0da4a6c82993850cce701775d7adfb46b91d5df68cc2f",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2uslucas/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2uslucas/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-lucas",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2ustyphon.png": {
+   "sha256": "26bdfd328c08d3d9ed021d9cfede0f4ed682565586af9b6a4fdaa6bb3de5b9d7",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2ustyphon/candidates/forge-v1/cameo.png",
+    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
+    "date": "2026-12-23"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-23",
+   "approved": null,
+   "nameBar": {
+    "text": null,
+    "fluentKey": null,
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2ustyphon/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-us-typhon",
+    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
    },
    "runtime": "referenced by rules/sequences"
   },

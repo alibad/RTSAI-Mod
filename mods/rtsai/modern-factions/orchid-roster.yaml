@@ -1,11 +1,9 @@
 # Orchid Shield signature units and the Hellscape. Everything else is the Coalition tree.
-# Art is reused from approved units until bespoke art is commissioned (each actor names its source below); the
-# generated drafts never enter git (AGENTS.md).
+# Art: the faction's own Concept Forge set (RTSAI-Art tools/forge/forge_newfive.py; orchid-sequences.yaml, forge/, icons/).
 
 # ---------------------------------------------------------------------------------------------------- Reservist
 # Every islander trains for the shore: cheap, quick to muster (half the build time of a rifleman) and weaker in the
-# open. Reservists hold ground: standing still they take 20% less damage. Art: Türkiye's Mechanized Rifleman
-# (r2trrifle).
+# open. Reservists hold ground: standing still they take 20% less damage.
 r2orreserve:
 	Inherits: ^Infantry
 	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
@@ -53,18 +51,18 @@ r2orreserve:
 			RadiationDeath: 1
 			PsychicDeath: 2
 			ElectroDeath: 1
-		DeathSequencePalette: r2trrifle-glb-player
+		DeathSequencePalette: forge-orchidplayer
 		DeathPaletteIsPlayerPalette: true
 	RenderSprites:
-		Image: r2trrifle
-		PlayerPalette: r2trrifle-glb-player
+		Image: r2orreserve
+		PlayerPalette: forge-orchidplayer
 	TakeCover:
 		ProneSequencePrefix: prone-
 
 # ---------------------------------------------------------------------------------------------------- Quill
 # Shoot and scoot: a road-mobile anti-ship launcher that hides while it stands still. Two sea-skimming missiles reach
 # 14 cells against ships; a single land-attack missile reaches 10. Firing, moving or taking damage reveals it for a
-# few seconds. Weak up close (minimum range 3 cells) and lightly armored. Art: Iran's Shore SSM launcher (r2coast).
+# few seconds. Weak up close (minimum range 3 cells) and lightly armored.
 r2orquill:
 	Inherits: ^R2ModernVehicle
 	Inherits@doctrine: ^R2Protected
@@ -86,11 +84,11 @@ r2orquill:
 		Locomotor: wheeled
 	Armament:
 		Weapon: R2OrchidQuillSSM
-		LocalOffset: 244,151,1220, 244,-151,1220
+		LocalOffset: 353,-167,538, 344,-56,609, 353,56,538, 344,167,609
 	Armament@land:
 		Name: secondary
 		Weapon: R2OrchidQuillStrike
-		LocalOffset: 244,151,1220, 244,-151,1220
+		LocalOffset: 353,-167,538, 344,-56,609, 353,56,538, 344,167,609
 	Cloak:
 		InitialDelay: 75
 		CloakDelay: 125
@@ -100,19 +98,21 @@ r2orquill:
 	WithRangeCircle:
 		Range: 14c0
 	RenderSprites:
-		Image: r2coast
-		PlayerPalette: r2prerender-iranplayer
+		Image: r2orquill
+		PlayerPalette: forge-orchidplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithFacingSpriteBody:
+	WithMoveAnimation:
+		MoveSequence: move
 	Turreted:
-		Offset: -322,0,0
+		Offset: -230,0,463
 	WithSpriteTurret:
 
 # ---------------------------------------------------------------------------------------------------- Firefly
 # Many cheap things beat one expensive thing: a small one-way drone, built fast and spent in swarms. Fireflies within
 # 3 cells of each other link up: with two others nearby each hits 25% harder, with four or more 50% harder. Fragile;
-# flak and fighters swat them. Art: Iran's loitering drone (r2loiter).
+# flak and fighters swat them.
 r2orfirefly:
 	Inherits: ^R2ModernDrone
 	-RenderVoxels:
@@ -132,7 +132,7 @@ r2orfirefly:
 		CruiseAltitude: 1536
 	Armament:
 		Weapon: R2OrchidFireflyCharge
-		LocalOffset: -18,2,67
+		LocalOffset: 250,0,0
 	RevealsShroud:
 		Range: 7c0
 	GrantConditionOnAttack:
@@ -159,19 +159,32 @@ r2orfirefly:
 		RequiresSelection: true
 		RequiresCondition: r2-orchid-swarm >= 2
 	RenderSprites:
-		Image: r2loiter
-		PlayerPalette: r2prerender-iranplayer
+		Image: r2orfirefly
+		PlayerPalette: forge-orchidplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithShadow:
 	WithFacingSpriteBody:
 	SpawnActorOnDeath:
-		Actor: r2loiterhusk
+		Actor: r2orfireflyhusk
+
+r2orfireflyhusk:
+	Inherits: ^R2DroneHusk
+	-RenderVoxels:
+	-WithVoxelBody:
+	RenderSprites:
+		Image: r2orfirefly
+		PlayerPalette: forge-orchidplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+		Sequence: idle-still
 
 # ---------------------------------------------------------------------------------------------------- Sea Thorn
 # A semi-submersible drone boat that lies in wait like a mine: still, it slips under the surface (only sonar and
 # anti-submarine ships see it); an enemy ship within 2 cells sets off its charge, which ends the boat. It holds its
-# position unless ordered. Art: the Cedar Guard's explosive skiff (r2hzskiff).
+# position unless ordered.
 r2orthorn:
 	Inherits: ^Ship
 	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
@@ -204,7 +217,7 @@ r2orthorn:
 		FacingTolerance: 24
 	Armament:
 		Weapon: R2OrchidThornCharge
-		LocalOffset: 520,0,434
+		LocalOffset: 640,0,200
 	GrantConditionOnAttack@trigger:
 		Condition: thorn-triggered
 	KillsSelf:
@@ -221,11 +234,13 @@ r2orthorn:
 		Range: 6c0
 	HitShape:
 	RenderSprites:
-		Image: r2hzskiff
-		PlayerPalette: r2prerender-lebanonplayer
+		Image: r2orthorn
+		PlayerPalette: forge-orchidplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithFacingSpriteBody:
+	WithMoveAnimation:
+		MoveSequence: move
 
 # ---------------------------------------------------------------------------------------------------- Hellscape
 # The strategic power, on the Tech Center: for 40 seconds the target area (6 cells) fills with loitering drones that
@@ -264,7 +279,7 @@ gatech:
 
 # The Hellscape over its area: never targeted, gone after 40 seconds (KillsSelf; a spawned actor's own LifeTime would
 # be cancelled by its first attack). Its drones launch from points spread over the area two to three cells up and
-# dive (LocalOffset); the mines strike only ships. Drone art: the Cedar Guard's FPV micro-drone (r2hzquad).
+# dive (LocalOffset); the mines strike only ships. The drones look like Fireflies.
 r2orhellscape:
 	Interactable:
 	Immobile:

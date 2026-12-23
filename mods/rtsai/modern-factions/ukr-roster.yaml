@@ -1,6 +1,6 @@
 # Ukraine signature units. Everything else is the Swarm tree Turkiye fields (ukr.yaml); the Spiderweb and its
-# launcher trucks are in ukr-strategic.yaml. Art is reused from approved units until bespoke art is commissioned (each
-# actor names its source); the icons are the source units' icons, with their generic labels.
+# launcher trucks are in ukr-strategic.yaml.
+# Art: the faction's own Concept Forge set (RTSAI-Art tools/forge/forge_newfive.py; ukr-sequences.yaml, forge/, icons/).
 
 # Turkiye keeps its own hero: Ukraine receives faction.turkey for the tree, so Kartal is closed to it here
 # (prerequisites restated from turkey-roster.yaml).
@@ -34,7 +34,7 @@ r2greywolf:
 # An operator with three FPV micro-drones on a rack, like the Cedar Guard's FPV Team, but the garage keeps iterating:
 # every 40 launches the team fields a better design (MK II: +20% drone damage; MK III: drones 25% faster and 20%
 # tougher), and a Tech Center adds one more iteration for every team (MK IV: another +20% damage). The team shares
-# its design with every allied FPV drone in its 8-cell link. Art: the Cedar Guard's FPV Team (r2hzfpv) and its drone.
+# its design with every allied FPV drone in its 8-cell link.
 r2ukfpv:
 	Inherits: ^R2TurkishInfantry
 	StrategicRole:
@@ -126,12 +126,12 @@ r2ukfpv:
 		RequiresSelection: true
 		RequiresCondition: r2-uk-garage >= 3
 	RenderSprites:
-		Image: r2hzfpv
-		PlayerPalette: r2hzfpv-glb-player
+		Image: r2ukfpv
+		PlayerPalette: forge-ukrplayer
 	TakeCover:
 		ProneSequencePrefix: prone-
 	WithDeathAnimation@normal:
-		DeathSequencePalette: r2hzfpv-glb-player
+		DeathSequencePalette: forge-ukrplayer
 		DeathPaletteIsPlayerPalette: true
 
 # The Garage Team's micro-drone: the Cedar Guard's drone (r2hzquad) plus the garage's iterations.
@@ -140,7 +140,8 @@ r2ukquad:
 	Tooltip:
 		Name: ra2-r2ukquad-name
 	RenderSprites:
-		Image: r2hzquad
+		Image: r2ukquad
+		PlayerPalette: forge-ukrplayer
 	ExternalCondition@mk2:
 		Condition: r2-uk-mk2
 	ExternalCondition@mk3:
@@ -163,7 +164,6 @@ r2ukquad:
 # ------------------------------------------------------------------------------------- Hornet Interceptor Drone
 # A cheap drone that hunts drones: it attacks only aircraft (FPV micro-drones included) and, with a magazine of four,
 # knocks enemy missiles out of the air within 4 cells (one a second; the magazine refills one round every 5 seconds).
-# Art: the Cedar Guard's one-way drone (r2hzdrone).
 r2ukhornet:
 	Inherits: ^R2ModernDrone
 	Inherits@AUTOTARGET: ^AutoTargetAir
@@ -191,7 +191,7 @@ r2ukhornet:
 		InvalidTargets: NoAutoTarget
 	Armament:
 		Weapon: R2UkInterceptCharge
-		LocalOffset: 62,-15,76
+		LocalOffset: 280,0,0
 	AmmoPool@intercept:
 		Name: intercept
 		Armaments: intercept-magazine
@@ -218,19 +218,32 @@ r2ukhornet:
 		EmptySequence: pip-ammoempty
 		Palette: pips
 	SpawnActorOnDeath:
-		Actor: r2hzdronehusk
+		Actor: r2ukhornethusk
 	-RenderVoxels:
 	RenderSprites:
-		Image: r2hzdrone
-		PlayerPalette: r2prerender-lebanonplayer
+		Image: r2ukhornet
+		PlayerPalette: forge-ukrplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithShadow:
 	WithFacingSpriteBody:
 
+r2ukhornethusk:
+	Inherits: ^R2DroneHusk
+	-RenderVoxels:
+	-WithVoxelBody:
+	RenderSprites:
+		Image: r2ukhornet
+		PlayerPalette: forge-ukrplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+		Sequence: idle-still
+
 # ----------------------------------------------------------------------------------------------- Wave Sea Drone
 # An explosive uncrewed boat that hunts ships: fast, low and hidden while it waits; it attacks only ships and is
-# destroyed by its own charge. Art: the Cedar Guard's Skiff (r2hzskiff).
+# destroyed by its own charge.
 r2ukseadrone:
 	Inherits: ^R2TurkishShip
 	StrategicRole:
@@ -262,7 +275,7 @@ r2ukseadrone:
 		FacingTolerance: 24
 	Armament:
 		Weapon: R2UkSeaDroneCharge
-		LocalOffset: 520,0,434
+		LocalOffset: 620,0,200
 	GrantConditionOnAttack@trigger:
 		Condition: usv-triggered
 	KillsSelf:
@@ -277,16 +290,17 @@ r2ukseadrone:
 		Range: 5c0
 	-RenderVoxels:
 	RenderSprites:
-		Image: r2hzskiff
-		PlayerPalette: r2prerender-lebanonplayer
+		Image: r2ukseadrone
+		PlayerPalette: forge-ukrplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithFacingSpriteBody:
+	WithMoveAnimation:
+		MoveSequence: move
 
 # ------------------------------------------------------------------------------------------- Mule Supply UGV
 # An uncrewed ground vehicle that carries ammunition and spare parts: allies within 4 cells reload 15% faster and
 # repair 1% of their health a second out of combat (^R2UkrSupplied). A remote machine gun for its own defense.
-# Art: the Tidebreakers' Technical (r2technical).
 r2ukmule:
 	Inherits: ^R2ModernVehicle
 	StrategicRole:
@@ -309,11 +323,11 @@ r2ukmule:
 		Locomotor: wheeled
 	Turreted:
 		TurnSpeed: 40
-		Offset: -186,0,0
+		Offset: 230,0,279
 	Armament:
 		Weapon: R2ReconGun
 		MuzzleSequence: muzzle
-		LocalOffset: 374,2,1056
+		LocalOffset: 334,0,174
 	ProximityExternalCondition@supply:
 		Condition: r2-uk-supply
 		Range: 4c0
@@ -326,9 +340,11 @@ r2ukmule:
 		Range: 7c0
 	-RenderVoxels:
 	RenderSprites:
-		Image: r2technical
-		PlayerPalette: r2prerender-yemenplayer
+		Image: r2ukmule
+		PlayerPalette: forge-ukrplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithFacingSpriteBody:
+	WithMoveAnimation:
+		MoveSequence: move
 	WithSpriteTurret:

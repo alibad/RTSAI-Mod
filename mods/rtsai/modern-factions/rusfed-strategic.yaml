@@ -10,11 +10,10 @@ r2swchina:
 # Winter Hammer (dossier: conventional heavy ballistic strike; no nuclear weapon). One launch everyone sees, a long
 # twelve-second flight, then one heavy blast and a ring of submunitions. With the orbital layer on it moves the shared
 # escalation meter 40 points (two states), the most of any faction power: the world reads a heavy ballistic launch as
-# a step towards the worst. The building reuses the Steel family's launch platform sprite, Iran's Missile City
-# (sw1-iran), because the China kit's two superweapon sprites are both taken (Strategic Uplink, Sky Lance); replace it
-# with bespoke art.
+# a step towards the worst. The building is the faction's own forge model: a launch
+# table with one heavy missile (r2swrusfed, rusfed-sequences.yaml).
 r2swrusfed:
-	Inherits: ^R2StrategicSw1
+	Inherits: ^R2StrategicSw2
 	Tooltip:
 		Name: ra2-r2swrusfed-name
 	Buildable:
@@ -23,11 +22,12 @@ r2swrusfed:
 	Valued:
 		Cost: 4000
 	RenderSprites:
-		Image: sw1-iran
+		Image: r2swrusfed
+		PlayerPalette: forge-rusfedplayer
 	NukePower@winterhammer:
 		OrderName: R2WinterHammer
-		IconImage: sw1-iran
-		Icon: icon
+		IconImage: r2swrusfed
+		Icon: power-icon
 		Cursor: nuke
 		ChargeInterval: 10500
 		Name: ra2-r2swrusfed-power-name

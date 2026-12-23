@@ -1,6 +1,5 @@
 # Russian Federation signature units. Everything else is the Steel tree China seeds (rusfed.yaml).
-# Art is reused from approved units until bespoke art is commissioned (each actor names its source); the icons are
-# the source units' icons, whose labels are generic (LOITER UAV, HOWITZER, RIFLE TEAM).
+# Art: the faction's own Concept Forge set (RTSAI-Art tools/forge/forge_newfive.py; rusfed-sequences.yaml, forge/, icons/).
 
 # China keeps its own hero and its own strategic power: the Russian Federation receives faction.china for the tree,
 # so both are closed to it here (prerequisites restated from china-roster.yaml and superweapons.yaml).
@@ -10,7 +9,7 @@ r2redspear:
 
 # ------------------------------------------------------------------------------------------- Assault Detachment
 # Cheap assault infantry that fights in groups: each Detachment links the others within 2 cells, and one with two or
-# more partners beside it takes 20% less damage (counted, never stacked further). Art: Israel's Rifle Team (r2ilrifle).
+# more partners beside it takes 20% less damage (counted, never stacked further).
 r2rfassault:
 	Inherits: ^R2ChineseInfantry
 	StrategicRole:
@@ -49,18 +48,17 @@ r2rfassault:
 		RequiresSelection: true
 		RequiresCondition: r2-rf-group >= 2
 	RenderSprites:
-		Image: r2ilrifle
-		PlayerPalette: r2ilrifle-glb-player
+		Image: r2rfassault
+		PlayerPalette: forge-rusfedplayer
 	TakeCover:
 		ProneSequencePrefix: prone-
 	WithDeathAnimation@normal:
-		DeathSequencePalette: r2ilrifle-glb-player
+		DeathSequencePalette: forge-rusfedplayer
 		DeathPaletteIsPlayerPalette: true
 
 # ------------------------------------------------------------------------------------------- Avalanche Howitzer
 # Heavy, slow, long-range attrition gun. Batteries fire faster: each other Avalanche within 6 cells cuts the reload
 # by 12%, up to two. Inaccurate on purpose: it wears an area down instead of picking off a target.
-# Art: Israel's Howitzer (r2ilhowitzer).
 r2rfhowitzer:
 	Inherits: ^R2ModernVehicle
 	Inherits@doctrine: ^R2Networked
@@ -90,7 +88,7 @@ r2rfhowitzer:
 	Armament:
 		Weapon: R2RfHeavyShell
 		MuzzleSequence: muzzle
-		LocalOffset: 694,-4,1371
+		LocalOffset: 690,0,1441
 	WithRangeCircle:
 		Range: 15c0
 	ProximityExternalCondition@battery:
@@ -114,15 +112,17 @@ r2rfhowitzer:
 		RequiresCondition: r2-rf-battery >= 1
 	-RenderVoxels:
 	RenderSprites:
-		Image: r2ilhowitzer
-		PlayerPalette: r2prerender-israelplayer
+		Image: r2rfhowitzer
+		PlayerPalette: forge-rusfedplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithFacingSpriteBody:
+	WithMoveAnimation:
+		MoveSequence: move
 
 # ----------------------------------------------------------------------------------------- Moth One-Way Drone
 # Cheap, slow, loud one-way drone, built in numbers to saturate air defense. It dives on military targets only
-# (vehicles, defenses, buildings, ships) and is gone when it hits. Art: Iran's Loitering Munition (r2loiter).
+# (vehicles, defenses, buildings, ships) and is gone when it hits.
 r2rfmoth:
 	Inherits: ^R2ModernDrone
 	StrategicRole:
@@ -145,7 +145,7 @@ r2rfmoth:
 		Range: 7c0
 	Armament:
 		Weapon: R2RfMothCharge
-		LocalOffset: -18,2,67
+		LocalOffset: 340,0,0
 	AmbientSound@loiter:
 		SoundFiles: ra2|modern-factions/audio/redsea-drone-loiter.wav
 		RequiresCondition: cruising
@@ -155,12 +155,25 @@ r2rfmoth:
 		RequiresCondition: expended
 		RemoveInstead: true
 	SpawnActorOnDeath:
-		Actor: r2loiterhusk
+		Actor: r2rfmothhusk
 	-RenderVoxels:
 	RenderSprites:
-		Image: r2loiter
-		PlayerPalette: r2prerender-iranplayer
+		Image: r2rfmoth
+		PlayerPalette: forge-rusfedplayer
 	BodyOrientation:
 		QuantizedFacings: 32
 	WithShadow:
 	WithFacingSpriteBody:
+
+r2rfmothhusk:
+	Inherits: ^R2DroneHusk
+	-RenderVoxels:
+	-WithVoxelBody:
+	RenderSprites:
+		Image: r2rfmoth
+		PlayerPalette: forge-rusfedplayer
+	BodyOrientation:
+		QuantizedFacings: 32
+	WithShadow:
+	WithFacingSpriteBody:
+		Sequence: idle-still

@@ -34,6 +34,11 @@ CHECKED = [
     "modern-factions/art-infantry-sequences.yaml",
     "standalone/units/units-sequences.yaml",
     "modern-factions/directorate-sequences.yaml",
+    "modern-factions/usa-sequences.yaml",
+    "modern-factions/poland-sequences.yaml",
+    "modern-factions/orchid-sequences.yaml",
+    "modern-factions/rusfed-sequences.yaml",
+    "modern-factions/ukr-sequences.yaml",
 ]
 
 

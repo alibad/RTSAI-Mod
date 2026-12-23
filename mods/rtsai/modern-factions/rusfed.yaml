@@ -85,3 +85,14 @@ gaweap:
 		Condition: roof-open
 		Duration: 50
 		ShowSelectionBar: false
+
+# The forge sheets' palette (index 0 transparent, 1 shadow, 16-31 player remap).
+^Palettes:
+	PaletteFromFile@forge-rusfed:
+		Name: forge-rusfed
+		Filename: ra2|modern-factions/forge/rusfed.pal
+		ShadowIndex: 1
+	PlayerColorPalette@forge-rusfed:
+		BasePalette: forge-rusfed
+		BaseName: forge-rusfedplayer
+		RemapIndex: 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31

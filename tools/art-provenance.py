@@ -186,7 +186,7 @@ def route_entry(rel: str, digest: str, art: Art) -> dict:
             cand = art.repo / "units" / stem / "candidates" / cid / "cameo.png"
             forge = True
     elif forge and "/" not in name:
-        cand = art.find(cid, name, digest)            # the faction's forge palette, shared by its actors
+        cand = art.find(cid, "*.pal", digest)         # the faction's forge palette, shared by its actors (named by catalog id)
     elif forge:
         actor_dir, fname = name.split("/", 1)
         cand = art.repo / "units" / actor_dir / "candidates" / cid / fname
@@ -251,7 +251,8 @@ def flag_entry(rel: str, digest: str, product: Path) -> dict:
                      "source and native pixel hashes sealed in tools/flag-sources/native-imports.json"}
 
 
-def build(args) -> dict:
+def build(args, keep: dict | None = None) -> dict:
+    """The whole record. Entries in `keep` (an earlier record's files) stand while the file's bytes are the same."""
     art = Art(args.art)
     referenced = referenced_paths()
     files = {}
@@ -261,7 +262,10 @@ def build(args) -> dict:
             continue
         digest = sha256(path.read_bytes())
         folder = rel.split("/", 1)[0]
-        if folder in ROUTES:
+        old = (keep or {}).get(rel)
+        if old and old["sha256"] == digest and not old.get("flags"):
+            entry = {k: v for k, v in old.items() if k != "runtime"}
+        elif folder in ROUTES:
             entry = route_entry(rel, digest, art)
         elif folder == "ui":
             entry = flag_entry(rel, digest, args.product)
@@ -309,8 +313,11 @@ def main() -> int:
     parser.add_argument("--art", type=Path, default=ROOT.parent / "RTSAI-Art")
     parser.add_argument("--product", type=Path, default=ROOT.parent / "OpenRA-AI")
     parser.add_argument("--check", action="store_true")
+    parser.add_argument("--update", action="store_true",
+                        help="write entries for new and changed files only (use it with a shallow RTSAI-Art clone, whose "
+                             "history would give every other entry the wrong commit)")
     args = parser.parse_args()
-    data = build(args)
+    data = build(args, json.loads(OUT.read_text(encoding="utf-8"))["files"] if args.update else None)
     problems = sorted(rel for rel, e in data["files"].items() if e.get("flags"))
     if args.check:
         recorded = json.loads(OUT.read_text(encoding="utf-8"))["files"] if OUT.exists() else {}
