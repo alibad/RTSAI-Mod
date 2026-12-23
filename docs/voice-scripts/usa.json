@@ -1,0 +1,178 @@
+{
+  "faction": "usa",
+  "nativeLanguage": "en-US",
+  "voiceDirection": "Plain American English, relaxed and exact: professionals who trust the picture in front of them and joke about the budget.",
+  "edge": "Sure of itself and a little spoiled: everything works, everything is expensive, and somebody has to sign for it.",
+  "sets": [
+    {
+      "voiceSet": "R2UsaairVoice",
+      "units": [
+        "r2usf47",
+        "r2uscca",
+        "r2uslucas"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "Flight lead",
+        "who": "A flight lead in their early forties, calm to the point of boredom at twice the speed of sound, who talks to a jet full of software like a well-trained dog.",
+        "delivery": "dry, unhurried radio calm",
+        "expressive": false,
+        "groundedIn": "The F-47 leads its CCA Wingmen inside a kill web; tagline 'Anywhere, tonight, and every shot counted.'"
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Lead here. Picture's clean."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Wingmen are listening. So am I."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Go ahead. I've got all night."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "On the way. Coffee's still hot."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Turning. Kids, keep up."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "New heading. Smooth air."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Tracked, shared, and gone."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "One shot. I'm told they're pricey."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Target's yours, wingman. Be polite."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They see me! That's new."
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Took a hit. She's flying it for me."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "My wingman never asks for leave."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "It lands itself. Don't tell my mother."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2UsavehicleVoice",
+      "units": [
+        "r2ustyphon"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The magazine chief",
+        "who": "A launcher chief in their fifties with a slow Southern drawl who counts every missile twice and hates paperwork more than incoming fire.",
+        "delivery": "slow, warm, deadpan",
+        "expressive": false,
+        "groundedIn": "The Typhon's slowly refilling magazine: four strike missiles, two for air defense."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Magazine's counted. Twice."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Launcher up. What are we buying?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Talk to me. Short words."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Rolling. She's wide, mind the gate."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Moving the store."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Easy on the brakes, that's inventory."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Sign here. Missile away."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Long way off? That's the idea."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "One less on the shelf."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey! We're under fire back here!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Dented. Still in warranty."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Empty rack, full inbox."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "I don't miss. I can't afford to."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No real person, unit, battle, town or politician is named or imitated; stock synthetic voices only.",
+    "No slogans, no religious phrases, no insults about any people. Targets are 'it', 'the target' or 'the column', never a nation.",
+    "English only: there is no second language, so the faction-language and English settings play the same clips.",
+    "The money jokes are about the unit's own budget, not about any war."
+  ]
+}

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Ship the v2 personality voice lines (tools/voice-candidates.py) into the seven modern factions' voice sets.
+"""Ship the v2 personality voice lines (tools/voice-candidates.py) into the modern factions' voice sets.
 
 The owner picked OpenAI gpt-4o-mini-tts for the Arabic dialects, Hebrew, Persian and Turkish on 20 Dec 2026 (Review
-inbox bake-off, voice-bakeoff-<lang>); Mandarin stays on Chatterbox and English on Kokoro. This copies every take of
+inbox bake-off, voice-bakeoff-<lang>); Mandarin stays on Chatterbox and English on Kokoro. The United
+States, Poland, Orchid Shield, Russia and Ukraine joined on 23 Dec 2026 (native lines on OpenAI too). This copies every take of
 each docs/voice-scripts set from the drafts folder into mods/rtsai/modern-factions/audio as
 v2-<faction>-<set>-<lineId>-<lang>.wav, and points the sets at them:
 
@@ -16,10 +17,12 @@ native and __en = English. The voice-language contract (standalone/audio/voice-l
 audio/PROVENANCE.json get the new pools and records. Files are 22.05 kHz mono 16-bit: the voice chains already cut
 everything above 5.4-7.6 kHz, so 44.1 kHz would only double the download.
 
-  python tools/voice-ship.py [--drafts D:/Generated/RTSAI/voice-candidates-20261215-v2] [--set R2...Voice] [--dry-run]
+  python tools/voice-ship.py [--drafts D:/Generated/RTSAI/voice-candidates-20261215-v2] [--faction poland] [--set R2...Voice] [--dry-run]
   python tools/voice-ship.py --classic [--dry-run]   # the classic countries' <set>__<country> native sets
 
-Rerunnable: it rewrites the same event lines and replaces the same records each time.
+Rerunnable: it rewrites the same event lines and replaces the records of the sets it ships; other sets keep theirs.
+A faction with no takes in the drafts folder is left alone. A set that is not in the contract yet (its base block only
+inherits another faction's voice) gets its own blocks and contract entry.
 """
 from __future__ import annotations
 
@@ -52,6 +55,11 @@ def short(faction: str, voice_set: str) -> str:
     return name or "unit"
 
 
+def key_language(native: str) -> str:
+    """The language tag in a native take's key and file name; an English faction's own lines are the English takes."""
+    return "en" if native.startswith("en") else native
+
+
 def file_name(faction: str, voice_set: str, line_id: str, lang: str) -> str:
     return f"v2-{faction}-{short(faction, voice_set)}-{line_id}-{lang.lower()}"
 
@@ -67,7 +75,7 @@ def pools(script: dict, s: dict) -> dict[str, dict[str, list[str]]]:
     out = {}
     for event, slots in plan.items():
         lines = [l for slot in slots for l in by_slot.get(slot, [])]
-        out[event] = {"faction": [PREFIX + file_name(script["faction"], s["voiceSet"], l["id"], script["nativeLanguage"]) for l in lines],
+        out[event] = {"faction": [PREFIX + file_name(script["faction"], s["voiceSet"], l["id"], key_language(script["nativeLanguage"])) for l in lines],
                       "english": [PREFIX + file_name(script["faction"], s["voiceSet"], l["id"], "en") for l in lines]}
     return out
 
@@ -97,6 +105,29 @@ def rewrite_block(text: str, header: str, events: dict[str, list[str]], note: st
     if note:
         out.insert(0, f"\t# v2 voices (owner pick 20 Dec 2026, tools/voice-ship.py). {note}")
     return text[:m.start(1)] + "\n".join(out) + text[m.end(1):]
+
+
+NEW_FACTIONS = ("usa", "poland", "orchid", "rusfed", "ukr")  # got their own voices on 23 Dec 2026
+NEW_SET_EVENTS = ("Select", "Move", "Attack", "Action")
+DEATHS = "igidia, igidib, igidic"
+
+
+def add_new_set(contract: dict, yaml_text: dict[Path, str], faction: str, vs: str) -> None:
+    """Give a set that only borrowed another faction's voice its own base, __faction and __en blocks."""
+    source, languages = MF / f"{faction}-voices.yaml", MF / "voice-language.yaml"
+    text = yaml_text.get(source) or source.read_text(encoding="utf-8")
+    block = (f"{vs}:\n\tInherits: ^InfantryDeath\n\tDefaultVariant: .wav\n\tVoices:\n"
+             + "".join(f"\t\t{e}:\n" for e in NEW_SET_EVENTS) + f"\t\tDie: {DEATHS}\n")
+    text, count = re.subn(rf"^{re.escape(vs)}:\n\tInherits: \w+__en\n", block, text, flags=re.M)
+    if count != 1:
+        raise SystemExit(f"{vs}: expected one borrowed block in {source.name}, found {count}")
+    yaml_text[source] = text
+    text = yaml_text.get(languages) or languages.read_text(encoding="utf-8")
+    blocks = "\n".join(f"{vs}__{side}:\n\tInherits: {vs}\n\tVoices:\n" + "".join(f"\t\t{e}:\n" for e in NEW_SET_EVENTS)
+                       for side in ("faction", "en"))
+    head, mark, tail = text.partition(CLASSIC_BEGIN)
+    yaml_text[languages] = head.rstrip("\n") + "\n\n" + blocks + ("\n" + mark + tail if mark else "")
+    contract["voiceSets"][vs] = {"source": source.name, "events": {e: {} for e in NEW_SET_EVENTS}}
 
 
 CLASSIC_SCRIPTS = ROOT / "docs" / "voice-scripts" / "classic"
@@ -192,6 +223,7 @@ def classic(args, ffmpeg: str) -> int:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--drafts", type=Path, default=Path("D:/Generated/RTSAI/voice-candidates-20261215-v2"))
+    ap.add_argument("--faction", action="append")
     ap.add_argument("--set", action="append")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--classic", action="store_true",
@@ -206,24 +238,30 @@ def main() -> int:
     contract = json.loads(CONTRACT.read_text(encoding="utf-8"))
     prov = json.loads((AUDIO / "PROVENANCE.json").read_text(encoding="utf-8"))
     yaml_text: dict[Path, str] = {}
-    clips = [c for c in contract["clips"] if not c["file"].startswith("v2-")]
-    records = [r for r in prov["voice_lines"] if not r["filename"].startswith("v2-")]
+    scripts = [(script, [s for s in script["sets"] if (not args.set or s["voiceSet"] in args.set)
+                         and any(k.startswith(f"{script['faction']}/{s['voiceSet']}/") for k in manifest)])
+               for script in VC.load_scripts(args.faction)]
+    replaced = tuple(f"v2-{script['faction']}-{short(script['faction'], s['voiceSet'])}-" for script, sets in scripts for s in sets)
+    clips = [c for c in contract["clips"] if not c["file"].startswith(replaced)]
+    records = [r for r in prov["voice_lines"] if not r["filename"].startswith(replaced)]
     new_clips, new_records, shipped, missing_takes = [], [], [], []
-    for script in VC.load_scripts():
-        native = script["nativeLanguage"]
-        for s in script["sets"]:
+    for script, sets in scripts:
+        native = key_language(script["nativeLanguage"])
+        for s in sets:
             vs = s["voiceSet"]
-            if args.set and vs not in args.set:
-                continue
+            if vs not in contract["voiceSets"]:
+                add_new_set(contract, yaml_text, script["faction"], vs)
             source = MF / contract["voiceSets"][vs]["source"]
             ev = pools(script, s)
+            pick = ("23 Dec 2026, not reviewed by a native speaker" if script["faction"] in NEW_FACTIONS
+                    else "owner pick 20 Dec 2026, Review inbox voice2-*")
             used = {l["id"] for l in s["lines"] if l["slot"] != "feedback"}
             unused = [l for l in s["lines"] if l["slot"] == "feedback"]
             for line in s["lines"]:
                 if line["id"] not in used:
                     continue
-                for lang in ("en", native):
-                    key = f"{script['faction']}/{vs}/{line['id']}-{lang if lang != 'en' else 'en'}"
+                for lang in dict.fromkeys(("en", native)):
+                    key = f"{script['faction']}/{vs}/{line['id']}-{lang}"
                     wav = args.drafts / "wav" / (key + ".wav")
                     rec = manifest.get(key)
                     if not wav.exists() or not rec or "error" in rec:
@@ -251,7 +289,7 @@ def main() -> int:
                         "cost_usd_estimate": rec.get("usd_estimate") if openai else 0,
                         "sample_rate": 22050, "channels": 1, "sample_width_bits": 16, "sha256": sha,
                         "synthetic_voice_disclosed": True, "human_approved": False,
-                        "source": f"{args.drafts.name}/wav/{key}.wav (owner pick 20 Dec 2026, Review inbox voice2-*)",
+                        "source": f"{args.drafts.name}/wav/{key}.wav ({pick})",
                         "shipped_at": dt.date.today().isoformat(), "generator": "tools/voice-candidates.py + tools/voice-ship.py"})
             # YAML: base set native only, __faction native, __en English.
             note = ("Feedback lines (no engine event) not shipped: " + "; ".join(f"{l['id']} \"{l['en']}\"" for l in unused)
@@ -275,10 +313,14 @@ def main() -> int:
         "license": "OpenAI API terms: the customer owns the output and may use it commercially; disclose that the voice is AI",
         "license_evidence": "https://openai.com/policies/terms-of-use (Content: output assigned to the customer); "
                             "https://platform.openai.com/docs/guides/text-to-speech (disclose AI-generated voices)",
-        "used_for": "v2-* native lines in Arabic (ar-LB, ar-YE, ar-SA), Hebrew, Persian and Turkish, owner's pick on 20 Dec 2026"}
+        "used_for": "v2-* native lines in Arabic (ar-LB, ar-YE, ar-SA), Hebrew, Persian and Turkish, owner's pick on 20 Dec 2026; Polish, "
+                    "Ukrainian, Russian and Taiwanese Mandarin (zh-TW) since 23 Dec 2026"}
     if "v2-*" not in prov["policy"]:
         prov["policy"] += (" Exception since 20 Dec 2026 (owner's choice): the v2-* Arabic, Hebrew, Persian and Turkish lines "
                            "come from OpenAI's API with its stock synthetic voices, not a local engine; nothing is cloned.")
+    if "zh-TW" not in prov["policy"]:
+        prov["policy"] += (" Since 23 Dec 2026 the same holds for the v2-* lines of Poland (pl-PL), Ukraine (uk-UA), the "
+                           "Russian Federation (ru-RU) and Orchid Shield (zh-TW).")
     if args.dry_run:
         print(f"dry run: {len(shipped)} sets, {len(new_records)} files")
         return 0

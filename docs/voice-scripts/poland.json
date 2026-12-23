@@ -1,0 +1,136 @@
+{
+  "faction": "poland",
+  "nativeLanguage": "pl-PL",
+  "voiceDirection": "Everyday Polish with dry, dark humour: stubborn tank crews who complain about everything and never move back.",
+  "edge": "Stubborn and grumbling: it expects the worst, packs sandwiches, and holds the line anyway.",
+  "sets": [
+    {
+      "voiceSet": "R2PolandvehicleVoice",
+      "units": [
+        "r2plk2",
+        "r2plhomar",
+        "r2plsan"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The line",
+        "who": "A forty-something tank sergeant, broad and unhurried, with a gravelly voice, a thermos and an opinion about the weather.",
+        "delivery": "gruff, dry, warm underneath",
+        "expressive": false,
+        "groundedIn": "K2 tanks take less damage while they hold; tagline 'Hold the line. Not one meter.'"
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "We're standing. We like standing.",
+          "native": "Stoimy. Lubimy stać.",
+          "translit": "Stoimy. Lubimy stać.",
+          "literal": "We are standing. We like standing."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "What is it this time?",
+          "native": "Co tym razem?",
+          "translit": "Co tym razem?",
+          "literal": "What this time?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Crew's here. Tea's here.",
+          "native": "Załoga jest. Herbata jest.",
+          "translit": "Załoga jest. Herbata jest.",
+          "literal": "The crew is here. The tea is here."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Fine, fine. We're rolling.",
+          "native": "Dobra, dobra. Jedziemy.",
+          "translit": "Dobra, dobra. Jedziemy.",
+          "literal": "Good, good. We're driving."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Slowly, but we'll get there.",
+          "native": "Powoli, ale dojedziemy.",
+          "translit": "Powoli, ale dojedziemy.",
+          "literal": "Slowly, but we will arrive."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Forward. Mind the mud.",
+          "native": "Naprzód. Uwaga na błoto.",
+          "translit": "Naprzód. Uwaga na błoto.",
+          "literal": "Forward. Watch the mud."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Loaded. Goodbye.",
+          "native": "Załadowane. Do widzenia.",
+          "translit": "Załadowane. Do widzenia.",
+          "literal": "Loaded. Goodbye."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Not one step further.",
+          "native": "Ani kroku dalej.",
+          "translit": "Ani kroku dalej.",
+          "literal": "Not a step further."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "There. Now it's quiet.",
+          "native": "No. I jest spokój.",
+          "translit": "No. I jest spokój.",
+          "literal": "There. And there is peace."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They're hitting us! How rude!",
+          "native": "Strzelają do nas! Co za maniery!",
+          "translit": "Strzelają do nas! Co za maniery!",
+          "literal": "They are shooting at us! What manners!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "It's only paint.",
+          "native": "To tylko lakier.",
+          "translit": "To tylko lakier.",
+          "literal": "It is only the paint."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "It could be worse. It will be.",
+          "native": "Mogło być gorzej. I będzie.",
+          "translit": "Mogło być gorzej. I będzie.",
+          "literal": "It could have been worse. And it will be."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Grandma's sandwiches. Best armor there is.",
+          "native": "Kanapki od babci. Najlepszy pancerz.",
+          "translit": "Kanapki od babci. Najlepszy pancerz.",
+          "literal": "Sandwiches from grandma. The best armor."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No real person, unit, battle, town or politician is named or imitated; stock synthetic voices only.",
+    "No slogans, no religious phrases, no insults about any people. Targets are 'it', 'the target' or 'the column', never a nation.",
+    "No partition, wartime or uprising references: the stubbornness is about the crew and its lunch.",
+    "'Ani kroku' (not one step) is common speech; reviewer, check it does not read as a slogan."
+  ]
+}

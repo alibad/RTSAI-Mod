@@ -1,0 +1,628 @@
+{
+  "faction": "ukr",
+  "nativeLanguage": "uk-UA",
+  "voiceDirection": "Everyday Ukrainian, quick and warm with workshop humour: engineers, farmers and gamers who fix it tonight and fly it tomorrow.",
+  "edge": "Inventive and tireless: held together with tape, improved every night, and proud of the tape.",
+  "sets": [
+    {
+      "voiceSet": "R2UkrinfantryVoice",
+      "units": [
+        "r2trrifle",
+        "r2trat",
+        "r2trdroneop"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The neighbours",
+        "who": "A cheerful farmer in their forties turned squad leader, broad voice, practical, treats every order like a job on the farm.",
+        "delivery": "warm, brisk, practical",
+        "expressive": false,
+        "groundedIn": "Built at the kitchen table: ordinary people doing a hard job together."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Here. What needs fixing?",
+          "native": "Тут. Що лагодити?",
+          "translit": "Tut. Shcho lahodyty?",
+          "literal": "Here. What to repair?"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Good day. We're listening.",
+          "native": "Добрий день. Слухаємо.",
+          "translit": "Dobryy den'. Slukhayemo.",
+          "literal": "Good day. We're listening."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Everyone's here. Even the dog.",
+          "native": "Усі тут. Навіть пес.",
+          "translit": "Usi tut. Navit' pes.",
+          "literal": "All here. Even the dog."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Let's go, while it's light.",
+          "native": "Ходімо, поки видно.",
+          "translit": "Khodimo, poky vydno.",
+          "literal": "Let's go while it is visible."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Across the field, carefully.",
+          "native": "Через поле, обережно.",
+          "translit": "Cherez pole, oberezhno.",
+          "literal": "Across the field, carefully."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "On our way. Boots on.",
+          "native": "Йдемо. Взулися.",
+          "translit": "Ydemo. Vzulysya.",
+          "literal": "We're going. We put on shoes."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "To work.",
+          "native": "До роботи.",
+          "translit": "Do roboty.",
+          "literal": "To work."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Calmly. One at a time.",
+          "native": "Спокійно. По одному.",
+          "translit": "Spokiyno. Po odnomu.",
+          "literal": "Calmly. One by one."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "That one's in our garden.",
+          "native": "Він у нашому городі.",
+          "translit": "Vin u nashomu horodi.",
+          "literal": "It is in our vegetable garden."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They're shooting! Get down!",
+          "native": "Стріляють! Лягай!",
+          "translit": "Strilyayut'! Lyahay!",
+          "literal": "They're shooting! Lie down!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "It'll heal before the wedding.",
+          "native": "До весілля заживе.",
+          "translit": "Do vesillya zazhyve.",
+          "literal": "It will heal by the wedding."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "The harvest won't wait.",
+          "native": "Врожай не чекатиме.",
+          "translit": "Vrozhay ne chekatyme.",
+          "literal": "The harvest will not wait."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Mum packed for ten people.",
+          "native": "Мама наготувала на десятьох.",
+          "translit": "Mama nahotuvala na desyat'okh.",
+          "literal": "Mum cooked for ten."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2UkrvehicleVoice",
+      "units": [
+        "r2ukmule",
+        "r2ukcache",
+        "r2bozkir",
+        "r2aras",
+        "r2yildirim",
+        "r2gokkalkan",
+        "r2sancak"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The tractor mechanic",
+        "who": "A mechanic in their fifties with oily hands and a rumbling voice, who can start anything with a wire and a kind word.",
+        "delivery": "rumbling, amused, unhurried",
+        "expressive": false,
+        "groundedIn": "Mules keep the line fed and repaired."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "She runs. Don't ask how.",
+          "native": "Працює. Не питай як.",
+          "translit": "Pratsyuye. Ne pytay yak.",
+          "literal": "It works. Don't ask how."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Hand me the key. The big one.",
+          "native": "Дай ключ. Великий.",
+          "translit": "Day klyuch. Velykyy.",
+          "literal": "Give the wrench. The big one."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Engine's singing.",
+          "native": "Двигун співає.",
+          "translit": "Dvyhun spivaye.",
+          "literal": "The engine is singing."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Loaded. We're off.",
+          "native": "Завантажили. Поїхали.",
+          "translit": "Zavantazhyly. Poyikhaly.",
+          "literal": "We loaded. Off we went."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Hold on, there's a pothole.",
+          "native": "Тримайся, яма.",
+          "translit": "Trymaysya, yama.",
+          "literal": "Hold on, a pit."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "I've towed worse.",
+          "native": "Я й гірше тягав.",
+          "translit": "Ya y hirshe tyahav.",
+          "literal": "I have dragged worse."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Well, let's try it.",
+          "native": "Ну, спробуймо.",
+          "translit": "Nu, sprobuymo.",
+          "literal": "Well, let's try."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "It shoots, too. I checked.",
+          "native": "Воно ще й стріляє.",
+          "translit": "Vono shche y strilyaye.",
+          "literal": "It also shoots."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Careful, it kicks.",
+          "native": "Обережно, хвицається.",
+          "translit": "Oberezhno, khvytsayet'sya.",
+          "literal": "Careful, it kicks like a cow."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey! I just painted that!",
+          "native": "Гей! Я щойно фарбував!",
+          "translit": "Hey! Ya shchoyno farbuvav!",
+          "literal": "Hey! I just painted!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Tape. Bring more tape.",
+          "native": "Скотч. Ще скотчу.",
+          "translit": "Skotch. Shche skotchu.",
+          "literal": "Tape. More tape."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "If it moves, it's not broken.",
+          "native": "Їде, значить не зламане.",
+          "translit": "Yide, znachyt' ne zlamane.",
+          "literal": "It drives, so it's not broken."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "A tractor taught me everything.",
+          "native": "Усього мене навчив трактор.",
+          "translit": "Us'oho mene navchyv traktor.",
+          "literal": "A tractor taught me everything."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2UkrdroneVoice",
+      "units": [
+        "r2ukhornet",
+        "r2kuzgun",
+        "r2turna",
+        "r2sahin"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The hornet nest",
+        "who": "A sharp, fast-talking engineer in their early thirties who names every firmware version and hates every other drone in the sky.",
+        "delivery": "fast, precise, gleeful",
+        "expressive": true,
+        "groundedIn": "Hornets hunt drones and knock missiles down."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "The nest is awake.",
+          "native": "Гніздо не спить.",
+          "translit": "Hnizdo ne spyt'.",
+          "literal": "The nest does not sleep."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "New firmware. Two hours old.",
+          "native": "Нова прошивка. Дві години.",
+          "translit": "Nova proshyvka. Dvi hodyny.",
+          "literal": "New firmware. Two hours."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Radar's clear. For now.",
+          "native": "Радар чистий. Поки що.",
+          "translit": "Radar chystyy. Poky shcho.",
+          "literal": "The radar is clean. For now."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Buzzing over.",
+          "native": "Дзижчимо туди.",
+          "translit": "Dzyzhchymo tudy.",
+          "literal": "We're buzzing there."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Climbing.",
+          "native": "Набираю висоту.",
+          "translit": "Nabyrayu vysotu.",
+          "literal": "Gaining height."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Straight line, full throttle.",
+          "native": "Прямо, повний газ.",
+          "translit": "Pryamo, povnyy haz.",
+          "literal": "Straight, full gas."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "I see it. I sting it.",
+          "native": "Бачу. Зараз вжалю.",
+          "translit": "Bachu. Zaraz vzhalyu.",
+          "literal": "I see. Now I will sting."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "This sky is taken.",
+          "native": "Небо зайняте.",
+          "translit": "Nebo zaynyate.",
+          "literal": "The sky is occupied."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Drone against drone. Mine's better.",
+          "native": "Дрон на дрон. Мій кращий.",
+          "translit": "Dron na dron. Miy krashchyy.",
+          "literal": "Drone on drone. Mine is better."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Hey, that's the only prototype!",
+          "native": "Гей, це єдиний прототип!",
+          "translit": "Hey, tse yedynyy prototyp!",
+          "literal": "Hey, this is the only prototype!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Lost a propeller. Three left.",
+          "native": "Мінус гвинт. Ще три.",
+          "translit": "Minus hvynt. Shche try.",
+          "literal": "Minus a propeller. Three more."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "It worked in the kitchen.",
+          "native": "На кухні працювало.",
+          "translit": "Na kukhni pratsyuvalo.",
+          "literal": "In the kitchen it worked."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Version nine. Eight was yesterday.",
+          "native": "Версія дев'ять. Вісім була вчора.",
+          "translit": "Versiya devyat'. Visim bula vchora.",
+          "literal": "Version nine. Eight was yesterday."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2UkrfpvVoice",
+      "units": [
+        "r2ukfpv"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The gamer",
+        "who": "A nineteen-year-old drone racer, light quick voice, goggles on, who apologises to their thumbs and never stops talking.",
+        "delivery": "light, breathless, excited",
+        "expressive": true,
+        "groundedIn": "FPV Garage Teams improve every 40 launches: MK II, III, IV."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Goggles on!",
+          "native": "Окуляри є!",
+          "translit": "Okulyary ye!",
+          "literal": "The goggles are there!"
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "One more round?",
+          "native": "Ще один раунд?",
+          "translit": "Shche odyn raund?",
+          "literal": "One more round?"
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Thumbs ready.",
+          "native": "Пальці готові.",
+          "translit": "Pal'tsi hotovi.",
+          "literal": "Fingers ready."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Running, don't shake the antenna!",
+          "native": "Біжу, не трусіть антену!",
+          "translit": "Bizhu, ne trusit' antenu!",
+          "literal": "I'm running, don't shake the antenna!"
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Moving the garage.",
+          "native": "Переносимо гараж.",
+          "translit": "Perenosymo harazh.",
+          "literal": "We're carrying the garage over."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Wait, my cable! Okay, going.",
+          "native": "Стоп, кабель! Все, йду.",
+          "translit": "Stop, kabel'! Vse, ydu.",
+          "literal": "Stop, the cable! Done, I'm going."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "In through the window.",
+          "native": "Заходжу у вікно.",
+          "translit": "Zakhodzhu u vikno.",
+          "literal": "I'm entering the window."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Three, two, contact.",
+          "native": "Три, два, контакт.",
+          "translit": "Try, dva, kontakt.",
+          "literal": "Three, two, contact."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "New record!",
+          "native": "Новий рекорд!",
+          "translit": "Novyy rekord!",
+          "literal": "New record!"
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "I can't see, I'm in goggles!",
+          "native": "Я не бачу, я в окулярах!",
+          "translit": "Ya ne bachu, ya v okulyarakh!",
+          "literal": "I can't see, I'm in goggles!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Ow. Restart.",
+          "native": "Ой. Рестарт.",
+          "translit": "Oy. Restart.",
+          "literal": "Ow. Restart."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Mum said games were useless.",
+          "native": "Мама казала, ігри то дурня.",
+          "translit": "Mama kazala, ihry to durnya.",
+          "literal": "Mum said games are nonsense."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Coffee, solder, repeat.",
+          "native": "Кава, паяльник, знову.",
+          "translit": "Kava, payal'nyk, znovu.",
+          "literal": "Coffee, soldering iron, again."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2UkrnavalVoice",
+      "units": [
+        "r2ukseadrone",
+        "r2marmara",
+        "r2ege",
+        "r2poyraz"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The dry-land admiral",
+        "who": "A former river ferry pilot in their late fifties, commanding boats from a van on a hill, with a salty voice and no sea legs.",
+        "delivery": "salty, wry, conspiratorial",
+        "expressive": false,
+        "groundedIn": "Wave Sea Drones hide while they wait and hunt ships."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Admiral of the van. Listening.",
+          "native": "Адмірал фургона слухає.",
+          "translit": "Admiral furhona slukhaye.",
+          "literal": "The admiral of the van is listening."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "Waves are small today.",
+          "native": "Хвилі сьогодні малі.",
+          "translit": "Khvyli s'ohodni mali.",
+          "literal": "The waves are small today."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Boat's wet. I'm dry.",
+          "native": "Човен мокрий, я сухий.",
+          "translit": "Choven mokryy, ya sukhyy.",
+          "literal": "The boat is wet, I am dry."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Casting off, from here.",
+          "native": "Відчалюю. Дистанційно.",
+          "translit": "Vidchalyuyu. Dystantsiyno.",
+          "literal": "Casting off. Remotely."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Low and fast.",
+          "native": "Низько і швидко.",
+          "translit": "Nyz'ko i shvydko.",
+          "literal": "Low and fast."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Along the moonlight.",
+          "native": "Місячною доріжкою.",
+          "translit": "Misyachnoyu dorizhkoyu.",
+          "literal": "Along the moon path."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Full ahead, and hold your breath.",
+          "native": "Повний вперед, не дихати.",
+          "translit": "Povnyy vpered, ne dykhaty.",
+          "literal": "Full ahead, don't breathe."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Small boat, big hello.",
+          "native": "Малий човен, великий привіт.",
+          "translit": "Malyy choven, velykyy pryvit.",
+          "literal": "Small boat, big greeting."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Here comes the wave.",
+          "native": "Хвиля йде.",
+          "translit": "Khvylya yde.",
+          "literal": "The wave is coming."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They've spotted my boat!",
+          "native": "Мій човен помітили!",
+          "translit": "Miy choven pomityly!",
+          "literal": "They noticed my boat!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Leaking. It's a boat, it's allowed.",
+          "native": "Протікає. Човну можна.",
+          "translit": "Protikaye. Chovnu mozhna.",
+          "literal": "It leaks. A boat is allowed."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I get seasick, you know.",
+          "native": "Мене взагалі заколисує.",
+          "translit": "Mene vzahali zakolysuye.",
+          "literal": "I actually get seasick."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "A fleet, from a folding chair.",
+          "native": "Флот зі складаного стільця.",
+          "translit": "Flot zi skladanoho stil'tsya.",
+          "literal": "A fleet from a folding chair."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No real person, unit, battle, town or politician is named or imitated; stock synthetic voices only.",
+    "No slogans, no religious phrases, no insults about any people. Targets are 'it', 'the target' or 'the column', never a nation.",
+    "No war slogans, salutes, songs or place names, and no lines about the enemy as people: the humour is about tape, batteries, coffee and grandmothers.",
+    "Pure Ukrainian vocabulary (no Russian mixing); a native speaker should still read it."
+  ]
+}

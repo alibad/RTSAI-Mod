@@ -1,0 +1,628 @@
+{
+  "faction": "rusfed",
+  "nativeLanguage": "ru-RU",
+  "voiceDirection": "Everyday modern Russian, low and weary with deadpan humour: people who have done this in the cold for a long time and expect nothing to work the first time.",
+  "edge": "Fatalistic and patient: everything is old, late and heavy, and it arrives anyway.",
+  "sets": [
+    {
+      "voiceSet": "R2RusfedinfantryVoice",
+      "units": [
+        "r2rfassault",
+        "r2cnrifle",
+        "r2cnportable",
+        "r2cnnetwork"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The detachment",
+        "who": "A tired sergeant in their late thirties, flat voice, wet boots, who counts the squad out loud and trusts nobody's map.",
+        "delivery": "flat, tired, deadpan",
+        "expressive": false,
+        "groundedIn": "Assault Detachments harden in groups of three or more."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Detachment's here. Nearly all of it.",
+          "native": "Отряд здесь. Почти весь.",
+          "translit": "Otryad zdes'. Pochti ves'.",
+          "literal": "The detachment is here. Almost all."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "I'm listening. My feet are wet.",
+          "native": "Слушаю. Ноги мокрые.",
+          "translit": "Slushayu. Nogi mokrye.",
+          "literal": "I'm listening. Feet are wet."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Well? What now?",
+          "native": "Ну? Что теперь?",
+          "translit": "Nu? Chto teper'?",
+          "literal": "Well? What now?"
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Up. We're going.",
+          "native": "Подъём. Идём.",
+          "translit": "Podyom. Idyom.",
+          "literal": "Get up. We're going."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "On foot again.",
+          "native": "Опять пешком.",
+          "translit": "Opyat' peshkom.",
+          "literal": "On foot again."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "The map lies. Follow me.",
+          "native": "Карта врёт. За мной.",
+          "translit": "Karta vryot. Za mnoy.",
+          "literal": "The map lies. Behind me."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "All together, or not at all.",
+          "native": "Все вместе или никак.",
+          "translit": "Vse vmeste ili nikak.",
+          "literal": "All together or no way."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "From three sides. Go.",
+          "native": "С трёх сторон. Пошли.",
+          "translit": "S tryokh storon. Poshli.",
+          "literal": "From three sides. Went."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Quick, before it gets cold.",
+          "native": "Быстро, пока не остыло.",
+          "translit": "Bystro, poka ne ostylo.",
+          "literal": "Quickly, before it has cooled."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They're firing! Heads down!",
+          "native": "Стреляют! Головы вниз!",
+          "translit": "Strelyayut! Golovy vniz!",
+          "literal": "They're shooting! Heads down!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Alive. Don't ask more.",
+          "native": "Живой. Больше не спрашивай.",
+          "translit": "Zhivoy. Bol'she ne sprashivay.",
+          "literal": "Alive. Don't ask more."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "The soup is a rumour.",
+          "native": "Про суп ходят слухи.",
+          "translit": "Pro sup khodyat slukhi.",
+          "literal": "There are rumours going round about the soup."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "It was colder yesterday.",
+          "native": "Вчера было холоднее.",
+          "translit": "Vchera bylo kholodnee.",
+          "literal": "Yesterday it was colder."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2RusfedvehicleVoice",
+      "units": [
+        "r2rfhowitzer",
+        "r2qilin",
+        "r2lynx",
+        "r2mantis",
+        "r2zbd",
+        "r2phl"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The battery",
+        "who": "A battery commander in their fifties with a deep slow voice, half deaf and rather proud of it.",
+        "delivery": "deep, slow, slightly too loud",
+        "expressive": false,
+        "groundedIn": "Avalanche howitzers fire faster beside each other; loose shells over a wide area."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Say again? Louder.",
+          "native": "Повтори? Громче.",
+          "translit": "Povtori? Gromche.",
+          "literal": "Repeat? Louder."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "The guns are warm.",
+          "native": "Стволы тёплые.",
+          "translit": "Stvoly tyoplye.",
+          "literal": "The barrels are warm."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Battery on the line.",
+          "native": "Батарея на связи.",
+          "translit": "Batareya na svyazi.",
+          "literal": "The battery is in contact."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Started on the third try.",
+          "native": "Завелась с третьего раза.",
+          "translit": "Zavelas' s tret'ego raza.",
+          "literal": "She started from the third time."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Heavy, but moving.",
+          "native": "Тяжело, но едем.",
+          "translit": "Tyazhelo, no edem.",
+          "literal": "Heavily, but we drive."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "There's no road. We go.",
+          "native": "Дороги нет. Едем.",
+          "translit": "Dorogi net. Edem.",
+          "literal": "There is no road. We drive."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Roughly there. Fire.",
+          "native": "Примерно туда. Огонь.",
+          "translit": "Primerno tuda. Ogon'.",
+          "literal": "Approximately there. Fire."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "If we miss, we repeat.",
+          "native": "Промажем, повторим.",
+          "translit": "Promazhem, povtorim.",
+          "literal": "We'll miss, we'll repeat."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Avalanche coming down.",
+          "native": "Пошла лавина.",
+          "translit": "Poshla lavina.",
+          "literal": "The avalanche has gone."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "What was that? A hit?",
+          "native": "Что это было? Попали?",
+          "translit": "Chto eto bylo? Popali?",
+          "literal": "What was that? Did they hit?"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "It rattled before, too.",
+          "native": "Она и раньше гремела.",
+          "translit": "Ona i ran'she gremela.",
+          "literal": "She rattled before as well."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "Old steel doesn't complain.",
+          "native": "Старая сталь не жалуется.",
+          "translit": "Staraya stal' ne zhaluetsya.",
+          "literal": "Old steel does not complain."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "I heard that! No, I didn't.",
+          "native": "Слышал! Нет, не слышал.",
+          "translit": "Slyshal! Net, ne slyshal.",
+          "literal": "I heard! No, I did not hear."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2RusfeddroneVoice",
+      "units": [
+        "r2rfmoth"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The moth keeper",
+        "who": "A pale technician in their late twenties on a permanent night shift, whispering, oddly fond of the noisy machines they send away.",
+        "delivery": "soft, sleepy, a little strange",
+        "expressive": true,
+        "groundedIn": "Moths are cheap, slow, loud and launched in waves."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Night shift here.",
+          "native": "Ночная смена слушает.",
+          "translit": "Nochnaya smena slushaet.",
+          "literal": "The night shift is listening."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "The moths are restless.",
+          "native": "Мотыльки не спят.",
+          "translit": "Motyl'ki ne spyat.",
+          "literal": "The moths are not sleeping."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Hear that hum? Lovely.",
+          "native": "Слышишь гул? Красота.",
+          "translit": "Slyshish' gul? Krasota.",
+          "literal": "Do you hear the hum? Beauty."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Fly, noisy one.",
+          "native": "Лети, шумный.",
+          "translit": "Leti, shumnyy.",
+          "literal": "Fly, noisy one."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Slowly, into the dark.",
+          "native": "Медленно, в темноту.",
+          "translit": "Medlenno, v temnotu.",
+          "literal": "Slowly, into the darkness."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "One after another.",
+          "native": "Один за другим.",
+          "translit": "Odin za drugim.",
+          "literal": "One after another."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "To the light. To the light.",
+          "native": "На свет. На свет.",
+          "translit": "Na svet. Na svet.",
+          "literal": "To the light. To the light."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "A one-way ticket.",
+          "native": "Билет в один конец.",
+          "translit": "Bilet v odin konets.",
+          "literal": "A ticket to one end."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "The whole wave, please.",
+          "native": "Всю волну, пожалуйста.",
+          "translit": "Vsyu volnu, pozhaluysta.",
+          "literal": "The whole wave, please."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "They've clipped a wing!",
+          "native": "Крыло задели!",
+          "translit": "Krylo zadeli!",
+          "literal": "They grazed a wing!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "Limping. Still humming.",
+          "native": "Хромает, но гудит.",
+          "translit": "Khromaet, no gudit.",
+          "literal": "It limps, but hums."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "I name them all. Badly.",
+          "native": "Я всем даю имена. Плохие.",
+          "translit": "Ya vsem dayu imena. Plokhie.",
+          "literal": "I give everyone names. Bad ones."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "Sleep? I've read about it.",
+          "native": "Сон? Я про него читал.",
+          "translit": "Son? Ya pro nego chital.",
+          "literal": "Sleep? I have read about it."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2RusfedairVoice",
+      "units": [
+        "r2cloud",
+        "r2skyspear",
+        "r2crane"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The long-haul pilot",
+        "who": "A bomber pilot in their late forties, smooth low voice, who treats every sortie like a delayed airline flight.",
+        "delivery": "smooth, bored, courteous",
+        "expressive": false,
+        "groundedIn": "Glide bombs released far outside the enemy's air defense."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Captain speaking.",
+          "native": "Говорит командир.",
+          "translit": "Govorit komandir.",
+          "literal": "The commander is speaking."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "We are delayed. As usual.",
+          "native": "Задерживаемся. Как обычно.",
+          "translit": "Zaderzhivaemsya. Kak obychno.",
+          "literal": "We are being delayed. As usual."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "On board. I'm listening.",
+          "native": "На борту. Слушаю.",
+          "translit": "Na bortu. Slushayu.",
+          "literal": "On board. I'm listening."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Taking off. Finally.",
+          "native": "Взлетаем. Наконец.",
+          "translit": "Vzletaem. Nakonets.",
+          "literal": "We're taking off. Finally."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "Above the clouds it's quiet.",
+          "native": "Над облаками тихо.",
+          "translit": "Nad oblakami tikho.",
+          "literal": "Above the clouds it is quiet."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Changing course, gently.",
+          "native": "Плавно меняем курс.",
+          "translit": "Plavno menyaem kurs.",
+          "literal": "We smoothly change course."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Released. It'll find its own way.",
+          "native": "Сброс. Дальше само.",
+          "translit": "Sbros. Dal'she samo.",
+          "literal": "Release. Further by itself."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "From far away. It's safer.",
+          "native": "Издалека. Так спокойнее.",
+          "translit": "Izdaleka. Tak spokoynee.",
+          "literal": "From afar. It's calmer that way."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "Luggage delivered.",
+          "native": "Багаж доставлен.",
+          "translit": "Bagazh dostavlen.",
+          "literal": "Luggage delivered."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Turbulence! No, that's a missile!",
+          "native": "Турбулентность! Нет, ракета!",
+          "translit": "Turbulentnost'! Net, raketa!",
+          "literal": "Turbulence! No, a missile!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "One engine left. Enough.",
+          "native": "Один двигатель. Хватит.",
+          "translit": "Odin dvigatel'. Khvatit.",
+          "literal": "One engine. Enough."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "The window seat is mine.",
+          "native": "Место у окна моё.",
+          "translit": "Mesto u okna moyo.",
+          "literal": "The seat by the window is mine."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "The heating's off again.",
+          "native": "Опять отопление не работает.",
+          "translit": "Opyat' otoplenie ne rabotaet.",
+          "literal": "The heating doesn't work again."
+        }
+      ]
+    },
+    {
+      "voiceSet": "R2RusfednavalVoice",
+      "units": [
+        "r2luyang",
+        "r2haiwang",
+        "r2haiying",
+        "r2kunlun",
+        "r2jiaolong"
+      ],
+      "hero": false,
+      "persona": {
+        "name": "The icebreaker captain",
+        "who": "A bearded northern sea captain in their sixties, very deep voice, long pauses, who thinks any sea without ice is a swimming pool.",
+        "delivery": "very deep, long pauses, calm",
+        "expressive": false,
+        "groundedIn": "Endless Winter: heavy northern ships and patience."
+      },
+      "lines": [
+        {
+          "id": "select-1",
+          "slot": "select",
+          "en": "Captain on the bridge.",
+          "native": "Капитан на мостике.",
+          "translit": "Kapitan na mostike.",
+          "literal": "The captain is on the bridge."
+        },
+        {
+          "id": "select-2",
+          "slot": "select",
+          "en": "No ice today. Strange.",
+          "native": "Льда сегодня нет. Странно.",
+          "translit": "L'da segodnya net. Stranno.",
+          "literal": "There is no ice today. Strange."
+        },
+        {
+          "id": "select-3",
+          "slot": "select",
+          "en": "Speak. The sea can wait.",
+          "native": "Говори. Море подождёт.",
+          "translit": "Govori. More podozhdyot.",
+          "literal": "Speak. The sea will wait."
+        },
+        {
+          "id": "move-1",
+          "slot": "move",
+          "en": "Slow ahead.",
+          "native": "Малый вперёд.",
+          "translit": "Malyy vperyod.",
+          "literal": "Small ahead."
+        },
+        {
+          "id": "move-2",
+          "slot": "move",
+          "en": "We go through. Not around.",
+          "native": "Идём напролом. Не в обход.",
+          "translit": "Idyom naprolom. Ne v obkhod.",
+          "literal": "We go straight through. Not around."
+        },
+        {
+          "id": "move-3",
+          "slot": "move",
+          "en": "Course laid. Pour the tea.",
+          "native": "Курс проложен. Налей чаю.",
+          "translit": "Kurs prolozhen. Naley chayu.",
+          "literal": "The course is laid. Pour some tea."
+        },
+        {
+          "id": "attack-1",
+          "slot": "attack",
+          "en": "Break it.",
+          "native": "Ломай.",
+          "translit": "Lomay.",
+          "literal": "Break."
+        },
+        {
+          "id": "attack-2",
+          "slot": "attack",
+          "en": "Main guns. No hurry.",
+          "native": "Главный калибр. Без спешки.",
+          "translit": "Glavnyy kalibr. Bez speshki.",
+          "literal": "Main calibre. Without hurry."
+        },
+        {
+          "id": "attack-3",
+          "slot": "attack",
+          "en": "It'll sink. They all do.",
+          "native": "Утонет. Все тонут.",
+          "translit": "Utonet. Vse tonut.",
+          "literal": "It will sink. All sink."
+        },
+        {
+          "id": "feedback-1",
+          "slot": "feedback",
+          "en": "Water below! Pumps!",
+          "native": "Вода в трюме! Насосы!",
+          "translit": "Voda v tryume! Nasosy!",
+          "literal": "Water in the hold! Pumps!"
+        },
+        {
+          "id": "feedback-2",
+          "slot": "feedback",
+          "en": "A hole. A small one.",
+          "native": "Пробоина. Небольшая.",
+          "translit": "Proboina. Nebol'shaya.",
+          "literal": "A hole. Not a big one."
+        },
+        {
+          "id": "flavour-1",
+          "slot": "flavour",
+          "en": "This isn't cold. This is spring.",
+          "native": "Это не холод. Это весна.",
+          "translit": "Eto ne kholod. Eto vesna.",
+          "literal": "This is not cold. This is spring."
+        },
+        {
+          "id": "flavour-2",
+          "slot": "flavour",
+          "en": "My cat runs this ship.",
+          "native": "Кораблём командует кот.",
+          "translit": "Korablyom komanduet kot.",
+          "literal": "A cat commands the ship."
+        }
+      ]
+    }
+  ],
+  "sensitivityNotes": [
+    "No real person, unit, battle, town or politician is named or imitated; stock synthetic voices only.",
+    "No slogans, no religious phrases, no insults about any people. Targets are 'it', 'the target' or 'the column', never a nation.",
+    "Old Steel is played as cold weather, bad roads and old machines. No war slogans, letters, 'brotherhood', 'homeland' or enemy talk.",
+    "Written masculine or neutral; the personas differ from the classic Soviet set's on purpose."
+  ]
+}

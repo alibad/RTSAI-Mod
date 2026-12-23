@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Candidate voice packs with personality for the seven modern factions, for the owner's Review inbox.
+"""Candidate voice packs with personality for the modern factions, for the owner's Review inbox.
 
 The scripts are docs/voice-scripts/<faction>.json (one persona per voice set; select, move, attack, feedback and
 flavour lines, each in English and the faction's language). This tool speaks them with the same licensed local
 engines as the shipped sets (companion/scripts/voice_engines.py: Kokoro for English, Chatterbox for Mandarin, Whisper
 QA) plus OpenAI gpt-4o-mini-tts with a dialect and persona instruction for Arabic, Hebrew, Persian and Turkish (picked
-after the 14 Dec bake-off; `--engine local` brings back Chatterbox and MOSS there), and films one short clip per voice
+after the 14 Dec bake-off; `--engine local` brings back Chatterbox and MOSS there) and, since 23 Dec, for Polish,
+Ukrainian, Russian and Taiwanese Mandarin (a faction whose language is English gets the English takes only), and films one short clip per voice
 set for /admin/review. The OpenAI key comes from OPENAI_API_KEY or AI/betenshi-console/.env.
 
 Nothing here touches the game. Drafts stay outside git (default D:/Generated/RTSAI/voice-candidates-20261206) until
@@ -84,6 +85,24 @@ SET_SPEAKERS: dict[str, tuple[tuple[str, ...], str]] = {
     "R2YemendroneVoice": (("am_liam", "am_echo"), "a"),
     "R2YemenspotterVoice": (("bm_daniel", "am_puck"), "b"),
     "R2YemenghostVoice": (("bm_fable", "am_echo"), "b"),
+    # United States, Poland, Orchid Shield, Russian Federation and Ukraine (23 Dec 2026).
+    "R2UsaairVoice": (("am_michael", "am_eric"), "a"),
+    "R2UsavehicleVoice": (("am_onyx", "am_fenrir"), "a"),
+    "R2PolandvehicleVoice": (("bm_george", "am_fenrir"), "b"),
+    "R2OrchidinfantryVoice": (("am_liam", "am_eric"), "a"),
+    "R2OrchidvehicleVoice": (("bm_lewis", "am_michael"), "a"),
+    "R2OrchiddroneVoice": (("af_bella", "af_nicole"), "a"),
+    "R2OrchidnavalVoice": (("bm_daniel", "bm_george"), "b"),
+    "R2RusfedinfantryVoice": (("am_echo", "am_onyx"), "a"),
+    "R2RusfedvehicleVoice": (("am_onyx", "bm_george"), "b"),
+    "R2RusfeddroneVoice": (("bm_fable", "am_liam"), "b"),
+    "R2RusfedairVoice": (("bm_lewis", "am_adam"), "b"),
+    "R2RusfednavalVoice": (("am_onyx", "am_santa"), "b"),
+    "R2UkrinfantryVoice": (("am_michael", "am_fenrir"), "a"),
+    "R2UkrvehicleVoice": (("am_santa", "am_fenrir"), "b"),
+    "R2UkrdroneVoice": (("af_heart", "bf_emma"), "a"),
+    "R2UkrfpvVoice": (("am_puck", "am_adam"), "a"),
+    "R2UkrnavalVoice": (("bm_daniel", "am_michael"), "b"),
 }
 
 # Native languages spoken by OpenAI gpt-4o-mini-tts with a dialect and persona instruction (owner chose OpenAI for
@@ -102,6 +121,9 @@ OPENAI_DIALECT: dict[str, str] = {
     "fr-FR": "native standard metropolitan French",
     "ko-KR": "native standard Seoul Korean",
     "ru-RU": "native Moscow Russian",
+    "pl-PL": "native standard Polish (as spoken in Warsaw)",
+    "uk-UA": "native Kyiv Ukrainian, with Ukrainian vowels and a soft h for г, not a Russian accent",
+    "zh-TW": "Taiwanese Mandarin (Guoyu as spoken in Taipei: soft consonants, no Beijing r-colouring)",
     "es-CU": "Cuban Spanish as spoken in Havana (soft, dropped s's), not Castilian or neutral Latin American Spanish",
     "ar-IQ": "Baghdadi Iraqi Arabic (q said as g, k often as ch), not Modern Standard Arabic",
     "ar-LY": "Tripoli Libyan Arabic (q said as g), not Modern Standard Arabic",
@@ -121,6 +143,13 @@ SET_OPENAI_VOICE: dict[str, str] = {
     "R2TurkeynavalVoice": "onyx", "R2TurkeyvehicleVoice": "ash",
     "R2YemeninfantryVoice": "onyx", "R2YemenvehicleVoice": "echo", "R2YemennavalVoice": "ballad",
     "R2YemendroneVoice": "verse", "R2YemenspotterVoice": "ash", "R2YemenghostVoice": "cedar",
+    "R2PolandvehicleVoice": "onyx",
+    "R2OrchidinfantryVoice": "echo", "R2OrchidvehicleVoice": "cedar", "R2OrchiddroneVoice": "coral",
+    "R2OrchidnavalVoice": "ballad",
+    "R2RusfedinfantryVoice": "ash", "R2RusfedvehicleVoice": "onyx", "R2RusfeddroneVoice": "fable",
+    "R2RusfedairVoice": "cedar", "R2RusfednavalVoice": "ballad",
+    "R2UkrinfantryVoice": "cedar", "R2UkrvehicleVoice": "onyx", "R2UkrdroneVoice": "nova", "R2UkrfpvVoice": "echo",
+    "R2UkrnavalVoice": "ballad",
 }
 # The classic countries share RA2's set names, so their voices are keyed <faction>/<set>. Iraq has nine sets for eight
 # male voices: the Flak Troopers share the conscripts' voice (both young Baghdadi men).
@@ -145,7 +174,7 @@ CLASSIC_OPENAI_VOICE: dict[str, str] = {
     "russia/SovietNavalVoice": "fable", "russia/FlakTrooperVoice": "alloy", "russia/TeslaTrooperVoice": "ash",
     "russia/CrazyIvanVoice": "verse", "russia/KirovVoice": "onyx",
 }
-FEMALE_SETS = {"R2IsraelobserverVoice"}
+FEMALE_SETS = {"R2IsraelobserverVoice", "R2OrchiddroneVoice", "R2UkrdroneVoice"}
 MALE_VOICES = ("ash", "fable", "cedar", "alloy", "verse", "onyx", "echo", "ballad")
 FEMALE_VOICES = ("marin", "coral", "shimmer", "nova", "sage")
 
@@ -287,9 +316,21 @@ def openai_speech(key: str, text: str, voice: str, instructions: str):
     raise RuntimeError("OpenAI kept refusing (rate limit) after 12 tries")
 
 
+def simplified_map(script: dict) -> dict[int, int]:
+    """Traditional -> simplified for the characters of a Taiwanese script (its lines carry both spellings), because
+    Whisper answers Mandarin in either one and the error rate must not count that as a mistake."""
+    pairs = {}
+    for s in script["sets"]:
+        for line in s["lines"]:
+            pairs.update({ord(a): ord(b) for a, b in zip(line.get("native", ""), line.get("simplified", "")) if a != b})
+    return pairs
+
+
 def render_openai(synth, key: str, script: dict, s: dict, text: str, language: str, raw: Path,
                   tries: int = 3) -> dict:
     """Speak with gpt-4o-mini-tts, Whisper-check each take, keep the best of up to `tries` (stop at CER <= 0.05)."""
+    import voice_engines as V
+    fold = simplified_map(script)
     import soundfile as sf
     import numpy as np
     voice = openai_voice(script, s)
@@ -300,7 +341,11 @@ def render_openai(synth, key: str, script: dict, s: dict, text: str, language: s
         audio, rate = openai_speech(key, text, voice, instructions)
         usd += ((len(text) + len(instructions)) / 3 * OPENAI_PRICE["text_in"]
                 + len(audio) / rate * 1250 / 60 * OPENAI_PRICE["audio_out"]) / 1e6
-        takes.append(synth._take(audio, rate, None, text, lang))
+        take = synth._take(audio, rate, None, text, lang)
+        if fold:
+            take.cer = V.character_error_rate(V.normalize_for_cer(text.translate(fold), lang),
+                                              V.normalize_for_cer(take.transcript.translate(fold), lang))
+        takes.append(take)
         if takes[-1].cer <= 0.05:
             break
     best = min(takes, key=lambda take: (round(take.cer / 0.05), take.duration))
@@ -312,6 +357,13 @@ def render_openai(synth, key: str, script: dict, s: dict, text: str, language: s
             "voice": {"openai_voice": voice, "instructions": instructions}, "language": language, "text": text,
             "takes": len(takes), "usd_estimate": round(usd, 6),
             "qa": {"asr_transcript": best.transcript, "cer": round(best.cer, 3)}}
+
+
+def take_languages(native_lang: str, native_only: bool = False) -> tuple[str, ...]:
+    """The takes a line needs: English and the faction's language, or English once when that is the faction's own."""
+    if native_lang.startswith("en"):
+        return ("en",)
+    return ("native",) if native_only else ("en", "native")
 
 
 def generate(args) -> int:
@@ -342,7 +394,7 @@ def generate(args) -> int:
                     continue
                 expressive_set = bool(s["persona"].get("expressive"))
                 for line in s["lines"]:
-                    for lang in (("native",) if args.native_only else ("en", "native")):
+                    for lang in take_languages(native_lang, args.native_only):
                         language = "en-US" if lang == "en" else native_lang
                         key = f"{script['faction']}/{s['voiceSet']}/{line['id']}-{'en' if lang == 'en' else language}"
                         dest = out / "wav" / (key + ".wav")
@@ -448,7 +500,7 @@ def films(args) -> int:
             lines = sorted(s["lines"], key=lambda l: (SLOT_ORDER.index(l["slot"]) if l["slot"] in SLOT_ORDER else 9, l["id"]))
             for line in lines:
                 card = cards / script["faction"] / vs / f"{line['id']}.jpg"
-                for lang in ((native_lang,) if args.native_only else ("en", native_lang)):
+                for lang in (native_lang if take == "native" else "en" for take in take_languages(native_lang, args.native_only)):
                     key = f"{script['faction']}/{vs}/{line['id']}-{lang}"
                     wav = out / "wav" / (key + ".wav")
                     rec = manifest.get(key, {})
@@ -511,12 +563,13 @@ def films(args) -> int:
 
 
 def list_(args) -> int:
-    total = 0
+    total = takes = 0
     for script in load_scripts(args.faction):
         for s in script["sets"]:
             total += len(s["lines"])
+            takes += len(s["lines"]) * len(take_languages(script["nativeLanguage"]))
             print(f"{script['faction']:13} {s['voiceSet']:26} {len(s['lines']):3}  {s['persona']['name']}")
-    print(f"{total} lines, {total * 2} takes (English + native)")
+    print(f"{total} lines, {takes} takes (English + native)")
     return 0
 
 

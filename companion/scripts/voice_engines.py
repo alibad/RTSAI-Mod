@@ -157,6 +157,11 @@ SPEAKERS: dict[str, Speaker] = {
     "yemen-eva": Speaker(("af_aoede",)),
     "israel-eva": Speaker(("bf_emma", "af_heart")),  # bf_emma alone adds a tail ("Unit Laster") on 4 clips
     "lebanon-eva": Speaker(("bf_isabella",), "b"),
+    "usa-eva": Speaker(("af_nova", "af_sarah")),
+    "poland-eva": Speaker(("bf_alice", "bf_emma"), "b"),
+    "orchid-eva": Speaker(("af_sky", "af_nicole")),
+    "rusfed-eva": Speaker(("am_onyx", "am_michael")),
+    "ukr-eva": Speaker(("af_river", "af_heart")),
 }
 
 
