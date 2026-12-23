@@ -19,7 +19,7 @@ In 1953, at the end of the Red Alert war, Einstein goes to switch off the Chrono
 1. **Red Alert 1 classic material may be used** (owner decision, 14 October 2026): Einstein, the Chronosphere, the Iron Curtain, Tanya and the Allied–Soviet war of the late 1940s and early 1950s. Write every line new: no original dialogue, catchphrases, briefing text or cinematics. Nothing from Red Alert 2 or Yuri's Revenge (RA2 is not freeware); the villain is our own. The EA notice appears wherever this material appears, and no Command & Conquer music is used.
 2. **Real modern nations are never the villain of new content.** New chapters pit one playable force against the Obsidian Directorate or Orion Group, in fictional places.
 3. **Two real modern nations never share a battlefield in new content,** as allies or as enemies. Tanya, a 1953 Allied soldier with no nation in 2026, may fight beside any commander. When several commanders serve one operation, each holds a separate front and they meet only on the radio.
-4. **The three source-dated chapters stay as built** (Jizan, Hodeidah, Bab al-Mandab): same objectives, same factual-cutoff note. The story adds no blame and no new facts about the real crisis. The echo and the Directorate exploit the crisis; they did not cause it.
+4. **The two source-dated chapters stay as built** (Jizan, Bab al-Mandab): same objectives, same factual-cutoff note. The chapter between them, Lifeline Road, was rewritten on 23 December 2026: a fictional coast, Orion Group as the opponent, and convoys that can be stopped but never shot at. The story adds no blame and no new facts about the real crisis. The echo and the Directorate exploit the crisis; they did not cause it.
 5. **History stays in 1953.** Historical figures appear only in the 1953 layer. Stalin is never shown speaking; he is a portrait on a wall and an empty chair. The man Einstein removed in the original story is never named or shown. No real living leader appears anywhere.
 6. **Civilians are protected, never targeted and never spectacle.** No civilian casualties on screen.
 7. **Relay Under Siege stays a labelled fictional training exercise.** Its commander has no name, rank badge or organisation insignia, and it leads to no new operations.
@@ -43,7 +43,7 @@ These hold for the whole game, not only the campaign; the catalog (`catalog/fact
 | Part | Line | Chapters | State (14 Oct) |
 | --- | --- | --- | --- |
 | Prologue · 1953 | Timeline | A film, not a mission | Film commissioned tonight |
-| Act I · The Lifeline | Roads and sea lanes | Jizan Corridor, Hodeidah Lifeline, Bab al-Mandab Passage | Playable; briefing films finishing tonight |
+| Act I · The Lifeline | Roads and sea lanes | Jizan Corridor, Lifeline Road, Bab al-Mandab Passage | Playable; Lifeline Road needs its film re-cut (`"film": false` in the story file until then) |
 | Act II · Broken Signals | Signals | Straits Shield, Skyroad Network, Relay Under Siege | Playable; briefing films finishing tonight |
 | Act III · The Missing Man | People | Lights in the Water, Hold the Ferry Line, Glass Island, Black Platform, Every Light On | All five playable: the last three on the Phase 2 mission features (14 Oct) |
 | Act IV · Aftershocks | Lifelines and signals, once more | Sweet Water (Iran), Ghosts on the Glass (Israel) | Both playable (14 Oct, branch `campaign/act4`); portraits and films to make |
@@ -102,12 +102,14 @@ Archival look: film grain, silver and tungsten light, Chronosphere blue arcs. Si
 
 Three views of one coast in crisis, summer 2026. The echo surfaces in the picture.
 
-**Re-read for the Red Sea war (6 December 2026).** From September 2026 these three places are an active front between the Houthis and a Saudi-backed coalition, which the chapters predate. They stay as built under rule 4. The player-facing text dates them: the act's premise and each briefing say the background ends on 11 August 2026 and that nothing after it is depicted. The Houthi-like force is shown as the **Tidebreakers**, never as "Yemen", and Saudi Arabia keeps its name. No text gives either side's cause, blames anyone or reports what happened after the cutoff. Still open: the maps' player slots are still named "Yemen", which shows in unit tooltips, and the older Classic-core copies of these missions keep their old text.
+**Re-read for the Red Sea war (6 December 2026).** From September 2026 these three places are an active front between the Houthis and a Saudi-backed coalition, which the chapters predate. Jizan and Bab al-Mandab stay as built under rule 4. The player-facing text dates them: the act's premise and each briefing say the background ends on 11 August 2026 and that nothing after it is depicted. The Houthi-like force is shown as the **Tidebreakers**, never as "Yemen", and Saudi Arabia keeps its name. No text gives either side's cause, blames anyone or reports what happened after the cutoff. Still open: the maps' player slots are still named "Yemen", which shows in unit tooltips, and the older Classic-core copies of these missions keep their old text (and the old Hodeidah mission).
+
+**Chapter 2 rewritten (23 December 2026).** The old Hodeidah Lifeline sent a Saudi AI against a clinic and aid convoys, so it was parked on 11 December. *Lifeline Road* replaces it on the same terrain, and the coast is now fictional, the one *Lights in the Water* returns to. Orion Group closes the road; it never fires on a convoy, the clinic or the aid depot, and none of them can be hurt. What the player can lose is time: the medicine warms and night falls. The clue is unchanged. The internal id stays `hodeidah-lifeline`, so saved progress and the recorded radio still attach. The published film shows the old battle and is switched off until it is cut again.
 
 | Chapter | Commander | Mission | What the player learns (debrief and radio) |
 | --- | --- | --- | --- |
 | 1 · A Road Through the Silence | Badr | Retake Radar Node Seven, destroy two launchers, bring the convoy to the port | The radar was never destroyed: it showed an empty sea, and its clock read 1953 |
-| 2 · The Return Journey | Nabil | Deliver supplies inland, clear the surveillance zone, bring the evacuation convoy home | The sweep moved four minutes before anything flew: someone reads the picture before it happens |
+| 2 · The Return Journey | Nabil | Open the road Orion closed and deliver the supplies, leave the surveillance zone in time (bonus), bring the evacuation convoy home | The sweep moved four minutes before anything flew: someone reads the picture before it happens |
 | 3 · Four Ships at First Light | Turki | Radar network, three sectors, launchers, four ships through | Every blind spot traces to one contract, held by the Obsidian Directorate; its oldest file is a 1953 photograph with one man cut out |
 
 ## Act II · Broken Signals (built)

@@ -47,7 +47,7 @@ def cases(mission, difficulty="normal"):
         if obj["kind"] in ("escort", "shipping"):
             yield {"id": f"convoy-{i}", "expected": "lost", "convoy": i + 1}
         if obj["kind"] == "disperse":
-            yield {"id": f"disperse-{i}", "expected": "lost", "exposed": True}
+            yield {"id": f"disperse-{i}", "expected": "won" if obj.get("secondary") else "lost", "exposed": True}
     first_convoy = next((i for i, o in enumerate(mission["objectives"]) if o["kind"] in ("escort", "shipping")), None)
     if first_convoy is not None:
         shipping = mission["objectives"][first_convoy]["kind"] == "shipping"
@@ -77,7 +77,8 @@ def objective_statuses_pass(mission, case, events):
     completed = {int(e.split("|")[1]) for e in events if e.startswith("complete|")}
     failed = {int(e.split("|")[1]) for e in events if e.startswith("failed|")}
     expected_completed = {i for i, o in enumerate(mission["objectives"])
-                          if not (case.get("kill") in o.get("targets", []) and o.get("secondary"))}
+                          if not (o.get("secondary") and (case.get("kill") in o.get("targets", [])
+                                                       or (case.get("exposed") and o["kind"] == "disperse")))}
     expected_failed = set(range(len(mission["objectives"]))) - expected_completed
     return expected_completed <= completed and expected_failed <= failed
 

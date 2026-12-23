@@ -36,6 +36,10 @@ namespace OpenRA.Mods.RTSAI.Traits
 			public string[][] Lanes = [];
 			public int[] Requires = [], Area = [];
 			public int Radius = 3, Count = 1, Seconds = 120, Allowed = 1, Until = -1, Limit;
+
+			/// <summary>An escort's roadblock distance, in cells: a vehicle stops while an enemy ground unit or building is
+			/// that near, and drives on once the road is clear. For convoys nobody fires on; pair it with a Limit.</summary>
+			public int Hold;
 			public bool Secondary, Deploy;
 		}
 
@@ -109,7 +113,7 @@ namespace OpenRA.Mods.RTSAI.Traits
 			public Actor Actor;
 			public string[] Route;
 			public int Next;
-			public bool Delivered;
+			public bool Delivered, Held;
 		}
 
 		sealed class SensorState
@@ -274,7 +278,7 @@ namespace OpenRA.Mods.RTSAI.Traits
 					case "disperse":
 						if (world.WorldTick - Since(s) >= o.Seconds * 25)
 						{
-							var exposed = Units(world).Count(a => InArea(world, a, o.Area));
+							var exposed = Units(world).Count(a => Exposed(world, a, o));
 							s.Status = exposed <= o.Allowed ? "complete" : "failed";
 						}
 						break;
@@ -292,9 +296,19 @@ namespace OpenRA.Mods.RTSAI.Traits
 						break;
 					case "escort": case "shipping":
 						if (!s.Started) StartConvoy(world, s);
+						var roadblocks = o.Hold > 0 ? Roadblocks(world) : [];
 						foreach (var convoy in s.Convoys)
 						{
 							if (convoy.Delivered || !Alive(convoy.Actor)) continue;
+							if (o.Hold > 0)
+							{
+								var held = roadblocks.Any(a => Near(a, convoy.Actor, o.Hold));
+								if (held && !convoy.Held) convoy.Actor.CancelActivity();
+								else if (!held && convoy.Held) Move(world, convoy.Actor, Named(convoy.Route[convoy.Next]).Location);
+								convoy.Held = held;
+								if (held) continue;
+							}
+
 							if (Near(convoy.Actor, Named(convoy.Route[convoy.Next]), o.Kind == "shipping" ? 4 : 3))
 							{
 								if (++convoy.Next >= convoy.Route.Length) { convoy.Delivered = true; s.Delivered++; continue; }
@@ -329,6 +343,13 @@ namespace OpenRA.Mods.RTSAI.Traits
 			}
 			if (world.WorldTick >= nextWave) { Wave(world); nextWave += difficulty == "easy" ? 2000 : difficulty == "hard" ? 850 : 1400; }
 		}
+
+		/// <summary>Inside a disperse objective's zone: Radius cells around its Target, else its Area.</summary>
+		bool Exposed(World world, Actor a, Objective o) => string.IsNullOrEmpty(o.Target) ? InArea(world, a, o.Area) : Near(a, Named(o.Target), o.Radius);
+
+		/// <summary>The enemy's ground units and buildings, which close a road to a convoy with a Hold distance.</summary>
+		List<Actor> Roadblocks(World world) => world.Actors.Where(a => a.Owner.InternalName == current.Enemy && Alive(a)
+			&& a.OccupiesSpace != null && (a.TraitOrDefault<Building>() != null || a.TraitOrDefault<Mobile>() != null)).ToList();
 
 		bool InArea(World world, Actor a, int[] area)
 		{
