@@ -1,4 +1,4 @@
-# Russian Federation voices (sets in rusfed-voices.yaml).
+# Russian Federation voices: its own lines, in Russian or English (sets in rusfed-voices.yaml).
 
 r2rfassault:
 	RTSAIVoiced:
@@ -12,7 +12,7 @@ r2rfmoth:
 	RTSAIVoiced:
 		VoiceSet: R2RusfeddroneVoice
 
-# The Steel tree's units speak this army's English sets while the Russian Federation owns them (an owner with
+# The Steel tree's units speak this army's own sets while the Russian Federation owns them (an owner with
 # faction.rusfed); for China they keep their own sets and language setting (china-audio.yaml).
 r2cnrifle:
 	GrantConditionOnPrerequisite@rusfed-voice:

@@ -1,15 +1,46 @@
-# Orchid Shield voice sets. First pass: the English lines of an existing Swarm voice family (the Cedar Guard's
-# infantry, vehicle, drone and boat crews: "We're ready", "Target in range. Firing", "Drone ready", "Boat ready"), so
-# the faction speaks English in both voice-language settings. Replace with bespoke Orchid Shield lines when they are
-# recorded.
+# Orchid Shield voice sets: the faction's own crews, in Taiwanese Mandarin with an English set for the voice-language setting
+# (__faction and __en in voice-language.yaml). Synthetic voices; the Taiwanese Mandarin lines have not been reviewed by a
+# native speaker. Lines: docs/voice-scripts/orchid.json; written by tools/voice-ship.py.
 R2OrchidinfantryVoice:
-	Inherits: R2LebanoninfantryVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They're shooting! For real!"; feedback-2 "I'm fine. My bag isn't."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-orchid-infantry-select-1-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-select-2-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-select-3-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-flavour-1-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-flavour-2-zh-tw
+		Move: ra2|modern-factions/audio/v2-orchid-infantry-move-1-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-move-2-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-move-3-zh-tw
+		Attack: ra2|modern-factions/audio/v2-orchid-infantry-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-attack-3-zh-tw
+		Action: ra2|modern-factions/audio/v2-orchid-infantry-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-infantry-attack-3-zh-tw
+		Die: igidia, igidib, igidic
 
 R2OrchidvehicleVoice:
-	Inherits: R2LebanonvehicleVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They found our bush!"; feedback-2 "Only the branches fell off."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-orchid-vehicle-select-1-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-select-2-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-select-3-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-flavour-1-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-flavour-2-zh-tw
+		Move: ra2|modern-factions/audio/v2-orchid-vehicle-move-1-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-move-2-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-move-3-zh-tw
+		Attack: ra2|modern-factions/audio/v2-orchid-vehicle-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-attack-3-zh-tw
+		Action: ra2|modern-factions/audio/v2-orchid-vehicle-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-vehicle-attack-3-zh-tw
+		Die: igidia, igidib, igidic
 
 R2OrchiddroneVoice:
-	Inherits: R2LebanondroneVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hey, I soldered that!"; feedback-2 "Signal's weak, still flying."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-orchid-drone-select-1-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-select-2-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-select-3-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-flavour-1-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-flavour-2-zh-tw
+		Move: ra2|modern-factions/audio/v2-orchid-drone-move-1-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-move-2-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-move-3-zh-tw
+		Attack: ra2|modern-factions/audio/v2-orchid-drone-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-attack-3-zh-tw
+		Action: ra2|modern-factions/audio/v2-orchid-drone-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-drone-attack-3-zh-tw
+		Die: igidia, igidib, igidic
 
 R2OrchidnavalVoice:
-	Inherits: R2LebanonnavalVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Something's pinging us!"; feedback-2 "Scratched. Still floating."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-orchid-naval-select-1-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-select-2-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-select-3-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-flavour-1-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-flavour-2-zh-tw
+		Move: ra2|modern-factions/audio/v2-orchid-naval-move-1-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-move-2-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-move-3-zh-tw
+		Attack: ra2|modern-factions/audio/v2-orchid-naval-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-attack-3-zh-tw
+		Action: ra2|modern-factions/audio/v2-orchid-naval-attack-1-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-attack-2-zh-tw, ra2|modern-factions/audio/v2-orchid-naval-attack-3-zh-tw
+		Die: igidia, igidib, igidic

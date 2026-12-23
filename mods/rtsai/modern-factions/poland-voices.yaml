@@ -1,5 +1,13 @@
-# Poland voice sets. First pass: the English lines of an existing Sky voice family (Saudi Arabia's vehicle crews),
-# so the faction speaks English in both voice-language settings. Replace with bespoke Polish crews when they are
-# recorded.
+# Poland voice sets: the faction's own crews, in Polish with an English set for the voice-language setting
+# (__faction and __en in voice-language.yaml). Synthetic voices; the Polish lines have not been reviewed by a
+# native speaker. Lines: docs/voice-scripts/poland.json; written by tools/voice-ship.py.
 R2PolandvehicleVoice:
-	Inherits: R2SaudivehicleVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They're hitting us! How rude!"; feedback-2 "It's only paint."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-poland-vehicle-select-1-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-select-2-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-select-3-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-flavour-1-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-flavour-2-pl-pl
+		Move: ra2|modern-factions/audio/v2-poland-vehicle-move-1-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-move-2-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-move-3-pl-pl
+		Attack: ra2|modern-factions/audio/v2-poland-vehicle-attack-1-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-attack-2-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-attack-3-pl-pl
+		Action: ra2|modern-factions/audio/v2-poland-vehicle-attack-1-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-attack-2-pl-pl, ra2|modern-factions/audio/v2-poland-vehicle-attack-3-pl-pl
+		Die: igidia, igidib, igidic

@@ -2836,6 +2836,975 @@
           ]
         }
       }
+    },
+    "R2OrchidinfantryVoice": {
+      "source": "orchid-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-select-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-select-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-select-3-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-flavour-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-flavour-2-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-select-1-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-select-2-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-select-3-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-flavour-1-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-move-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-move-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-move-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-move-1-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-move-2-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-infantry-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2OrchidvehicleVoice": {
+      "source": "orchid-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-select-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-select-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-select-3-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-flavour-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-flavour-2-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-select-1-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-select-2-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-select-3-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-flavour-1-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-move-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-move-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-move-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-move-1-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-move-2-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-vehicle-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2OrchiddroneVoice": {
+      "source": "orchid-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-drone-select-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-select-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-select-3-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-flavour-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-flavour-2-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-drone-select-1-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-select-2-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-select-3-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-flavour-1-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-drone-move-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-move-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-move-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-drone-move-1-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-move-2-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-drone-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2OrchidnavalVoice": {
+      "source": "orchid-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-naval-select-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-select-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-select-3-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-flavour-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-flavour-2-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-naval-select-1-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-select-2-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-select-3-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-flavour-1-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-naval-move-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-move-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-move-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-naval-move-1-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-move-2-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-1-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-2-zh-tw",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-3-zh-tw"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-1-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-2-en",
+            "ra2|modern-factions/audio/v2-orchid-naval-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2PolandvehicleVoice": {
+      "source": "poland-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-select-1-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-select-2-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-select-3-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-flavour-1-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-flavour-2-pl-pl"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-select-1-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-select-2-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-select-3-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-flavour-1-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-move-1-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-move-2-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-move-3-pl-pl"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-move-1-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-move-2-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-1-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-2-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-3-pl-pl"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-1-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-2-pl-pl",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-3-pl-pl"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-poland-vehicle-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2RusfedinfantryVoice": {
+      "source": "rusfed-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-select-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-select-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-select-3-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-flavour-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-flavour-2-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-select-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-select-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-select-3-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-flavour-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-move-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-move-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-move-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-move-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-move-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-infantry-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2RusfedvehicleVoice": {
+      "source": "rusfed-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-select-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-select-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-select-3-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-flavour-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-flavour-2-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-select-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-select-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-select-3-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-flavour-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-move-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-move-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-move-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-move-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-move-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-vehicle-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2RusfeddroneVoice": {
+      "source": "rusfed-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-select-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-select-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-select-3-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-flavour-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-flavour-2-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-select-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-select-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-select-3-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-flavour-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-move-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-move-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-move-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-move-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-move-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-drone-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2RusfedairVoice": {
+      "source": "rusfed-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-air-select-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-select-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-select-3-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-flavour-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-flavour-2-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-air-select-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-select-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-select-3-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-flavour-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-air-move-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-move-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-move-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-air-move-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-move-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-air-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2RusfednavalVoice": {
+      "source": "rusfed-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-select-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-select-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-select-3-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-flavour-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-flavour-2-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-select-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-select-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-select-3-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-flavour-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-move-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-move-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-move-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-move-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-move-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-1-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-2-ru-ru",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-3-ru-ru"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-1-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-2-en",
+            "ra2|modern-factions/audio/v2-rusfed-naval-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2UkrinfantryVoice": {
+      "source": "ukr-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-select-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-select-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-select-3-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-flavour-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-flavour-2-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-select-1-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-select-2-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-select-3-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-flavour-1-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-move-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-move-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-move-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-move-1-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-move-2-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-infantry-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2UkrvehicleVoice": {
+      "source": "ukr-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-select-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-select-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-select-3-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-flavour-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-flavour-2-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-select-1-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-select-2-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-select-3-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-flavour-1-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-move-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-move-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-move-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-move-1-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-move-2-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-vehicle-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2UkrdroneVoice": {
+      "source": "ukr-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-drone-select-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-select-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-select-3-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-flavour-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-flavour-2-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-drone-select-1-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-select-2-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-select-3-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-flavour-1-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-drone-move-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-move-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-move-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-drone-move-1-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-move-2-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-drone-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2UkrfpvVoice": {
+      "source": "ukr-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-select-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-select-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-select-3-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-flavour-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-flavour-2-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-select-1-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-select-2-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-select-3-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-flavour-1-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-move-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-move-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-move-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-move-1-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-move-2-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-fpv-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2UkrnavalVoice": {
+      "source": "ukr-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-naval-select-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-select-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-select-3-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-flavour-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-flavour-2-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-naval-select-1-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-select-2-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-select-3-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-flavour-1-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-naval-move-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-move-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-move-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-naval-move-1-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-move-2-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-1-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-2-uk-ua",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-3-uk-ua"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-1-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-2-en",
+            "ra2|modern-factions/audio/v2-ukr-naval-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2UsaairVoice": {
+      "source": "usa-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-air-select-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-select-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-select-3-en",
+            "ra2|modern-factions/audio/v2-usa-air-flavour-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-flavour-2-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-air-select-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-select-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-select-3-en",
+            "ra2|modern-factions/audio/v2-usa-air-flavour-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-air-move-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-move-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-move-3-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-air-move-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-move-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-air-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-3-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-air-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-air-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-3-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-air-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-air-attack-3-en"
+          ]
+        }
+      }
+    },
+    "R2UsavehicleVoice": {
+      "source": "usa-voices.yaml",
+      "events": {
+        "Select": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-select-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-select-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-select-3-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-flavour-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-flavour-2-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-select-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-select-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-select-3-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-flavour-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-flavour-2-en"
+          ]
+        },
+        "Move": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-move-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-move-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-move-3-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-move-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-move-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-move-3-en"
+          ]
+        },
+        "Attack": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-3-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-3-en"
+          ]
+        },
+        "Action": {
+          "faction": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-3-en"
+          ],
+          "english": [
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-1-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-2-en",
+            "ra2|modern-factions/audio/v2-usa-vehicle-attack-3-en"
+          ]
+        }
+      }
     }
   },
   "clips": [
@@ -19682,6 +20651,4439 @@
       "engine": "openai",
       "model": "gpt-4o-mini-tts-2025-12-15",
       "text": "زرعتها، لا تلتفت.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "01eda2133caa3217fad29d6bdf5934e43ce852086d0f6e00a474f5ef5c0a855d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Here! I came straight from work.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-select-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "53a12ff73c9d2184098a6a555df025743c9e3c2620f710718ded33d852f8029e",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "到！我剛下班。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "5781bd804626f693f31c0f1843d6489968ccb319a0e8fdd55b6ce3acb655947e",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Yes, what do you need?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-select-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "1976f359ec2e2c214003188dc70764092b07d19ad2694d89c931812563764725",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "是，需要什麼？",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "0c00c0a3fd7f209b2447b4d66958c024ef4c6f4384c604562a8ff6cbf0d983ab",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Rifle, water, lunch box. Ready.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-select-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "e1add7dbd126e2a77b0a8e0041c61b7e223f986fdae0fd3d310ec4e4f67bc7e2",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "槍、水、便當，好了。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "5bbc51cbddb0516f729b8560e36d072e0678d7252246572e1fbd34092a5a9824",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Coming, coming!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-move-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "20d8e75caead36134f6478c2e35e8cb68997b8051d75fe980a2968b13bc57dd2",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "來了來了！",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "60ee05e2449e24084ee76c6157dbd8c188ce82662a6a577fef2786a45d0baa6b",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I know a shortcut.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-move-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "abbd3c7dd439e5cbaf1dedb10ed0e4422952788e22f6299106256b39a18b2fd3",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "我知道一條小路。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "690e3877ad561bcad0c8805c6027171260e12d0fc9c8a365c6afa29dc87fcacd",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Okay, let's go together.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-move-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "034dbd5b341dca297edfe3a4bb2c11c4cb448895af9617eebd672b645ea24080",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "好，一起走吧。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "b67bec069a3b9b08eb6b907e7a1a0401c8e1382023af7c8f845444359d5eca50",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Sorry! Please go home!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-attack-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "7b3aa0be3226844fc8f3e63ce882dabd675eee07af327dd787ae9424645e6c6e",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "不好意思，請回去！",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "203a3bc1dfed83807f204b452a1d59468063c40aebc68c0be607d063bdb849ff",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Aim first. Then fire.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-attack-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "25cf7ae80c57c3c1ba92f0e94562fe9df28d8a3bf70dad7f31c60ed37fac61c8",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "先瞄準，再開槍。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "afb5d9d04f8f0a25228194f7474b55ab6d1c0e02a5812afe6acff3b116fea1cc",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "This beach is closed.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-attack-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "f1314a3bc16a1e7e3681bbadf8675813860c83ad6593cc7b8568a9faea37929c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "這片沙灘不開放。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "790858c5a4debbdc6b5a332717245a69a66d8bde76b0bcdf5102f7b22e5e3e7b",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "My boss thinks I'm at the dentist.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-flavour-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "54f5355c6de64224ee3e06c8601e6a2bb69013081a57227c0747d57934afbbbe",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "老闆以為我去看牙醫。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": [
+        "am_liam",
+        "am_eric"
+      ],
+      "sha256": "e5595e7cee00b528f240663006eeea5a396a51b8991ad866ff6199c44546fa63",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Typhoons are worse than this.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-infantry-flavour-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidinfantryVoice",
+      "voice": "echo",
+      "sha256": "8c2d6aa49332fc65f8bafcfbd29a9403d273d9c1c4e06909e7a892984e431a94",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "颱風比這個可怕。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "d49a14e63e0c69785dcb55cebd1bb55081bad778fa61c600a31570ae759bb6a1",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Shh. We're a bush.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-select-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "18f31dbb99c85e6654740ab98ae603460d2504af8232364deeb6515eeff23d25",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "噓，我們是樹叢。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "eddd94b80b2ddc6042527255e7a571a7fceb28d018e2db5ebb4fdd6b7c3b3702",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Parked. Nobody saw us.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-select-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "bdfc3a405fa8277c1546aee15f4461ab51b01d359f53489062f7d1f495c9d6dc",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "停好了，沒人看到。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "7022e866724b4d7dde16e1176229ec012e2f1b2918a50209a72dcfb00a093c5c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Tea's ready. So are we.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-select-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "8dbf2940f3b118a522481b6096d7f1bf4abe09ea9f3ef08bd1d8296d31934a3a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "茶泡好了，我們也好了。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "d242f4034b4c0b92108ce948083873f5cb61862d1c25378c427708b99974288b",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Next stop, another tunnel.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-move-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "7d89af1b9760dc01468fa9a0445fb57e93f6eca64f3cc3a37acba7f179ec889a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "下一站，另一個隧道。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "a2d4d11474eccf659769da45588314f16d1ba813871766b5325419bf7184f435",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Please fasten your seat belts.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-move-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "621f4195938deeba4d0becbe21e4bb765888acfdc013cdb54274b816542ab093",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "請繫好安全帶。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "a307832c0c210a5461d0b2d3c95aa0bad673225d3c960eb520287c5c81e881f5",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I drove buses here for years.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-move-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "2d09951cdefaf068823354252a3b1883b107543c82fe6c9c5cc3020e5d16c9ed",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "這條路我開了好多年。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "d5c4c4c9c9e205727a66bcb5a434418bd5f213dbca44963fb8207205d3b9c64d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Four quills, one ship.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-attack-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "f62ddf34c79ee00895f8d9b64e98307667ccd37be6580bdfeb1c320ba239fb9c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "四根刺，一艘船。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "af1f7fa1db67fae1c28d554071002b569eaaa25a30f65e12a02180c4c27ade11",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Fire, then hide!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-attack-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "bd5dd7623804634b1d351530089c9f6499eeacb0717f42f53022d732d281ec1d",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "打完就躲！",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "58e19671df1dbb677db878c6fe780a5f4982f658c6f110a46703824784960569",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Don't touch the porcupine.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-attack-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "c4a6021ca9ed28bda1607fbeb6e7abfae9e33765e0824ed7341b8f4a5e08db84",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "別碰豪豬。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "dc1e59fbd1c99bd885b9cd600b2ad7fe89461fe8d1a113c5aec5a107eb654475",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "On your left, a lovely view.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-flavour-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "54c437d48038f7047c7c1041f158dbfe077515afb8b9d59393399b033ff6df15",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "左手邊，風景很美。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": [
+        "bm_lewis",
+        "am_michael"
+      ],
+      "sha256": "3d6e23b47c116255a240d5b329bc3061efe34ca709537b5baedc2781e1676938",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Small island, many hills.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-vehicle-flavour-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidvehicleVoice",
+      "voice": "cedar",
+      "sha256": "69fa9898cfef7e567ca0e412781c85d1f8cdadd6eebee862b2f05969547d5459",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "島很小，山很多。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "cb7b46e30cb3f5ba419019e1dd575f5513088801a54e2e83908dc6a4bf7823e4",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Lights on!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-select-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "3af736554319a81651d783ccce457eb854411bc6b685d501a0c76c66e6fd12c0",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "亮燈囉！",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "816caa299bf6be0e36b1ed3c78410b04e97ad8dd3b32d153c91b764aa9e2e627",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "How many? The more the better.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-select-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "a913067d670ed15f3ca30bac473afa0091d55fbb29be92f12b66f4312ff5d8a4",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "幾隻？越多越好。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "2e21e51023fd10d928a9512a7078637b98836a23aa70940dd834b0a4e1d2c41d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Battery full, me too.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-select-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "61255f23dbdca1b50bd3f892fab744f0578568d6fce0ba55ce29408d0a49d446",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "電滿了，我也飽了。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "57041adfc101c5819daf3d48ed7da44b8acd99c6033588cb29dd5ea23f8e754d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Flying, flying!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-move-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "32e65069de7bc3fdae0a6a7a05f5a9b0a65ec0892109eb59985d798044a31594",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "飛囉飛囉！",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "e304a1759ef8220b1f7f3afd3d05b321de54a7776174d79585cd0f8d0b64350f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Stay together, little ones.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-move-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "18146d6f04fd4b0a626ebedb5ab6d25c11c34c41cddedf046549400284bed66f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "小傢伙，跟好喔。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "98df3e952f5a458ca8279888c2031975b554468c2d5c6e5df0705d647c535512",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Follow the light.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-move-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "280bb7517773b7be42559b908038929a4e572ec52ba11d331e8c4fce1445547c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "跟著光走。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "fd0637a7346b88cb6c0b41b43fa16e8335d8c005314a441a71c4fad7156dab77",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "All together, now!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-attack-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "d4fc7397c8d9ce87c8f8aba810693e556af8c8319519ba5892ecb460fbf950ce",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "一起上！",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "2fd20d1b5bcdaabcdc6b1f00afff1a1178bb5caa4b52c329061d7fe258476cec",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Bye-bye, little light.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-attack-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "09b8548592957d4143d100a683f30bce1029fa40b88f2ae8168199ac206e6e15",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "小光點，掰掰。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "e1ff2de338b4b914db2cab7dee6ed51fcbf1c7cf098c99408f4be62ecd2177a1",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "One is cute. Five is a problem.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-attack-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "e419e5067136f0da9ee9921f0e9756bde285ce6508edabc9bdacac060aaec4ad",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "一隻可愛，五隻麻煩。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "44d3defbcfb43b7be877a8819b5e7cd24fdd181fbf60d40575318185ec9da51b",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "My teacher gave me a B for this.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-flavour-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "59f23e370cd07f23f675b0f792ab3abfbae8db60d0fc92c0bad2860c5ef085c8",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "老師只給我八十分。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": [
+        "af_bella",
+        "af_nicole"
+      ],
+      "sha256": "d88d41f5459270403ce1bf48f9b92d003f668c3c55924bc4baac6d6db2624f78",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Summer nights need fireflies.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-drone-flavour-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchiddroneVoice",
+      "voice": "coral",
+      "sha256": "34bf72ca613502b59df7f922ac1efe1d9639400eb3c0e0fff219243c34bf07d2",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "夏天就是要有螢火蟲。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "659fecbea7bab572eb8d857d82b55f21f5aa054e8bceb768ce65b913763fc9c4",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Lying low. Very low.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-select-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "ca076bb191759d4b2e0f1222593997a81820d1718837f37776071ab601780cab",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "躲好了，躲很低。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "195d5068e1408e17b88a70707e931b21c3438a4a4e7115d8cdac66a9788793a3",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The tide is with us.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-select-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "f7cce185c9b0153a870bfbf9de4a4d476393cbd67f2155a6726b064d216f628c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "潮水幫我們。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "12f7b3270b87abf20de83b18598f1c3b5f291c7d8782a639074b15db099c6a8f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Quiet. You'll scare the fish.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-select-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "290b9824c9c4e49cea193fe8b295ad2f8b0963e6fc1c6d71c3ea5bec0f35169b",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "小聲點，魚會跑。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "3abf18a58c83694bfa1421da201a6578da515b23d1e497d30e009b12008d0045",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Drifting out, slowly.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-move-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "1e6edc75bc0cb53103bdb0154507be5a100016047160801047920629c5ae1979",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "慢慢漂出去。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "9c790f592c6288c6cdc444238d42ace2325068faa7cbcb845df35441070fb84d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I know every rock here.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-move-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "64778ceb2e67309f1b73551175bc79edce871ee988cb14c2e6f7f944f3a5d2e9",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "每顆石頭我都認識。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "946ceb61a6cdc8a794140349ef24d5d3309ba1a7c2f77f74c57660a76dc94ec3",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "With the current.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-move-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "7fe8e516feb7809018bd55bd4f00580d8fab919b256229135d1a28535f4cfd1c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "順著水流走。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "1a79ed4d90cf0dae45979514275d61b9f7c465ac8a72aa5c276eee5a2c30c3b4",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Now. Bite.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-attack-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "f072bdfc68e89117da2d74576484be0b60b7f96141cfbf25fe19cc8dce64c98f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "現在，咬。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "43636a98e0b00c58aac6c19bfb90062a2087ad0eac97be76621fa31f07985b9f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The channel has thorns.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-attack-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "969f8398c8cfc46938047a62c377f4f7696615117bb4b88e834a878ae49f18fb",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "水道有刺。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "731807d99b026c4d580f438d47237637445c6eeb7bbcbf6fed06ed3269eaf1dd",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Big ship, small thorn.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-attack-3-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "577a329aca77e7dcd521666f609c2364e8ad940a9809fa91459a6bb839743316",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "大船，小刺。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "1dec2e5770e0a5fdd414255169536998ffc1049a44a88f98f130be6738caa656",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Forty years fishing. Never this big.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-flavour-1-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "3ab98e7cebb679f6d81408a0972b4bcc234fb32f5d6ebd652df0bcb582142998",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "捕魚四十年，沒抓過這麼大的。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "bm_george"
+      ],
+      "sha256": "2770cd7d00bae69349440d8904a7167e444f58e4ba4ca2ffccb78e77406f9113",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Patience catches everything.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-orchid-naval-flavour-2-zh-tw.wav",
+      "language": "zh-TW",
+      "speaker": "R2OrchidnavalVoice",
+      "voice": "ballad",
+      "sha256": "423cad4e1ed7f5da9358b8a662bd6db25a517a4819a973e378fe68bed00e6881",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "有耐心，什麼都抓得到。",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "408e885322bc0dd2af099075c5037dbe97dea984c48091fa833d0d9e03439b34",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "We're standing. We like standing.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-select-1-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "62a074220cf2877ee8964efaa1927308858aa50cc11bae8f36e7c62769bda522",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Stoimy. Lubimy stać.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "b01ce7be6138aa4adb1f4aa4ec419e7407608e72939ffbe28632a2a3ed866fc4",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "What is it this time?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-select-2-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "f76b48f6c09e582ed5b8663b10213ab895d71124303d91b6af9732cf29ab26d3",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Co tym razem?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "978ce2f6da0bfad0450b75f10e3c5a71432e9174523f4244b932181989d7a257",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Crew's here. Tea's here.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-select-3-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "eda20a77068e82165279af389dc5574e68a66313fef7bec41270b33347731922",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Załoga jest. Herbata jest.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "478a7c102cb1722571f50c8b982403da43e9b11c0a80361f16c466511803097b",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Fine, fine. We're rolling.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-move-1-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "6b2b02103361e6606dd21cf5da3f62aa9e53421a06ea0c9db6de321ba700da13",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Dobra, dobra. Jedziemy.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "6e30bb3dee3dc652b5174fd5a33ddf08f3da344d98efb807cf27437e865020a0",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Slowly, but we'll get there.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-move-2-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "ebcc55effd80c7d9bdd8302ff2efc0ef424477281a3af2879a920f32236ee93e",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Powoli, ale dojedziemy.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "4b237e969c88b9db8c42ea8b3c51a28eb28fcbe1e31824d14ebd72a4c99114af",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Forward. Mind the mud.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-move-3-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "f7172da4f1ee96c725aeaefec144665d077f8f880712438fa1dfe00322df1de4",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Naprzód. Uwaga na błoto.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "e0fb6b9eefd3e452b91c4e92e3f10ad9c262829b9faca9ab5995f83a008f7fc6",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Loaded. Goodbye.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-attack-1-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "458631031cc0797fd9d47019a9be44430e97ed5b541bab74c7b0647d736d199b",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Załadowane. Do widzenia.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "f892cdac59833e90e30bdcccdf6e379dfbe4f18d595753c47af493f3fc949f6b",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Not one step further.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-attack-2-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "21ee952698e4bf29f565a0f594c33a6c9be62298481cd86b51f16bb839b634c0",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Ani kroku dalej.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "1208207f5dbe1745156fda8cf63bbb1d2585cb0a2f6726ab3a88a8701e71c0e6",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "There. Now it's quiet.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-attack-3-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "9609cfe50bdd5f45a6a5a4972be05ee1fc62f838bf21ce7cb6f9661a36197adf",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "No. I jest spokój.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "ab38796bb4fefc5455069db1e7f09e3a113ce2f2080994308837cac49ee358e8",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "It could be worse. It will be.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-flavour-1-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "4381add16883d8cda1ddf8b78e5da1eae1640024976962bea8b2d03126f65777",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Mogło być gorzej. I będzie.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": [
+        "bm_george",
+        "am_fenrir"
+      ],
+      "sha256": "fa6c7413d8b9c2cb8a6c5aa44d57bc1f89b7a661954c167ae44550b4e225318d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Grandma's sandwiches. Best armor there is.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-poland-vehicle-flavour-2-pl-pl.wav",
+      "language": "pl-PL",
+      "speaker": "R2PolandvehicleVoice",
+      "voice": "onyx",
+      "sha256": "ac3f1538bc0c0bb63c284196b689e40091f01c3d7d8a82b4b003af8147737e9c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Kanapki od babci. Najlepszy pancerz.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "6a986249df46f25b80b0fe242d9337789e2bb70489693bf62374b444b45b535f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Detachment's here. Nearly all of it.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-select-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "fa2590878bf16a4616a3bc30705882f8f5fb846fe4ab03c9bb56c820aff99847",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Отряд здесь. Почти весь.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "a3b764a1827499ba9bb4f4f691243e3889b3356810e2f978f26f27b87d6df1c2",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I'm listening. My feet are wet.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-select-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "1f74f4f78ee2d5582489197e9a54ea4acc17690efca4f9002536992897bdc259",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Слушаю. Ноги мокрые.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "cf3f6a66ba6ea6e5e8de7353a301c70ad7c76789f7d577f0ec3dd10a79825d5c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Well? What now?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-select-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "78e46333a5a2b8fb6366491eebab321a313bbf511a307d7c0864e9c913fb04fe",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Ну? Что теперь?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "b91a905a5a7e591a48ab824cf33be004e2d51ddb1cc4942b7d8290348508e994",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Up. We're going.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-move-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "3b183eade799597927bf31483a6af143b209bd7745888ad1157232d6feaa8173",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Подъём. Идём.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "ec93fb68e894174d0e41843e787a7d9409f7b12b639b13cc9b2391fb8d2e562c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "On foot again.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-move-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "a6ba63903c8cfa276bfc1b31f01623f6556d801453f6eda300f31e39c7edcee7",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Опять пешком.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "5edb67b6887c6e48669632abbb830f216efd92eb4219bfb72e353dcfcbb4b891",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The map lies. Follow me.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-move-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "a769904ee56f9a4a2a78ff7d5c70b37a22cc2004f2265dce8b31766743a735a6",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Карта врёт. За мной.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "eb4a85243c982e158e43b1a20cfcb4c30084b2135409892c7c7ac7d843686f7d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "All together, or not at all.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-attack-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "4994530c057b1138903ced94af0e0255de0c6d4c84e42e7ecb16132b196bbc47",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Все вместе или никак.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "66be8ae9630b02e29f8f0375c1b63fe649c789b0a3e07f9fbbcd687154013e56",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "From three sides. Go.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-attack-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "26257f88ab4decbedf5327669164ce8aa2dd62d370192225961ce0e9f8bfd487",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "С трёх сторон. Пошли.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "8e4b8701b5c54f63373447b7ca11ca74f0762f346b0231dad0a148843c6a4885",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Quick, before it gets cold.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-attack-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "2dce598388ac08a61ba3d178e9fe64904eef1a7f059fcbccbfdf6634591c8a6a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Быстро, пока не остыло.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "63af0ce862a019a381084c104224a26cb9456029f3ac8d511f6ed1311f388fbe",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The soup is a rumour.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-flavour-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "747a270149f5bec055fc278e73e796646f193314029f73f5fae04951fdbe4de2",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Про суп ходят слухи.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": [
+        "am_echo",
+        "am_onyx"
+      ],
+      "sha256": "c0a85fe93915f10350681b2dcad12af17ce1e088adc411455463a559bc08d40c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "It was colder yesterday.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-infantry-flavour-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedinfantryVoice",
+      "voice": "ash",
+      "sha256": "4463e8682b437db2fedc0b78eabfcc6929288988ac31285c0a2e6e75226d2dde",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Вчера было холоднее.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "ae5e2433db4c01ece47f8ef74797a744df8db5c0e10a85d7f837ce13000aeb35",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Say again? Louder.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-select-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "bb606e61f99c1945cc1a102f9bf0284ba3fbe1505daf9d2714caa3bfcff7b28c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Повтори? Громче.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "b0a7b415e885ea3d34daf3d8aa139c65e662509ebbbace69f2667826365607d0",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The guns are warm.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-select-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "89331b8b93dcda90252533bb85b022cb4ee160770217d366d2406d843e9378fb",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Стволы тёплые.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "cbd657e1743c38c9e64d1da7549a3ffa14219c7b162fb00297ca20498adc25d9",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Battery on the line.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-select-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "99e1759cb4e2615f141a206b97ef2801772958e74d373ec9c3e0bbfaca58b262",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Батарея на связи.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "23ebaee36b8c5ecf1a874451fe2fb17d7ce828d2a897c909ba49b79372f88370",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Started on the third try.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-move-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "d5d067d9756cf373c46056e83adb0a99c861d543b4ddfe49707b7b2496b6240a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Завелась с третьего раза.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "65897e9692e378f3239347ef9fe80df5bc4e817315a911a47df95e154a2fdb61",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Heavy, but moving.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-move-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "fded2b361c94856a61dfec9962d7d94dd22211264852c40f05d0543c97a305ab",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Тяжело, но едем.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "87853dfcf309678a7774fc10816d5658192aaa985b1748440e1bdb523fe8cc58",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "There's no road. We go.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-move-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "1c092a7a3971eb5b5f3ad1fc45ef1bfd7c01f8cf8f4eb7425ac0b8a736cd5542",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Дороги нет. Едем.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "3f88d61dea38a214c6c9c55fc119f0b35510d7f3b4bc5a16ed7b9cf684712531",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Roughly there. Fire.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-attack-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "e2cfe29add65614c4704e420987d6e9ad6a749acd2d1483c95086313bda9258a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Примерно туда. Огонь.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "d446cebb9e24600d1f593fcff3a2c119848be53d75b75dc589a87d9061ba4afb",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "If we miss, we repeat.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-attack-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "0ec4b1531453e2f80dd9e53b4b878dee82fa558b2c4d4b6987173f3fe72b6a5f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Промажем, повторим.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "06d52bf10de7c1233cd585dcf50dd1a298cdf33f1972126a794e807770b657e4",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Avalanche coming down.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-attack-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "ee54b7eb0d4465952e96c90263c191d5b095f397e4f49a53711daab581fde21b",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Пошла лавина.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "c3a41717edbfc0cc09ed3631264fc9565bc32e01e3e716d88053bbf5a3a686e9",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Old steel doesn't complain.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-flavour-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "446859ceabdf886673c772402e8bff49e245a7f842fbc47b947800eef1d15f2e",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Старая сталь не жалуется.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": [
+        "am_onyx",
+        "bm_george"
+      ],
+      "sha256": "4442d98985cff88b4da4a0a026acf55338a95cb0d3e5c46f76a5b4dd63764cab",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I heard that! No, I didn't.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-vehicle-flavour-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedvehicleVoice",
+      "voice": "onyx",
+      "sha256": "eeee1c8e8c0ebbcb565e88fd76d5ebbb67597492910fe5e8950a9f39de649b15",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Слышал! Нет, не слышал.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "10deaa23910a82c0d9263710eac12d894da14aea262d0f74fe016a6be7471d95",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Night shift here.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-select-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "9911eb3767be2f5cdb6e8a81f2513ae64fe91d784fbe15fe20efaa1838b43c40",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Ночная смена слушает.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "b863ddf735bfc3604a10ec9a8db5697c47f395cf9811be3a2993ca18c196d397",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The moths are restless.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-select-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "3283f0f7f63c8bc1d8d331f20004826884ca93a204e1cb30e840eaa6e0506b62",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Мотыльки не спят.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "8d6e4c9bbfacbee98d38e8499761788a0ce473865d7bdabf42f3d1e40fc72630",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Hear that hum? Lovely.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-select-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "475f920b40a17515df2e219d221e3f75f7e4cfed88e17f5712ea5bd34f83b3d0",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Слышишь гул? Красота.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "2dbc9cad3092f12a54c4378cb9eb1c39b71b80fa417c06b1f023e613b6ca06cf",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Fly, noisy one.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-move-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "69b78594cac8228bbdc2f892b8f3e3679427628f783dd8c90bb261d3d27bdfba",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Лети, шумный.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "89a58641375aa5c3ef76004f75b24988578c0c68b0ed2354b6b93c004d6096b5",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Slowly, into the dark.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-move-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "8f024ba7992468227863adbad01c65f2a93cabb477633ac6a089c6f14525207f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Медленно, в темноту.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "e1e02045d8ac5f082b347a62a2ceebd6fae634f4645c6920a63a23187ee9e702",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "One after another.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-move-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "02e58952324442090384c132f6830a749cd87f130caf7913a5963f30b33685b9",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Один за другим.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "04971ac3fe8caaddef11f098d446a669640971f1d2e10da67261bb7740ac7d2c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "To the light. To the light.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-attack-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "5d4fb7b7d29065fc7b8054f849af02762b9832412a4899f2ab81a31070bc2ccc",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "На свет. На свет.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "42b4b8ae3d64c9588aa7d5443e788045213e81bdd7b05c548cfdc0eeaa628922",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "A one-way ticket.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-attack-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "3fe454f6c01bb949223356a4b9331ba1b564e66c8cc2e38b29448c31f002b66a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Билет в один конец.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "61dc24781389cbe3d708e4119078220f4fadc714a4b3c5b203d33d332d743480",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The whole wave, please.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-attack-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "8986e8e6551b6f3f24537e7547a9ee5a52fcce2624bfecb291c19ef0d95c5314",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Всю волну, пожалуйста.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "02552b0156cf74719126240945a4cbdaee24dbeb2bc028b29f61cda80418401e",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I name them all. Badly.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-flavour-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "91a5327b73100dbc62c170b969cbef687ded9d92e5dca93c65b5e9b32ccc02ea",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Я всем даю имена. Плохие.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": [
+        "bm_fable",
+        "am_liam"
+      ],
+      "sha256": "dcf5cf99652ef07db4d8caf00c25970f4281ad3130431d5154e7a8cf18ed1c8d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Sleep? I've read about it.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-drone-flavour-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfeddroneVoice",
+      "voice": "fable",
+      "sha256": "8053897251273efa3cdd180d07c458ec17e3c6b6bdf52fbee709433dd71d056f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Сон? Я про него читал.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "4144962772f106274205b76166cf0cc35d24b099b7d8955296f548504a225fa1",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Captain speaking.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-select-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "7ad073db6be6703217fc78f9c53cb99847a2a3fda2e56989ea0f6460f164c1ef",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Говорит командир.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "0699d1a12eab0bae8e370c2600e3c1839cd977b00c9bb7716af60474e6785a05",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "We are delayed. As usual.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-select-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "b36eef5f76adc8e6ea2b8642dcd5c7b06492f84e50699ca5d5b4ac3a2b0d1ce3",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Задерживаемся. Как обычно.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "b5ba20576a3b072962b6a4ebf2dd95a6a1d03d64ba9ee0a17e2c8b037dd2de58",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "On board. I'm listening.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-select-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "bcd60d03473753e62be3ef86b33b66cd2329cdd1025a22072ae90e10025ef84a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "На борту. Слушаю.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "c99826b72ebf92be12d043ac57ff9c8263cc530658f077b06dd821014ed07549",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Taking off. Finally.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-move-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "85059a33a1b6ecd316d379992e1c619cb3798242e694299de36bb2693cda75f1",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Взлетаем. Наконец.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "ed5f6407002c1a5fa37f6ac354fe766f0291023254f01ab1feaadcd258709782",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Above the clouds it's quiet.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-move-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "95fa77d5f2a31de479436410f4d423cf76d2737e5ab0f50fb530bc21383fe827",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Над облаками тихо.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "f4ded198b98dc12d140670e0de727fea8373ff3abe505e3d7a25c8f5604109b3",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Changing course, gently.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-move-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "a6c23ab5ebbbd87611b69c4a1fbe4d42234b2b8d274f23c76a4a69ffddd6c3bb",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Плавно меняем курс.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "24720117e883d739099719426c42f5015a32eaad8cf0f33ac063935e1c278124",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Released. It'll find its own way.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-attack-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "e006c0bc748e3f9374e67e5eff504da96769ea7b540b5294116e87816d279c13",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Сброс. Дальше само.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "20a761ddea7b28eb38336786b682231a5bca3d28806d67f78d720312e9bf12b9",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "From far away. It's safer.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-attack-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "e09af85d527a588cdb6e13a5010b23ef775ed6120926800a38285d7b3bfaf840",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Издалека. Так спокойнее.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "bfc8c6f44d3e2e3e8040cabc1da9e25d7abc5fd61d8e6079d9c1db602b96f9cd",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Luggage delivered.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-attack-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "46f069f1004d7c703eb977c8abf81cbe95808d339e19ad40d4a6b546a9d81289",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Багаж доставлен.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "5c6ccea07a0bf01604c422357a2f69083b829a7171ffc6035f7d786373978861",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The window seat is mine.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-flavour-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "a4c36c38914f705febd3e09f7567267d2ebe1c9aaad8954b87cb32649ef2362c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Место у окна моё.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfedairVoice",
+      "voice": [
+        "bm_lewis",
+        "am_adam"
+      ],
+      "sha256": "e7a62d6c559a159aeb8b33f3d4c8875f3beff8eb183354ff733130fd4ae117ee",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The heating's off again.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-air-flavour-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfedairVoice",
+      "voice": "cedar",
+      "sha256": "b69094bc0a2bce013ed8ace6326f9c267fc8c20d5b8dec26d6fe3f473a1e9443",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Опять отопление не работает.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "3c62e90cd25dc0cf81af7bf62425fcfd0398240a639089b66cdbffd3f4ec4962",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Captain on the bridge.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-select-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "225129dbee13a000715bf3c503d4b59b30e6978cba16225dfc45d3cc97c29ba8",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Капитан на мостике.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "89ca9370b08f5bf67f7947fe7c754192c90045d301c5e9924771505050b90f60",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "No ice today. Strange.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-select-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "fa499afde9554c07e200a0df072be609db6e71cb8df691f8423a18fce0538a1c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Льда сегодня нет. Странно.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "1520594e502ceef7a89a9c07696017cfaf1450134126a7ef0421712afb9640af",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Speak. The sea can wait.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-select-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "c7530d97c56b9f8fa78d0e2dcb1b9841fcba2c18d9ce60893c231e3a90efdda4",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Говори. Море подождёт.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "b6383518b4c464a72eecbd6d2664956863d69f6d38a7b5dd92c432a48dda0b8d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Slow ahead.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-move-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "c5db0af4f52efab24f2ef1ca3b799e4f44770387a490a6e8f58b17d65efd0f58",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Малый вперёд.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "e6028c411ef7f5d118636ac2f34955c45c39d2a358e3255939b760ae4bd9bfbd",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "We go through. Not around.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-move-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "ad3ba83d1813ef17bb53f60d5440a2d3c4a305b95eadca7a232b9f68c418ff59",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Идём напролом. Не в обход.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "e76833439832a9d7442fcff2a1ad6519f172b9b4c8f078faf022a44590f580a6",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Course laid. Pour the tea.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-move-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "4492c7fc599e971577f5a2afe8f3d75e4b252fd529ce097c39bc73c205b525a9",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Курс проложен. Налей чаю.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "a4507483670fff05d025904bce436f1473f5a8340b81928e47f2eb1f01a085dd",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Break it.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-attack-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "694c5abe4d8fbeba91eb3185c8f5db13160197e06d146821eb15de71aae17efa",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Ломай.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "1d1ca066b33e65e7a6db61c49023d1943ce80d914f94f7e873e9fe053428594b",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Main guns. No hurry.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-attack-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "e53e2ed2d71be98a8838b51b9d56b08cf4f050e421aa22e5735e93f6a02d860e",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Главный калибр. Без спешки.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "d419497aecfe1e5e90b17d14e987a5794501eaaedd7c3b94737c80a7b9579327",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "It'll sink. They all do.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-attack-3-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "eebe36983bef95a59f38113d281a3d7f6e142c1453f90b8935eab5f90ed41ac3",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Утонет. Все тонут.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "c090c9f1ee821f66571cb705f8dc2f3a38919c1264c37d5dee02b9867c2cffca",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "This isn't cold. This is spring.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-flavour-1-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "f51cb64052481d737499738670fb29461c2e5b66adb9ccffb881b3c0de50499e",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Это не холод. Это весна.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2RusfednavalVoice",
+      "voice": [
+        "am_onyx",
+        "am_santa"
+      ],
+      "sha256": "8a10723d5d4f8064c93b5327724271457de87baca874346a022f54613366e67e",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "My cat runs this ship.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-rusfed-naval-flavour-2-ru-ru.wav",
+      "language": "ru-RU",
+      "speaker": "R2RusfednavalVoice",
+      "voice": "ballad",
+      "sha256": "06f19e5568ebbcc5c239b6cb637058bbc6391cd073180b0d8b1d812f89ca1771",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Кораблём командует кот.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "8dd61a5976f6912aede1a817663b621a4200852fca5518cd08ea70320552fc7d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Here. What needs fixing?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-select-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "8ae6b94854012684013ca221efa7529ba853e7a4a688d7ddfc0b6a6851d5e91f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Тут. Що лагодити?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "4c0133345162b38b9db324c097fd0f5a24e045e6810b465c20cdf0596790a111",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Good day. We're listening.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-select-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "cb2e4a55666670fd2106fccb10b523d24eae2576cc9bc49a03d9b90668e2f529",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Добрий день. Слухаємо.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "25e646b275a6dc82abbd86424777a84ca5670f017d31b8a350872cb11b31c09c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Everyone's here. Even the dog.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-select-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "ddcd037e4c035cf52c27146f28d55de04ed0f5e7c4d5411e6ff0a26299655205",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Усі тут. Навіть пес.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "7c4832d90488ef5947029920e8f3291cca94e2c2e034c5e41043cef6d9a9180a",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Let's go, while it's light.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-move-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "67fe43f26d3896c1501861b7f2248f31df664cc37aed585e58778e9c9e716492",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Ходімо, поки видно.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "116a1106ee803292ea4c90579fbb114a18843a0bb8b7239c3b4e51010bc0dc42",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Across the field, carefully.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-move-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "c2e53b66bbd7d5f5bc2b4efa5a671b6081a71ef2b74f04103ccc6044d699edee",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Через поле, обережно.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "c72de52a5fb6dc5185c045033cd6b8a8cdb5a4688619cc89994a4f20c82f5a12",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "On our way. Boots on.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-move-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "cdc340667900fea043adfc1daa1f1dda97e65d6762c824b5b0f9e0801d807834",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Йдемо. Взулися.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "717263d18b6f1a8e80669839ed328b9313a7396e03067fc510930152995f7c58",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "To work.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-attack-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "70d78f857bc176e5dfd29a6cff739a665149256c32ac892f7444fdbb34f0c108",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "До роботи.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "0dc7518c18ce8f769ab8415d3f1ada435b8b53f476d991397df95321b7dc647c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Calmly. One at a time.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-attack-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "00fc55f6cc4613de79cd4a773e014084fc82a2bc6fae2d75e2bd7b4b68fe577a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Спокійно. По одному.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "65efc087431124f9682caf5787a03c73a34aa3b2e15f57049b6e681d7c9875a5",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "That one's in our garden.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-attack-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "4f5f400d878f65bd535f71947cbbcffb677a3446b8a293e87295c0b49596dd2f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Він у нашому городі.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "b7bb39a7b0ddd76afc1a51c54faa2f165fff2c8d4d64b0817745ac031c496d46",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The harvest won't wait.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-flavour-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "3d6f788b52a1447c8283e8c087ba644eb12b953cc51016b2f5a305e4e6c210d0",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Врожай не чекатиме.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": [
+        "am_michael",
+        "am_fenrir"
+      ],
+      "sha256": "b8024522635dbc090e9474243ab589fc1cae336e5307879f95caeb1e82ec47ba",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Mum packed for ten people.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-infantry-flavour-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrinfantryVoice",
+      "voice": "cedar",
+      "sha256": "7878af1fbd0c3577d8b13235e839c62d99ee979a8e9d87c6b7380680f8bf2fdd",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Мама наготувала на десятьох.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "1dec366a3ffbb86effc1c32f0e65824713555a189f0e9b0c5fa51478256a0d5a",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "She runs. Don't ask how.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-select-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "4f97c8dc2a01e3b510933fe00a52414790841487c370233f2eb47a4c04d54c54",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Працює. Не питай як.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "3d80a3a839f9aedb59c1cd7995255a5afcbc7cddc2accb0a01ee87671af2385f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Hand me the key. The big one.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-select-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "ecdb164716ec8822ac74119ea3f243f3a3b8b7ba3a9c92677a3aa4460f3b055a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Дай ключ. Великий.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "31866a66b529ea97a689715f9a12c31e5dcf4547cb0aad12ef4ec11e4543d18e",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Engine's singing.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-select-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "95cc244b9868509dbb69a95c2958a7f5140957fa4c45ddb4ad234c8b01cfc674",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Двигун співає.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "7253b4465c68c1059439d7c0b453df9862ac6d8f511e166e6d9db5f9c7ddc34e",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Loaded. We're off.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-move-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "936516928f0c582d6c66208a4a705e0ab3aa504af3bedac9254ec1b84a0ae2ea",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Завантажили. Поїхали.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "77487458efb63c1ddcfbc2d8fa602d0371a832ea497f5df46c6e7e73ad6aed60",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Hold on, there's a pothole.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-move-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "f79e4f8b12a26a1e8ba656fd001c0caf7b2f7b708873163683cf2b0ae1822794",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Тримайся, яма.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "18df1894bf6994241c57d67553da286b9ec89594caf11637f336ee244df5ce42",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I've towed worse.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-move-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "6bc6d9bdc9f27bf3a7fe91159d35e624b4f33c373c81e104393448a21eb1d43f",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Я й гірше тягав.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "dc17843312dd5a6dbc6c35ed4812a7d4dd944ba6e12f1f54a23ecfe0873f66c8",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Well, let's try it.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-attack-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "aad4c30f2ef47e8abdcf07eeff21690db0a4316922c17ee27d74666ea26e69e4",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Ну, спробуймо.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "04708ee57d3aae3e9aa5e9bc4fb693072ae5f8498fe38b569b96534fc03d64fc",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "It shoots, too. I checked.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-attack-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "dce0d45216ab134609224b293b4c1f13778652ffe99357809a8be8c8ecf76167",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Воно ще й стріляє.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "df653eef4241d3c71b86e84aea70a1c9778c7c47a6a0fec216e8d194d5c17b88",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Careful, it kicks.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-attack-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "42508cb7e41b2da88911f6fe679479da21d1b2eef8b4fb3ca593ed2e5c28d346",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Обережно, хвицається.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "a3dd12fc575392d87b1527d1a0993e7e3f63f6b0da8b392ae3286d1bbe90dc43",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "If it moves, it's not broken.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-flavour-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "4581d09c7cb7064347f17aeec36aefa9d5428bf562f185379df0b1d4e2ef3592",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Їде, значить не зламане.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": [
+        "am_santa",
+        "am_fenrir"
+      ],
+      "sha256": "0e4b3c7b536bacdb6f0fc6c427b64d8338be212a5028d0368f886519f3dea038",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "A tractor taught me everything.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-vehicle-flavour-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrvehicleVoice",
+      "voice": "onyx",
+      "sha256": "0370a775183e08c37b5428270a3709b6fbd6ac0bf848f249642e94fb6bae6e71",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Усього мене навчив трактор.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "47264fafd143b45235ac1dada893208d4873116327c36ff3993001dbe53708a4",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "The nest is awake.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-select-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "afffd2b987f54201b482acf07c0f78227df098151d755ed64d16d2a03e3c24a0",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Гніздо не спить.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "8f4cb7825b3df6e7dbdb5931a91c822fb4790fc133fedce1ccfb5c3d64be9519",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "New firmware. Two hours old.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-select-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "68663d60d3523b3bf98f5047d7efabf1b606632508aa6989864db2ead7955628",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Нова прошивка. Дві години.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "eb47a1abe921fc26f7b4ec099fcfb32f59bb00975403acd59e7a6043ac10f0d0",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Radar's clear. For now.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-select-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "a5c50080ffba4da1b88637b2e8bd4d13395ea1f9942fc0634ec6fca38137f08c",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Радар чистий. Поки що.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "e5ebbefdf751df96aa0cc3772a988b9f1fc00f33c559213144c59966b5ce7846",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Buzzing over.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-move-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "07cff7d08fde2b9da8eb149b74347b992ce55b982952d1ef2efef4aea2685507",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Дзижчимо туди.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "e8635578419be3f7f8dbac420e6bad4346312b7b1d12a2c104348b0b97bd3b53",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Climbing.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-move-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "c99ca0afe282483eaa4b9ad2af03d77db79e8905809211a7dd455b046e3a5ade",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Набираю висоту.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "5d0fec0335064c9152f0c45ecb63efc3c4a986a490d5f78e59336b35929c19b8",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Straight line, full throttle.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-move-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "30afb4850b9a5fd4b06a25938ba4ac5959f2fcc80bb3daa26bc2cf7ac5c24a9d",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Прямо, повний газ.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "d5eea1abfe08c1b723f7c6cd45973ed8a5d84d14d10e01a58dfbf611dbd04607",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I see it. I sting it.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-attack-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "d4a4d4d0a8e55b7b1892559713c633c1bebb8f48fcacc547a59e13b06fad6203",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Бачу. Зараз вжалю.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "16472e5b9c15ba89acd607d738e4a6f826d65ab14908dffb3d5ce5cc894378f1",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "This sky is taken.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-attack-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "d3132b40b205be9ebbc43ff7fa46f6268e904de3f7abcb7d07371357242e36c9",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Небо зайняте.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "b87df4fdbc321fe603a2e585dcc5fe54cc9d841f3a597ec4e293e448d2182a11",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Drone against drone. Mine's better.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-attack-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "f2cc8e20cf739fdb07ac8af2542c2961ea8a64ff029473d7d333fdb62b88fb25",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Дрон на дрон. Мій кращий.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "6b589c7aceb664ca218e7cf080437d3de6bac58bf9e6173d90fac119484d8075",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "It worked in the kitchen.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-flavour-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "2f8df2444da13673f7dc9454a8c3a692bd619ba8f7015c8e789ec5ca38b8f1bd",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "На кухні працювало.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrdroneVoice",
+      "voice": [
+        "af_heart",
+        "bf_emma"
+      ],
+      "sha256": "d3e83bb12be8aa584034e841b09031aa25911d8eab958fecf47cb4063e089f23",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Version nine. Eight was yesterday.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-drone-flavour-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrdroneVoice",
+      "voice": "nova",
+      "sha256": "dd24ad41865e6bd10ded406d76bd78a552c63e654190da8b04a39e75c1ca7196",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Версія дев'ять. Вісім була вчора.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "166f0745ab294f269893a6ba6603f8bbdc782a6df9a1f9ca25640ae16c2d4b38",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Goggles on!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-select-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "663b7ff0ab6c013abda6e4bd7d1ad42554dec924ce32c1289d90dfaef8ab5b60",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Окуляри є!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "103fb94b448f693c151979bf37a2eb19bcaa10db782dbb7a8668b2dbccbb26fa",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "One more round?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-select-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "fb2fd3b16210179cffa4052959ee3032faf573298b1d89f66c857c76bb6bfb38",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Ще один раунд?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "a7732ef0d79cc04e3f1020d23a5993b8950f822d8a39ff7f5ae01aab7e3a5702",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Thumbs ready.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-select-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "15aeedcd01f65c374a006aec002aba0b17a9056452590e00ee57955511e7ecc5",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Пальці готові.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "6099e35ef25d1420eade7b24a5140e8abde25b11596ce9bc26d8dbd50fb4f907",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Running, don't shake the antenna!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-move-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "863a058fba91df9ce2e7bc7bdf37628750a1f25cf17478d0994a981c90a52df3",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Біжу, не трусіть антену!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "6cdeee88544ac2f9cf8ea62a878365649f8c83c1811bc90bf61d0bbb50bc14ee",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Moving the garage.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-move-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "dd4dc86448b386a008d4abf04e697936daeceeed9f14c915e4ca7024096bbaf0",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Переносимо гараж.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "22d6bfe7dcd2f36c6d9e859156afee0407cd732874c67673232c6638b4660af2",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Wait, my cable! Okay, going.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-move-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "8fa65c996a78644233722453679438292f8e2c67de7232f5c3b5a8b63a50fd67",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Стоп, кабель! Все, йду.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "6f47f39706bc97216eb9f221b2d4b97601095d4cfa5859d148c27108727c1ee3",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "In through the window.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-attack-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "272a1baf5bbdf3d12ec9a783aecd8a332092bed588d77c1beac20d6c9744ec05",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Заходжу у вікно.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "ff0e1363cf935cbc865c59fcdeaffbe0e155f0acde5d3e6c30a8f71f78e657fc",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Three, two, contact.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-attack-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "33cd223e20a7aab2359982b8b35d6fe1aee9aac24fb2fba65fa98f68582d4698",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Три, два, контакт.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "c72c8888d1d4106c1a33d955fae909fd330bed8be35b97d616b1204b16a92a16",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "New record!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-attack-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "196e2b20d5d9ed407cd315667a2db9b3d0a1e3c55f854fc834f8c8ee144bdc81",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Новий рекорд!",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "cc31b593d2d31be41fcdfab702706887ae7a9dd09eb7e1ed3946e30a4b302161",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Mum said games were useless.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-flavour-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "0c37d942a68ba537261696a46b043f5b6acb11b4b82b2492c987a42a4195344a",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Мама казала, ігри то дурня.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrfpvVoice",
+      "voice": [
+        "am_puck",
+        "am_adam"
+      ],
+      "sha256": "d2cbd75da891e54323f8ed5ead661bb9b2e4c4222eba3bcc724d021cf6f92a14",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Coffee, solder, repeat.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-fpv-flavour-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrfpvVoice",
+      "voice": "echo",
+      "sha256": "7eb27556450a507aad4b2e1adcc45d52294da93acc16020753dd4ba171879228",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Кава, паяльник, знову.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "557ee2db17cb0353837fbdc9e0dcddde666697ae61d43ca933d3bf1c658607b6",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Admiral of the van. Listening.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-select-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "afceb46f02a653c668c821f66c4223e64780b76ff8444e38bd60742cbcc02ae6",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Адмірал фургона слухає.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "894f81612cb61190e5be2b31b8a4713befcc40409948ecd0f66aa7358f5395fa",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Waves are small today.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-select-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "54956d89cba338723225eb6751eba85d031ea17419fe5a91e59f21dd6db40693",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Хвилі сьогодні малі.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "25d7518fefe5cb83f9c5c03e5e3e0ffa1761cacd85434c318ad59ba41f8a719f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Boat's wet. I'm dry.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-select-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "d633f1876f93b004fc5bbb1b8a0e1dfcda93c01f227bec7615e84f30f5c16e48",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Човен мокрий, я сухий.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "a827e427dd9c3b69bc2fae92e6e4f3f2dbc77c59f8709e0beca5f279d46e8955",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Casting off, from here.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-move-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "8381e73a7f15152ccb4717694355c97c14c3308a6d9c510f46b4a7309e0015bd",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Відчалюю. Дистанційно.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "a37af2ade30a8d8f036a6489bb28171168cbabbe044da2d7b480225a7a1e41a2",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Low and fast.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-move-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "2bd02855d8ba7c1df2d99d5e863c45ca9516ff6b7bda7019c051063fca71544e",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Низько і швидко.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "f4a8fdab17ac5ffe70a86c1cc0e8303e02ac160b3b181fcaa2a60c528307d1b0",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Along the moonlight.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-move-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "f71e275228f0c934dab6f45afc7787fa85afd22b0f42ff8e42215fe0a6639612",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Місячною доріжкою.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "653fc039c367f344fe52c526d362dd3456ecceca9a950ba1da6fb0c0e169ab96",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Full ahead, and hold your breath.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-attack-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "2c0148b4e979589571191936225b8cae03904d4e695c106949eddf585584b790",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Повний вперед, не дихати.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "22b8998c413578721f290da84b03ef5647d5ac5cf60d142c14f6ec21fd214d69",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Small boat, big hello.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-attack-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "d8047a3c8046e578607f5758c18d4088098969d8db04582c14bd8684a86387c5",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Малий човен, великий привіт.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "8a972de84c50e4169fd5de2462082e99f533b7b0bfe64a63136952ba3002ef03",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Here comes the wave.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-attack-3-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "da366c4e6cfb7cefea72d1e7574267d3b2bb36a421a581d1497116b23ed7b6fc",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Хвиля йде.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "399d48af35a6601c1a106e33093da7990a9603752d154b1d9a0ddc28eea722b3",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I get seasick, you know.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-flavour-1-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "3a3ad84810da071fee3da28e229eeb06e340de1933f35c19aafff0be23723775",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Мене взагалі заколисує.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UkrnavalVoice",
+      "voice": [
+        "bm_daniel",
+        "am_michael"
+      ],
+      "sha256": "2aa52d4ab4835159b308cfcf0457e392675879eef684c826c16ce33bfec0435f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "A fleet, from a folding chair.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-ukr-naval-flavour-2-uk-ua.wav",
+      "language": "uk-UA",
+      "speaker": "R2UkrnavalVoice",
+      "voice": "ballad",
+      "sha256": "93d1bd1880bc3e945d710f2acbcf2acc564d0c7740dc7f91f099aceb6762b577",
+      "engine": "openai",
+      "model": "gpt-4o-mini-tts-2025-12-15",
+      "text": "Флот зі складаного стільця.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "a805bed22425742eb5e628f1acf814823d610473bd455282790cf8394d477f31",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Lead here. Picture's clean.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "21635bed50039c948815e8e6b6eac9eecec10f81872ff0b0314afa66b1c2b970",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Wingmen are listening. So am I.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "e99e78e38f241a617a046cedf456ae11bac8ac9c13485e1cb75861d61452123a",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Go ahead. I've got all night.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "ec128b1ec31dd523c58ce5c0334a3ca50fefd5ff9583011a72eae867d86cbde5",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "On the way. Coffee's still hot.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "b0994e0f4ee164855229448511a66d0db89977ab6652ea8a508354873f22e29f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Turning. Kids, keep up.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "b99bc865cccc4bdf5c7397ce3214210da7dc9db7facb6ebc3d1652832de44946",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "New heading. Smooth air.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "580915de91040ff9beb1cf8a3ee63c11d6311017e395e232913355bd398a6eb7",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Tracked, shared, and gone.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "e907c0bdd530561c324d261997ed6b00f8c8a30f7f60fd94f89a7dbc8caa3890",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "One shot. I'm told they're pricey.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "11096b8f97515374b592ccb5253e0f70dd42154b7bdc603f7e8671f6a01565bf",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Target's yours, wingman. Be polite.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "e7d7dea30e18a6faaee21ea3267cb78ad40a2fcb79586cfd21138471b6a42792",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "My wingman never asks for leave.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-air-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsaairVoice",
+      "voice": [
+        "am_michael",
+        "am_eric"
+      ],
+      "sha256": "a9a47f9bc52dfd65527823fb68003ea3dfb9662d8a758ec44edd939e07c4ff0f",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "It lands itself. Don't tell my mother.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-select-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "ac64f33efffd2686a2dda4b7b9ae78aac8e09936d5692da83ba33759153deeef",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Magazine's counted. Twice.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-select-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "e844bb9e4e5e59e319c5fe831d048d00d6ab72e3c9ace276e199666d9ee5af85",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Launcher up. What are we buying?",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-select-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "7e781e2efe457f182f02d0c94ff3a5fd52adeb802eaf2ee0c80f1ba9f9ea17f6",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Talk to me. Short words.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-move-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "d37a83592165f9e71085d1b1e89b617487b1cb10421c4dc0cabe588e4a1cef0c",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Rolling. She's wide, mind the gate.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-move-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "b2b683daa8cd3fd2140ba78c169bf830eddc5859df222e8249be741473410d4a",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Moving the store.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-move-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "164a5275644674f471df1f44127866f826fa11d3d516c9d857500be3dbf058c6",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Easy on the brakes, that's inventory.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-attack-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "b37818d17809c9bbd8abd3de40760790654787caabec9992a4c2853325d67222",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Sign here. Missile away.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-attack-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "83e4e48994aa7279372d25b7bbb5200b92d77ea352032ad92c3fb3cc501ecd20",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Long way off? That's the idea.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-attack-3-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "02a317ffb61c61b48ba849157d49a4f8b850574ad3f7f4977f32f644908049bc",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "One less on the shelf.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-flavour-1-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "944ebaf318da21d09a0d3ca765f3882bcc13152b0c8d07aefe9e7ea80144cb4d",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "Empty rack, full inbox.",
+      "humanApproved": false
+    },
+    {
+      "file": "v2-usa-vehicle-flavour-2-en.wav",
+      "language": "en-US",
+      "speaker": "R2UsavehicleVoice",
+      "voice": [
+        "am_onyx",
+        "am_fenrir"
+      ],
+      "sha256": "858283c7d9ccc58c8abfa7dd5a6c865324c9eaed5db350d4279ace8e7c4386f4",
+      "engine": "kokoro",
+      "model": "hexgrad/Kokoro-82M",
+      "text": "I don't miss. I can't afford to.",
       "humanApproved": false
     }
   ]

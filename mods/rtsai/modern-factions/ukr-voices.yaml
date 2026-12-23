@@ -1,18 +1,57 @@
-# Ukraine voice sets until the faction has its own voice pack: English crews of its Swarm family (Lebanon's English
-# lines: stubborn, patient, welded-it-myself, drones built at home), with no national words except one "yalla" in the
-# FPV pilot's set. Always English: the sets have no __faction/__en variants (voice-language.yaml), so no other
-# nation's language plays for this army. Lines: docs/voice-scripts/lebanon.json.
+# Ukraine voice sets: the faction's own crews, in Ukrainian with an English set for the voice-language setting
+# (__faction and __en in voice-language.yaml). Synthetic voices; the Ukrainian lines have not been reviewed by a
+# native speaker. Lines: docs/voice-scripts/ukr.json; written by tools/voice-ship.py.
 R2UkrinfantryVoice:
-	Inherits: R2LebanoninfantryVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They're shooting! Get down!"; feedback-2 "It'll heal before the wedding."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-ukr-infantry-select-1-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-select-2-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-select-3-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-flavour-1-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-flavour-2-uk-ua
+		Move: ra2|modern-factions/audio/v2-ukr-infantry-move-1-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-move-2-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-move-3-uk-ua
+		Attack: ra2|modern-factions/audio/v2-ukr-infantry-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-attack-3-uk-ua
+		Action: ra2|modern-factions/audio/v2-ukr-infantry-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-infantry-attack-3-uk-ua
+		Die: igidia, igidib, igidic
 
 R2UkrvehicleVoice:
-	Inherits: R2LebanonvehicleVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hey! I just painted that!"; feedback-2 "Tape. Bring more tape."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-ukr-vehicle-select-1-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-select-2-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-select-3-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-flavour-1-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-flavour-2-uk-ua
+		Move: ra2|modern-factions/audio/v2-ukr-vehicle-move-1-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-move-2-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-move-3-uk-ua
+		Attack: ra2|modern-factions/audio/v2-ukr-vehicle-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-attack-3-uk-ua
+		Action: ra2|modern-factions/audio/v2-ukr-vehicle-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-vehicle-attack-3-uk-ua
+		Die: igidia, igidib, igidic
 
 R2UkrdroneVoice:
-	Inherits: R2LebanondroneVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hey, that's the only prototype!"; feedback-2 "Lost a propeller. Three left."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-ukr-drone-select-1-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-select-2-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-select-3-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-flavour-1-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-flavour-2-uk-ua
+		Move: ra2|modern-factions/audio/v2-ukr-drone-move-1-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-move-2-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-move-3-uk-ua
+		Attack: ra2|modern-factions/audio/v2-ukr-drone-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-attack-3-uk-ua
+		Action: ra2|modern-factions/audio/v2-ukr-drone-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-drone-attack-3-uk-ua
+		Die: igidia, igidib, igidic
 
 R2UkrfpvVoice:
-	Inherits: R2LebanonfpvVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "I can't see, I'm in goggles!"; feedback-2 "Ow. Restart."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-ukr-fpv-select-1-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-select-2-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-select-3-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-flavour-1-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-flavour-2-uk-ua
+		Move: ra2|modern-factions/audio/v2-ukr-fpv-move-1-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-move-2-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-move-3-uk-ua
+		Attack: ra2|modern-factions/audio/v2-ukr-fpv-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-attack-3-uk-ua
+		Action: ra2|modern-factions/audio/v2-ukr-fpv-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-fpv-attack-3-uk-ua
+		Die: igidia, igidib, igidic
 
 R2UkrnavalVoice:
-	Inherits: R2LebanonnavalVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They've spotted my boat!"; feedback-2 "Leaking. It's a boat, it's allowed."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-ukr-naval-select-1-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-select-2-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-select-3-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-flavour-1-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-flavour-2-uk-ua
+		Move: ra2|modern-factions/audio/v2-ukr-naval-move-1-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-move-2-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-move-3-uk-ua
+		Attack: ra2|modern-factions/audio/v2-ukr-naval-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-attack-3-uk-ua
+		Action: ra2|modern-factions/audio/v2-ukr-naval-attack-1-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-attack-2-uk-ua, ra2|modern-factions/audio/v2-ukr-naval-attack-3-uk-ua
+		Die: igidia, igidib, igidic

@@ -1,4 +1,4 @@
-# Ukraine voices (sets in ukr-voices.yaml).
+# Ukraine voices: its own lines, in Ukrainian or English (sets in ukr-voices.yaml).
 
 r2ukfpv:
 	RTSAIVoiced:
@@ -16,7 +16,7 @@ r2ukmule:
 	RTSAIVoiced:
 		VoiceSet: R2UkrvehicleVoice
 
-# The Swarm tree's units speak this army's English sets while Ukraine owns them (an owner with faction.ukr);
+# The Swarm tree's units speak this army's own sets while Ukraine owns them (an owner with faction.ukr);
 # for Turkiye they keep their own sets and language setting (turkey-audio.yaml).
 r2trrifle:
 	GrantConditionOnPrerequisite@ukr-voice:

@@ -1,8 +1,23 @@
-# United States voice sets. First pass: the English lines of an existing Sky voice family (Israel's air and vehicle
-# crews: "Aircrew ready", "Locking on", "Crew ready to roll", "Target in range. Firing"), so the faction speaks
-# English in both voice-language settings. Replace with bespoke United States lines when they are recorded.
+# United States voice sets: the faction's own crews. English is their language, so both voice-language settings
+# play the same lines. Synthetic voices. Lines: docs/voice-scripts/usa.json; written by tools/voice-ship.py.
 R2UsaairVoice:
-	Inherits: R2IsraelairVoice__en
+	# v2 voices (23 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They see me! That's new."; feedback-2 "Took a hit. She's flying it for me."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-usa-air-select-1-en, ra2|modern-factions/audio/v2-usa-air-select-2-en, ra2|modern-factions/audio/v2-usa-air-select-3-en, ra2|modern-factions/audio/v2-usa-air-flavour-1-en, ra2|modern-factions/audio/v2-usa-air-flavour-2-en
+		Move: ra2|modern-factions/audio/v2-usa-air-move-1-en, ra2|modern-factions/audio/v2-usa-air-move-2-en, ra2|modern-factions/audio/v2-usa-air-move-3-en
+		Attack: ra2|modern-factions/audio/v2-usa-air-attack-1-en, ra2|modern-factions/audio/v2-usa-air-attack-2-en, ra2|modern-factions/audio/v2-usa-air-attack-3-en
+		Action: ra2|modern-factions/audio/v2-usa-air-attack-1-en, ra2|modern-factions/audio/v2-usa-air-attack-2-en, ra2|modern-factions/audio/v2-usa-air-attack-3-en
+		Die: igidia, igidib, igidic
 
 R2UsavehicleVoice:
-	Inherits: R2IsraelvehicleVoice__en
+	# v2 voices (23 Dec 2026, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Hey! We're under fire back here!"; feedback-2 "Dented. Still in warranty."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-usa-vehicle-select-1-en, ra2|modern-factions/audio/v2-usa-vehicle-select-2-en, ra2|modern-factions/audio/v2-usa-vehicle-select-3-en, ra2|modern-factions/audio/v2-usa-vehicle-flavour-1-en, ra2|modern-factions/audio/v2-usa-vehicle-flavour-2-en
+		Move: ra2|modern-factions/audio/v2-usa-vehicle-move-1-en, ra2|modern-factions/audio/v2-usa-vehicle-move-2-en, ra2|modern-factions/audio/v2-usa-vehicle-move-3-en
+		Attack: ra2|modern-factions/audio/v2-usa-vehicle-attack-1-en, ra2|modern-factions/audio/v2-usa-vehicle-attack-2-en, ra2|modern-factions/audio/v2-usa-vehicle-attack-3-en
+		Action: ra2|modern-factions/audio/v2-usa-vehicle-attack-1-en, ra2|modern-factions/audio/v2-usa-vehicle-attack-2-en, ra2|modern-factions/audio/v2-usa-vehicle-attack-3-en
+		Die: igidia, igidib, igidic

@@ -1,18 +1,57 @@
-# Russian Federation voice sets until the faction has its own voice pack: English crews of its Steel family, with no
-# national words (Iran's English infantry, vehicle and drone lines: patient, cheap, many, home-built; China's English
-# air and naval lines). Always English: the sets have no __faction/__en variants (voice-language.yaml), so no other
-# nation's language plays for this army. Lines: docs/voice-scripts/iran.json and china.json.
+# Russian Federation voice sets: the faction's own crews, in Russian with an English set for the voice-language setting
+# (__faction and __en in voice-language.yaml). Synthetic voices; the Russian lines have not been reviewed by a
+# native speaker. Lines: docs/voice-scripts/rusfed.json; written by tools/voice-ship.py.
 R2RusfedinfantryVoice:
-	Inherits: R2IraninfantryVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They're firing! Heads down!"; feedback-2 "Alive. Don't ask more."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-rusfed-infantry-select-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-select-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-select-3-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-flavour-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-flavour-2-ru-ru
+		Move: ra2|modern-factions/audio/v2-rusfed-infantry-move-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-move-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-move-3-ru-ru
+		Attack: ra2|modern-factions/audio/v2-rusfed-infantry-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-attack-3-ru-ru
+		Action: ra2|modern-factions/audio/v2-rusfed-infantry-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-infantry-attack-3-ru-ru
+		Die: igidia, igidib, igidic
 
 R2RusfedvehicleVoice:
-	Inherits: R2IranvehicleVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "What was that? A hit?"; feedback-2 "It rattled before, too."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-rusfed-vehicle-select-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-select-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-select-3-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-flavour-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-flavour-2-ru-ru
+		Move: ra2|modern-factions/audio/v2-rusfed-vehicle-move-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-move-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-move-3-ru-ru
+		Attack: ra2|modern-factions/audio/v2-rusfed-vehicle-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-attack-3-ru-ru
+		Action: ra2|modern-factions/audio/v2-rusfed-vehicle-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-vehicle-attack-3-ru-ru
+		Die: igidia, igidib, igidic
 
 R2RusfeddroneVoice:
-	Inherits: R2IrandroneVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "They've clipped a wing!"; feedback-2 "Limping. Still humming."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-rusfed-drone-select-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-select-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-select-3-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-flavour-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-flavour-2-ru-ru
+		Move: ra2|modern-factions/audio/v2-rusfed-drone-move-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-move-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-move-3-ru-ru
+		Attack: ra2|modern-factions/audio/v2-rusfed-drone-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-attack-3-ru-ru
+		Action: ra2|modern-factions/audio/v2-rusfed-drone-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-drone-attack-3-ru-ru
+		Die: igidia, igidib, igidic
 
 R2RusfedairVoice:
-	Inherits: R2ChinaairVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Turbulence! No, that's a missile!"; feedback-2 "One engine left. Enough."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-rusfed-air-select-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-select-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-select-3-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-flavour-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-flavour-2-ru-ru
+		Move: ra2|modern-factions/audio/v2-rusfed-air-move-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-move-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-move-3-ru-ru
+		Attack: ra2|modern-factions/audio/v2-rusfed-air-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-attack-3-ru-ru
+		Action: ra2|modern-factions/audio/v2-rusfed-air-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-air-attack-3-ru-ru
+		Die: igidia, igidib, igidic
 
 R2RusfednavalVoice:
-	Inherits: R2ChinanavalVoice__en
+	# v2 voices (23 Dec 2026, not reviewed by a native speaker, tools/voice-ship.py). Feedback lines (no engine event) not shipped: feedback-1 "Water below! Pumps!"; feedback-2 "A hole. A small one."
+	Inherits: ^InfantryDeath
+	DefaultVariant: .wav
+	Voices:
+		Select: ra2|modern-factions/audio/v2-rusfed-naval-select-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-select-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-select-3-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-flavour-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-flavour-2-ru-ru
+		Move: ra2|modern-factions/audio/v2-rusfed-naval-move-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-move-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-move-3-ru-ru
+		Attack: ra2|modern-factions/audio/v2-rusfed-naval-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-attack-3-ru-ru
+		Action: ra2|modern-factions/audio/v2-rusfed-naval-attack-1-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-attack-2-ru-ru, ra2|modern-factions/audio/v2-rusfed-naval-attack-3-ru-ru
+		Die: igidia, igidib, igidic
