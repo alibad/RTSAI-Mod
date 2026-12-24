@@ -73,6 +73,15 @@ namespace OpenRA.Mods.RTSAI.LoadScreens
 			// Before the first world: the companion bridge reads the ports chosen here.
 			if (Game.ModData.Manifest.Id != "rtsai-library")
 				CompanionHost.Initialize(Game.ModData);
+
+			// Install tests set this ("8,16" seconds): the game's own picture of what it drew, which a grab of its window
+			// can't always give (a locked screen, some graphics drivers). Saved like a player's screenshot.
+			var shots = Environment.GetEnvironmentVariable("RTSAI_TEST_SCREENSHOTS");
+			if (shots != null)
+				foreach (var shot in shots.Split(','))
+					if (int.TryParse(shot, out var seconds) && seconds > 0)
+						Game.RunAfterDelay(seconds * 1000, Game.TakeScreenshot);
+
 			base.StartGame(args);
 		}
 

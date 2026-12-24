@@ -14,6 +14,7 @@ import re
 import shutil
 import subprocess
 import sys
+import types
 
 NOTICE = 'EA has not endorsed and does not support this product.'
 ALLOWED = re.compile(r'[a-z0-9][a-z0-9_.-]*\.(shp|vxl|hva|pal)')
@@ -239,7 +240,17 @@ def sound_rules(voices, E, rule_sources, weapon_sources, voice_sources):
                     'Death condition changed: ' + where)
 
 
-def add_voices(voices, E, approved, art, resources, content, sources):
+def sounds_for(voices, mode, main):
+    """The sound overlay for a mode that has fewer actors and weapons than the RTS game it was made from: an entry for one it
+    lacks would be a new, half-defined actor or weapon there. mode and main are each mode's (rules, weapons) names."""
+    return types.SimpleNamespace(
+        rules_nodes=[n for n in voices.rules_nodes if n.key.lower() in mode[0]],
+        # The generator's own weapons (the sound-only copies) are complete in themselves.
+        weapon_nodes=[n for n in voices.weapon_nodes if n.key.lower() in mode[1] or n.key.lower() not in main[1]],
+        voice_nodes=voices.voice_nodes)
+
+
+def add_voices(voices, E, approved, art, resources, content, sources, ra2_sources):
     """Generate the original voices from the approved clips, prove them sound-only, copy the clips they use."""
     audio = approved.get('audio')
     require(audio is not None, 'The approved folder has no original voice clips: run prepare-ea-art.py with sounds')
@@ -249,6 +260,9 @@ def add_voices(voices, E, approved, art, resources, content, sources):
     # The web extract also carries clips only the browser's retail layer names (V3, Dreadnought): not planned here.
     voices.generate([n for n in files if n in planned], [n for n in audio['absent'] if n in planned])
     sound_rules(voices, E, *sources)
+    names = lambda s: tuple({key.lower() for key in E.merge(part)} for part in s[:2])
+    ra2 = sounds_for(voices, names(ra2_sources), names(sources))
+    sound_rules(ra2, E, *ra2_sources)
     out = resources / 'mods/rtsai/web/ea/audio'
     out.mkdir(parents=True, exist_ok=True)
     clips = []
@@ -258,10 +272,13 @@ def add_voices(voices, E, approved, art, resources, content, sources):
         shutil.copy2(folder / name, out / name)
         clips.append({'name': name, 'sha256': files[name]['sha256']})
     header = '# Generated native original unit voices and sounds (sound-only). ' + NOTICE + '\n\n'
-    overlays = [('Rules', 'native-ea-audio.yaml', voices.rules_nodes),
-                ('Voices', 'native-ea-voices.yaml', voices.voice_nodes),
-                ('Weapons', 'native-ea-weapons.yaml', voices.weapon_nodes)]
-    for _, filename, nodes in overlays:
+    # {mod: overlays}: the voices are shared, the rules and weapons are each mode's own.
+    shared = ('Voices', 'native-ea-voices.yaml', voices.voice_nodes)
+    overlays = {'rtsai': [('Rules', 'native-ea-audio.yaml', voices.rules_nodes), shared,
+                          ('Weapons', 'native-ea-weapons.yaml', voices.weapon_nodes)],
+                'rtsai-ra2': [('Rules', 'native-ea-audio-ra2.yaml', ra2.rules_nodes), shared,
+                              ('Weapons', 'native-ea-weapons-ra2.yaml', ra2.weapon_nodes)]}
+    for _, filename, nodes in overlays['rtsai'] + overlays['rtsai-ra2']:
         (content / filename).write_text(header + E.dump(nodes) + '\n', encoding='utf-8')
     summary = {'clips': clips, 'absentFromRa2': voices.summary['absent'], 'actors': sorted(voices.summary['actors']),
                'voiceSets': len(voices.voice_nodes), 'weapons': len(voices.weapon_nodes),
@@ -317,7 +334,8 @@ def verify_audio(resources, audio, mode):
     if mode == 'native':
         require(audio == native_audio(resources), 'Native audio differs from source')
         require(not directory.exists(), 'Original clips present in native audio build')
-        for overlay in ('native-ea-audio.yaml', 'native-ea-voices.yaml', 'native-ea-weapons.yaml'):
+        for overlay in ('native-ea-audio.yaml', 'native-ea-voices.yaml', 'native-ea-weapons.yaml',
+                        'native-ea-audio-ra2.yaml', 'native-ea-weapons-ra2.yaml'):
             require(not (directory.parent.parent / 'content' / overlay).exists(),
                     'Unexpected original sound overlay: ' + overlay)
         return
@@ -390,6 +408,7 @@ def main():
     # The RA2 mode omits some RTS-only actors and faction skins. Compare each
     # mode to its own source rules, including fallback images for unused factions.
     ra2_manifest = (args.mod / 'mods/rtsai-ra2/mod.yaml').read_text(encoding='utf-8')
+    ra2_load = lambda section: [E.parse(native_files.path(path).read_text(encoding='utf-8')) for path in E._section(ra2_manifest, section)]
     ra2_baseline = native_files.load(E._section(ra2_manifest, 'Rules'))
     generator = E.Generator(args.mod.resolve(), content, target='native-render-only').plan()
     # The voices plan reads the generator's planned state, as the web build does (prepare-content.py originals).
@@ -415,16 +434,17 @@ def main():
     (content / E.BLANK_FILE).write_bytes(E.blank_png())
     if args.audio == 'original':
         sound_overlays, audio_summary = add_voices(voices, E, approved, args.art, args.resources, content,
-                                                   (raw_sources + [rules], load('Weapons'), load('Voices')))
+                                                   (raw_sources + [rules], load('Weapons'), load('Voices')),
+                                                   (ra2_load('Rules') + [rules], ra2_load('Weapons'), ra2_load('Voices')))
         audio_summary['generatorSha256'] = sha(args.webgame / 'tools/ea_voices.py')
-        overlays += sound_overlays
     else:
+        sound_overlays = {}
         audio_summary = native_audio(args.mod)
     print('Audio profile:', args.audio)
     for mod in ('rtsai', 'rtsai-ra2'):
         path = args.resources / 'mods' / mod / 'mod.yaml'
         text = path.read_text()
-        for section, filename, _ in overlays:
+        for section, filename, _ in overlays + sound_overlays.get(mod, []):
             text = append_section(text, section, 'ra2|web/content/' + filename)
         path.write_text(text)
     # Keep the attribution in the packaged native prerelease notice and the Credits as well as

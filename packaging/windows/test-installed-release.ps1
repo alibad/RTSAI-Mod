@@ -37,6 +37,8 @@ function Assert-BrowserShortcutPreserved {
 }
 $links = @((Join-Path $programs 'RTS AI/RTS AI.lnk'), (Join-Path $programs 'RTS AI/Uninstall RTS AI.lnk'), (Join-Path $desktop 'RTS AI (Windows).lnk'))
 for ($i=0; $i -lt $links.Count; $i++) { if (Test-Path -LiteralPath $links[$i]) { Copy-Item -LiteralPath $links[$i] -Destination (Join-Path $backup "shortcut-$i.lnk") } }
+$startMenu = Join-Path $programs 'RTS AI'
+$startMenuExisted = Test-Path -LiteralPath $startMenu
 $uninstalled = $false
 try {
     $p = Start-Process -FilePath $Installer -ArgumentList "/AI=none /S /D=$install" -WindowStyle Hidden -PassThru
@@ -55,10 +57,15 @@ try {
     # the running game must use the package's own copies. The Library opens in a real window, as a player first sees it.
     & python (Join-Path $PSScriptRoot 'bundle-runtime.py') --stage $install --check
     if ($LASTEXITCODE -ne 0) { throw 'The installed game lacks files a fresh Windows needs.' }
+    # The game refuses a support folder that does not exist, and with Engine.LaunchPath the launcher names no mod itself.
     $firstLaunch = Join-Path $TestRoot 'first-launch'
+    New-Item -ItemType Directory -Path $firstLaunch -Force | Out-Null
+    # The game's own picture of what it drew: a grab of its window is black on a locked screen.
+    $env:RTSAI_TEST_SCREENSHOTS = '20'
     $library = Start-Process -FilePath (Join-Path $install 'RTSAI.exe') -WorkingDirectory $install -PassThru -ArgumentList @(
         "`"Engine.LaunchPath=$(Join-Path $install 'RTSAI.exe')`"", "`"Engine.EngineDir=$install`"", "`"Engine.SupportDir=$firstLaunch`"",
-        'Sound.Mute=true', 'Game.FetchNews=false')
+        'Game.Mod=rtsai-library', 'Graphics.Mode=Windowed', 'Graphics.WindowedSize=1152,720', 'Sound.Mute=true', 'Game.FetchNews=false')
+    Remove-Item Env:RTSAI_TEST_SCREENSHOTS
     try {
         for ($i=0; $i -lt 30 -and -not $library.HasExited; $i++) { Start-Sleep -Seconds 1 }
         if ($library.HasExited) { throw "The Library closed by itself (exit $($library.ExitCode))." }
@@ -72,6 +79,8 @@ try {
             if ($loaded | Where-Object { -not $_.FileName.StartsWith($install + '\', [StringComparison]::OrdinalIgnoreCase) }) { throw "The Library used $($loaded[0].FileName), not the package's $name." }
         }
         if (Get-ChildItem -Path (Join-Path $firstLaunch 'Logs/exception*.log') -ErrorAction SilentlyContinue | Where-Object { $_.Length -gt 0 }) { throw "The Library logged an exception; see $firstLaunch." }
+        & python (Join-Path $workspace 'tools/check-game-pictures.py') $firstLaunch
+        if ($LASTEXITCODE -ne 0) { throw "The Library drew no picture; see $firstLaunch." }
     } finally { if (-not $library.HasExited) { & taskkill.exe /PID $library.Id /T /F *> $null; [void]$library.WaitForExit(10000) } }
     # The Library's three games (OpenRA.Mods.RTSAI/Library/NativeGameLibrary.cs): a bot skirmish in each, started
     # from the installed RTSAI.exe in its own fresh support directory, with window grabs and a per-bot census.
@@ -114,7 +123,7 @@ try {
     if (Test-Path -LiteralPath $links[2]) { throw 'Uninstaller left the Windows desktop shortcut behind.' }
     if (-not (Test-Path -LiteralPath (Join-Path $install 'keep-this-test-file.txt'))) { throw 'Uninstaller removed an unrelated file.' }
     $uninstalled = $true
-    @{ version=$Version; scope='Fresh support directory on this Windows host; not a fresh OS'; installerHashVerified=$true; installer='passed'; ownRuntimeFiles='passed'; skirmishes=$skirmishes; localCompanion=$(if ($LocalAIModelSource) { 'passed' } else { 'not-run' }); uninstall='passed'; unrelatedFilePreserved=$true; existingRegistrationRestored=$true } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $TestRoot 'installer-acceptance.json')
+    @{ version=$Version; scope='Fresh support directory on this Windows host; not a fresh OS'; installerHashVerified=$true; installer='passed'; ownRuntimeFiles='passed'; pictures='drawn by the game (its own screenshots)'; skirmishes=$skirmishes; localCompanion=$(if ($LocalAIModelSource) { 'passed' } else { 'not-run' }); uninstall='passed'; unrelatedFilePreserved=$true; existingRegistrationRestored=$true } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $TestRoot 'installer-acceptance.json')
     Write-Output 'Packaged installer: install, configuration, shortcuts, gameplay and uninstall passed.'
 } finally {
     # Restore the specific pre-existing registration and shortcut files touched by this installer.
@@ -128,5 +137,6 @@ try {
         if (Test-Path -LiteralPath $file) { New-Item -ItemType Directory -Path (Split-Path $links[$i]) -Force | Out-Null; Copy-Item -LiteralPath $file -Destination $links[$i] -Force }
         elseif (Test-Path -LiteralPath $links[$i]) { Remove-Item -LiteralPath $links[$i] }
     }
+    if (-not $startMenuExisted -and (Test-Path -LiteralPath $startMenu) -and -not (Get-ChildItem -LiteralPath $startMenu -Force)) { Remove-Item -LiteralPath $startMenu }
     if (-not $uninstalled) { Write-Warning "Acceptance files retained at $install; previous game registration restored." }
 }

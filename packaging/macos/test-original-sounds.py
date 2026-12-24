@@ -32,5 +32,15 @@ with tempfile.TemporaryDirectory() as folder:
     generator.generate()
     rules, _ = prepare.render_rules(generator, E, baseline, raw)
     voices.generate(voices.needed_clips(), [])
-    prepare.sound_rules(voices, E, raw + [rules], load('Weapons'), load('Voices'))
-print(f'Original sounds: {len(voices.rules_nodes)} actors and {len(voices.weapon_nodes)} weapons differ from the native rules in sound alone.')
+    sources = raw + [rules], load('Weapons'), load('Voices')
+    prepare.sound_rules(voices, E, *sources)
+    # The RA2 mode has fewer actors and weapons: its overlay leaves out the ones it lacks.
+    ra2_manifest = (root / 'mods/rtsai-ra2/mod.yaml').read_text(encoding='utf-8')
+    ra2_load = lambda section: [E.parse(files.path(path).read_text(encoding='utf-8')) for path in E._section(ra2_manifest, section)]
+    ra2_sources = ra2_load('Rules') + [rules], ra2_load('Weapons'), ra2_load('Voices')
+    names = lambda s: tuple({key.lower() for key in E.merge(part)} for part in s[:2])
+    ra2 = prepare.sounds_for(voices, names(ra2_sources), names(sources))
+    prepare.sound_rules(ra2, E, *ra2_sources)
+    left_out = lambda kind: len(getattr(voices, kind)) - len(getattr(ra2, kind))
+print(f'Original sounds: {len(voices.rules_nodes)} actors and {len(voices.weapon_nodes)} weapons differ from the native rules in sound alone; '
+      f'the RA2 mode leaves out {left_out("rules_nodes")} actors and {left_out("weapon_nodes")} weapons it lacks.')

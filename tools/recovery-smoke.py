@@ -11,6 +11,8 @@ def main():
  if a.content and not (support/'Content').exists():shutil.copytree(a.content,support/'Content')
  sys.path.insert(0,str(a.art_tools));import route_lock
  env=dict(os.environ);env.update(OPENRA_AI_HOST='0',OPENRA_AI_COMPANION='0',OPENRA_AI_DISABLE_AUTOSTART='1',RTSAI_RECOVERY_SCREEN=a.screen)
+ # The game's own pictures of what it drew. The window grabs below are black on a locked screen or with some drivers.
+ if a.map:env['RTSAI_TEST_SCREENSHOTS']=f'8,{max(a.seconds-10,9)}'
  args=[str(exe),*([f'Engine.LaunchPath={exe}'] if a.packaged else []),f'Engine.EngineDir={a.engine}',f'Engine.ModSearchPaths={data_root / "mods"},{a.engine / "mods"}',f'Engine.SupportDir={support}',f'Game.Mod={a.mod}','Game.FetchNews=false','Game.IntroductionPromptVersion=99','Debug.SystemInformationVersionPrompt=99','Graphics.Mode=Windowed',f'Graphics.WindowedSize={a.size}',f'Graphics.UIScale={a.ui_scale}','Game.ViewportEdgeScroll=false','Sound.Mute=true']
  if a.map:
   # rtsai-ra2 and the Library borrow the RTS game's maps (ra2|standalone/maps).
@@ -59,6 +61,10 @@ def main():
     server=support/'Logs/server.log'
     if server.exists() and 'Rejected connection' in server.read_text(encoding='utf-8',errors='replace'):failed=True
    report={'mod':a.mod,'screen':a.screen,'pid':proc.pid,'exitedEarly':early,'exitCode':exit_code,'grabs':grabs,'args':args,'leftOpen':a.leave_open and not early,'passed':not failed}
+   if a.map:
+    pictures=subprocess.run([sys.executable,str(ROOT/'tools/check-game-pictures.py'),str(support)],capture_output=True,text=True)
+    report['pictures']=(pictures.stdout+pictures.stderr).strip().splitlines()
+    if pictures.returncode:failed=True;report['passed']=False
    report['census']=census
    (a.out/'report.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))
    if failed:sys.exit(1)
