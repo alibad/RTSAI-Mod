@@ -337,6 +337,10 @@ if ($CompanionDirectory) {
         -Value "{`"ai_mode`": `"none`", `"version`": `"$Version`", `"stamp`": `"portable-$Version`"}"
 }
 
+# A fresh Windows has no vcruntime140.dll or msvcp140.dll, and the build machine always does.
+Write-Host "== Microsoft C++ runtime, and every program's files"
+Invoke-Native $Python @((Join-Path $packagingDirectory "bundle-runtime.py"), "--stage", $stage) "The package lacks files a fresh Windows needs"
+
 Write-Host "== Signing"
 $executables = @(Get-ChildItem -LiteralPath $stage -Recurse -File -Filter *.exe | Select-Object -ExpandProperty FullName)
 $signing = & (Join-Path $packagingDirectory "sign-windows.ps1") -Paths $executables -RequireSignatures:$RequireSignatures

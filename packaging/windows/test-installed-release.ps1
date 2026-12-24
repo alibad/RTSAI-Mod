@@ -51,6 +51,28 @@ try {
     $desktopShortcut = (New-Object -ComObject WScript.Shell).CreateShortcut($links[2])
     if ($desktopShortcut.TargetPath -ne (Join-Path $install 'RTSAI.exe')) { throw 'Windows desktop shortcut targets the wrong game.' }
     if ((Get-Content -LiteralPath (Join-Path $install 'mods/rtsai-library/mod.yaml') -Raw) -notmatch "Version: $([regex]::Escape($Version))") { throw 'The installed Library is not this version.' }
+    # This PC has Microsoft's C++ runtime, a fresh Windows does not: every program must find its files in the package, and
+    # the running game must use the package's own copies. The Library opens in a real window, as a player first sees it.
+    & python (Join-Path $PSScriptRoot 'bundle-runtime.py') --stage $install --check
+    if ($LASTEXITCODE -ne 0) { throw 'The installed game lacks files a fresh Windows needs.' }
+    $firstLaunch = Join-Path $TestRoot 'first-launch'
+    $library = Start-Process -FilePath (Join-Path $install 'RTSAI.exe') -WorkingDirectory $install -PassThru -ArgumentList @(
+        "`"Engine.LaunchPath=$(Join-Path $install 'RTSAI.exe')`"", "`"Engine.EngineDir=$install`"", "`"Engine.SupportDir=$firstLaunch`"",
+        'Sound.Mute=true', 'Game.FetchNews=false')
+    try {
+        for ($i=0; $i -lt 30 -and -not $library.HasExited; $i++) { Start-Sleep -Seconds 1 }
+        if ($library.HasExited) { throw "The Library closed by itself (exit $($library.ExitCode))." }
+        $library.Refresh()
+        if ($library.MainWindowHandle -eq [IntPtr]::Zero) { throw 'The Library opened no window.' }
+        $modules = @($library.Modules | Select-Object ModuleName, FileName)
+        $modules | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $TestRoot 'loaded-files.json')
+        foreach ($name in @('vcruntime140.dll', 'msvcp140.dll', 'freetype6.dll', 'soft_oal.dll', 'coreclr.dll')) {
+            $loaded = @($modules | Where-Object { $_.ModuleName -eq $name })
+            if (-not $loaded) { throw "The running Library did not load $name." }
+            if ($loaded | Where-Object { -not $_.FileName.StartsWith($install + '\', [StringComparison]::OrdinalIgnoreCase) }) { throw "The Library used $($loaded[0].FileName), not the package's $name." }
+        }
+        if (Get-ChildItem -Path (Join-Path $firstLaunch 'Logs/exception*.log') -ErrorAction SilentlyContinue | Where-Object { $_.Length -gt 0 }) { throw "The Library logged an exception; see $firstLaunch." }
+    } finally { if (-not $library.HasExited) { & taskkill.exe /PID $library.Id /T /F *> $null; [void]$library.WaitForExit(10000) } }
     # The Library's three games (OpenRA.Mods.RTSAI/Library/NativeGameLibrary.cs): a bot skirmish in each, started
     # from the installed RTSAI.exe in its own fresh support directory, with window grabs and a per-bot census.
     $artTools = Join-Path (Split-Path $workspace -Parent) 'RTSAI-Art/tools'
@@ -92,7 +114,7 @@ try {
     if (Test-Path -LiteralPath $links[2]) { throw 'Uninstaller left the Windows desktop shortcut behind.' }
     if (-not (Test-Path -LiteralPath (Join-Path $install 'keep-this-test-file.txt'))) { throw 'Uninstaller removed an unrelated file.' }
     $uninstalled = $true
-    @{ version=$Version; scope='Fresh support directory on this Windows host; not a fresh OS'; installerHashVerified=$true; installer='passed'; skirmishes=$skirmishes; localCompanion=$(if ($LocalAIModelSource) { 'passed' } else { 'not-run' }); uninstall='passed'; unrelatedFilePreserved=$true; existingRegistrationRestored=$true } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $TestRoot 'installer-acceptance.json')
+    @{ version=$Version; scope='Fresh support directory on this Windows host; not a fresh OS'; installerHashVerified=$true; installer='passed'; ownRuntimeFiles='passed'; skirmishes=$skirmishes; localCompanion=$(if ($LocalAIModelSource) { 'passed' } else { 'not-run' }); uninstall='passed'; unrelatedFilePreserved=$true; existingRegistrationRestored=$true } | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $TestRoot 'installer-acceptance.json')
     Write-Output 'Packaged installer: install, configuration, shortcuts, gameplay and uninstall passed.'
 } finally {
     # Restore the specific pre-existing registration and shortcut files touched by this installer.
