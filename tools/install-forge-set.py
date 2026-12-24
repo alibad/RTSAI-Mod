@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Install the forge art of USA, Poland, Orchid Shield, Russia and Ukraine from RTSAI-Art into the mod.
+"""Install the forge art of USA, Poland, Orchid Shield, Russia and Ukraine, and the Directorate's Phantom Tank, from
+RTSAI-Art into the mod.
 
     python3 tools/install-forge-set.py [--art ../RTSAI-Art]
 
@@ -28,7 +29,10 @@ FACTIONS = {
     "orchid": ("orchid-shield", ("r2orreserve", "r2orquill", "r2orfirefly", "r2orthorn")),
     "rusfed": ("russian-federation", ("r2rfassault", "r2rfhowitzer", "r2rfmoth", "r2swrusfed")),
     "ukr": ("ukraine", ("r2ukfpv", "r2ukhornet", "r2ukquad", "r2ukseadrone", "r2ukmule", "r2ukcache", "r2swukr")),
+    # The rest of the Directorate's sequences are written by hand above the marker; only its tank comes from this set.
+    "directorate": ("directorate", ("r2dirphantom",)),
 }
+DISGUISED = {"r2dirphantom": "web-mtnk"}        # draws another image's body to enemies: its icon lives with that image
 NO_ICON = {"r2plstrikejet", "r2ukquad"}         # never on the build menu
 STRIKE_ICONS = ("r2uskillchain", "r2plradio", "r2orhellscape")     # support powers with a picture of their own
 LAUNCH_SMOKE = {"r2plhomar"}                    # its salvo leaves in a cloud, like the other rocket trucks
@@ -98,6 +102,8 @@ def sequences(actor: str, art: dict, dest: Path) -> list[str]:
             out += node("muzzle-launch", Filename="sgrysmk1.shp", Length="*")
     if actor not in NO_ICON:
         out += node("icon", Filename=f"ra2|modern-factions/icons/{actor}.png", Offset="0, 0")
+    if actor in DISGUISED:
+        out += ["", f"{DISGUISED[actor]}:"] + node("phantom-icon", Filename=f"ra2|modern-factions/icons/{actor}.png", Offset="0, 0")
     if actor in POWER_ICONS:
         out += node("power-icon", Filename=path + "cameo-nolabel.png", Offset="0, 0")
     return out

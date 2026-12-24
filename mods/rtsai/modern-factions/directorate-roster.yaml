@@ -6,7 +6,8 @@
 #   r2dirmast       black-glass sensor mast                                cameo MAST
 #   r2dirhouse      the Picture House: roof screen, glass face, two coils  cameo PIC HOUSE (3x3, rendered at size 3)
 #   r2dirghost      the Retouch phantom jet
-#   r2dirphantom    still the Battle Tank (mtnk), on purpose: enemies must not tell it from the real one
+#   r2dirphantom    enemies see the Battle Tank (mtnk), so they cannot tell it from the real one; its own side sees the
+#                   black-glass decoy underneath (WithTrueForm, 24 Dec 2026)         cameo PHANTOM
 # Voices: China's English unit lines (directorate-voices.yaml); announcer: Israel's (eva-notifications.yaml).
 
 # Phantom contacts. A hollow decoy: enemies see a Battle Tank (Tooltip GenericName), at full health and with the same
@@ -22,6 +23,7 @@ r2dirphantom:
 	Buildable:
 		Prerequisites: ~gaweap, ~faction.directorate
 		BuildPaletteOrder: 21
+		Icon: phantom-icon
 		Description: directorate-r2dirphantom-description
 	Valued:
 		Cost: 250
@@ -36,6 +38,12 @@ r2dirphantom:
 	# they must read mtnk's voxels: without this the tank crashed the game as soon as it was spawned with a renderer.
 	RenderVoxels:
 		Image: mtnk
+	# What its own side sees: black glass over nothing, a copper coil where the breech should be. Enemies still get the
+	# Battle Tank above. The turret ring is the model's (y -0.10 m, z 0.74 m).
+	WithTrueForm:
+		Image: r2dirphantom
+		PlayerPalette: forge-directorateplayer
+		TurretOffset: -37,0,476
 	RTSAIVoiced:
 		VoiceSet: R2DirectoratevehicleVoice
 	StrategicRole:

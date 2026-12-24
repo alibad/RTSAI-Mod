@@ -5,7 +5,7 @@
  "sources": {
   "RTSAI-Art (local)": {
    "repo": "RTSAI-Art",
-   "head": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0"
+   "head": "13eeba5c25e34017d777a7cf40880c3e3634c690"
   }
  },
  "generators": {
@@ -37,12 +37,12 @@
  "commercialRa2Data": "None found. Every unit sprite and cameo is a render of the project's own 3D model (a GLB generated locally from the project's concept picture, or a Concept Forge model authored in code), installed from a committed RTSAI-Art candidate with the same bytes; original RA2 files were read only locally to measure target statistics, never as input pixels; the flags are drawn from code. See docs/art-provenance.md.",
  "removed": "2026-10-06: the pre-promotion placeholder art left the mod (procedural voxels and infantry/defense SHPs, faction palettes, Qwen-Image cameos, Levant previews). RTSAI-Art history/ keeps every superseded file with a manifest (what it was, which release used it, its generator) and the old record (history/_records/ART-PROVENANCE.json).",
  "summary": {
-  "files": 390,
+  "files": 393,
   "byOrigin": {
    "procedural/concept-forge": 6,
    "procedural/procedural-flag": 3,
    "procedural/project-geometry": 61,
-   "rendered-from-procedural-model/concept-forge": 71,
+   "rendered-from-procedural-model/concept-forge": 74,
    "rendered-from-project-geometry/project-geometry": 249
   },
   "flags": {}
@@ -1741,6 +1741,50 @@
    },
    "runtime": "referenced by rules/sequences"
   },
+  "forge/r2dirphantom/hull.png": {
+   "sha256": "76529fe135c54ea88c1815c40201c2670a4a11ab549d9b45a180e308aa70ad8c",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirphantom/candidates/forge-v1/hull.png",
+    "commit": "13eeba5c25e34017d777a7cf40880c3e3634c690",
+    "date": "2026-12-24"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py, forge_tanks.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-24",
+   "approved": "not reviewed by the owner yet: Phantom Tank's true form on 24 Dec 2026 at their request to take the two tanks to the next level; to be scored in the Faction viewer",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-od-phantom",
+    "forgeCommit": "d84d8519ac770731bdc07f80ed2c0cfec7b30dd0"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "forge/r2dirphantom/turret.png": {
+   "sha256": "0d4569ff47cb4d00c4b8202b758d5e4253b1563b4d9d1bd27161a789bb22e950",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirphantom/candidates/forge-v1/turret.png",
+    "commit": "13eeba5c25e34017d777a7cf40880c3e3634c690",
+    "date": "2026-12-24"
+   },
+   "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py, forge_tanks.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-24",
+   "approved": "not reviewed by the owner yet: Phantom Tank's true form on 24 Dec 2026 at their request to take the two tanks to the next level; to be scored in the Faction viewer",
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-od-phantom",
+    "forgeCommit": "d84d8519ac770731bdc07f80ed2c0cfec7b30dd0"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
   "forge/r2orfirefly/hull.png": {
    "sha256": "3eaac5489dc39750491a93375d1e25441506d119a7cb7b8ed2e47dbb6a3ef2fc",
    "source": {
@@ -1896,46 +1940,46 @@
    "runtime": "referenced by rules/sequences"
   },
   "forge/r2plk2/hull.png": {
-   "sha256": "c06b2961f329ec60eda95ba324b5e5360725129076511c7c97463d4974cc4a3e",
+   "sha256": "e09d1213e5845c8b93c00bb933def8fd8279f469e336db2e96a6987301f685eb",
    "source": {
     "repo": "RTSAI-Art (local)",
     "path": "units/r2plk2/candidates/forge-v1/hull.png",
-    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
-    "date": "2026-12-23"
+    "commit": "13eeba5c25e34017d777a7cf40880c3e3634c690",
+    "date": "2026-12-24"
    },
    "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
    "origin": "rendered-from-procedural-model",
    "generator": "concept-forge",
    "candidate": "forge-v1",
    "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
-   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
-   "date": "2026-12-23",
-   "approved": null,
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py, forge_tanks.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-24",
+   "approved": "not reviewed by the owner yet: K2 remodelled on 24 Dec 2026 at their request to take the two tanks to the next level; to be scored in the Faction viewer",
    "geometry": {
     "model": "RTSAI-Art tools/forge concept nf-pl-k2",
-    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+    "forgeCommit": "d84d8519ac770731bdc07f80ed2c0cfec7b30dd0"
    },
    "runtime": "referenced by rules/sequences"
   },
   "forge/r2plk2/turret.png": {
-   "sha256": "0a74bbcd619db67a08c8e819ef912e9ffa178ce45af017c3f5b2a7fb7016706c",
+   "sha256": "c1455fb5a464298375135b50a39fc6c9c8f2c76552fd12770415ac2f518317dd",
    "source": {
     "repo": "RTSAI-Art (local)",
     "path": "units/r2plk2/candidates/forge-v1/turret.png",
-    "commit": "03756a0bdd14074bb9130bbb7ed9c4d60b928ef0",
-    "date": "2026-12-23"
+    "commit": "13eeba5c25e34017d777a7cf40880c3e3634c690",
+    "date": "2026-12-24"
    },
    "type": "Concept Forge sprite sheet (indexed PNG with FrameSize/FrameAmount chunks on the faction's forge palette)",
    "origin": "rendered-from-procedural-model",
    "generator": "concept-forge",
    "candidate": "forge-v1",
    "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
-   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
-   "date": "2026-12-23",
-   "approved": null,
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py, forge_tanks.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-24",
+   "approved": "not reviewed by the owner yet: K2 remodelled on 24 Dec 2026 at their request to take the two tanks to the next level; to be scored in the Faction viewer",
    "geometry": {
     "model": "RTSAI-Art tools/forge concept nf-pl-k2",
-    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+    "forgeCommit": "d84d8519ac770731bdc07f80ed2c0cfec7b30dd0"
    },
    "runtime": "referenced by rules/sequences"
   },
@@ -3341,6 +3385,43 @@
    "geometry": {
     "model": "RTSAI-Art tools/forge concept dir-operative",
     "forgeCommit": "40eb9c92d8366eb9a2929d3e367a6e7cb102f86f"
+   },
+   "runtime": "referenced by rules/sequences"
+  },
+  "icons/r2dirphantom.png": {
+   "sha256": "1b3407a5a08adec72f0fc33bb5ff472d017e49c19376a721c839cf75d853cedd",
+   "source": {
+    "repo": "RTSAI-Art (local)",
+    "path": "units/r2dirphantom/candidates/forge-v1/cameo.png",
+    "commit": "13eeba5c25e34017d777a7cf40880c3e3634c690",
+    "date": "2026-12-24"
+   },
+   "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
+   "origin": "rendered-from-procedural-model",
+   "generator": "concept-forge",
+   "candidate": "forge-v1",
+   "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py, forge_tanks.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-24",
+   "approved": "not reviewed by the owner yet: Phantom Tank's true form on 24 Dec 2026 at their request to take the two tanks to the next level; to be scored in the Faction viewer",
+   "nameBar": {
+    "text": "PHANTOM",
+    "fluentKey": "directorate-r2dirphantom-name",
+    "glyphOverride": null,
+    "font": {
+     "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
+     "license": "CC0-1.0",
+     "file": "RTSAI-Art tools/fonts/kenney/kenpixel.ttf",
+     "notice": "RTSAI-Art tools/fonts/kenney/LICENSE.txt",
+     "sha256": "fd42226067fc44707d41ef9f43597574c6a0fd415249416b38cf93371a7a611a",
+     "shipped": false,
+     "note": "only the rendered cameos are in the mod"
+    },
+    "unlabelled": "units/r2dirphantom/candidates/forge-v1/cameo-nolabel.png"
+   },
+   "geometry": {
+    "model": "RTSAI-Art tools/forge concept nf-od-phantom",
+    "forgeCommit": "d84d8519ac770731bdc07f80ed2c0cfec7b30dd0"
    },
    "runtime": "referenced by rules/sequences"
   },
@@ -6223,24 +6304,24 @@
    "runtime": "referenced by rules/sequences"
   },
   "icons/r2plk2.png": {
-   "sha256": "f813f438167f7c3f5d77cfea752848f7b0d57cb59875aef06e96039781253b70",
+   "sha256": "690d6064408a737988ef904627d660121055207076008124e8287d78858bf7ef",
    "source": {
     "repo": "RTSAI-Art (local)",
     "path": "units/r2plk2/candidates/forge-v1/cameo.png",
-    "commit": "066cdec37176a4a51dd0f5275852ed8654357017",
-    "date": "2026-12-23"
+    "commit": "13eeba5c25e34017d777a7cf40880c3e3634c690",
+    "date": "2026-12-24"
    },
    "type": "build-palette cameo, 60x48 RGB PNG with a name bar (forge_views.py hero render)",
    "origin": "rendered-from-procedural-model",
    "generator": "concept-forge",
    "candidate": "forge-v1",
    "route": "forge concept -> forge_newfive_run.py build (render, light and material per pixel) -> forge_newfive_run.py store (forge_export.py: indexed sheets and the faction palette)",
-   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
-   "date": "2026-12-23",
-   "approved": null,
+   "tool": "Concept Forge (RTSAI-Art tools/forge/forge_newfive.py, forge_tanks.py): a procedural parametric model authored in Python, rendered in Blender Cycles (CPU)",
+   "date": "2026-12-24",
+   "approved": "not reviewed by the owner yet: K2 remodelled on 24 Dec 2026 at their request to take the two tanks to the next level; to be scored in the Faction viewer",
    "nameBar": {
-    "text": null,
-    "fluentKey": null,
+    "text": "K2 TANK",
+    "fluentKey": "ra2-r2plk2-name",
     "glyphOverride": null,
     "font": {
      "name": "Kenney Pixel (kenpixel.ttf) by Kenney, www.kenney.nl",
@@ -6255,7 +6336,7 @@
    },
    "geometry": {
     "model": "RTSAI-Art tools/forge concept nf-pl-k2",
-    "forgeCommit": "3ebe86436427c3c79c017ea18649815efdada3ef"
+    "forgeCommit": "d84d8519ac770731bdc07f80ed2c0cfec7b30dd0"
    },
    "runtime": "referenced by rules/sequences"
   },
