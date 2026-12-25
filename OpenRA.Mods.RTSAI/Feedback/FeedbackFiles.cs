@@ -149,8 +149,8 @@ namespace OpenRA.Mods.RTSAI.Feedback
 				var file = Path.Combine(Path.GetTempPath(), $"rtsai-paste-{Guid.NewGuid():N}.png");
 				try
 				{
-					Run("/usr/bin/osascript", "-e", "set picture to the clipboard as «class PNGf»",
-						"-e", $"set f to open for access POSIX file \"{file}\" with write permission", "-e", "write picture to f", "-e", "close access f");
+					Run("/usr/bin/osascript", "-e", "set pic to the clipboard as «class PNGf»",
+						"-e", $"set f to open for access POSIX file \"{file}\" with write permission", "-e", "write pic to f", "-e", "close access f");
 					return (Array.Empty<string>(), File.Exists(file) ? File.ReadAllBytes(file) : null);
 				}
 				finally
