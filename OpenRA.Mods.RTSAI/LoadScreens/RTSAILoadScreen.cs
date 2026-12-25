@@ -17,6 +17,7 @@ using OpenRA.Graphics;
 using OpenRA.Mods.Common.LoadScreens;
 using OpenRA.Mods.Common.Widgets;
 using OpenRA.Mods.RTSAI.Companion;
+using OpenRA.Mods.RTSAI.Widgets;
 using OpenRA.Primitives;
 
 namespace OpenRA.Mods.RTSAI.LoadScreens
@@ -83,6 +84,8 @@ namespace OpenRA.Mods.RTSAI.LoadScreens
 						Game.RunAfterDelay(seconds * 1000, Game.TakeScreenshot);
 
 			base.StartGame(args);
+
+			FeedbackLauncherWidget.Attach(Game.ModData);
 		}
 
 		public override void DisplayInner(Renderer r, Sheet s, int density)

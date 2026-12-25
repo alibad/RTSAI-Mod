@@ -23,6 +23,9 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		public Action<int> OnScroll = _ => { };
 		public Action OnBack = () => { };
 		public bool Quiet;
+
+		/// <summary>A dialog over the current screen: no backdrop of its own, and no key reaches the screen below.</summary>
+		public bool Overlay;
 		public float Scale { get; private set; } = 1;
 		public Vector2 Origin { get; private set; }
 		readonly Dictionary<Widget, Rectangle> layout = new();
@@ -62,6 +65,13 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		public override void Draw()
 		{
 			Layout();
+			if (Overlay)
+			{
+				Game.Renderer.RgbaColorRenderer.FillRect(Vector3.Zero, new Vector3(Bounds.Width, Bounds.Height, 0), Color.FromArgb(170, 5, 8, 10));
+				RenderContent();
+				return;
+			}
+
 			Image("frontline", "backdrop", 0, 0, 1920, 1080);
 			Rect(0, 0, 1920, 1080, Color.FromArgb(Quiet ? 232 : 130, 8, 12, 14));
 			RenderContent();
@@ -105,7 +115,7 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		}
 		public override bool HandleKeyPress(KeyInput e)
 		{
-			if (e.Event != KeyInputEvent.Down) return false;
+			if (e.Event != KeyInputEvent.Down) return Overlay;
 			if (e.Key == Keycode.ESCAPE) { OnBack(); return true; }
 			var buttons = Children.OfType<LibraryActionWidget>().Where(b => b.IsVisible() && !b.IsDisabled()).ToArray();
 			if (e.Key == Keycode.TAB && buttons.Length > 0)
@@ -121,7 +131,7 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			}
 			if (e.Key == Keycode.PAGEDOWN || e.Key == Keycode.DOWN) { OnScroll(1); return true; }
 			if (e.Key == Keycode.PAGEUP || e.Key == Keycode.UP) { OnScroll(-1); return true; }
-			return false;
+			return Overlay;
 		}
 	}
 
