@@ -81,7 +81,7 @@ namespace OpenRA.Mods.RTSAI.Feedback
 		// Finder puts one item on the clipboard for each copied file.
 		const string MacCopiedFiles = "ObjC.import('AppKit');"
 			+ "$.NSPasteboard.generalPasteboard.pasteboardItems.js.map(i => i.stringForType('public.file-url')).filter(u => !u.isNil())"
-			+ ".map(u => $.NSURL.URLWithString(u).filePathURL.path.js).join('\n')";
+			+ ".map(u => $.NSURL.URLWithString(u).filePathURL.path.js).join('\\n')";
 
 		[UnmanagedFunctionPointer(CallingConvention.Cdecl)]
 		delegate int EventWatch(IntPtr userData, IntPtr sdlEvent);
