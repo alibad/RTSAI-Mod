@@ -48,7 +48,7 @@ namespace OpenRA.Mods.RTSAI.Feedback
 		public const int Mono16 = 0x1101;
 
 		[DllImport("soft_oal", CallingConvention = CallingConvention.Cdecl)]
-		public static extern IntPtr alcCaptureOpenDevice(IntPtr name, uint frequency, int format, int samples);
+		public static extern IntPtr alcCaptureOpenDevice([MarshalAs(UnmanagedType.LPUTF8Str)] string name, uint frequency, int format, int samples);
 
 		[DllImport("soft_oal", CallingConvention = CallingConvention.Cdecl)]
 		public static extern byte alcCaptureCloseDevice(IntPtr device);
@@ -115,8 +115,11 @@ namespace OpenRA.Mods.RTSAI.Feedback
 
 		public VoiceRecorder()
 		{
+			// A test names a virtual device here, so that it never listens to the room: a wrong name opens nothing.
+			var name = Environment.GetEnvironmentVariable("RTSAI_TEST_MICROPHONE");
+
 			// The library holds up to two seconds between polls.
-			microphone = OpenAl.alcCaptureOpenDevice(IntPtr.Zero, FeedbackVoice.SampleRate, OpenAl.Mono16, 2 * FeedbackVoice.SampleRate);
+			microphone = OpenAl.alcCaptureOpenDevice(string.IsNullOrEmpty(name) ? null : name, FeedbackVoice.SampleRate, OpenAl.Mono16, 2 * FeedbackVoice.SampleRate);
 			if (microphone == IntPtr.Zero)
 				throw new InvalidOperationException("No microphone.");
 

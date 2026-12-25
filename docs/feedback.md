@@ -35,5 +35,6 @@ To test without the live site, set `RTSAI_FIREBASE_API_KEY`, `RTSAI_FIREBASE_PRO
 
 `RTSAI_TEST_FEEDBACK_NOTE=<text>` fills in the note and sends it once the form is open.
 `RTSAI_TEST_FEEDBACK_FILES=<path>|<path>` attaches files first, and `RTSAI_TEST_FEEDBACK_VOICE=<seconds>` records a voice
-note first. Point `RTSAI_LIBRARY_SUPPORT` and `Engine.SupportDir` at a scratch folder, so the check never touches a
+note first. `RTSAI_TEST_MICROPHONE=<OpenAL device name>` records from that device instead of the default microphone, so a
+test can use a virtual one with a made-up sound. Point `RTSAI_LIBRARY_SUPPORT` and `Engine.SupportDir` at a scratch folder, so the check never touches a
 player's own files. Mark the note as a test: it opens a real issue.
