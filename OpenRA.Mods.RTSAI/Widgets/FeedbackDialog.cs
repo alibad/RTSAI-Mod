@@ -11,6 +11,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
 using System.Runtime.InteropServices;
 using System.Threading;
@@ -63,8 +64,20 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			if (screenshot != null && (draftPicture == null || draftPicture.Strokes.Count == 0))
 				draftPicture = screenshot;
 
-			current = new FeedbackDialog(modData);
+			// Live checks (docs/feedback.md) send a note without a hand on the mouse.
+			var testNote = Environment.GetEnvironmentVariable("RTSAI_TEST_FEEDBACK_NOTE");
+			if (!string.IsNullOrEmpty(testNote))
+				draftText = testNote;
+
+			var opened = current = new FeedbackDialog(modData);
 			Raise();
+
+			if (!string.IsNullOrEmpty(testNote))
+				Game.RunAfterDelay(2000, () =>
+				{
+					if (current == opened && !opened.Busy)
+						opened.Send();
+				});
 		}
 
 		internal static void Raise()
@@ -279,6 +292,14 @@ namespace OpenRA.Mods.RTSAI.Widgets
 
 		void OpenBrowser(string url)
 		{
+			// Live checks sign a test player in with a browser of their own.
+			var testPage = Environment.GetEnvironmentVariable("RTSAI_TEST_SIGNIN_PAGE");
+			if (!string.IsNullOrEmpty(testPage))
+			{
+				File.WriteAllText(testPage, url);
+				return;
+			}
+
 			Game.RunAfterTick(() =>
 			{
 				if (Game.Renderer.TryOpenUrl(url))

@@ -25,3 +25,9 @@ authorized domains.
 To test without the live site, set `RTSAI_FIREBASE_API_KEY`, `RTSAI_FIREBASE_AUTH_DOMAIN`,
 `RTSAI_FIREBASE_PROJECT_ID`, `RTSAI_FIREBASE_APP_ID`, `RTSAI_SITE_ORIGIN`, `RTSAI_AUTH_EMULATOR` and
 `RTSAI_FIRESTORE_EMULATOR`. `RTSAI_TEST_FEEDBACK=<seconds>` opens the form without a click.
+
+To check the live service without a person: `RTSAI_TEST_FEEDBACK_NOTE=<text>` fills in the note and sends it once the
+form is open, and `RTSAI_TEST_SIGNIN_PAGE=<file>` writes the sign-in page's address to a file instead of opening the
+player's browser, so a script can sign a test player in there. Point `RTSAI_LIBRARY_SUPPORT` and `Engine.SupportDir`
+at a scratch folder, so the check never touches a player's own sign-in or settings. Mark the note as a test: it opens a
+real issue.
