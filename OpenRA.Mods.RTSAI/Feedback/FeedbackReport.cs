@@ -125,7 +125,9 @@ namespace OpenRA.Mods.RTSAI.Feedback
 			catch (Exception e) when (e is HttpRequestException or JsonException || (e is OperationCanceledException && !cancel.IsCancellationRequested))
 			{
 				Log.Write("debug", "Sending feedback failed: " + e);
-				throw new FeedbackException("The report couldn't be sent. Check your connection and try again. Your note is kept.", e);
+				throw new FeedbackException(e is HttpRequestException { StatusCode: not null }
+					? "Our server couldn't take the report just now. Your note is kept, so please try again later."
+					: "The report couldn't be sent. Check your connection and try again. Your note is kept.", e);
 			}
 		}
 
@@ -201,7 +203,7 @@ namespace OpenRA.Mods.RTSAI.Feedback
 			if (!response.IsSuccessStatusCode)
 			{
 				var answer = await response.Content.ReadAsStringAsync(cancel);
-				throw new HttpRequestException($"Firestore answered {(int)response.StatusCode} for {path.Split('/')[^2]}: {answer}");
+				throw new HttpRequestException($"Firestore answered {(int)response.StatusCode} for {path.Split('/')[^2]}: {answer}", null, response.StatusCode);
 			}
 		}
 

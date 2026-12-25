@@ -78,6 +78,11 @@ namespace OpenRA.Mods.RTSAI.Feedback
 	{
 		const uint DropFileEvent = 0x1000;
 
+		// Finder puts one item on the clipboard for each copied file.
+		const string MacCopiedFiles = "ObjC.import('AppKit');"
+			+ "$.NSPasteboard.generalPasteboard.pasteboardItems.js.map(i => i.stringForType('public.file-url')).filter(u => !u.isNil())"
+			+ ".map(u => $.NSURL.URLWithString(u).filePathURL.path.js).join('\n')";
+
 		[UnmanagedFunctionPointer(CallingConvention.Cdecl)]
 		delegate int EventWatch(IntPtr userData, IntPtr sdlEvent);
 
@@ -132,9 +137,15 @@ namespace OpenRA.Mods.RTSAI.Feedback
 			});
 		}
 
-		/// <summary>A picture or files on the clipboard. Text is the text box's own business.</summary>
-		public static Task<(string[] Paths, byte[] Png)> Paste()
+		/// <summary>
+		/// Files or a picture on the clipboard. When there is text as well, only copied files count: Finder adds their names as
+		/// text, while a word processor adds a picture of the text.
+		/// </summary>
+		public static Task<(string[] Paths, byte[] Png)> Paste(bool hasText)
 		{
+			if (hasText && !OperatingSystem.IsMacOS())
+				return Task.FromResult<(string[], byte[])>(([], null));
+
 			if (OperatingSystem.IsWindows())
 				return Task.FromResult(PasteOnWindows());
 
@@ -143,8 +154,11 @@ namespace OpenRA.Mods.RTSAI.Feedback
 				if (!OperatingSystem.IsMacOS())
 					return ([], RunForBytes("wl-paste", "--type", "image/png") ?? RunForBytes("xclip", "-selection", "clipboard", "-t", "image/png", "-o"));
 
-				if (Lines(Run("/usr/bin/osascript", "-e", "POSIX path of (the clipboard as «class furl»)")) is { Length: > 0 } files)
+				if (Lines(Run("/usr/bin/osascript", "-l", "JavaScript", "-e", MacCopiedFiles)) is { Length: > 0 } files)
 					return (files, null);
+
+				if (hasText)
+					return ([], null);
 
 				var file = Path.Combine(Path.GetTempPath(), $"rtsai-paste-{Guid.NewGuid():N}.png");
 				try

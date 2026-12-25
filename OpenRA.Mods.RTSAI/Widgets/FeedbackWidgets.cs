@@ -364,8 +364,8 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		public Action OnTextEdited = () => { };
 		public Action OnEscape = () => { };
 
-		/// <summary>Paste with no text on the clipboard: maybe a picture or files.</summary>
-		public Action OnPasteFiles = () => { };
+		/// <summary>Paste, with the clipboard's text: it may hold files or a picture instead.</summary>
+		public Action<string> OnPaste = _ => { };
 		int cursor, firstLine;
 		int blink;
 
@@ -461,7 +461,7 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			return true;
 		}
 
-		void Insert(string text)
+		public void Insert(string text)
 		{
 			text = new string(text.Replace("\r\n", "\n").Replace('\t', ' ').Where(c => c == '\n' || !char.IsControl(c)).ToArray());
 			text = text[..Math.Min(text.Length, MaxLength - Text.Length)];
@@ -573,11 +573,7 @@ namespace OpenRA.Mods.RTSAI.Widgets
 					ShowCursor();
 					break;
 				case Keycode.V when command:
-					if (Game.Renderer.GetClipboardText() is { Length: > 0 } pasted)
-						Insert(pasted);
-					else
-						OnPasteFiles();
-
+					OnPaste(Game.Renderer.GetClipboardText());
 					break;
 			}
 

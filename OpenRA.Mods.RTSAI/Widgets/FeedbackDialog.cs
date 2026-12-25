@@ -205,7 +205,7 @@ namespace OpenRA.Mods.RTSAI.Widgets
 				Placeholder = inMatch ? "What happened on the battlefield, or what would make it better?" : "What happened, or what would make it better?",
 				IsDisabled = () => Busy,
 				OnEscape = Close,
-				OnPasteFiles = PasteFiles,
+				OnPaste = Paste,
 			};
 			text.OnTextEdited = () => { draftText = text.Text; error = ""; };
 			surface.Place(text, Left, TextTop, Width, ToolsTop - 18 - TextTop);
@@ -424,10 +424,16 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			});
 		}
 
-		void PasteFiles()
+		void Paste(string words)
 		{
-			WhenDone(FeedbackFiles.Paste(), pasted =>
+			WhenDone(FeedbackFiles.Paste(!string.IsNullOrEmpty(words)), pasted =>
 			{
+				if (pasted.Paths.Length == 0 && !string.IsNullOrEmpty(words))
+				{
+					text.Insert(words);
+					return;
+				}
+
 				foreach (var path in pasted.Paths)
 					AddFile(path);
 
