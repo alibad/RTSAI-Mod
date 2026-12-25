@@ -28,13 +28,13 @@ namespace OpenRA.Mods.RTSAI.Feedback
 	/// <summary>A failure whose message is written for the player.</summary>
 	public sealed class FeedbackException(string message, Exception inner = null) : Exception(message, inner) { }
 
-	public sealed record FeedbackNote(string Text, string Category, int Rating, byte[] Screenshot,
-		IReadOnlyList<(string Label, string Value)> Context, Size Window);
+	public sealed record FeedbackNote(string Text, string Category, int Rating, IReadOnlyList<FeedbackPicture> Pictures, FeedbackVoice Voice,
+		IReadOnlyList<FeedbackFile> Files, IReadOnlyList<(string Label, string Value)> Context, Size Window);
 
 	/// <summary>
 	/// Sends a report the way rtsai.net and the browser game do (RTSAI-Web app/components/feedback/report-files.ts and
-	/// app/api/feedback): the screenshot goes into Firestore under feedbackReports/&lt;id&gt;, readable only by the team, then
-	/// /api/feedback opens the private GitHub issue that links to it. RTSAI-Web firestore.rules enforces the shapes here.
+	/// app/api/feedback): the files go into Firestore under feedbackReports/&lt;id&gt;, readable only by the team, then
+	/// /api/feedback opens the private GitHub issue that links to them. RTSAI-Web firestore.rules enforces the shapes here.
 	/// </summary>
 	public sealed class FeedbackReport(FeedbackSite site, FeedbackAccount account)
 	{
@@ -45,7 +45,12 @@ namespace OpenRA.Mods.RTSAI.Feedback
 
 		string id = NewId();
 		DateTime? created;
-		(byte[] Bytes, string FileId)? stored;
+		string owner;
+
+		// What has already arrived, by content, so a retry doesn't send it again.
+		readonly Dictionary<string, string> stored = [];
+
+		sealed record Part(byte[] Bytes, string Name, string Kind, string ContentType, int? Seconds = null);
 
 		static string NewId() => Guid.NewGuid().ToString("D");
 
@@ -55,20 +60,34 @@ namespace OpenRA.Mods.RTSAI.Feedback
 			try
 			{
 				progress("Preparing…");
-				var session = await account.GetSession(cancel) ?? throw new FeedbackException("Your sign-in has ended. Sign in again to send this.");
 				using var client = HttpClientFactory.Create();
 				client.Timeout = TimeSpan.FromMinutes(2);
+				var session = await account.GetSession(client, cancel);
 				client.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", session.IdToken);
 
-				object[] captures = [];
-				if (note.Screenshot != null)
+				var parts = note.Pictures.Select((p, i) => new Part(p.Encode(), $"screenshot-{i + 1}.png", "screenshot", "image/png")).ToList();
+				if (note.Voice != null)
+					parts.Add(new Part(note.Voice.Wav, "voice-note.wav", "voice", "audio/wav", note.Voice.Seconds));
+
+				parts.AddRange(note.Files.Select(f => new Part(f.Bytes, f.Name, "file", f.ContentType)));
+				if (parts.Count > 0)
+					await Open(client, session.Uid, cancel);
+
+				var captures = new List<object>();
+				var attachments = new List<object>();
+				for (var i = 0; i < parts.Count; i++)
 				{
-					progress("Sending the picture…");
-					var fileId = await Store(client, session.Uid, note.Screenshot, cancel);
-					captures =
-					[
-						new { id = "screen", screenshot = new { id = fileId, name = "screenshot-1.png", contentType = "image/png", size = note.Screenshot.Length } }
-					];
+					var part = parts[i];
+					progress(parts.Count == 1 ? "Sending the file…" : $"Sending file {i + 1} of {parts.Count}…");
+					var fileId = await Store(client, part, cancel);
+					if (part.Kind == "screenshot")
+						captures.Add(new
+						{
+							id = "screen-" + (i + 1),
+							screenshot = new { id = fileId, name = part.Name, contentType = part.ContentType, size = part.Bytes.Length }
+						});
+					else
+						attachments.Add(new { id = fileId, name = part.Name, contentType = part.ContentType, size = part.Bytes.Length, kind = part.Kind });
 				}
 
 				progress("Sending…");
@@ -82,7 +101,7 @@ namespace OpenRA.Mods.RTSAI.Feedback
 					source = "game",
 					context = note.Context.Select(c => new { label = c.Label, value = c.Value }),
 					captures,
-					attachments = Array.Empty<object>(),
+					attachments,
 					diagnostics = new
 					{
 						metadata = new
@@ -100,7 +119,7 @@ namespace OpenRA.Mods.RTSAI.Feedback
 
 				id = NewId();
 				created = null;
-				stored = null;
+				stored.Clear();
 				return Text(reply, "receipt") ?? "sent";
 			}
 			catch (Exception e) when (e is HttpRequestException or JsonException || (e is OperationCanceledException && !cancel.IsCancellationRequested))
@@ -117,18 +136,25 @@ namespace OpenRA.Mods.RTSAI.Feedback
 			return "Desktop: " + (line.Length <= 100 ? line : line[..99].TrimEnd() + "…");
 		}
 
-		async Task<string> Store(HttpClient client, string uid, byte[] bytes, CancellationToken cancel)
+		/// <summary>Starts the report its files belong to, or keeps the one a failed attempt started.</summary>
+		async Task Open(HttpClient client, string uid, CancellationToken cancel)
 		{
-			if (created == null || DateTime.UtcNow - created > Reuse)
-			{
-				id = NewId();
-				stored = null;
-				await Create(client, $"feedbackReports/{id}", new { owner = new { stringValue = uid }, source = new { stringValue = "game" } }, true, cancel);
-				created = DateTime.UtcNow;
-			}
+			if (created != null && owner == uid && DateTime.UtcNow - created <= Reuse)
+				return;
 
-			if (stored is { } done && done.Bytes.AsSpan().SequenceEqual(bytes))
-				return done.FileId;
+			id = NewId();
+			stored.Clear();
+			await Create(client, $"feedbackReports/{id}", new { owner = new { stringValue = uid }, source = new { stringValue = "game" } }, true, cancel);
+			created = DateTime.UtcNow;
+			owner = uid;
+		}
+
+		async Task<string> Store(HttpClient client, Part part, CancellationToken cancel)
+		{
+			var bytes = part.Bytes;
+			var content = part.Name + Convert.ToHexString(SHA256.HashData(bytes));
+			if (stored.TryGetValue(content, out var arrived))
+				return arrived;
 
 			// A new id for every attempt, so a half-sent file never blocks a retry.
 			var fileId = RandomNumberGenerator.GetString("abcdefghijklmnopqrstuvwxyz0123456789", 16);
@@ -140,16 +166,19 @@ namespace OpenRA.Mods.RTSAI.Feedback
 					new { data = new { bytesValue = Convert.ToBase64String(bytes, i * ChunkBytes, length) } }, false, cancel);
 			}
 
-			await Create(client, $"feedbackReports/{id}/files/{fileId}", new
+			var fields = new Dictionary<string, object>
 			{
-				name = new { stringValue = "screenshot-1.png" },
-				kind = new { stringValue = "screenshot" },
-				contentType = new { stringValue = "image/png" },
-				bytes = new { integerValue = bytes.Length.ToString(CultureInfo.InvariantCulture) },
-				chunks = new { integerValue = chunks.ToString(CultureInfo.InvariantCulture) },
-			}, true, cancel);
+				{ "name", new { stringValue = part.Name } },
+				{ "kind", new { stringValue = part.Kind } },
+				{ "contentType", new { stringValue = part.ContentType } },
+				{ "bytes", new { integerValue = bytes.Length.ToString(CultureInfo.InvariantCulture) } },
+				{ "chunks", new { integerValue = chunks.ToString(CultureInfo.InvariantCulture) } },
+			};
+			if (part.Seconds is { } seconds)
+				fields.Add("durationSeconds", new { integerValue = seconds.ToString(CultureInfo.InvariantCulture) });
 
-			stored = (bytes, fileId);
+			await Create(client, $"feedbackReports/{id}/files/{fileId}", fields, true, cancel);
+			stored.Add(content, fileId);
 			return fileId;
 		}
 

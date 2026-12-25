@@ -182,6 +182,8 @@ if [ -n "${PACKAGING_DISCORD_APPID}" ]; then
 else
 	modify_plist "<string>{DISCORD_URL_SCHEME}</string>" "" "${PLIST}"
 fi
+# macOS asks the player before the feedback form's voice note may listen, and shows this sentence.
+plutil -replace NSMicrophoneUsageDescription -string "RTS AI records a voice note only when you press Voice note in the feedback form, or talk to the AI companion." "${PLIST}"
 plutil -lint "${PLIST}"
 [ "$(plutil -extract ModId raw "${PLIST}")" = "${LAUNCHER_MOD}" ] || { echo >&2 "Info.plist ModId is not ${LAUNCHER_MOD}"; exit 1; }
 
@@ -291,11 +293,15 @@ done
 
 echo "== Signing"
 if [ -n "${MACOS_DEVELOPER_IDENTITY}" ]; then
+	# A signed app may only ask for the microphone with this entitlement, which the engine's own list lacks.
+	ENTITLEMENTS="$(mktemp -d)/entitlements.plist"
+	cp "${ENGINE_MACOS}/entitlements.plist" "${ENTITLEMENTS}"
+	/usr/libexec/PlistBuddy -c "Add :com.apple.security.device.audio-input bool true" "${ENTITLEMENTS}"
 	if [ -d "${RESOURCES}/companion" ]; then
-		bash "${PACKAGING_DIR}/sign-nested.sh" sign "${RESOURCES}/companion" "${MACOS_DEVELOPER_IDENTITY}" "${ENGINE_MACOS}/entitlements.plist"
+		bash "${PACKAGING_DIR}/sign-nested.sh" sign "${RESOURCES}/companion" "${MACOS_DEVELOPER_IDENTITY}" "${ENTITLEMENTS}"
 	fi
 	codesign --sign "${MACOS_DEVELOPER_IDENTITY}" --timestamp --options runtime --force \
-		--entitlements "${ENGINE_MACOS}/entitlements.plist" --deep "${APP}"
+		--entitlements "${ENTITLEMENTS}" --deep "${APP}"
 	SIGNING="Developer ID"
 else
 	codesign --sign - --force --deep "${APP}"

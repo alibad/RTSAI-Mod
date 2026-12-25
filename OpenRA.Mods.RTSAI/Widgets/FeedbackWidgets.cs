@@ -138,10 +138,140 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		}
 	}
 
-	/// <summary>The report's screenshot. Dragging on it draws a line.</summary>
+	public enum FeedbackIcon { None, Cross, Star, Camera, Microphone, Clip, Chevron }
+
+	/// <summary>The form's button: the Library's look with a drawn icon.</summary>
+	public sealed class FeedbackActionWidget(ModData modData) : ButtonWidget(modData)
+	{
+		public LibrarySurfaceWidget Surface;
+		public FeedbackIcon Icon;
+		public bool Flat, Dashed;
+		public int TextSize = 24;
+
+		public override void Draw()
+		{
+			var r = RenderBounds;
+			var renderer = Game.Renderer.RgbaColorRenderer;
+			var disabled = IsDisabled();
+			var hover = !disabled && Ui.MouseOverWidget == this;
+			var color = disabled ? LibrarySurfaceWidget.Muted : hover || IsHighlighted() ? LibrarySurfaceWidget.Amber : LibrarySurfaceWidget.Cream;
+			if (!Flat)
+			{
+				renderer.FillRect(new Vector3(r.Left, r.Top, 0), new Vector3(r.Right, r.Bottom, 0), Color.FromArgb(255, 15, 21, 24));
+				var border = hover || IsHighlighted() ? LibrarySurfaceWidget.Amber : LibrarySurfaceWidget.LineColor;
+				if (Dashed)
+					DrawDashes(r, border);
+				else
+					renderer.DrawRect(new Vector3(r.Left, r.Top, 0), new Vector3(r.Right, r.Bottom, 0), 1, border);
+			}
+
+			var font = Surface.FontFor(TextSize);
+			var text = GetText();
+			var size = text == "" ? new int2(0, font.Measure("Ag").Y) : font.Measure(text);
+			var icon = Icon == FeedbackIcon.None ? 0 : 24 * Surface.Scale;
+			var gap = icon > 0 && size.X > 0 ? 12 * Surface.Scale : 0;
+			var middle = r.Top + r.Height / 2f;
+
+			// The arrow of a list sits at its right edge.
+			if (Icon == FeedbackIcon.Chevron)
+			{
+				font.DrawText(text, new Vector2(r.Left + 16 * Surface.Scale, middle - size.Y / 2f), color);
+				DrawIcon(new Vector2(r.Right - 26 * Surface.Scale, middle), icon / 24, color);
+				return;
+			}
+
+			var left = r.Left + (r.Width - icon - gap - size.X) / 2f;
+			if (icon > 0)
+				DrawIcon(new Vector2(left + icon / 2, middle), icon / 24, color);
+
+			if (size.X > 0)
+				font.DrawText(text, new Vector2(left + icon + gap, middle - size.Y / 2f), color);
+		}
+
+		static void DrawDashes(Rectangle r, Color color)
+		{
+			const int Dash = 7, Gap = 5;
+			var renderer = Game.Renderer.RgbaColorRenderer;
+			for (var x = r.Left; x < r.Right; x += Dash + Gap)
+			{
+				var end = Math.Min(x + Dash, r.Right);
+				renderer.FillRect(new Vector3(x, r.Top, 0), new Vector3(end, r.Top + 1, 0), color);
+				renderer.FillRect(new Vector3(x, r.Bottom - 1, 0), new Vector3(end, r.Bottom, 0), color);
+			}
+
+			for (var y = r.Top; y < r.Bottom; y += Dash + Gap)
+			{
+				var end = Math.Min(y + Dash, r.Bottom);
+				renderer.FillRect(new Vector3(r.Left, y, 0), new Vector3(r.Left + 1, end, 0), color);
+				renderer.FillRect(new Vector3(r.Right - 1, y, 0), new Vector3(r.Right, end, 0), color);
+			}
+		}
+
+		/// <summary>Icons are lines on a 24-pixel square around the middle.</summary>
+		void DrawIcon(Vector2 middle, float scale, Color color)
+		{
+			var renderer = Game.Renderer.RgbaColorRenderer;
+			var width = Math.Max(1.5f, 2 * scale);
+			void Line(bool closed, params ReadOnlySpan<Vector2> points)
+			{
+				var path = new List<Vector3>();
+				foreach (var p in points)
+					path.Add(new Vector3(middle.X + p.X * scale, middle.Y + p.Y * scale, 0));
+
+				if (closed)
+					path.Add(path[0]);
+
+				renderer.DrawLine(path, width, color, true);
+			}
+
+			switch (Icon)
+			{
+				case FeedbackIcon.Cross:
+					Line(false, new(-6, -6), new(6, 6));
+					Line(false, new(6, -6), new(-6, 6));
+					break;
+				case FeedbackIcon.Star:
+					var points = new Vector2[10];
+					for (var i = 0; i < 10; i++)
+					{
+						var (sin, cos) = MathF.SinCos(i * MathF.PI / 5);
+						points[i] = new Vector2(sin, -cos) * (i % 2 == 0 ? 12 : 5.2f);
+					}
+
+					if (IsHighlighted())
+						for (var i = 0; i < 10; i += 2)
+						{
+							Vector3 At(Vector2 p) => new(middle.X + p.X * scale, middle.Y + p.Y * scale, 0);
+							renderer.FillRect(At(points[i]), At(points[i + 1]), At(Vector2.Zero), At(points[(i + 9) % 10]), color);
+						}
+
+					Line(true, points);
+					break;
+				case FeedbackIcon.Camera:
+					Line(true, new(-11, -6), new(-5, -6), new(-3, -9), new(3, -9), new(5, -6), new(11, -6), new(11, 8), new(-11, 8));
+					Line(true, new(-4, 1), new(-2, -3), new(2, -3), new(4, 1), new(2, 5), new(-2, 5));
+					break;
+				case FeedbackIcon.Microphone:
+					Line(true, new(-3, -11), new(3, -11), new(3, 2), new(-3, 2));
+					Line(false, new(-7, -2), new(-7, 3), new(-4, 6), new(4, 6), new(7, 3), new(7, -2));
+					Line(false, new(0, 6), new(0, 11));
+					break;
+				case FeedbackIcon.Clip:
+					Line(false, new(7, -4), new(-2, 6), new(-6, 6), new(-7, 2), new(3, -9), new(8, -9), new(10, -5), new(-1, 8));
+					break;
+				case FeedbackIcon.Chevron:
+					Line(false, new(-6, -3), new(0, 3), new(6, -3));
+					break;
+			}
+		}
+	}
+
+	/// <summary>A picture of the report. Dragging on it draws a line; a thumbnail is clicked to choose it.</summary>
 	public sealed class FeedbackPictureWidget : Widget
 	{
 		public readonly FeedbackPicture Picture;
+		public Action OnSelect;
+		public Func<bool> IsSelected = () => false;
 		readonly Sprite sprite;
 		List<Vector2> stroke;
 
@@ -169,6 +299,16 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		public override bool HandleMouseInput(MouseInput mi)
 		{
 			var frame = Frame;
+			if (OnSelect != null)
+			{
+				if (mi.Event != MouseInputEvent.Down || mi.Button != MouseButton.Left || !frame.Contains(mi.Location))
+					return false;
+
+				// The choice rebuilds the form, so not while the form is handling this click.
+				Game.RunAfterTick(OnSelect);
+				return true;
+			}
+
 			if (mi.Event == MouseInputEvent.Down && mi.Button == MouseButton.Left && frame.Contains(mi.Location) && TakeMouseFocus(mi))
 				Picture.Strokes.Add(stroke = []);
 			else if (!HasMouseFocus)
@@ -203,7 +343,11 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			foreach (var line in Picture.Strokes)
 				if (line.Count > 1)
 					Game.Renderer.RgbaColorRenderer.DrawLine(line.Select(p => new Vector3(frame.X + p.X * scale, frame.Y + p.Y * scale, 0)),
-						Math.Max(2, FeedbackPicture.PenWidth * scale), FeedbackPicture.Pen);
+						Math.Max(OnSelect == null ? 2 : 1, FeedbackPicture.PenWidth * scale), FeedbackPicture.Pen);
+
+			if (OnSelect != null)
+				Game.Renderer.RgbaColorRenderer.DrawRect(new Vector3(frame.Left, frame.Top, 0), new Vector3(frame.Right, frame.Bottom, 0), IsSelected() ? 2 : 1,
+					IsSelected() ? LibrarySurfaceWidget.Amber : LibrarySurfaceWidget.LineColor);
 		}
 
 		public void DisposeSprite() => sprite.Sheet.Dispose();
@@ -219,6 +363,9 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		public int TextSize = 24;
 		public Action OnTextEdited = () => { };
 		public Action OnEscape = () => { };
+
+		/// <summary>Paste with no text on the clipboard: maybe a picture or files.</summary>
+		public Action OnPasteFiles = () => { };
 		int cursor, firstLine;
 		int blink;
 
@@ -426,7 +573,11 @@ namespace OpenRA.Mods.RTSAI.Widgets
 					ShowCursor();
 					break;
 				case Keycode.V when command:
-					Insert(Game.Renderer.GetClipboardText() ?? "");
+					if (Game.Renderer.GetClipboardText() is { Length: > 0 } pasted)
+						Insert(pasted);
+					else
+						OnPasteFiles();
+
 					break;
 			}
 

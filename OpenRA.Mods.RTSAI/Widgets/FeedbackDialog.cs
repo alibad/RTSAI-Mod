@@ -26,23 +26,29 @@ namespace OpenRA.Mods.RTSAI.Widgets
 {
 	/// <summary>
 	/// The web game's feedback dialog (RTSAI-WebGame web/src/ui/Feedback.tsx) in the desktop game: the screen the player
-	/// was on, with room to draw on it, their words, a topic and a rating, sent to the same private inbox from the same
-	/// rtsai.net account. The note and picture are kept until they are sent, also when the dialog is closed.
+	/// was on, with room to draw on it, their words, a voice note, files, a topic and a rating, sent to the same private
+	/// inbox. Everything is kept until it is sent, also when the dialog is closed.
 	/// </summary>
 	public sealed class FeedbackDialog
 	{
-		const int MinimumLength = 10;
+		const int MinimumLength = 10, MaxPictures = 4, MaxFiles = 6;
+
+		// The form's column on the 1920x1080 surface.
+		const int Left = 460, Width = 1000, Right = Left + Width, PicturesTop = 172;
 		static readonly string[] Categories = ["Bug", "Gameplay", "UI/UX", "Feature Request", "AI Companion", "General"];
 
 		static FeedbackDialog current;
 		static string draftText = "", draftCategory;
 		static int draftRating;
-		static FeedbackPicture draftPicture;
+		static readonly List<FeedbackPicture> DraftPictures = [];
+		static readonly List<FeedbackFile> DraftFiles = [];
+		static FeedbackVoice draftVoice;
+
+		// The picture taken when the form opened, until the player draws on it.
+		static FeedbackPicture openingPicture;
 
 		readonly ModData modData;
 		readonly LibrarySurfaceWidget surface = new() { Id = "RTSAI_FEEDBACK", Overlay = true };
-		readonly FeedbackSite site;
-		readonly FeedbackAccount account;
 		readonly FeedbackReport report;
 		readonly List<(string Label, string Value)> context;
 		readonly World pausedWorld;
@@ -50,8 +56,13 @@ namespace OpenRA.Mods.RTSAI.Widgets
 
 		FeedbackTextWidget text;
 		FeedbackPictureWidget picture;
+		FeedbackPicture selected;
+		readonly List<FeedbackPictureWidget> thumbnails = [];
+		VoiceRecorder recorder;
+		VoicePlayback playback;
 		CancellationTokenSource work;
 		string progress = "", error = "", receipt;
+		bool topicsOpen, capturing, choosing;
 
 		public static bool IsOpen => current != null;
 
@@ -61,23 +72,47 @@ namespace OpenRA.Mods.RTSAI.Widgets
 				return;
 
 			// A new look at the screen replaces the last one, unless the player drew on that.
-			if (screenshot != null && (draftPicture == null || draftPicture.Strokes.Count == 0))
-				draftPicture = screenshot;
+			if (screenshot != null)
+			{
+				if (openingPicture is { Strokes.Count: 0 })
+					DraftPictures.Remove(openingPicture);
 
-			// Live checks (docs/feedback.md) send a note without a hand on the mouse.
-			var testNote = Environment.GetEnvironmentVariable("RTSAI_TEST_FEEDBACK_NOTE");
-			if (!string.IsNullOrEmpty(testNote))
-				draftText = testNote;
-
-			var opened = current = new FeedbackDialog(modData);
-			Raise();
-
-			if (!string.IsNullOrEmpty(testNote))
-				Game.RunAfterDelay(2000, () =>
+				if (DraftPictures.Count < MaxPictures)
 				{
-					if (current == opened && !opened.Busy)
-						opened.Send();
-				});
+					DraftPictures.Insert(0, screenshot);
+					openingPicture = screenshot;
+				}
+			}
+
+			current = new FeedbackDialog(modData);
+			Raise();
+			current.RunLiveCheck();
+		}
+
+		/// <summary>Live checks (docs/feedback.md) fill in and send a report without a hand on the mouse.</summary>
+		void RunLiveCheck()
+		{
+			var note = Environment.GetEnvironmentVariable("RTSAI_TEST_FEEDBACK_NOTE");
+			if (string.IsNullOrEmpty(note))
+				return;
+
+			draftText = note;
+			Build();
+			foreach (var path in (Environment.GetEnvironmentVariable("RTSAI_TEST_FEEDBACK_FILES") ?? "").Split('|', StringSplitOptions.RemoveEmptyEntries))
+				AddFile(path);
+
+			var seconds = int.TryParse(Environment.GetEnvironmentVariable("RTSAI_TEST_FEEDBACK_VOICE"), out var s) ? s : 0;
+			if (seconds > 0)
+				Record();
+
+			Game.RunAfterDelay(2000 + seconds * 1000, () =>
+			{
+				if (current != this || Busy)
+					return;
+
+				StopRecording();
+				Send();
+			});
 		}
 
 		internal static void Raise()
@@ -90,15 +125,15 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		internal static void Reset()
 		{
 			current?.work?.Cancel();
+			current?.StopSound();
 			current = null;
 		}
 
 		FeedbackDialog(ModData modData)
 		{
 			this.modData = modData;
-			site = FeedbackSite.Load(modData);
-			account = new FeedbackAccount(site);
-			report = new FeedbackReport(site, account);
+			var site = FeedbackSite.Load(modData);
+			report = new FeedbackReport(site, new FeedbackAccount(site));
 
 			var world = Game.OrderManager?.World;
 			inMatch = world != null && world.Type == WorldType.Regular;
@@ -113,6 +148,10 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			}
 
 			surface.OnBack = Close;
+			surface.OnTick = Tick;
+			surface.IsVisible = () => !capturing;
+			selected = DraftPictures.FirstOrDefault();
+			FeedbackFiles.ListenForDrops();
 			Build();
 		}
 
@@ -147,8 +186,7 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		void Build()
 		{
 			surface.Clear();
-			picture?.DisposeSprite();
-			picture = null;
+			DisposePictures();
 			text = null;
 			surface.RenderContent = receipt == null ? DrawForm : DrawThanks;
 
@@ -158,22 +196,8 @@ namespace OpenRA.Mods.RTSAI.Widgets
 				return;
 			}
 
-			var close = surface.Button(modData, "FEEDBACK_CLOSE", "Close", 1530, 176, 130, 50, Close);
-			close.Flat = true;
-
-			if (draftPicture != null)
-			{
-				picture = new FeedbackPictureWidget(draftPicture);
-				surface.Place(picture, 250, 290, 760, 428);
-				var undo = surface.Button(modData, "FEEDBACK_UNDO", "Undo drawing", 250, 772, 220, 50,
-					() => draftPicture.Strokes.RemoveAt(draftPicture.Strokes.Count - 1));
-				undo.TextSize = 22;
-				undo.IsVisible = () => draftPicture is { Strokes.Count: > 0 };
-				undo.IsDisabled = () => Busy;
-				var remove = surface.Button(modData, "FEEDBACK_REMOVE", "Remove picture", 780, 772, 230, 50, () => { draftPicture = null; Build(); });
-				remove.TextSize = 22;
-				remove.IsDisabled = () => Busy;
-			}
+			Add("FEEDBACK_CLOSE", "", Right - 56, 92, 56, 56, Close, FeedbackIcon.Cross);
+			BuildPictures();
 
 			text = new FeedbackTextWidget(surface, draftText)
 			{
@@ -181,45 +205,328 @@ namespace OpenRA.Mods.RTSAI.Widgets
 				Placeholder = inMatch ? "What happened on the battlefield, or what would make it better?" : "What happened, or what would make it better?",
 				IsDisabled = () => Busy,
 				OnEscape = Close,
+				OnPasteFiles = PasteFiles,
 			};
 			text.OnTextEdited = () => { draftText = text.Text; error = ""; };
-			if (draftPicture != null)
-				surface.Place(text, 1040, 290, 620, 270);
-			else
-				surface.Place(text, 250, 290, 1410, 270);
+			surface.Place(text, Left, TextTop, Width, ToolsTop - 18 - TextTop);
 
-			for (var i = 0; i < Categories.Length; i++)
-			{
-				var category = Categories[i];
-				var topic = surface.Button(modData, "FEEDBACK_TOPIC_" + i, category, 1040 + i % 3 * 210, 604 + i / 3 * 58, 200, 48, () => draftCategory = category);
-				topic.TextSize = 20;
-				topic.IsHighlighted = () => draftCategory == category;
-				topic.IsDisabled = () => Busy;
-			}
+			var screenshot = Add("FEEDBACK_SCREENSHOT", "Screenshot", Left, ToolsTop, 200, 52, TakeScreenshot, FeedbackIcon.Camera);
+			screenshot.IsDisabled = () => Busy || DraftPictures.Count >= MaxPictures;
+			BuildVoice();
+			BuildFiles();
 
 			for (var i = 1; i <= 5; i++)
 			{
 				var rating = i;
-				var star = surface.Button(modData, "FEEDBACK_RATING_" + i, i.ToString(System.Globalization.CultureInfo.InvariantCulture),
-					1378 + (i - 1) * 58, 740, 48, 48, () => draftRating = draftRating == rating ? 0 : rating);
-				star.TextSize = 22;
+				var star = Add("FEEDBACK_RATING_" + i, "", Left + 300 + (i - 1) * 54, 910, 50, 60,
+					() => draftRating = draftRating == rating ? 0 : rating, FeedbackIcon.Star);
+				star.Flat = true;
 				star.IsHighlighted = () => rating <= draftRating;
-				star.IsDisabled = () => Busy;
 			}
 
-			var signOut = surface.Button(modData, "FEEDBACK_SIGN_OUT", "Sign out", 250, 868, 150, 46, account.SignOut);
-			signOut.Flat = true;
-			signOut.TextSize = 20;
-			signOut.IsVisible = () => account.SignedIn && !Busy;
-
-			var send = surface.Button(modData, "FEEDBACK_SEND", "", 1340, 846, 320, 68, Send, true);
-			send.GetText = () => account.SignedIn ? "Send" : "Sign in and send";
+			var send = surface.Button(modData, "FEEDBACK_SEND", "Send", Right - 280, 910, 280, 60, Send, true);
 			send.IsVisible = () => !Busy;
-			send.IsDisabled = () => draftText.Trim().Length < MinimumLength;
-			var stop = surface.Button(modData, "FEEDBACK_STOP", "Cancel", 1460, 846, 200, 68, () => work?.Cancel());
+			send.IsDisabled = () => draftText.Trim().Length < MinimumLength || recorder != null;
+			var stop = surface.Button(modData, "FEEDBACK_STOP", "Cancel", Right - 280, 910, 280, 60, () => work?.Cancel());
 			stop.IsVisible = () => Busy;
 
+			// Last, so the open list lies over everything else.
+			Add("FEEDBACK_TOPIC", "", Left, 910, 270, 60, () => { topicsOpen = !topicsOpen; Build(); }, FeedbackIcon.Chevron).GetText = () => draftCategory;
+			if (topicsOpen)
+				for (var i = 0; i < Categories.Length; i++)
+				{
+					var category = Categories[i];
+					var topic = Add("FEEDBACK_TOPIC_" + i, category, Left, 904 - (Categories.Length - i) * 50, 270, 50,
+						() => { draftCategory = category; topicsOpen = false; Build(); });
+					topic.IsHighlighted = () => draftCategory == category;
+				}
+
 			text.TakeKeyboardFocus();
+		}
+
+		// Attached files take their rows from the picture's height.
+		static int FileRows => (DraftFiles.Count + 2) / 3;
+		static int ToolsTop => 768 - FileRows * 48;
+		static int TextTop => DraftPictures.Count == 0 ? PicturesTop : ToolsTop - 168;
+
+		FeedbackActionWidget Add(string id, string label, int x, int y, int width, int height, Action action, FeedbackIcon icon = FeedbackIcon.None)
+		{
+			var button = new FeedbackActionWidget(modData)
+			{
+				Id = id,
+				Surface = surface,
+				Icon = icon,
+				GetText = () => label,
+				OnClick = action,
+				IsDisabled = () => Busy
+			};
+
+			surface.Place(button, x, y, width, height);
+			return button;
+		}
+
+		void BuildPictures()
+		{
+			if (DraftPictures.Count == 0)
+				return;
+
+			if (!DraftPictures.Contains(selected))
+				selected = DraftPictures[0];
+
+			var height = TextTop - 18 - PicturesTop;
+			var several = DraftPictures.Count > 1;
+			var width = several ? Width - 190 : Width;
+			picture = new FeedbackPictureWidget(selected);
+			surface.Place(picture, Left, PicturesTop, width, height);
+			Add("FEEDBACK_REMOVE", "", Left + width - 54, PicturesTop + 10, 44, 44,
+				() => { DraftPictures.Remove(selected); Build(); }, FeedbackIcon.Cross);
+			var undo = Add("FEEDBACK_UNDO", "Undo drawing", Left + 10, PicturesTop + height - 54, 180, 44,
+				() => selected.Strokes.RemoveAt(selected.Strokes.Count - 1));
+			undo.TextSize = 20;
+			undo.IsVisible = () => !Busy && selected.Strokes.Count > 0;
+
+			if (!several)
+				return;
+
+			var each = (height - 30) / MaxPictures;
+			for (var i = 0; i < DraftPictures.Count; i++)
+			{
+				var shown = DraftPictures[i];
+				var thumbnail = new FeedbackPictureWidget(shown) { OnSelect = () => { selected = shown; Build(); }, IsSelected = () => shown == selected };
+				thumbnails.Add(thumbnail);
+				surface.Place(thumbnail, Right - 176, PicturesTop + i * (each + 10), 176, each);
+			}
+		}
+
+		void BuildVoice()
+		{
+			if (recorder != null)
+			{
+				Add("FEEDBACK_VOICE_STOP", "Stop", Right - 110, ToolsTop, 110, 52, StopRecording);
+				return;
+			}
+
+			if (draftVoice == null)
+			{
+				Add("FEEDBACK_VOICE", "Voice note", Left + 216, ToolsTop, 200, 52, Record, FeedbackIcon.Microphone);
+				return;
+			}
+
+			var play = Add("FEEDBACK_VOICE_PLAY", "", Left + 216, ToolsTop, 110, 52, TogglePlayback);
+			play.GetText = () => playback == null ? "Play" : "Stop";
+			Add("FEEDBACK_VOICE_REMOVE", "", Right - 52, ToolsTop, 52, 52, () => { StopSound(); draftVoice = null; Build(); }, FeedbackIcon.Cross);
+		}
+
+		void BuildFiles()
+		{
+			for (var i = 0; i < DraftFiles.Count; i++)
+			{
+				var file = DraftFiles[i];
+				Add("FEEDBACK_FILE_REMOVE_" + i, "", Left + i % 3 * 337 + 286, ToolsTop + 66 + i / 3 * 48, 40, 40,
+					() => { DraftFiles.Remove(file); Build(); }, FeedbackIcon.Cross);
+			}
+
+			var attach = Add("FEEDBACK_ATTACH", "Drop or paste files, or click to attach (10 MB)", Left, 834, Width, 52, ChooseFiles, FeedbackIcon.Clip);
+			attach.Dashed = true;
+			attach.TextSize = 22;
+			attach.IsDisabled = () => Busy || choosing;
+		}
+
+		void Tick()
+		{
+			while (FeedbackFiles.TryTakeDrop(out var path))
+				if (!Busy && receipt == null)
+					AddFile(path);
+
+			recorder?.Poll();
+			if (recorder is { Full: true })
+				StopRecording();
+
+			if (playback is { Finished: true })
+				StopSound();
+		}
+
+		void TakeScreenshot()
+		{
+			// A few frames without the form, so the picture shows the game.
+			capturing = true;
+			Game.RunAfterDelay(120, () =>
+			{
+				try
+				{
+					AddPicture(FeedbackPicture.Capture());
+				}
+				catch (Exception e)
+				{
+					Log.Write("debug", "The feedback screenshot failed: " + e);
+					error = "The screen couldn't be captured.";
+				}
+
+				capturing = false;
+				if (current == this)
+					Build();
+			});
+		}
+
+		void AddPicture(FeedbackPicture added)
+		{
+			DraftPictures.Add(added);
+			selected = added;
+		}
+
+		void AddFile(string path)
+		{
+			try
+			{
+				AddFile(FeedbackFile.Read(path));
+			}
+			catch (FeedbackException e)
+			{
+				error = e.Message;
+			}
+
+			Build();
+		}
+
+		void AddFile(FeedbackFile file)
+		{
+			error = "";
+			if (file.ContentType == "image/png" && DraftPictures.Count < MaxPictures)
+			{
+				try
+				{
+					AddPicture(FeedbackPicture.From(file.Bytes));
+					return;
+				}
+				catch (Exception e) when (e is InvalidDataException or EndOfStreamException or OverflowException or IndexOutOfRangeException or ArgumentException)
+				{
+					// A PNG of a kind the game can't draw goes along as a file.
+					Log.Write("debug", "An attached picture could not be shown: " + e.Message);
+				}
+			}
+
+			if (DraftFiles.Count >= MaxFiles)
+				error = $"Up to {MaxFiles} files per report.";
+			else
+				DraftFiles.Add(file);
+		}
+
+		void ChooseFiles()
+		{
+			choosing = true;
+			WhenDone(FeedbackFiles.Choose(), paths =>
+			{
+				if (paths == null)
+					error = "No file window here. Drop the file onto the game instead.";
+				else
+					foreach (var path in paths)
+						AddFile(path);
+			});
+		}
+
+		void PasteFiles()
+		{
+			WhenDone(FeedbackFiles.Paste(), pasted =>
+			{
+				foreach (var path in pasted.Paths)
+					AddFile(path);
+
+				if (pasted.Png is { Length: > 0 and <= FeedbackFile.MaxBytes })
+				{
+					AddFile(new FeedbackFile(pasted.Png, "pasted.png", "image/png"));
+					Build();
+				}
+			});
+		}
+
+		/// <summary>Back on the game's thread, and only while this form is still open.</summary>
+		void WhenDone<T>(Task<T> task, Action<T> then)
+		{
+			task.ContinueWith(done => Game.RunAfterTick(() =>
+			{
+				choosing = false;
+				if (done.IsFaulted)
+					Log.Write("debug", "Attaching failed: " + done.Exception);
+
+				if (current != this || Busy || receipt != null)
+					return;
+
+				if (done.IsFaulted)
+					error = "The file couldn't be attached. Drop it onto the game instead.";
+				else
+					then(done.Result);
+			}), TaskScheduler.Default);
+		}
+
+		void Record()
+		{
+			error = "";
+			StopSound();
+			try
+			{
+				recorder = new VoiceRecorder();
+			}
+			catch (Exception e) when (e is InvalidOperationException or DllNotFoundException or EntryPointNotFoundException)
+			{
+				Log.Write("debug", "Recording failed: " + e.Message);
+				error = "No microphone was found. Check that one is connected and that the game may use it.";
+			}
+
+			Build();
+		}
+
+		void StopRecording()
+		{
+			if (recorder == null)
+				return;
+
+			var silent = recorder.Silent;
+			var note = recorder.Stop();
+			recorder = null;
+			silent |= note == null;
+			if (silent)
+				error = "The microphone gave no sound. Check that the game may use it in your system's privacy settings.";
+			else
+				draftVoice = note;
+
+			Build();
+		}
+
+		void TogglePlayback()
+		{
+			if (playback != null)
+			{
+				StopSound();
+				return;
+			}
+
+			try
+			{
+				playback = new VoicePlayback(draftVoice);
+			}
+			catch (InvalidOperationException e)
+			{
+				Log.Write("debug", "Playing the voice note failed: " + e.Message);
+				error = "The voice note couldn't be played here. It is still attached.";
+			}
+		}
+
+		void StopSound()
+		{
+			recorder?.Dispose();
+			recorder = null;
+			playback?.Dispose();
+			playback = null;
+		}
+
+		void DisposePictures()
+		{
+			picture?.DisposeSprite();
+			picture = null;
+			foreach (var thumbnail in thumbnails)
+				thumbnail.DisposeSprite();
+
+			thumbnails.Clear();
 		}
 
 		void Panel(float x, float y, float width, float height)
@@ -230,23 +537,64 @@ namespace OpenRA.Mods.RTSAI.Widgets
 
 		void DrawForm()
 		{
-			Panel(210, 150, 1490, 800);
-			surface.Text(250, 178, "What did you see?", 40, display: true);
-			surface.Rule(250, 252, 1410);
-			if (draftPicture != null)
+			Panel(Left - 50, 50, Width + 100, 980);
+			surface.Text(Left, 78, "RTS AI · FEEDBACK", 18, LibrarySurfaceWidget.Amber);
+			surface.Text(Left, 106, "What did you see?", 40, display: true);
+			if (picture != null)
 			{
-				surface.Rect(250, 290, 760, 428, LibrarySurfaceWidget.Ink);
-				surface.Text(250, 732, "Your screen goes with the report. Drag on it to point something out.", 20, LibrarySurfaceWidget.Muted);
+				var width = DraftPictures.Count > 1 ? Width - 190 : Width;
+				surface.Rect(Left, PicturesTop, width, TextTop - 18 - PicturesTop, LibrarySurfaceWidget.Ink);
 			}
 
-			surface.Text(1040, 570, "What is it about?", 20, LibrarySurfaceWidget.Muted);
-			surface.Text(1040, 752, "How's the game so far? (optional)", 20, LibrarySurfaceWidget.Muted, 330);
+			if (recorder != null)
+			{
+				surface.Rect(Left + 232, ToolsTop + 18, 16, 16, FeedbackPicture.Pen);
+				surface.Text(Left + 264, ToolsTop + 14, "Recording", 22);
+				Bar(Left + 400, Right - 230, Math.Min(1, recorder.Level * 2.5f), FeedbackPicture.Pen);
+				surface.Text(Right - 200, ToolsTop + 14, Clock(recorder.SecondsLeft), 22, LibrarySurfaceWidget.Muted);
+			}
+			else if (draftVoice != null)
+			{
+				Bar(Left + 350, Right - 160, playback?.Position ?? 0, LibrarySurfaceWidget.Amber);
+				surface.Text(Right - 130, ToolsTop + 14, Clock(draftVoice.Seconds), 22, LibrarySurfaceWidget.Muted);
+			}
+
+			for (var i = 0; i < DraftFiles.Count; i++)
+			{
+				var x = Left + i % 3 * 337;
+				var y = ToolsTop + 66 + i / 3 * 48;
+				surface.Rect(x, y, 326, 40, LibrarySurfaceWidget.Ink);
+				surface.Frame(x, y, 326, 40, LibrarySurfaceWidget.LineColor);
+				surface.Text(x + 12, y + 10, Fit(DraftFiles[i].Name, 180), 18);
+				surface.Text(x + 206, y + 10, DraftFiles[i].Size, 18, LibrarySurfaceWidget.Muted);
+			}
+
+			surface.Rule(Left - 50, 896, Width + 100);
 
 			var status = error != "" ? error : progress != "" ? progress
-				: draftText.Trim().Length is > 0 and < MinimumLength ? "Add a little more detail." : account.SignedIn ? "Sending as " + account.Name
-				: "Sending needs your free RTS AI account. You sign in once, in your browser.";
-			var left = account.SignedIn && !Busy ? 420 : 250;
-			surface.Text(left, 878, status, 20, error != "" ? LibrarySurfaceWidget.Amber : LibrarySurfaceWidget.Muted, (Busy ? 1430 : 1310) - left);
+				: draftText.Trim().Length is > 0 and < MinimumLength ? "Add a little more detail."
+				: selected is { Strokes.Count: 0 } ? "Drag on the picture to point something out." : "";
+			surface.Text(Left, 988, status, 18, error != "" ? LibrarySurfaceWidget.Amber : LibrarySurfaceWidget.Muted);
+		}
+
+		void Bar(int from, int to, float part, Color color)
+		{
+			surface.Rect(from, ToolsTop + 22, to - from, 8, LibrarySurfaceWidget.LineColor);
+			surface.Rect(from, ToolsTop + 22, (to - from) * part, 8, color);
+		}
+
+		static string Clock(int seconds) => $"{seconds / 60}:{seconds % 60:00}";
+
+		string Fit(string name, int width)
+		{
+			var font = surface.FontFor(18);
+			if (font.Measure(name).X <= width * surface.Scale)
+				return name;
+
+			while (name.Length > 1 && font.Measure(name + "…").X > width * surface.Scale)
+				name = name[..^1];
+
+			return name + "…";
 		}
 
 		void DrawThanks()
@@ -260,19 +608,18 @@ namespace OpenRA.Mods.RTSAI.Widgets
 		void Send()
 		{
 			error = "";
-			var signIn = !account.SignedIn;
-			var note = new FeedbackNote(draftText.Trim(), draftCategory, draftRating, draftPicture?.Encode(), context, Game.Renderer.NativeResolution);
+			topicsOpen = false;
+			StopSound();
+			var note = new FeedbackNote(draftText.Trim(), draftCategory, draftRating, [.. DraftPictures], draftVoice, [.. DraftFiles], context,
+				Game.Renderer.NativeResolution);
 			var stop = work = new CancellationTokenSource();
-			progress = signIn ? "Finish signing in in your browser. This sends by itself after that." : "Preparing…";
+			progress = "Preparing…";
 
 			Task.Run(async () =>
 			{
 				string sent = null, failure = "";
 				try
 				{
-					if (signIn)
-						await account.SignIn(OpenBrowser, stop.Token);
-
 					sent = await report.Send(note, message => Game.RunAfterTick(() => progress = message), stop.Token);
 				}
 				catch (OperationCanceledException) when (stop.IsCancellationRequested) { }
@@ -290,26 +637,6 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			});
 		}
 
-		void OpenBrowser(string url)
-		{
-			// Live checks sign a test player in with a browser of their own.
-			var testPage = Environment.GetEnvironmentVariable("RTSAI_TEST_SIGNIN_PAGE");
-			if (!string.IsNullOrEmpty(testPage))
-			{
-				File.WriteAllText(testPage, url);
-				return;
-			}
-
-			Game.RunAfterTick(() =>
-			{
-				if (Game.Renderer.TryOpenUrl(url))
-					return;
-
-				Game.Renderer.SetClipboardText(url);
-				progress = "Your browser didn't open. The sign-in address is copied: paste it into your browser.";
-			});
-		}
-
 		void Finish(string sent, string failure)
 		{
 			work.Dispose();
@@ -322,7 +649,10 @@ namespace OpenRA.Mods.RTSAI.Widgets
 				draftText = "";
 				draftCategory = null;
 				draftRating = 0;
-				draftPicture = null;
+				DraftPictures.Clear();
+				DraftFiles.Clear();
+				draftVoice = null;
+				openingPicture = null;
 			}
 
 			if (current == this && sent != null)
@@ -334,12 +664,23 @@ namespace OpenRA.Mods.RTSAI.Widgets
 			if (current != this)
 				return;
 
-			// Closing while it signs in or sends calls that off; the note stays for next time.
+			// With the topic list open, Escape only closes the list.
+			if (topicsOpen)
+			{
+				topicsOpen = false;
+				Build();
+				return;
+			}
+
+			// A recording that was still running stays in the draft.
+			StopRecording();
+			StopSound();
+
+			// Closing while it sends calls that off; the note stays for next time.
 			work?.Cancel();
 			current = null;
 			Ui.Root.RemoveChild(surface);
-			picture?.DisposeSprite();
-			picture = null;
+			DisposePictures();
 			if (pausedWorld != null && Game.IsCurrentWorld(pausedWorld))
 				pausedWorld.SetPauseState(false);
 		}

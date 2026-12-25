@@ -38,9 +38,19 @@ namespace OpenRA.Mods.RTSAI.Feedback
 		}
 
 		/// <summary>The screen as last drawn. Game thread only.</summary>
-		public static FeedbackPicture Capture()
+		public static FeedbackPicture Capture() =>
+			From(Game.Renderer.CaptureScreenshot(out _, out _, int.MaxValue, int.MaxValue));
+
+		/// <summary>A picture to draw on, no larger than the inbox needs. Throws InvalidDataException for a PNG the game can't read.</summary>
+		public static FeedbackPicture From(byte[] file)
 		{
-			var full = new Png(new MemoryStream(Game.Renderer.CaptureScreenshot(out var width, out var height, int.MaxValue, int.MaxValue)));
+			var full = new Png(new MemoryStream(file));
+			if (full.Type != SpriteFrameType.Rgba32 && full.Type != SpriteFrameType.Rgb24)
+				throw new InvalidDataException("Not a full-color PNG.");
+
+			var width = full.Width;
+			var height = full.Height;
+			var stride = full.PixelStride;
 			var scale = Math.Min(1f, Math.Min((float)MaxWidth / width, (float)MaxHeight / height));
 			var w = Math.Max(1, (int)(width * scale));
 			var h = Math.Max(1, (int)(height * scale));
@@ -61,7 +71,7 @@ namespace OpenRA.Mods.RTSAI.Feedback
 						var sum = 0;
 						for (var sy = top; sy < bottom; sy++)
 							for (var sx = left; sx < right; sx++)
-								sum += full.Data[4 * (sy * width + sx) + c];
+								sum += full.Data[stride * (sy * width + sx) + c];
 
 						// Without the two lowest bits, which nobody sees, the PNG is much smaller.
 						pixels[4 * (y * w + x) + c] = (byte)(sum / count & 0xFC);
