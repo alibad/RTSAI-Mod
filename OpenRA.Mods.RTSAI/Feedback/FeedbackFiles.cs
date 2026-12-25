@@ -267,6 +267,9 @@ namespace OpenRA.Mods.RTSAI.Feedback
 						File = buffer,
 						FileSize = Characters,
 						Title = "Attach to your report",
+
+						// Only the first time: Windows then remembers the player's last folder.
+						InitialDirectory = Environment.GetFolderPath(Environment.SpecialFolder.MyPictures),
 						Filter = "Images, video, audio and text\0" + string.Join(";", FeedbackFile.Extensions.Select(e => "*." + e)) + "\0\0",
 						Flags = MultiSelect | FileMustExist | Explorer | KeepDirectory | HideReadOnly,
 					};
